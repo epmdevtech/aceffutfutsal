@@ -186,7 +186,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 
 | Data | Mudança | Evidência |
 | --- | --- | --- |
-| 2026-11-23 | Criação do estado inicial do projeto e adoção do Universal SDD | commit inicial / ADR-0001 |
+| 2026-11-23 | Criação do estado inicial do projeto e adoção do Universal SDD | commit `bc0ea47` / ADR-0001 |
 
 ---
 
