@@ -1,0 +1,17 @@
+os: [Darwin, Linux, Windows]
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+.env
+.env.*
+!.env.example
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+target/
+*.log

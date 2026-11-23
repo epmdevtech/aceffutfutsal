@@ -1,0 +1,45 @@
+# CHANGELOG.md
+
+Todas as mudanças relevantes do Universal SDD são registradas aqui.
+
+O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o
+versionamento segue [SemVer](https://semver.org/lang/pt-BR/), com a ressalva de
+que, antes de `1.0.0`, a API documental pode mudar.
+
+---
+
+## [Unreleased]
+
+### Planejado
+
+- Perfis de rigor adicionais.
+- Linter de artefatos SDD (IDs, campos mínimos, links).
+- Verificador de rastreabilidade SPEC → TASK → REVIEW.
+- Checagem de gates em CI.
+
+---
+
+## [0.1.0] — 2026-11-23
+
+### Adicionado
+
+- Núcleo normativo: `UNIVERSAL_SDD_FRAMEWORK.md`.
+- Protocolo operacional comum para pessoas e agentes de IA: `AGENTS.md`.
+- Pontos de entrada para ferramentas: `CLAUDE.md`, `GEMINI.md`, `COPILOT.md`.
+- Estado canônico inicial do projeto: `PROJECT.md`.
+- Documentação do framework em `docs/`:
+  `getting-started`, `architecture`, `agents`, `workflows`, `knowledge-base`,
+  `bootstrapping`, `governance`, `best-practices`, `faq`.
+- Padrões em `standards/`: `ux-ui`, `design-system`, `accessibility`, `testing`,
+  `quality-gates`.
+- Catálogo de papéis em `agents/`.
+- Fluxos em `workflows/`: `feature`, `bugfix`, `spike`, `release`.
+- Perfis de rigor em `profiles/`: `lean`, `default`, `strict`.
+- Templates executáveis em `templates/`.
+- Base de conhecimento inicial em `knowledge/`.
+- Diretórios operacionais `specs/`, `tasks/`, `reviews/`, `adr/`.
+- `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `ROADMAP.md`.
+
+### Decisões
+
+- `ADR-0001` — adoção do Universal SDD como processo de desenvolvimento do projeto.
