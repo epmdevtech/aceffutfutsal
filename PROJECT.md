@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-11-23` |
+| Última atualização | `2026-11-24` |
 
 ---
 
@@ -88,7 +88,7 @@
 └── workflows/
 ```
 
-A implementação de base está publicada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main`. O candidato local `7167fbb` da `develop` inclui as correções da TASK-002 e da TASK-003, ambas com G5 aprovado. A preparação do lançamento está registrada no [checklist de release](docs/RELEASE-1.0.0.md).
+A implementação de base está publicada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main`. O candidato local `6cf6cbe` da `develop` reúne as correções das TASK-002, TASK-003 e TASK-004, com G5 aprovado. A preparação do lançamento está registrada no [checklist de release](docs/RELEASE-1.0.0.md).
 
 ---
 
@@ -98,7 +98,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 
 | ID | Título | Status | Aprovada por | Data |
 | --- | --- | --- | --- | --- |
-| [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático ACEFF Futsal | `approved` | Elessandro / EPMDEVTECH | 2026-11-23 |
+| [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático ACEFF Futsal | `verified` | Elessandro / EPMDEVTECH | 2026-11-23 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de G2 registrada.
 
@@ -106,10 +106,10 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 
 | ID | Spec | Título | Status |
 | --- | --- | --- | --- |
-| [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático ACEFF Futsal | `in-progress` |
+| [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático ACEFF Futsal | `done` |
 | [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `done` |
 | [TASK-003](tasks/TASK-003-wrangler-assets-estaticos.md) | SPEC-001 | Corrigir configuração de assets estáticos no Wrangler | `done` |
-| [TASK-004](tasks/TASK-004-cobertura-schemas-zod.md) | SPEC-001 | Completar a cobertura unitária dos schemas Zod | `in-progress` |
+| [TASK-004](tasks/TASK-004-cobertura-schemas-zod.md) | SPEC-001 | Completar a cobertura unitária dos schemas Zod | `done` |
 
 ### 5.3 ADRs
 
@@ -124,7 +124,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 | --- | --- | --- | --- |
 | [REV-001](reviews/REV-001-site-institucional.md) | TASK-001, TASK-002 / SPEC-001 | design + código | aprovado para `2429b3a` |
 | [REV-002](reviews/REV-002-wrangler-assets-estaticos.md) | TASK-003 / SPEC-001 | código | aprovado para `7167fbb` |
-| [REV-003](reviews/REV-003-cobertura-schemas-zod.md) | TASK-004 / SPEC-001 | código | pendente |
+| [REV-003](reviews/REV-003-cobertura-schemas-zod.md) | TASK-004 / SPEC-001 | código | aprovado para `6cf6cbe` |
 
 ---
 
@@ -174,7 +174,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 4 | Licença não definida | Baixo | Definir antes de release pública | EPMDEVTECH | aberto |
 | 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Correções validadas localmente e aprovadas no G5 | EPMDEVTECH | resolvido |
 | 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Correção validada com dry-run e aprovada no G5 | EPMDEVTECH | resolvido |
-| 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente, com parecer da REV-003 pendente | EPMDEVTECH | em validação |
+| 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente e aprovada na REV-003 | EPMDEVTECH | resolvido |
 
 ---
 
@@ -205,6 +205,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-23 | Aprovação do G5 para `7167fbb` e conclusão da TASK-003 | REV-002 / Checklist de release |
 | 2026-11-23 | Aceite dos controles nativos e registro da lacuna de cobertura do CA-03 | TASK-001 / TASK-004 |
 | 2026-11-23 | Cobertura unitária do CA-03 validada com 40 testes | TASK-004 / REV-003 |
+| 2026-11-24 | Aprovação do G5 para `6cf6cbe`, conclusão das TASK-001 e TASK-004 e verificação da SPEC-001 | REV-003 / Checklist de release |
 
 ---
 

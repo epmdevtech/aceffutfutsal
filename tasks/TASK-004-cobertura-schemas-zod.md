@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-004
 title: Completar a cobertura unitária dos schemas Zod
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-001
 profile: default
@@ -25,9 +25,9 @@ O CA-03 exige cobertura unitária dos schemas Zod de frontmatter, formulário e 
 
 ## Handoff
 
-- **Estado:** cobertura implementada e verificada na `develop` local. Revisão independente G5 pendente.
+- **Estado:** concluída. Elessandro / EPMDEVTECH aprovou o G5 para `6cf6cbe` em 2026-11-24. [REV-003](../reviews/REV-003-cobertura-schemas-zod.md)
 - **Feito:** schema do formulário extraído com as regras existentes. O schema da galeria valida o inventário na suíte unitária e no build.
 - **Evidências:** 40 testes unitários passaram em seis arquivos, incluindo 12 do formulário e 12 da galeria. As duas suítes E2E passaram com 55 testes cada. Lint, formatação, tipos, build e dry-run do Wrangler passaram. Uma cópia temporária com inventário sintético usando a categoria `Todos` foi rejeitada antes de gerar os posts.
 - **Arquivos de referência:** `src/features/home/enrollment-schema.ts`, `src/content/schemas/gallery.ts`, `scripts/validate-content.ts`, `tests/unit/enrollment.test.ts` e `tests/unit/gallery.test.ts`.
-- **Pendências:** o parecer humano da REV-003 condiciona o fechamento da TASK-004 e a verificação da SPEC-001.
-- **Próximo passo:** apresentar a correção com a evidência revalidada em 2026-11-24 e registrar o parecer humano na [REV-003](../reviews/REV-003-cobertura-schemas-zod.md).
+- **Pendências:** a execução de CI e Quality para o candidato integra o fluxo de release.
+- **Próximo passo:** seguir o [checklist da release 1.0.0](../docs/RELEASE-1.0.0.md).

@@ -2,14 +2,14 @@
 
 ```yaml
 version: 1.0.0
-candidate: 7167fbb
+candidate: 6cf6cbe
 prepared: 2026-11-23
 environment: production
 approver: pending
 status: preparation
 ```
 
-A versão candidata vem do `package.json`. As mudanças do site estão em `Unreleased` no [CHANGELOG](../CHANGELOG.md) até a publicação. O commit `7167fbb` está na `develop` local e inclui as correções de acessibilidade e desempenho já aprovadas em `2429b3a`.
+A versão candidata vem do `package.json`. As mudanças do site estão em `Unreleased` no [CHANGELOG](../CHANGELOG.md) até a publicação. O candidato `6cf6cbe` está na `develop` local e reúne as correções aprovadas de acessibilidade, desempenho, configuração do Wrangler e cobertura dos schemas.
 
 ## Pré-requisitos
 
@@ -21,7 +21,7 @@ A versão candidata vem do `package.json`. As mudanças do site estão em `Unrel
 - [x] G5 da correção da TASK-003 aprovado por Elessandro / EPMDEVTECH para `7167fbb`. [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md)
 - [x] Aceite dos controles nativos registrado por Elessandro / EPMDEVTECH na TASK-001. [TASK-001](../tasks/TASK-001-desenvolvimento-site-aceff.md)
 - [x] Cobertura unitária do CA-03 validada no trabalho local. [TASK-004](../tasks/TASK-004-cobertura-schemas-zod.md)
-- [ ] Aprovar o ajuste do CA-03, concluir a TASK-001 e registrar a verificação da SPEC-001. [REV-003](../reviews/REV-003-cobertura-schemas-zod.md)
+- [x] Elessandro / EPMDEVTECH aprovou o G5 para `6cf6cbe` em 2026-11-24. TASK-001 e TASK-004 concluídas e SPEC-001 verificada. [REV-003](../reviews/REV-003-cobertura-schemas-zod.md) · [SPEC-001](../specs/SPEC-001-site-institucional.md)
 - [ ] Publicar o candidato e confirmar CI e Quality verdes para o SHA que entrar na `main`. As execuções remotas já registradas verificaram a versão de base `c86fc31`.
 - [ ] Confirmar a licença pendente registrada em `PROJECT.md` antes da publicação pública.
 

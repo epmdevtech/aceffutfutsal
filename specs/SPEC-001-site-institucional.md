@@ -3,11 +3,11 @@
 ```yaml
 id: SPEC-001
 title: Site Institucional e Blog Estático ACEFF Futsal
-status: approved
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-24
 related: [DISC-001, ADR-0001, ADR-0002]
 ```
 
@@ -105,3 +105,8 @@ A ACEFF Futsal necessita de uma plataforma web completa para apresentar suas ati
 
 - *Dependência*: Número de WhatsApp oficial da instituição para receber mensagens (mitigado com fallback documentado e variável de ambiente).
 - *Risco de Fallback SPA no Cloudflare*: O fallback de SPA não deve sobrescrever páginas estáticas pré-renderizadas (mitigado com regras estritas de roteamento no Wrangler).
+
+## 9. Verificação
+
+- Elessandro / EPMDEVTECH aprovou a SPEC em 2026-11-23. Em 2026-11-24, o registro de QA dos critérios CA-01 a CA-07 e a aprovação humana do G5 para `6cf6cbe` completaram a verificação. [TASK-001](../tasks/TASK-001-desenvolvimento-site-aceff.md) · [REV-003](../reviews/REV-003-cobertura-schemas-zod.md)
+- As evidências de interface e publicação local estão nas revisões anteriores. A validação remota do candidato e as pendências de produção constam no checklist de release. [REV-001](../reviews/REV-001-site-institucional.md) · [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md) · [Release 1.0.0](../docs/RELEASE-1.0.0.md)

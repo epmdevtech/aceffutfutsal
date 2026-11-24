@@ -5,15 +5,15 @@ id: REV-003
 task: TASK-004
 spec: SPEC-001
 type: code
-reviewer: pending
+reviewer: Elessandro / EPMDEVTECH
 author: Codex
-date: 2026-11-23
-result: pending
+date: 2026-11-24
+result: approved
 ```
 
 ## Alteração para revisão
 
-Use o commit `6444e4f` como base para revisar a alteração da TASK-004 na `develop`. O formulário e sua suíte unitária importam o mesmo `EnrollmentSchema`. O schema da galeria valida o inventário no Vitest e em `pnpm validate:content`, antes de gerar os posts. [TASK-004](../tasks/TASK-004-cobertura-schemas-zod.md) · [SPEC-001](../specs/SPEC-001-site-institucional.md)
+O diff revisado vai de `6444e4f` a `6cf6cbe`. O formulário e sua suíte unitária importam o mesmo `EnrollmentSchema`. O schema da galeria valida o inventário no Vitest e em `pnpm validate:content`, antes de gerar os posts. [TASK-004](../tasks/TASK-004-cobertura-schemas-zod.md) · [SPEC-001](../specs/SPEC-001-site-institucional.md)
 
 ## Evidências
 
@@ -25,5 +25,4 @@ Use o commit `6444e4f` como base para revisar a alteração da TASK-004 na `deve
 
 ## Parecer independente G5
 
-- [ ] Conferir a cobertura do CA-03 e a integração da validação ao build.
-- [ ] Registrar o nome do revisor, a data e o resultado.
+Elessandro / EPMDEVTECH aprovou no G5 o commit `6cf6cbe` em 2026-11-24. O parecer foi registrado na conversa após a apresentação das evidências de cobertura do CA-03 e integração ao build.

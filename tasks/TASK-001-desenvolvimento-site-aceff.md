@@ -3,10 +3,10 @@
 ```yaml
 id: TASK-001
 spec: SPEC-001
-status: in-progress
+status: done
 owner: EPMDEVTECH
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-24
 ```
 
 ---
@@ -177,3 +177,11 @@ state: parcial
 - **Pendente:** a conferência do CA-03 identificou cobertura unitária direta de Zod para frontmatter, cobertura E2E para o formulário e testes estruturais para a galeria. A TASK-001 segue em andamento até a correção e revisão da cobertura exigida.
 - **Próximo passo:** executar a [TASK-004](TASK-004-cobertura-schemas-zod.md).
 - **Arquivos tocados:** esta TASK, TASK-004, `PROJECT.md` e o checklist da release.
+
+## Handoff de conclusão — 2026-11-24 — TASK-001
+
+- **Estado:** concluída. Os sete critérios de aceite da SPEC-001 têm evidência registrada. O G5 do ajuste final foi aprovado por Elessandro / EPMDEVTECH para `6cf6cbe`. [REV-003](../reviews/REV-003-cobertura-schemas-zod.md)
+- **Feito:** a TASK-004 completou a cobertura unitária do CA-03. O QA da interface e o dry-run da publicação estão registrados nas revisões anteriores. [REV-001](../reviews/REV-001-site-institucional.md) · [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md)
+- **Pendências e riscos:** validar CI e Quality para o SHA que entrar na `main`, confirmar licença e preparar o ambiente de produção antes do G6.
+- **Próximo passo:** seguir o [checklist da release 1.0.0](../docs/RELEASE-1.0.0.md).
+- **Arquivos tocados:** TASK-001, TASK-004, SPEC-001, REV-003, `PROJECT.md` e checklist da release.
