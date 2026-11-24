@@ -70,9 +70,9 @@ export const FAQSection: React.FC = () => {
 
         <div className="mt-12 text-center p-6 rounded-2xl bg-slate-950/80 border border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-left">
-            <h4 className="font-bold text-slate-100 text-sm">
+            <h3 className="font-bold text-slate-100 text-sm">
               Não encontrou sua dúvida?
-            </h4>
+            </h3>
             <p className="text-xs text-slate-400 mt-0.5">
               Nossa equipe de atendimento está disponível para orientar você.
             </p>

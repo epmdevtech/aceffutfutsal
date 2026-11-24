@@ -17,6 +17,12 @@ test.describe('Página Inicial (Home)', () => {
   });
 
   test('deve possuir navegação para as seções principais', async ({ page }) => {
+    await expect(
+      page
+        .getByRole('banner')
+        .getByRole('link', { name: /^ACEFF Futsal Toledo • Paraná/i })
+    ).toBeVisible();
+
     const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
     if (await menu.isVisible()) {
       await menu.focus();
@@ -44,6 +50,12 @@ test.describe('Página Inicial (Home)', () => {
     await expect(page.locator('#competicoes')).toBeVisible();
     await expect(page.locator('#galeria')).toBeVisible();
     await expect(page.locator('#patrocinadores')).toBeVisible();
+    await expect(
+      page
+        .locator('#patrocinadores')
+        .getByRole('link', { name: /^Ver no Instagram\s*:\s*.+/ })
+        .first()
+    ).toBeVisible();
     await expect(page.locator('#matricula')).toBeVisible();
     await expect(page.locator('#faq')).toBeVisible();
     await expect(page.locator('#localizacao')).toBeVisible();
@@ -82,6 +94,10 @@ test.describe('Página Inicial (Home)', () => {
     const originalName = await modal.getAttribute('aria-label');
     await page.keyboard.press('ArrowRight');
     await expect(modal).not.toHaveAttribute('aria-label', originalName ?? '');
+    await expect(modal.getByRole('heading')).toHaveAttribute(
+      'aria-live',
+      'polite'
+    );
 
     // Close with Escape key
     await page.keyboard.press('Escape');
@@ -132,12 +148,23 @@ test.describe('Página Inicial (Home)', () => {
     expect(url.pathname).toBe('/' + number);
     expect(url.searchParams.get('text')).toContain('Responsavel Teste');
     await expect(
+      enrollment.getByRole('heading', { name: /sua mensagem está pronta/i })
+    ).toBeFocused();
+    await expect(
       enrollment.getByRole('link', { name: /abrir conversa no whatsapp/i })
     ).toBeVisible();
+    await enrollment
+      .getByRole('button', { name: 'Enviar Outro Contato' })
+      .click();
+    await expect(enrollment.locator('#parentName')).toBeFocused();
   });
 
   test('deve expandir e recolher perguntas no FAQ', async ({ page }) => {
     await page.locator('#faq').scrollIntoViewIfNeeded();
+
+    await expect(
+      page.getByRole('heading', { name: 'Não encontrou sua dúvida?', level: 3 })
+    ).toBeVisible();
 
     const firstFaq = page.locator('#faq button').first();
     await expect(firstFaq).toBeVisible();

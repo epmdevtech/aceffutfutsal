@@ -113,7 +113,11 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
             <Tag className="w-3 h-3" />
             <span>{item.category}</span>
           </div>
-          <h3 className="text-lg sm:text-xl font-bold text-slate-100">
+          <h3
+            aria-live="polite"
+            aria-atomic="true"
+            className="text-lg sm:text-xl font-bold text-slate-100"
+          >
             {item.title}
           </h3>
           <p className="mt-1 text-xs sm:text-sm text-slate-400">

@@ -47,7 +47,7 @@ export const SponsorsSection: React.FC = () => {
                   <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded bg-amber-500/10 text-amber-400">
                     {sp.role}
                   </span>
-                  <span className="text-[10px] text-slate-500">
+                  <span className="text-[10px] text-slate-400">
                     {sp.category}
                   </span>
                 </div>
@@ -56,7 +56,7 @@ export const SponsorsSection: React.FC = () => {
                   {sp.name}
                 </h3>
                 <p className="text-xs text-slate-400 mt-1">{sp.handle}</p>
-                <p className="text-[11px] text-slate-500 mt-2 italic">
+                <p className="text-[11px] text-slate-400 mt-2 italic">
                   {sp.statusNote}
                 </p>
               </div>
@@ -68,9 +68,11 @@ export const SponsorsSection: React.FC = () => {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-[11px] font-semibold text-slate-400 hover:text-amber-400 transition-colors"
-                    aria-label={`Visitar perfil de ${sp.name} no Instagram`}
                   >
-                    <span>Ver no Instagram</span>
+                    <span>
+                      Ver no Instagram
+                      <span className="sr-only">: {sp.name}</span>
+                    </span>
                     <ExternalLink className="w-3 h-3" />
                   </a>
                 </div>

@@ -25,7 +25,7 @@ result: pending
 | Navegação responsiva | Playwright nas larguras 375, 390, 768, 1366 e 1920 px |
 | Teclado e foco | Menu mobile acionado por teclado, FAQ recolhível e lightbox com foco inicial, ciclo de Tab, setas, Esc e retorno à miniatura |
 | Interesse em matrícula | Validação com foco em campo inválido, destino sintético interceptado e alternativa pelo Instagram sem número oficial |
-| Acessibilidade manual | Conferidos foco do link de salto, abertura e fechamento do menu e retorno à miniatura no Chromium a 320 px. A árvore de acessibilidade expôs o diálogo e seu botão de fechar. Pendente a verificação com leitor de tela |
+| Acessibilidade manual | Conferidos foco do link de salto, abertura e fechamento do menu e retorno à miniatura. A verificação com Orca está registrada abaixo |
 
 ## Auditoria do build de produção
 
@@ -45,5 +45,44 @@ Medições da home com Lighthouse 13.4.0 em Chromium e limitação de rede e CPU
 
 - Conferir a renderização do artigo e os metadados na URL direta, a exclusão dos rascunhos e a configuração de build e deploy.
 - Revisar o conteúdo institucional com a ACEFF. A publicação dos rascunhos de campeonatos depende de validação editorial.
-- Corrigir os achados de acessibilidade e verificar a estabilidade do LCP móvel pela [TASK-002](../tasks/TASK-002-qa-desempenho-acessibilidade.md).
-- Registrar o resultado de G5 após as correções, a verificação com leitor de tela e a revisão independente. A aprovação de G2 está registrada no DESIGN-001.
+- Registrar o resultado de G5 após a revisão independente. A aprovação de G2 está registrada no DESIGN-001.
+
+## Revalidação da TASK-002
+
+Resultados do build corrigido na `develop` local, medido nas mesmas condições da auditoria inicial. [TASK-002](../tasks/TASK-002-qa-desempenho-acessibilidade.md)
+
+| Perfil | Desempenho | Acessibilidade automatizada | LCP | TBT |
+| --- | ---: | ---: | ---: | ---: |
+| Móvel, primeira execução | 95/100 | 100/100 | 1,53 s | 229 ms |
+| Móvel, repetição | 94/100 | 100/100 | 1,60 s | 273 ms |
+| Desktop | 100/100 | 100/100 | 0,82 s | 26 ms |
+
+- As três medições ficaram abaixo de 2,0 s e acima de 90 pontos de desempenho. Os testes de contraste, hierarquia de títulos e correspondência de nomes acessíveis passaram nas três execuções.
+- O navegador selecionou duas miniaturas na seção Sobre. A transferência das três fotos medidas caiu de 764 kB para 335 kB no perfil móvel, uma redução de 56%.
+- Build, lint, formatação e tipos passaram. Vitest passou com 20 testes. Playwright passou com 55 testes em cada cenário de matrícula em Docker, cobrindo nomes acessíveis, hierarquia da FAQ e navegação por teclado.
+- No Chromium, o botão principal apresentou contraste de 9,44:1 em repouso e 11,70:1 com o ponteiro sobre ele. A home permaneceu sem rolagem horizontal a 320 e 683 px, e o link de salto levou o foco ao conteúdo principal.
+- A revisão independente G5 segue pendente.
+
+## Verificação com leitor de tela
+
+Orca 46.1 com AT-SPI 2.52 e Chromium em tela virtual a 390 px. As ações de teclado foram reproduzidas no navegador. Os anúncios abaixo vieram da saída de fala do Orca registrada em log, com síntese de áudio silenciosa. O build com formulário usou um número fictício e abertura de pop-up simulada como bloqueada.
+
+| Fluxo | Evidência |
+| --- | --- |
+| Navegação | O Orca anunciou “Ir para o conteúdo” e os estados expandido e recolhido do menu. Enter levou o foco ao conteúdo principal |
+| Galeria | O Orca anunciou a abertura do diálogo e o controle “Fechar visualização ampliada”. Após a correção, a seta anunciou o título “Jovem Atleta em Foco”. Esc devolveu o foco à miniatura |
+| FAQ | O Orca anunciou os estados recolhido e expandido ao alternar a primeira pergunta |
+| Matrícula com erro | O foco foi para o campo do responsável. O Orca anunciou o rótulo, “entrada inválida” e a descrição do erro |
+| Matrícula com pop-up bloqueado | O foco foi para “Sua mensagem está pronta para você revisar e enviar”. Tab alcançou “Abrir conversa no WhatsApp”. “Enviar outro contato” devolveu o foco ao campo do responsável |
+| Matrícula sem número configurado | O foco chegou ao link alternativo e o Orca anunciou “Fale com a ACEFF pelo Instagram” |
+
+O teste inicial revelou a ausência de anúncio da foto seguinte e a perda de foco quando o formulário era substituído. O título da foto passou a anunciar as mudanças e o formulário passou a posicionar o foco na confirmação e no reinício. Lint, formatação, tipos, build e 20 testes unitários passaram. Os 55 E2E passaram nos dois cenários após as correções.
+
+## Parecer independente G5
+
+Para revisar as correções da TASK-002, compare o commit de abertura `71df533` com o commit que inclui esta seção. Use a prévia local em `http://localhost:5219/` para conferir os fluxos.
+
+- [ ] Conferir a interface com o DESIGN-001, incluindo contraste, navegação, galeria e matrícula.
+- [ ] Revisar o diff, o tratamento de foco e anúncios e a cobertura de regressão da TASK-002.
+- [ ] Conferir as evidências do build, dos testes, do Lighthouse e do Orca registradas acima.
+- [ ] Registrar o resultado, o nome do revisor, a data e eventuais ajustes solicitados.

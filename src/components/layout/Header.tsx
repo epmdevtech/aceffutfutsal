@@ -63,11 +63,10 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
           <a
             href="/"
             className="flex shrink-0 items-center gap-3 whitespace-nowrap group focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg p-1"
-            aria-label="ACEFF Futsal - Página Inicial"
           >
             <img
               src="/images/brand/logo.webp"
-              alt="Escudo Oficial ACEFF Futsal"
+              alt=""
               className="w-10 h-10 object-contain rounded-full border border-amber-500/30 group-hover:border-amber-500 transition-colors"
             />
             <div className="flex flex-col">
@@ -78,6 +77,7 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
                 Toledo • Paraná
               </span>
             </div>
+            <span className="sr-only">Página inicial</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -100,7 +100,7 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
           <div className="hidden sm:flex shrink-0 items-center gap-4 whitespace-nowrap">
             <a
               href={isSubpage ? '/#matricula' : '#matricula'}
-              className="inline-flex items-center gap-2 bg-gradient-to-r from-red-700 to-amber-600 hover:from-red-600 hover:to-amber-500 text-white font-extrabold text-xs uppercase tracking-wider px-5 py-2.5 rounded-full shadow-lg shadow-red-900/30 hover:shadow-amber-500/20 transform hover:-translate-y-0.5 transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
+              className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider px-5 py-2.5 rounded-full shadow-lg shadow-red-900/30 hover:shadow-amber-500/20 transform hover:-translate-y-0.5 transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
             >
               <span>Quero Fazer Parte</span>
               <ChevronRight className="w-4 h-4" />
@@ -149,7 +149,7 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
             ))}
             <a
               href={isSubpage ? '/#matricula' : '#matricula'}
-              className="mt-4 flex items-center justify-center gap-2 w-full bg-gradient-to-r from-red-700 to-amber-600 text-white font-black text-sm uppercase py-3 rounded-lg shadow-lg"
+              className="mt-4 flex items-center justify-center gap-2 w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm uppercase py-3 rounded-lg shadow-lg"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               <Phone className="w-4 h-4" />

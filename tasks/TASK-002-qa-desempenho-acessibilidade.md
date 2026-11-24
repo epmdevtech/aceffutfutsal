@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-002
 title: Corrigir desempenho móvel e acessibilidade da home
-status: ready
+status: in-progress
 owner: EPMDEVTECH
 spec: SPEC-001
 profile: default
@@ -23,11 +23,11 @@ Corrigir os desvios de acessibilidade e investigar a variação de desempenho m�
 
 ## Critérios de aceite
 
-- [ ] Home com LCP abaixo de 2,0 s no Lighthouse, nos perfis móvel e desktop, sobre o build de produção.
-- [ ] Home com nota de desempenho Lighthouse de pelo menos 90 nos dois perfis, conforme DISC-001.
-- [ ] Contraste de pelo menos 4,5:1 em texto normal e 3:1 em texto grande nos elementos auditados. Corrigir os achados de hierarquia e de nome acessível.
-- [ ] Build, lint, tipos, testes unitários e E2E passam após as correções.
-- [ ] Evidências anexadas à REV-001, com verificação dos estados e do fluxo principal com leitor de tela antes do aceite final.
+- [x] Home com LCP abaixo de 2,0 s no Lighthouse. Duas medições móveis de 1,53 s e 1,60 s e uma desktop de 0,82 s.
+- [x] Home com nota de desempenho Lighthouse de pelo menos 90 nos dois perfis. Móvel com 95 e 94 pontos e desktop com 100 pontos.
+- [x] Auditorias de contraste, hierarquia de títulos e nomes acessíveis passaram no build final.
+- [x] Build, lint, tipos, testes unitários e E2E passam após as correções. Vitest passou com 20 testes e o Playwright passou com 55 testes por cenário.
+- [x] Evidências anexadas à REV-001, com os anúncios do Orca para navegação, galeria, FAQ e os dois cenários de matrícula.
 
 ## Verificação
 
@@ -45,6 +45,8 @@ Corrigir os desvios de acessibilidade e investigar a variação de desempenho m�
 
 ## Handoff
 
-- **Estado:** pronta para implementação.
-- **Diagnóstico a reproduzir:** a home entrega um cabeçalho simplificado no HTML inicial e monta o hero completo no React. Na medição inicial, o subtítulo do hero apareceu como elemento do LCP. Investigar o caminho de renderização antes de escolher a correção.
-- **Próximo passo:** corrigir os achados documentados e comparar o build com a linha de base da REV-001.
+- **Estado:** verificações técnicas concluídas na `develop` local. Revisão independente G5 pendente.
+- **Feito:** ajustes de contraste, hierarquia e nomes acessíveis, imagens responsivas na seção Sobre, anúncio da troca de fotos e gerenciamento de foco na confirmação e no reinício do formulário.
+- **Evidência:** resultados comparados com a linha de base na [REV-001](../reviews/REV-001-site-institucional.md).
+- **Pendente:** registrar o parecer do revisor independente na REV-001.
+- **Arquivos tocados:** componentes da home e do cabeçalho e rodapé, `tests/e2e/home.spec.ts`, `docs/DEPLOYMENT.md`, `PROJECT.md`, `knowledge/stack.md`, a REV-001 e esta TASK.

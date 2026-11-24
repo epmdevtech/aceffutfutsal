@@ -19,6 +19,8 @@ Variáveis `VITE_*` entram no build e são públicas. Defina-as antes do build o
 
 Use um serviço HTTP por vez, pois `web` e `preview` publicam a porta 5219. O E2E usa a mesma porta dentro do próprio contêiner.
 
+Se a troca de branch remover e recriar `src/`, `scripts/` ou `public/`, execute `docker compose up -d --force-recreate web` para remontar esses diretórios. Para conferir a prévia, confirme que a home renderiza no navegador e que `/src/main.tsx` responde em desenvolvimento.
+
 ## Cloudflare
 
 Os workflows CI e Quality validam código, build e navegador. Após G5 e aceite de release, o responsável dispara **Deploy Cloudflare** na branch `main`. O workflow repete as verificações antes de executar Wrangler.

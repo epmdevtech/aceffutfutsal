@@ -51,7 +51,7 @@ export const LocationSection: React.FC = () => {
                     {locationInfo.neighborhood} • {locationInfo.city} –{' '}
                     {locationInfo.state}
                   </p>
-                  <p className="text-xs text-slate-500 mt-0.5">
+                  <p className="text-xs text-slate-400 mt-0.5">
                     CEP {locationInfo.postalCode} • {locationInfo.country}
                   </p>
                 </div>

@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -37,6 +37,8 @@ export const EnrollmentSection: React.FC = () => {
   const [submittedWhatsAppUrl, setSubmittedWhatsAppUrl] = useState<
     string | null
   >(null);
+  const confirmationHeading = useRef<HTMLHeadingElement>(null);
+  const restoreFormFocus = useRef(false);
   const targetWhatsApp = import.meta.env.VITE_WHATSAPP_NUMBER?.trim();
   const hasWhatsApp = Boolean(
     targetWhatsApp && /^[1-9][0-9]{7,14}$/.test(targetWhatsApp)
@@ -46,10 +48,20 @@ export const EnrollmentSection: React.FC = () => {
     register,
     handleSubmit,
     formState: { errors, isSubmitting },
-    reset
+    reset,
+    setFocus
   } = useForm<EnrollmentFormData>({
     resolver: zodResolver(EnrollmentSchema)
   });
+
+  useEffect(() => {
+    if (submittedWhatsAppUrl) {
+      confirmationHeading.current?.focus();
+    } else if (restoreFormFocus.current) {
+      restoreFormFocus.current = false;
+      setFocus('parentName');
+    }
+  }, [setFocus, submittedWhatsAppUrl]);
 
   const onSubmit = (data: EnrollmentFormData) => {
     if (!hasWhatsApp) return;
@@ -75,6 +87,7 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
   };
 
   const handleReset = () => {
+    restoreFormFocus.current = true;
     setSubmittedWhatsAppUrl(null);
     reset();
   };
@@ -115,7 +128,11 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
               <div className="w-16 h-16 rounded-full bg-green-500/10 text-green-400 mx-auto flex items-center justify-center border border-green-500/30">
                 <CheckCircle2 className="w-8 h-8" />
               </div>
-              <h3 role="status" className="text-2xl font-bold text-slate-100">
+              <h3
+                ref={confirmationHeading}
+                tabIndex={-1}
+                className="text-2xl font-bold text-slate-100"
+              >
                 Sua mensagem está pronta para você revisar e enviar.
               </h3>
               <p className="text-slate-400 text-sm max-w-md mx-auto">
@@ -127,7 +144,7 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
                   href={submittedWhatsAppUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-green-600 hover:bg-green-500 text-white font-bold text-sm uppercase px-8 py-3.5 rounded-full shadow-lg shadow-green-900/30 transition-all"
+                  className="inline-flex items-center justify-center gap-2 bg-green-400 hover:bg-green-300 text-slate-950 font-bold text-sm uppercase px-8 py-3.5 rounded-full shadow-lg shadow-green-900/30 transition-all"
                 >
                   <MessageSquare className="w-4 h-4" />
                   <span>Abrir Conversa no WhatsApp</span>
@@ -165,7 +182,7 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
                     type="text"
                     placeholder="Ex: Carlos Silva"
                     {...register('parentName')}
-                    className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all"
+                    className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all"
                   />
                   {errors.parentName && (
                     <span className="text-red-400 text-xs mt-1.5 flex items-center gap-1">
@@ -194,7 +211,7 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
                     type="text"
                     placeholder="Ex: Lucas Silva"
                     {...register('athleteName')}
-                    className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all"
+                    className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all"
                   />
                   {errors.athleteName && (
                     <span className="text-red-400 text-xs mt-1.5 flex items-center gap-1">
@@ -227,7 +244,7 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
                     max="20"
                     placeholder="Ex: 9"
                     {...register('athleteAge')}
-                    className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all"
+                    className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all"
                   />
                   {errors.athleteAge && (
                     <span className="text-red-400 text-xs mt-1.5 flex items-center gap-1">
@@ -254,7 +271,7 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
                     type="tel"
                     placeholder="Ex: (45) 99999-9999"
                     {...register('phone')}
-                    className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all"
+                    className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all"
                   />
                   {errors.phone && (
                     <span className="text-red-400 text-xs mt-1.5 flex items-center gap-1">
@@ -330,7 +347,7 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
                   rows={3}
                   placeholder="Ex: Gostaria de saber os horários do período vespertino..."
                   {...register('message')}
-                  className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all resize-none"
+                  className="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-sm transition-all resize-none"
                 />
               </div>
 
@@ -351,7 +368,7 @@ _Mensagem gerada pelo site institucional aceffutfutsal.com.br_`;
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-4 rounded-full bg-gradient-to-r from-red-700 via-red-600 to-amber-600 hover:from-red-600 hover:to-amber-500 text-white font-black text-sm uppercase tracking-wider shadow-xl shadow-red-900/40 hover:shadow-amber-500/20 transition-all flex items-center justify-center gap-2 disabled:opacity-50"
+                  className="w-full py-4 rounded-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm uppercase tracking-wider shadow-xl shadow-red-900/40 hover:shadow-amber-500/20 transition-all flex items-center justify-center gap-2 disabled:opacity-50"
                 >
                   <Send className="w-4 h-4" />
                   <span>Enviar Mensagem para o WhatsApp da ACEFF</span>

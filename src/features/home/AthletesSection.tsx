@@ -88,7 +88,7 @@ export const AthletesSection: React.FC = () => {
                 </div>
               </div>
 
-              <div className="p-5 pt-0 border-t border-slate-900 mt-2 flex items-center justify-between text-slate-500 text-[11px]">
+              <div className="p-5 pt-0 border-t border-slate-900 mt-2 flex items-center justify-between text-slate-400 text-[11px]">
                 <span className="flex items-center gap-1">
                   <Heart className="w-3 h-3 text-red-500" />
                   <span>ACEFF Toledo</span>

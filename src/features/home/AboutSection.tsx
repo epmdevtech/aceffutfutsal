@@ -14,9 +14,13 @@ export const AboutSection: React.FC = () => {
             <div className="relative rounded-2xl overflow-hidden border border-slate-800 shadow-2xl group">
               <img
                 src="/images/institutional/idealizadores.webp"
+                srcSet="/images/thumbnails/idealizadores-thumb.webp 475w, /images/institutional/idealizadores.webp 1080w"
+                sizes="(min-width: 1280px) 37rem, (min-width: 1024px) calc(50vw - 4rem), calc(100vw - 2rem)"
                 alt="Idealizadores e liderança da ACEFF Futsal em momento institucional"
                 className="w-full h-[420px] object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 loading="lazy"
+                decoding="async"
+                fetchPriority="low"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-slate-950/85 backdrop-blur-md border border-slate-800">
@@ -34,17 +38,25 @@ export const AboutSection: React.FC = () => {
               <div className="rounded-xl overflow-hidden border border-slate-800/80 shadow-lg">
                 <img
                   src="/images/institutional/familia-aceffut.webp"
+                  srcSet="/images/thumbnails/familia-aceffut-thumb.webp 600w, /images/institutional/familia-aceffut.webp 1170w"
+                  sizes="(min-width: 1280px) 18rem, (min-width: 1024px) calc(25vw - 2.5rem), calc(50vw - 1.5rem)"
                   alt="Comunidade de pais, responsáveis e atletas da ACEFF Futsal reunidos"
                   className="w-full h-40 object-cover hover:scale-105 transition-transform duration-500"
                   loading="lazy"
+                  decoding="async"
+                  fetchPriority="low"
                 />
               </div>
               <div className="rounded-xl overflow-hidden border border-slate-800/80 shadow-lg">
                 <img
                   src="/images/institutional/treino-quadra.webp"
+                  srcSet="/images/thumbnails/treino-quadra-thumb.webp 600w, /images/institutional/treino-quadra.webp 1920w"
+                  sizes="(min-width: 1280px) 18rem, (min-width: 1024px) calc(25vw - 2.5rem), calc(50vw - 1.5rem)"
                   alt="Treinamento e instrução técnica no ginásio de futsal"
                   className="w-full h-40 object-cover hover:scale-105 transition-transform duration-500"
                   loading="lazy"
+                  decoding="async"
+                  fetchPriority="low"
                 />
               </div>
             </div>

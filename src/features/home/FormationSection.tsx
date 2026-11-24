@@ -64,7 +64,7 @@ export const FormationSection: React.FC = () => {
               </div>
 
               <div className="mt-8 pt-4 border-t border-slate-800/60 flex items-center justify-between">
-                <span className="text-[11px] text-slate-500 font-medium">
+                <span className="text-[11px] text-slate-400 font-medium">
                   Etapa {idx + 1} de 6
                 </span>
                 <a

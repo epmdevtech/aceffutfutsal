@@ -107,7 +107,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 | ID | Spec | Título | Status |
 | --- | --- | --- | --- |
 | [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático ACEFF Futsal | `in-progress` |
-| [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `ready` |
+| [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -168,7 +168,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2 | Matérias sobre campeonatos e títulos em revisão editorial | Médio | Validar fatos e citações com a instituição antes de publicar | EPMDEVTECH | aberto |
 | 3 | Critérios de aprovação de SPEC não acordados | Médio | Definir aprovadores | EPMDEVTECH | resolvido |
 | 4 | Licença não definida | Baixo | Definir antes de release pública | EPMDEVTECH | aberto |
-| 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Investigar e corrigir pela TASK-002 antes do aceite de G5 | EPMDEVTECH | aberto |
+| 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Correções da TASK-002 validadas localmente, inclusive com leitor de tela. G5 pendente | EPMDEVTECH | em validação |
 
 ---
 
@@ -191,6 +191,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-23 | Aprovação do G2, QA local e contêiner web disponível | DESIGN-001 / TASK-001 / REV-001 |
 | 2026-11-23 | Integração em `main` e validação no GitHub Actions | [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/45304575512) e [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/45304575551) |
 | 2026-11-23 | Auditoria do build e abertura da TASK-002 para os achados de QA | REV-001 / TASK-002 |
+| 2026-11-23 | Correções da TASK-002 verificadas no build local e nas duas suítes de matrícula | REV-001 / TASK-002 |
+| 2026-11-23 | Validação com Orca concluída após ajustes no anúncio da galeria e no foco da matrícula | REV-001 / TASK-002 |
 
 ---
 

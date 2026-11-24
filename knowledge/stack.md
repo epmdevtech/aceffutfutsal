@@ -55,6 +55,10 @@ pnpm preview
 
 Para medir LCP, sirva o resultado de `pnpm build` com `pnpm preview` e execute o Lighthouse sobre esse ambiente. Use os perfis móvel e desktop separadamente e registre o tempo de bloqueio quando o LCP variar entre execuções. [Linha de base da REV-001](../reviews/REV-001-site-institucional.md)
 
+Nas imagens da seção Sobre, `srcSet` usa as miniaturas auditadas e os originais. `sizes` acompanha a largura das colunas. O relatório de rede do Lighthouse mostra quais arquivos o navegador escolheu em cada perfil. [Revalidação na REV-001](../reviews/REV-001-site-institucional.md)
+
+Quando o envio substitui o formulário por uma confirmação, o foco vai para o título de confirmação. O reinício retorna ao primeiro campo. O título visível da foto no lightbox funciona como região de anúncio nas mudanças por teclado. [Verificação com Orca na REV-001](../reviews/REV-001-site-institucional.md)
+
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
 | Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |

@@ -44,7 +44,7 @@ export const HeroSection: React.FC = () => {
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
             href="#matricula"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-red-700 to-amber-600 hover:from-red-600 hover:to-amber-500 text-white font-black text-sm uppercase tracking-wider px-8 py-4 rounded-full shadow-xl shadow-red-900/40 hover:shadow-amber-500/20 transform hover:-translate-y-0.5 transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm uppercase tracking-wider px-8 py-4 rounded-full shadow-xl shadow-red-900/40 hover:shadow-amber-500/20 transform hover:-translate-y-0.5 transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
           >
             <span>Tenho interesse em uma aula experimental</span>
             <ChevronRight className="w-5 h-5" />
