@@ -20,7 +20,8 @@ A versão candidata vem do `package.json`. As mudanças do site estão em `Unrel
 - [x] Teste do emulador local com HTTP 200 nas quatro rotas, sitemap e robots.txt, metadados no artigo e redirecionamento canônico 307. O emulador usou a data de compatibilidade `2025-07-18`.
 - [x] G5 da correção da TASK-003 aprovado por Elessandro / EPMDEVTECH para `7167fbb`. [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md)
 - [x] Aceite dos controles nativos registrado por Elessandro / EPMDEVTECH na TASK-001. [TASK-001](../tasks/TASK-001-desenvolvimento-site-aceff.md)
-- [ ] Completar a cobertura unitária exigida pelo CA-03, concluir a TASK-001 e registrar a verificação da SPEC-001. [TASK-004](../tasks/TASK-004-cobertura-schemas-zod.md)
+- [x] Cobertura unitária do CA-03 validada no trabalho local. [TASK-004](../tasks/TASK-004-cobertura-schemas-zod.md)
+- [ ] Aprovar o ajuste do CA-03, concluir a TASK-001 e registrar a verificação da SPEC-001. [REV-003](../reviews/REV-003-cobertura-schemas-zod.md)
 - [ ] Publicar o candidato e confirmar CI e Quality verdes para o SHA que entrar na `main`. As execuções remotas já registradas verificaram a versão de base `c86fc31`.
 - [ ] Confirmar a licença pendente registrada em `PROJECT.md` antes da publicação pública.
 

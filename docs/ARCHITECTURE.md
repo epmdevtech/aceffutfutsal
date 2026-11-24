@@ -4,7 +4,7 @@ O site ACEFF Futsal usa React, TypeScript e Vite. A home reúne conteúdo instit
 
 ## Build
 
-1. `pnpm validate:content` lê o Markdown, valida o frontmatter, verifica slugs únicos e gera `src/data/posts.ts` com os posts publicados.
+1. `pnpm validate:content` verifica o inventário da galeria, lê o Markdown, valida o frontmatter, verifica slugs únicos e gera `src/data/posts.ts` com os posts publicados.
 2. Vite compila a interface e copia a mídia de `public/`.
 3. `scripts/generate-pages.ts` gera HTML por rota em `dist/`, com metadados de compartilhamento, JSON-LD, sitemap e robots.txt. As matérias incluem o texto no HTML inicial. O React monta a interface interativa no navegador.
 

@@ -61,6 +61,8 @@ Quando o envio substitui o formulário por uma confirmação, o foco vai para o 
 
 O Wrangler 3.114.17 rejeita `assets.binding` em uma configuração que entrega apenas assets. A configuração corrigida passou no dry-run com o diretório `dist` e as regras de roteamento existentes. [TASK-003](../tasks/TASK-003-wrangler-assets-estaticos.md)
 
+O formulário usa o mesmo `EnrollmentSchema` que os testes unitários. A galeria usa `GalleryInventorySchema` em `pnpm validate:content`, antes de gerar os posts, e no Vitest. A categoria `Todos` pertence ao filtro da interface. Os itens do inventário usam as categorias de foto. [TASK-004](../tasks/TASK-004-cobertura-schemas-zod.md)
+
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
 | Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |

@@ -40,7 +40,7 @@ Executar o planejamento, estruturação, implementação, testes automatizados e
 
 - [x] CA-01: `pnpm build` conclui sem erros.
 - [x] CA-02: HTML pré-renderizado em `dist/noticias/:slug/index.html` com texto e meta tags.
-- [ ] CA-03: Vitest aprovou os 20 testes existentes. A cobertura direta dos schemas Zod do formulário e da galeria está na [TASK-004](TASK-004-cobertura-schemas-zod.md).
+- [x] CA-03: Vitest aprovou 40 testes em seis arquivos, com cobertura direta dos schemas Zod de frontmatter, formulário e galeria. [TASK-004](TASK-004-cobertura-schemas-zod.md) · [REV-003](../reviews/REV-003-cobertura-schemas-zod.md)
 - [x] CA-04: Playwright E2E aprovado 100%.
 - [x] CA-05: `sitemap.xml` gerado automaticamente.
 - [x] CA-06: Docker Compose executa na porta 5219.

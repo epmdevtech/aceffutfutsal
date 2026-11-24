@@ -3,12 +3,12 @@
 ```yaml
 id: TASK-004
 title: Completar a cobertura unitária dos schemas Zod
-status: ready
+status: in-progress
 owner: EPMDEVTECH
 spec: SPEC-001
 profile: default
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-24
 ```
 
 ## Defeito
@@ -17,14 +17,17 @@ O CA-03 exige cobertura unitária dos schemas Zod de frontmatter, formulário e 
 
 ## Escopo e aceite
 
-- [ ] Tornar o schema do formulário acessível à suíte unitária, preservando as validações existentes no formulário.
-- [ ] Validar a galeria com um schema Zod coerente com o formato e as categorias do inventário existente.
-- [ ] Cobrir dados válidos e inválidos para formulário e galeria em Vitest. Usar entradas sintéticas para os casos inválidos.
-- [ ] Manter os testes de frontmatter e de fluxo da galeria e do formulário passando, além de lint, tipos e build.
-- [ ] Atualizar a evidência do CA-03 e encaminhar a correção para revisão.
+- [x] Tornar o schema do formulário acessível à suíte unitária, preservando as validações existentes no formulário.
+- [x] Validar a galeria com um schema Zod coerente com o formato e as categorias do inventário existente.
+- [x] Cobrir dados válidos e inválidos para formulário e galeria em Vitest. Usar entradas sintéticas para os casos inválidos.
+- [x] Manter os testes de frontmatter e de fluxo da galeria e do formulário passando, além de lint, tipos e build.
+- [x] Atualizar a evidência do CA-03 e preparar a correção para revisão na [REV-003](../reviews/REV-003-cobertura-schemas-zod.md).
 
 ## Handoff
 
-- **Estado:** pronta para implementação, vinculada ao CA-03 da SPEC aprovada.
-- **Arquivos de referência:** `src/features/home/EnrollmentSection.tsx`, `src/data/gallery.ts`, `tests/unit/schemas.test.ts` e `tests/unit/gallery.test.ts`.
-- **Próximo passo:** implementar a cobertura, executar as suítes aplicáveis e registrar os resultados antes de concluir a verificação da SPEC-001.
+- **Estado:** cobertura implementada e verificada na `develop` local. Revisão independente G5 pendente.
+- **Feito:** schema do formulário extraído com as regras existentes. O schema da galeria valida o inventário na suíte unitária e no build.
+- **Evidências:** 40 testes unitários passaram em seis arquivos, incluindo 12 do formulário e 12 da galeria. As duas suítes E2E passaram com 55 testes cada. Lint, formatação, tipos, build e dry-run do Wrangler passaram. Uma cópia temporária com inventário sintético usando a categoria `Todos` foi rejeitada antes de gerar os posts.
+- **Arquivos de referência:** `src/features/home/enrollment-schema.ts`, `src/content/schemas/gallery.ts`, `scripts/validate-content.ts`, `tests/unit/enrollment.test.ts` e `tests/unit/gallery.test.ts`.
+- **Pendências:** o parecer humano da REV-003 condiciona o fechamento da TASK-004 e a verificação da SPEC-001.
+- **Próximo passo:** apresentar a correção com a evidência revalidada em 2026-11-24 e registrar o parecer humano na [REV-003](../reviews/REV-003-cobertura-schemas-zod.md).
