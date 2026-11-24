@@ -102,6 +102,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento ACEFF Futsal | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-003](specs/SPEC-003-mural-apoiadores.md) | Mural institucional de apoiadores | `superseded` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-004](specs/SPEC-004-vitrine-de-apoiadores.md) | Refatoração visual do mural da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-005](specs/SPEC-005-galeria-editorial.md) | Consolidação da galeria editorial esportiva | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005.
 
@@ -116,6 +117,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo ACEFF | `in-progress` |
 | [TASK-006](tasks/TASK-006-mural-apoiadores.md) | SPEC-003 | Mural de apoiadores e patrocinadores | `done` |
 | [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) | SPEC-004 | Refatoração da vitrine de apoiadores | `in-progress` |
+| [TASK-008](tasks/TASK-008-galeria-editorial.md) | SPEC-005 | Auditoria e refatoração da galeria editorial | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -134,6 +136,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-004](reviews/REV-004-identidade-visual-aceff.md) | TASK-005 / SPEC-002 | design + código | pendente |
 | [REV-005](reviews/REV-005-mural-apoiadores.md) | TASK-006 / SPEC-003 | design + código | aprovado |
 | [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) | TASK-007 / SPEC-004 | design + código | aprovado para a composição demonstrada |
+| [REV-007](reviews/REV-007-galeria-editorial.md) | TASK-008 / SPEC-005 | design + código | aprovado para a composição demonstrada |
 
 ---
 
@@ -186,6 +189,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente e aprovada na REV-003 | EPMDEVTECH | resolvido |
 | 8 | LCP móvel simulado de 2,98 s no refinamento da TASK-005 | Alto | Verificar a meta de 2 s antes do aceite G5. [Relatório](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) | EPMDEVTECH | aberto |
 | 9 | A vitrine de apoiadores depende das artes e autorizações institucionais | Médio | Confirmar vínculos, grafias, variantes e permissões. [Inventário](docs/audits/SPONSORS_VISUAL_REFACTOR.md) | ACEFF / EPMDEVTECH | aberto |
+| 10 | A galeria editorial aguarda autorização de uso por foto | Médio | Confirmar o acervo aprovado da home e da rota completa. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | ACEFF / EPMDEVTECH | aberto |
 
 ---
 
@@ -223,6 +227,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-24 | Aprovação G5 do mural e verificação da SPEC-003 | [REV-005](reviews/REV-005-mural-apoiadores.md) |
 | 2026-11-24 | Aprovação e implementação local da vitrine de apoiadores em superfície clara | [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) · [Auditoria](docs/audits/SPONSORS_VISUAL_REFACTOR.md) |
 | 2026-11-24 | G5 aprovado para a composição demonstrada na prévia local | [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) |
+| 2026-11-24 | Consolidação local de Atletas e Galeria em “ACEFF em imagens”, com prévia para G5 | [TASK-008](tasks/TASK-008-galeria-editorial.md) · [Auditoria](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) |
+| 2026-11-24 | G5 aprovado para a galeria editorial demonstrada no servidor local | [REV-007](reviews/REV-007-galeria-editorial.md) |
 
 ---
 

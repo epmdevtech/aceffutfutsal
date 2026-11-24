@@ -38,3 +38,9 @@ O build gera `dist/404.html` com links de recuperação e `noindex`. A opção `
 Para incluir uma marca no site, registre a confirmação do vínculo, a aprovação de publicação e o destino HTTPS validado, quando houver. Registre origem, variante, aprovação e dimensões da arte antes de colocar o arquivo em `public/images/sponsors/`. A marca aparece quando a arte autorizada está disponível. Arquivos públicos órfãos, com formato divergente ou com conteúdo ativo em SVG interrompem a validação.
 
 Para a demonstração privada, coloque os arquivos em `build/sponsor-input/images/sponsors/` e um array em `build/sponsor-input/manifest.json`. Cada entrada informa o `id` do registro pendente, `src` como `/images/sponsors/<arquivo>`, `width`, `height`, `source` HTTPS, `variant` e, quando necessário, `visualWidth` em porcentagem. Use somente artes oficiais disponibilizadas para a revisão. A demonstração fica no diretório local ignorado pelo Git e recebe uma identificação de aprovação institucional quando há artes. [Inventário e autorização](audits/SPONSORS_VISUAL_REFACTOR.md)
+
+### Galeria editorial
+
+`pnpm build:gallery-demo` gera a prévia de revisão em `build/gallery-demo`, com `noindex` e bloqueio de rastreamento. `pnpm preview:gallery-demo` serve a prévia em `127.0.0.1:5219`. Faça a revisão no próprio host, com uma prévia por vez na porta registrada.
+
+Ao confirmar autorização institucional, marque `publicationApproved` na foto em `src/data/gallery.ts`. O build público filtra os dados e os arquivos próprios da galeria, incluindo as miniaturas de 320 px. `sharedAssets` registra os arquivos já consumidos por outras superfícies e que continuam disponíveis nessas superfícies. `/galeria` e o CTA entram no build público se o acervo aprovado contiver mais fotos que a seleção da home. [Auditoria e curadoria](audits/GALLERY_EDITORIAL_REFACTOR.md)

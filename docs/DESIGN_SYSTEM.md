@@ -55,3 +55,7 @@ As razões usam a luminância relativa das cores sólidas conforme WCAG. No cód
 ## Mural de apoiadores
 
 A vitrine usa uma superfície clara contínua. Uma moldura neutra de 1 px encontra o título bordô no topo e o escudo da ACEFF na base. As artes são distribuídas em linhas centralizadas de 2, 3, 4 ou 5 marcas. Cada arte usa proporções próprias, área óptica limitada, `object-fit: contain`, dimensões explícitas e carregamento lazy. Destinos oficiais validados recebem links com foco visível e nome acessível pela marca. [DESIGN-004](../specs/DESIGN-004-vitrine-de-apoiadores.md)
+
+## Galeria editorial
+
+A home apresenta uma fotografia principal e cinco complementares quando o acervo permite, em composição assimétrica de CSS Grid sobre fundo branco. Categorias usam rótulos tipográficos e uma linha bordô no filtro ativo. O foco aparece no botão da fotografia, e o lightbox mostra o arquivo completo sobre fundo sólido com controles de teclado. [DESIGN-005](../specs/DESIGN-005-galeria-editorial.md)

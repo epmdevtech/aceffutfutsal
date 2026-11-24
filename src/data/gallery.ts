@@ -1,194 +1,167 @@
-// src/data/gallery.ts
-// Inventário tipado de imagens reais da ACEFF Futsal gerado a partir do inventário fotográfico.
+import type { GalleryItem } from '../content/schemas/gallery';
 
-export interface GalleryItem {
-  id: string;
-  title: string;
-  description: string;
-  alt: string;
-  category:
-    'Campeonatos' | 'Jogos' | 'Comemorações' | 'Institucional' | 'Atletas';
-  src: string;
-  thumbnail: string;
-  width: number;
-  height: number;
-  featured: boolean;
-  tags: string[];
-}
-
-export const GALLERY_CATEGORIES = [
-  'Todos',
-  'Campeonatos',
-  'Jogos',
-  'Comemorações',
-  'Institucional',
-  'Atletas'
-] as const;
-
-export type GalleryCategory = (typeof GALLERY_CATEGORIES)[number];
-
+// Curadoria editorial. Registre a autorização institucional antes de aprovar uma foto.
 export const galleryItems: GalleryItem[] = [
   {
     id: 'atleta-com-bola',
-    title: 'Domínio e Habilidade Técnica',
-    description:
-      'Atleta em condução de bola demonstrando fundamentos do futsal.',
-    alt: 'Atleta mirim da ACEFF conduzindo a bola em velocidade na quadra',
-    category: 'Jogos',
+    alt: 'Atleta da ACEFF conduz a bola em uma quadra de futsal',
+    categories: ['Jogos', 'Atletas'],
     src: '/images/athletes/atleta-conducao-bola.webp',
     thumbnail: '/images/thumbnails/atleta-conducao-bola-thumb.webp',
-    width: 2774,
-    height: 2774,
-    featured: true,
-    tags: ['fundamentos', 'conducao', 'habilidade']
+    thumbnailSmall: '/images/thumbnails/atleta-conducao-bola-320.webp',
+    width: 1920,
+    height: 1920,
+    thumbnailWidth: 600,
+    publicationApproved: false,
+    homeOrder: 2,
+    focalPoint: [50, 50]
   },
   {
     id: 'atleta-destaque-1',
-    title: 'Jovem Atleta em Foco',
-    description: 'Dedicação, foco e orgulho em vestir a camisa da ACEFF.',
-    alt: 'Jovem atleta da ACEFF posando uniformizado na quadra',
-    category: 'Atletas',
+    alt: 'Atleta da ACEFF posa com um troféu e uma medalha',
+    categories: ['Atletas', 'Campeonatos'],
     src: '/images/athletes/atleta-destaque-1.webp',
     thumbnail: '/images/thumbnails/atleta-destaque-1-thumb.webp',
-    width: 4096,
-    height: 4096,
-    featured: true,
-    tags: ['atleta', 'destaque', 'foco']
+    thumbnailSmall: '/images/thumbnails/atleta-destaque-1-320.webp',
+    width: 1920,
+    height: 1920,
+    thumbnailWidth: 600,
+    publicationApproved: false
   },
   {
     id: 'atleta-destaque-2',
-    title: 'Atleta em Destaque',
-    description:
-      'Formação esportiva promovendo autoconfiança e companheirismo.',
-    alt: 'Atleta da ACEFF em momento de concentração e preparação',
-    category: 'Atletas',
+    alt: 'Atleta uniformizado da ACEFF diante do painel de uma competição',
+    categories: ['Atletas'],
     src: '/images/athletes/atleta-destaque-2.webp',
     thumbnail: '/images/thumbnails/atleta-destaque-2-thumb.webp',
+    thumbnailSmall: '/images/thumbnails/atleta-destaque-2-320.webp',
     width: 960,
     height: 960,
-    featured: false,
-    tags: ['atleta', 'preparacao']
+    thumbnailWidth: 600,
+    publicationApproved: false
   },
   {
     id: 'campeao-acefut',
-    title: 'Equipe da ACEFF com troféu',
-    description: 'Equipe da ACEFF reunida na quadra com um troféu.',
-    alt: 'Equipe da ACEFF Futsal posada na quadra com um troféu',
-    category: 'Campeonatos',
+    alt: 'Equipe da ACEFF posa com um troféu na quadra',
+    categories: ['Campeonatos', 'Atletas'],
     src: '/images/hero/hero-champion.webp',
     thumbnail: '/images/thumbnails/hero-champion-thumb.webp',
+    thumbnailSmall: '/images/thumbnails/hero-champion-320.webp',
     width: 1170,
     height: 780,
-    featured: true,
-    tags: ['campeonato', 'equipe', 'trofeu', 'conquista']
+    thumbnailWidth: 600,
+    sharedAssets: ['src'],
+    publicationApproved: false
   },
   {
     id: 'campeao-acefut-2',
-    title: 'Celebração com o troféu',
-    description:
-      'Atletas e comissão técnica erguendo o troféu em momento de celebração.',
-    alt: 'Atletas da ACEFF Futsal erguem um troféu',
-    category: 'Campeonatos',
+    alt: 'Atletas da ACEFF erguem um troféu juntos',
+    categories: ['Campeonatos', 'Comemorações'],
     src: '/images/championships/conquista-trofeu.webp',
     thumbnail: '/images/thumbnails/conquista-trofeu-thumb.webp',
+    thumbnailSmall: '/images/thumbnails/conquista-trofeu-320.webp',
     width: 1170,
     height: 780,
-    featured: true,
-    tags: ['trofeu', 'futsal', 'campeonato']
+    thumbnailWidth: 600,
+    publicationApproved: false,
+    homeOrder: 1,
+    focalPoint: [50, 42]
   },
   {
     id: 'comemoracao-atleta',
-    title: 'Comemoração em quadra',
-    description: 'Atleta da ACEFF em um momento de comemoração.',
-    alt: 'Atleta da ACEFF vibrando em comemoração durante jogo de futsal',
-    category: 'Comemorações',
+    alt: 'Dois atletas da ACEFF comemoram na quadra',
+    categories: ['Comemorações', 'Jogos', 'Atletas'],
     src: '/images/celebrations/comemoracao-gol.webp',
     thumbnail: '/images/thumbnails/comemoracao-gol-thumb.webp',
-    width: 2688,
-    height: 2688,
-    featured: true,
-    tags: ['gol', 'emocao', 'jogo']
+    thumbnailSmall: '/images/thumbnails/comemoracao-gol-320.webp',
+    width: 1920,
+    height: 1920,
+    thumbnailWidth: 600,
+    publicationApproved: false,
+    homeOrder: 4,
+    focalPoint: [55, 12]
   },
   {
     id: 'familia-aceffut',
-    title: 'Família ACEFF e Comunidade',
-    description:
-      'Integração entre atletas, pais, responsáveis e comissão técnica.',
-    alt: 'Comunidade, familiares e atletas reunidos no ginásio esportivo',
-    category: 'Institucional',
+    alt: 'Atletas e comunidade da ACEFF reunidos no ginásio',
+    categories: ['Institucional'],
     src: '/images/institutional/familia-aceffut.webp',
     thumbnail: '/images/thumbnails/familia-aceffut-thumb.webp',
+    thumbnailSmall: '/images/thumbnails/familia-aceffut-320.webp',
     width: 1170,
     height: 780,
-    featured: true,
-    tags: ['familia', 'comunidade', 'uniao']
+    thumbnailWidth: 600,
+    sharedAssets: ['src', 'thumbnail'],
+    publicationApproved: false,
+    homeOrder: 6,
+    focalPoint: [50, 48]
   },
   {
     id: 'formaçaõ-time',
-    title: 'Formação em Quadra',
-    description: 'Atletas da ACEFF alinhados em quadra.',
-    alt: 'Atletas da ACEFF perfilados na quadra antes do apito inicial',
-    category: 'Jogos',
+    alt: 'Atletas da ACEFF reunidos junto à quadra',
+    categories: ['Jogos', 'Atletas'],
     src: '/images/matches/formacao-time-quadra.webp',
     thumbnail: '/images/thumbnails/formacao-time-quadra-thumb.webp',
+    thumbnailSmall: '/images/thumbnails/formacao-time-quadra-320.webp',
     width: 1080,
     height: 1350,
-    featured: true,
-    tags: ['jogos', 'formacao', 'tatica']
+    thumbnailWidth: 480,
+    publicationApproved: false,
+    homeOrder: 5,
+    focalPoint: [50, 44]
   },
   {
     id: 'idealizadores-aceffutsal',
-    title: 'Idealizadores e Liderança',
-    description:
-      'Fundadores e coordenadores comprometidos com o futuro do futsal de Toledo.',
-    alt: 'Idealizadores da ACEFF Futsal em momento institucional',
-    category: 'Institucional',
+    alt: 'Representantes da ACEFF posam com um troféu',
+    categories: ['Institucional'],
     src: '/images/institutional/idealizadores.webp',
     thumbnail: '/images/thumbnails/idealizadores-thumb.webp',
+    thumbnailSmall: '/images/thumbnails/idealizadores-320.webp',
     width: 1080,
     height: 1363,
-    featured: true,
-    tags: ['fundadores', 'lideranca', 'institucional']
+    thumbnailWidth: 475,
+    sharedAssets: ['src', 'thumbnail'],
+    publicationApproved: false
   },
   {
     id: 'quadra-tecnico',
-    title: 'Treinamento e Disciplina em Quadra',
-    description:
-      'Atividades práticas e orientação tática no ginásio de treinamento.',
-    alt: 'Comissão técnica e atletas em atividade tática no ginásio de futsal',
-    category: 'Institucional',
+    alt: 'Atletas da ACEFF se reúnem ao redor do treinador',
+    categories: ['Institucional', 'Atletas'],
     src: '/images/institutional/treino-quadra.webp',
     thumbnail: '/images/thumbnails/treino-quadra-thumb.webp',
-    width: 2560,
-    height: 2560,
-    featured: true,
-    tags: ['treino', 'disciplina', 'quadra']
+    thumbnailSmall: '/images/thumbnails/treino-quadra-320.webp',
+    width: 1920,
+    height: 1920,
+    thumbnailWidth: 600,
+    sharedAssets: ['src', 'thumbnail'],
+    publicationApproved: false
   },
   {
     id: 'treinador-time',
-    title: 'Orientação e Formação Técnica',
-    description:
-      'Treinador instruindo e apoiando os jovens atletas durante a partida.',
-    alt: 'Treinador da ACEFF orientando atletas no banco e beira de quadra',
-    category: 'Institucional',
+    alt: 'Treinador da ACEFF conversa com atletas junto à quadra',
+    categories: ['Institucional', 'Atletas'],
     src: '/images/institutional/treinador-orientacao.webp',
     thumbnail: '/images/thumbnails/treinador-orientacao-thumb.webp',
+    thumbnailSmall: '/images/thumbnails/treinador-orientacao-320.webp',
     width: 1080,
     height: 1350,
-    featured: true,
-    tags: ['treinador', 'formacao', 'metodologia']
+    thumbnailWidth: 480,
+    sharedAssets: ['src'],
+    publicationApproved: false
   },
   {
     id: 'volta-olimpica',
-    title: 'Volta Olímpica e Comemoração',
-    description: 'Equipe e torcida reunidas no ginásio.',
-    alt: 'Equipe da ACEFF dando volta olímpica com o troféu',
-    category: 'Campeonatos',
+    alt: 'Equipe da ACEFF caminha na quadra com um troféu',
+    categories: ['Campeonatos', 'Comemorações'],
     src: '/images/championships/volta-olimpica.webp',
     thumbnail: '/images/thumbnails/volta-olimpica-thumb.webp',
+    thumbnailSmall: '/images/thumbnails/volta-olimpica-320.webp',
     width: 1170,
     height: 780,
-    featured: true,
-    tags: ['campeonato', 'vitoria', 'torcida']
+    thumbnailWidth: 600,
+    sharedAssets: ['src'],
+    publicationApproved: false,
+    homeOrder: 3,
+    focalPoint: [52, 50]
   }
 ];

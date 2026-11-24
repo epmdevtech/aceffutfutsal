@@ -143,9 +143,7 @@ test('cobre as larguras complementares do briefing', async ({
   }
 });
 
-test('aplica bordô e foco contrastante a ações, filtros e menu', async ({
-  page
-}) => {
+test('aplica bordô e foco contrastante a ações e menu', async ({ page }) => {
   await page.goto('/');
   const heroAction = page.locator('#hero .action-primary');
   const heroSecondary = page.locator('#hero .action-secondary');
@@ -179,20 +177,6 @@ test('aplica bordô e foco contrastante a ações, filtros e menu', async ({
     await page.keyboard.press('Escape');
     await expect(menu).toBeHidden();
   }
-
-  const gallery = page.getByRole('group', { name: 'Filtros da Galeria' });
-  await expect(gallery.getByRole('button', { name: 'Todos' })).toHaveCSS(
-    'background-color',
-    burgundy
-  );
-  const championships = gallery.getByRole('button', {
-    name: 'Campeonatos',
-    exact: true
-  });
-  await championships.click();
-  await expect(championships).toHaveAttribute('aria-pressed', 'true');
-  await page.mouse.move(0, 0);
-  await expect(championships).toHaveCSS('background-color', burgundy);
 });
 
 test('entrega HTTP 404 e conteúdo legível para rota e notícia ausentes', async ({

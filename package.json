@@ -18,7 +18,9 @@
     "validate:content": "node --import tsx scripts/validate-content.ts",
     "audit:design": "node --import tsx scripts/audit-design.ts",
     "build:sponsor-demo": "pnpm validate:content && vite build --mode sponsor-demo && node --import tsx scripts/generate-pages.ts --sponsor-demo",
-    "preview:sponsor-demo": "vite preview --mode sponsor-demo --port 5219 --strictPort"
+    "preview:sponsor-demo": "vite preview --mode sponsor-demo --port 5219 --strictPort",
+    "build:gallery-demo": "pnpm validate:content && vite build --mode gallery-demo && node --import tsx scripts/generate-pages.ts --gallery-demo",
+    "preview:gallery-demo": "vite preview --mode gallery-demo --port 5219 --strictPort"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",

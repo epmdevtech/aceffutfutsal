@@ -38,6 +38,14 @@ jobs:
         run: |
           pnpm build:sponsor-demo
           pnpm test:e2e tests/e2e/sponsors.spec.ts --grep @sponsor-demo
+      - name: Validar galeria editorial
+        if: matrix.whatsapp == ''
+        env:
+          ACEFF_GALLERY_DEMO: '1'
+          PLAYWRIGHT_HTML_OUTPUT_DIR: playwright-report/gallery-demo
+        run: |
+          pnpm build:gallery-demo
+          pnpm test:e2e tests/e2e/gallery-editorial.spec.ts --grep @gallery-demo
       - uses: actions/upload-artifact@v4
         if: always()
         with:

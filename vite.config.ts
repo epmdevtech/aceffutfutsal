@@ -4,13 +4,32 @@ import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 import { existsSync, readFileSync } from 'node:fs';
 import { getSponsorWall, SPONSOR_DEMO_MODE } from './scripts/sponsor-wall';
+import {
+  getGallery,
+  GALLERY_DEMO_MODE,
+  removeUnapprovedGalleryAssets
+} from './scripts/gallery';
+
+const demoModes = [SPONSOR_DEMO_MODE, GALLERY_DEMO_MODE];
 
 export default defineConfig(({ mode }) => ({
-  define: { __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)) },
-  build: { outDir: mode === SPONSOR_DEMO_MODE ? 'build/sponsor-demo' : 'dist' },
+  define: {
+    __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)),
+    __GALLERY__: JSON.stringify(getGallery(mode))
+  },
+  build: { outDir: demoModes.includes(mode) ? `build/${mode}` : 'dist' },
   plugins: [
     tailwindcss(),
     react(),
+    {
+      name: 'gallery-publication-assets',
+      apply: 'build',
+      writeBundle(options) {
+        if (mode !== GALLERY_DEMO_MODE && options.dir) {
+          removeUnapprovedGalleryAssets(options.dir);
+        }
+      }
+    },
     {
       name: 'preview-prerendered-pages',
       configurePreviewServer(server) {
@@ -50,12 +69,12 @@ export default defineConfig(({ mode }) => ({
   server: {
     port: 5219,
     strictPort: true,
-    host: true
+    host: mode === GALLERY_DEMO_MODE ? '127.0.0.1' : true
   },
   preview: {
     port: 5219,
     strictPort: true,
-    host: mode === SPONSOR_DEMO_MODE ? '127.0.0.1' : true
+    host: demoModes.includes(mode) ? '127.0.0.1' : true
   },
   resolve: {
     alias: {

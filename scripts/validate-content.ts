@@ -7,8 +7,7 @@ import {
   type Post,
   type PostFrontmatter
 } from '../src/content/schemas/post';
-import { GalleryInventorySchema } from '../src/content/schemas/gallery';
-import { galleryItems } from '../src/data/gallery';
+import { validateGallery } from './gallery';
 import { getSponsorWall } from './sponsor-wall';
 
 const POSTS_DIR = path.resolve(process.cwd(), 'src/content/posts');
@@ -124,6 +123,6 @@ export function getRelatedPosts(currentSlug: string, category: string, limit = 3
 }
 
 // Always run when invoked
-GalleryInventorySchema.parse(galleryItems);
+validateGallery();
 getSponsorWall('production');
 generatePostsDataFile();

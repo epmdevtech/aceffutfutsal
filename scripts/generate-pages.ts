@@ -7,17 +7,20 @@ import { formatDate } from '../src/lib/utils';
 import { publishedPosts } from '../src/data/posts';
 import { HeroSection } from '../src/features/home/HeroSection';
 import { SponsorsSection } from '../src/features/home/SponsorsSection';
+import { GallerySection } from '../src/features/home/GallerySection';
+import { getGallery, GALLERY_DEMO_MODE } from './gallery';
 import {
   copySponsorPreviewAssets,
   getSponsorWall,
   SPONSOR_DEMO_MODE
 } from './sponsor-wall';
 
-const mode = process.argv.includes('--sponsor-demo')
-  ? SPONSOR_DEMO_MODE
-  : 'production';
-const demo = mode === SPONSOR_DEMO_MODE;
-const DIST_DIR = path.resolve(demo ? 'build/sponsor-demo' : 'dist');
+const mode =
+  [SPONSOR_DEMO_MODE, GALLERY_DEMO_MODE].find((mode) =>
+    process.argv.includes(`--${mode}`)
+  ) ?? 'production';
+const demo = mode !== 'production';
+const DIST_DIR = path.resolve(demo ? `build/${mode}` : 'dist');
 const BASE_HTML_PATH = path.join(DIST_DIR, 'index.html');
 const SITE_URL = (
   loadEnv('production', process.cwd(), 'VITE_').VITE_SITE_URL ||
@@ -58,7 +61,9 @@ function generateStaticPages(): void {
 
   const template = fs.readFileSync(BASE_HTML_PATH, 'utf-8');
   const sponsorWall = getSponsorWall(mode);
-  if (demo) copySponsorPreviewAssets(sponsorWall, DIST_DIR);
+  const gallery = getGallery(mode);
+  if (mode === SPONSOR_DEMO_MODE)
+    copySponsorPreviewAssets(sponsorWall, DIST_DIR);
   const baseHtml = demo
     ? template.replace(
         '</head>',
@@ -89,10 +94,26 @@ function generateStaticPages(): void {
             <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a ACEFF pelo Instagram</a>
           </nav>
         </section>
+        ${renderToStaticMarkup(createElement(GallerySection, { gallery }))}
         ${renderToStaticMarkup(createElement(SponsorsSection, { wall: sponsorWall }))}
       </main>
     `
   });
+
+  if (gallery.full.length > 0) {
+    const cover = gallery.home[0];
+    pages.push({
+      route: '/galeria',
+      title: 'ACEFF em imagens | Galeria de fotos',
+      description:
+        'Jogos, conquistas e momentos que fazem parte da nossa trajetória.',
+      canonical: `${SITE_URL}/galeria`,
+      image: `${SITE_URL}${cover.src}`,
+      imageAlt: cover.alt,
+      type: 'website',
+      prerenderHtml: `<main id="main-content">${renderToStaticMarkup(createElement(GallerySection, { gallery, complete: true }))}</main>`
+    });
+  }
 
   // 2. Notícias Listing
   pages.push({
@@ -372,6 +393,13 @@ function generateStaticPages(): void {
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  ${
+    gallery.full.length > 0 && !demo
+      ? `<url>
+    <loc>${SITE_URL}/galeria</loc>
+  </url>`
+      : ''
+  }
   ${publishedPosts
     .map(
       (p) => `
@@ -388,7 +416,7 @@ function generateStaticPages(): void {
 
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
   console.log(
-    `✓ Sitemap gerado em ${path.relative(process.cwd(), path.join(DIST_DIR, 'sitemap.xml'))} (${publishedPosts.length + 3} URLs).`
+    `✓ Sitemap gerado em ${path.relative(process.cwd(), path.join(DIST_DIR, 'sitemap.xml'))} (${publishedPosts.length + 3 + Number(gallery.full.length > 0 && !demo)} URLs).`
   );
 
   // Generate robots.txt

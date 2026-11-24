@@ -68,6 +68,8 @@ A TASK-005 centralizou a paleta em `src/styles/globals.css` e passou a verificar
 
 O Vite e o SSG usam o mesmo filtro para incluir uma marca com vínculo, publicação e arquivo aprovados. A demonstração opt-in lê artes e manifest em `build/sponsor-input` e escreve em `build/sponsor-demo`. Verifique `dist` para confirmar a separação das artes. [Operação](../docs/DEPLOYMENT.md) · [TASK-007](../tasks/TASK-007-vitrine-de-apoiadores.md)
 
+O inventário editorial da galeria é mantido em `src/data/gallery.ts`. O script de imagem gera as derivadas, e `pnpm validate:content` verifica a estrutura e os caminhos. Vite e SSG compartilham o filtro de autorização. Os arquivos exclusivos pendentes ficam fora de `dist`; a prévia de curadoria usa `pnpm build:gallery-demo` e `pnpm preview:gallery-demo`. [TASK-008](../tasks/TASK-008-galeria-editorial.md)
+
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
 | Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |

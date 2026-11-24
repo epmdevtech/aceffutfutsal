@@ -60,49 +60,13 @@ test.describe('Página Inicial (Home)', () => {
     await expect(page.locator('#localizacao')).toBeVisible();
   });
 
-  test('deve filtrar itens na galeria e abrir o lightbox', async ({ page }) => {
-    // Scroll to gallery
-    await page.locator('#galeria').scrollIntoViewIfNeeded();
-
-    // Click on filter 'Campeonatos'
-    const campeonatosBtn = page
-      .locator('#galeria')
-      .getByRole('button', { name: 'Campeonatos', exact: true });
-    await campeonatosBtn.click();
-
-    // Click on first gallery photo to open lightbox
-    const firstPhoto = page
-      .locator('#galeria')
-      .getByRole('button', { name: /^Ver imagem ampliada:/ })
-      .first();
-    await expect(firstPhoto).toBeVisible();
-    await firstPhoto.click();
-
-    // Lightbox should be open
-    const modal = page.getByRole('dialog');
-    await expect(modal).toBeVisible();
-    const close = modal.getByRole('button', {
-      name: 'Fechar visualização ampliada'
-    });
-    await expect(close).toBeFocused();
-    await page.keyboard.press('Shift+Tab');
+  test('consolida as fotografias em uma seção da home', async ({ page }) => {
     await expect(
-      modal.getByRole('button', { name: 'Próxima imagem' })
-    ).toBeFocused();
-    await page.keyboard.press('Tab');
-    await expect(close).toBeFocused();
-    const originalName = await modal.getAttribute('aria-label');
-    await page.keyboard.press('ArrowRight');
-    await expect(modal).not.toHaveAttribute('aria-label', originalName ?? '');
-    await expect(modal.getByRole('heading')).toHaveAttribute(
-      'aria-live',
-      'polite'
-    );
-
-    // Close with Escape key
-    await page.keyboard.press('Escape');
-    await expect(modal).not.toBeVisible();
-    await expect(firstPhoto).toBeFocused();
+      page.getByRole('heading', { name: 'ACEFF em imagens' })
+    ).toHaveCount(1);
+    await expect(
+      page.getByRole('heading', { name: 'Atletas da ACEFF' })
+    ).toHaveCount(0);
   });
 
   test('usa somente o canal de matrícula configurado', async ({

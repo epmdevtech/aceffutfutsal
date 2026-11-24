@@ -1,60 +1,88 @@
 import { describe, it, expect } from 'vitest';
 import {
   GalleryInventorySchema,
-  GalleryItemSchema
+  GalleryItemSchema,
+  type GalleryItem
 } from '@/content/schemas/gallery';
-import { galleryItems, type GalleryItem } from '@/data/gallery';
+import { galleryItems } from '@/data/gallery';
+import { selectGallery, validateGallery } from '../../scripts/gallery';
 
-const validGalleryItem = {
+const item = {
   id: 'foto-teste',
-  title: 'Foto de teste',
-  description: 'Descrição sintética',
   alt: 'Quadra vista da arquibancada',
-  category: 'Jogos',
-  src: '/images/teste.webp',
+  categories: ['Jogos', 'Atletas'],
+  src: '/images/matches/teste.webp',
   thumbnail: '/images/thumbnails/teste.webp',
+  thumbnailSmall: '/images/thumbnails/teste-320.webp',
   width: 800,
   height: 600,
-  featured: true,
-  tags: ['teste']
+  thumbnailWidth: 600,
+  homeOrder: 1,
+  publicationApproved: true
 } satisfies GalleryItem;
 
-describe('Galeria de Imagens e Auditoria', () => {
-  it('valida o inventário publicado com o mesmo schema usado no build', () => {
+describe('Galeria editorial', () => {
+  it('valida o inventário e os arquivos usados no build', () => {
     expect(GalleryInventorySchema.parse(galleryItems)).toEqual(galleryItems);
+    expect(() => validateGallery()).not.toThrow();
+    expect(
+      galleryItems.filter((photo) => photo.homeOrder !== undefined)
+    ).toHaveLength(6);
   });
 
-  it('aceita uma entrada sintética válida', () => {
-    expect(GalleryItemSchema.parse(validGalleryItem)).toEqual(validGalleryItem);
+  it('aceita mais de uma categoria e legenda opcional', () => {
+    expect(GalleryItemSchema.parse(item)).toEqual(item);
   });
 
-  it('rejeita um inventário vazio', () => {
+  it('rejeita um inventário vazio ou fotos repetidas', () => {
     expect(GalleryInventorySchema.safeParse([]).success).toBe(false);
+    expect(GalleryInventorySchema.safeParse([item, item]).success).toBe(false);
   });
 
   it.each([
     ['alt', '   '],
-    ['category', 'Todos'],
-    ['category', 'Categoria inválida'],
+    ['categories', ['Todos']],
+    ['categories', ['Jogos', 'Jogos']],
+    ['categories', []],
+    ['src', '/images/galeria/../foto.webp'],
     ['src', '/scripts/teste.webp'],
-    ['thumbnail', '/images/teste.webp'],
+    ['thumbnail', '/images/matches/teste.webp'],
     ['width', 0],
     ['height', 600.5],
-    ['featured', 'true']
+    ['homeOrder', 0],
+    ['publicationApproved', 'true'],
+    ['focalPoint', [50, 101]]
   ])('rejeita %s inválido', (field, value) => {
-    const result = GalleryItemSchema.safeParse({
-      ...validGalleryItem,
-      [field]: value
-    });
-
+    const result = GalleryItemSchema.safeParse({ ...item, [field]: value });
     expect(result.success).toBe(false);
-    if (!result.success) {
+    if (!result.success)
       expect(Object.keys(result.error.flatten().fieldErrors)).toEqual([field]);
-    }
   });
 
-  it('deve ter pelo menos uma imagem marcada como featured', () => {
-    const featured = galleryItems.filter((i) => i.featured);
-    expect(featured.length).toBeGreaterThan(0);
+  it('filtra autorização, mantém ordenação editorial e só oferece acervo adicional', () => {
+    const more = Array.from({ length: 7 }, (_, index) => ({
+      ...item,
+      id: `foto-${index}`,
+      homeOrder: 8 - index
+    }));
+    const pending = { ...item, publicationApproved: false };
+    expect(selectGallery([pending])).toEqual({
+      home: [],
+      full: [],
+      demo: false
+    });
+    expect(selectGallery([pending], true).home.map(({ id }) => id)).toEqual([
+      item.id
+    ]);
+    expect(selectGallery([pending, more[0]]).full).toEqual([]);
+    const curated = selectGallery([pending, ...more]);
+    expect(curated.home.map(({ id }) => id)).toEqual(
+      more
+        .slice(1)
+        .reverse()
+        .map(({ id }) => id)
+    );
+    expect(curated.full).toHaveLength(7);
+    expect(curated.full.some(({ id }) => id === item.id)).toBe(false);
   });
 });
