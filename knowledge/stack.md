@@ -66,7 +66,7 @@ O formulário usa o mesmo `EnrollmentSchema` que os testes unitários. A galeria
 
 A TASK-005 centralizou a paleta em `src/styles/globals.css` e passou a verificar estilos renderizados, CTAs, imagem, console e overflow nas rotas públicas. O build gera a página 404 para a prévia e para o roteamento estático do Wrangler. [Design system](../docs/DESIGN_SYSTEM.md) · [TASK-005](../tasks/TASK-005-auditoria-identidade-aceff.md)
 
-O inventário de apoiadores só entra no build após passar pelo filtro de publicação usado pelo Vite e pelo SSG. A demonstração usa o modo `sponsor-demo` e escreve em `build/sponsor-demo`. O Docker e o Wrangler continuam usando `dist`. [Operação](../docs/DEPLOYMENT.md) · [TASK-006](../tasks/TASK-006-mural-apoiadores.md)
+O Vite e o SSG usam o mesmo filtro para incluir uma marca com vínculo, publicação e arquivo aprovados. A demonstração opt-in lê artes e manifest em `build/sponsor-input` e escreve em `build/sponsor-demo`. Verifique `dist` para confirmar a separação das artes. [Operação](../docs/DEPLOYMENT.md) · [TASK-007](../tasks/TASK-007-vitrine-de-apoiadores.md)
 
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |

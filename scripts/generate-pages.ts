@@ -7,7 +7,11 @@ import { formatDate } from '../src/lib/utils';
 import { publishedPosts } from '../src/data/posts';
 import { HeroSection } from '../src/features/home/HeroSection';
 import { SponsorsSection } from '../src/features/home/SponsorsSection';
-import { getSponsorWall, SPONSOR_DEMO_MODE } from './sponsor-wall';
+import {
+  copySponsorPreviewAssets,
+  getSponsorWall,
+  SPONSOR_DEMO_MODE
+} from './sponsor-wall';
 
 const mode = process.argv.includes('--sponsor-demo')
   ? SPONSOR_DEMO_MODE
@@ -53,6 +57,8 @@ function generateStaticPages(): void {
   }
 
   const template = fs.readFileSync(BASE_HTML_PATH, 'utf-8');
+  const sponsorWall = getSponsorWall(mode);
+  if (demo) copySponsorPreviewAssets(sponsorWall, DIST_DIR);
   const baseHtml = demo
     ? template.replace(
         '</head>',
@@ -83,7 +89,7 @@ function generateStaticPages(): void {
             <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a ACEFF pelo Instagram</a>
           </nav>
         </section>
-        ${renderToStaticMarkup(createElement(SponsorsSection, { wall: getSponsorWall(mode) }))}
+        ${renderToStaticMarkup(createElement(SponsorsSection, { wall: sponsorWall }))}
       </main>
     `
   });

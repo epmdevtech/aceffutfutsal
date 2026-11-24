@@ -9,14 +9,22 @@ const officialUrl = z
     return url.protocol === 'https:' && !url.username && !url.password;
   }, 'Informe uma URL HTTPS sem credenciais');
 
-const sponsorLogo = z.object({
+export const sponsorArtworkSchema = z.object({
   src: z
     .string()
     .regex(/^\/images\/sponsors\/[a-z\d][a-z\d-]*\.(svg|png|webp)$/),
   width: z.number().int().positive(),
   height: z.number().int().positive(),
-  approved: z.boolean()
+  source: officialUrl,
+  variant: z.enum(['negative', 'monochrome', 'original']),
+  visualWidth: z.number().int().min(50).max(100).optional()
 });
+
+const sponsorLogo = sponsorArtworkSchema.extend({ approved: z.boolean() });
+
+export const sponsorPreviewSchema = z.array(
+  sponsorArtworkSchema.extend({ id: z.string() })
+);
 
 export const sponsorRecordSchema = z.object({
   id: z.string().regex(/^[a-z\d]+(?:-[a-z\d]+)*$/),
@@ -55,10 +63,13 @@ export interface SponsorTile {
   id: string;
   name: string;
   url?: string;
-  logo?: Omit<NonNullable<SponsorRecord['logo']>, 'approved'>;
+  logo: Pick<
+    z.infer<typeof sponsorArtworkSchema>,
+    'src' | 'width' | 'height' | 'visualWidth'
+  >;
 }
 
 export interface SponsorWall {
   published: SponsorTile[];
-  demonstration: Pick<SponsorTile, 'id' | 'name'>[];
+  demonstration: SponsorTile[];
 }

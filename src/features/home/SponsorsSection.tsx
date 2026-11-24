@@ -1,119 +1,126 @@
 import { useState } from 'react';
 import type { SponsorTile, SponsorWall } from '../../content/schemas/sponsors';
 
-interface SponsorGridProps {
-  brands: SponsorTile[];
-  label: string;
-}
-
-function BrandArtwork({ brand }: { brand: SponsorTile }) {
+function SponsorLogo({ brand }: { brand: SponsorTile }) {
   const [failedSource, setFailedSource] = useState<string>();
-  const { name, logo } = brand;
+  const { src, width, height, visualWidth } = brand.logo;
+  if (failedSource === src) return null;
 
-  return logo && failedSource !== logo.src ? (
+  const picture = (
     <img
-      src={logo.src}
-      alt={name}
-      width={logo.width}
-      height={logo.height}
+      src={src}
+      alt={brand.name}
+      width={width}
+      height={height}
       loading="lazy"
       decoding="async"
-      className="h-full w-full object-contain"
-      onError={() => setFailedSource(logo.src)}
+      className="h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20"
+      style={
+        visualWidth === undefined ? undefined : { maxWidth: `${visualWidth}%` }
+      }
+      onError={() => setFailedSource(src)}
     />
-  ) : (
-    <span className="mx-auto min-w-0 max-w-full text-center text-sm font-semibold wrap-anywhere sm:text-base">
-      {name}
-    </span>
+  );
+  const alignment =
+    'flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20';
+
+  return (
+    <li className="flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 lg:w-1/4 xl:w-1/5 xl:px-5">
+      {brand.url ? (
+        <a
+          href={brand.url}
+          className={`${alignment} rounded-control hover:opacity-80`}
+        >
+          {picture}
+        </a>
+      ) : (
+        <span className={alignment}>{picture}</span>
+      )}
+    </li>
   );
 }
 
-function SponsorGrid({ brands, label }: SponsorGridProps) {
-  const slotClasses =
-    'flex h-28 items-center justify-center bg-background p-4 sm:h-32 sm:p-6';
+function SponsorRow({
+  brands,
+  label
+}: {
+  brands: SponsorTile[];
+  label: string;
+}) {
   return (
     <ul
       aria-label={label}
-      className="grid grid-cols-2 gap-px border border-line bg-line md:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5"
+      className="mx-auto flex w-full max-w-6xl flex-wrap justify-center gap-y-6 md:gap-y-9 xl:gap-y-11"
     >
       {brands.map((brand) => (
-        <li key={brand.id} className="min-w-0 bg-background">
-          {brand.url ? (
-            <a
-              href={brand.url}
-              className={`${slotClasses} relative hover:bg-surface focus-visible:z-10 focus-visible:outline-offset-[-3px]`}
-            >
-              <BrandArtwork brand={brand} />
-            </a>
-          ) : (
-            <div className={slotClasses}>
-              <BrandArtwork brand={brand} />
-            </div>
-          )}
-        </li>
+        <SponsorLogo key={brand.id} brand={brand} />
       ))}
     </ul>
   );
 }
 
 export function SponsorsSection({ wall }: { wall: SponsorWall }) {
+  const hasPublished = wall.published.length > 0;
+  const hasDemonstration = wall.demonstration.length > 0;
+
   return (
     <section
       id="patrocinadores"
       aria-labelledby="sponsor-heading"
-      className="border-t border-line bg-surface py-16 md:py-20"
+      className="bg-surface py-16 text-center text-foreground sm:py-20 lg:py-24"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto mb-10 max-w-3xl text-center">
+      <div className="mx-auto max-w-[84rem] px-4 sm:px-8 lg:px-12">
+        <div className="relative rounded-2xl border border-line px-3 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16 lg:px-12">
           <h2
             id="sponsor-heading"
-            className="text-3xl font-black tracking-tight text-foreground sm:text-4xl md:text-5xl"
+            className="absolute inset-x-0 top-0 mx-auto w-fit max-w-[calc(100%-1rem)] -translate-y-1/2 bg-surface px-3 text-xl font-extrabold tracking-tight text-primary uppercase sm:px-6 sm:text-3xl lg:text-4xl"
           >
-            {wall.published.length
-              ? 'Quem fortalece o nosso futsal'
-              : 'Apoiadores da ACEFF'}
+            Apoiadores da ACEFF
           </h2>
-          {wall.published.length > 0 && (
-            <p className="mt-4 text-base leading-relaxed text-muted">
-              Empresas e instituições que acreditam no esporte e contribuem para
-              a formação de atletas.
-            </p>
+
+          {hasPublished && (
+            <>
+              <p className="mx-auto mb-8 max-w-2xl text-sm leading-relaxed text-muted sm:mb-10 sm:text-base">
+                Empresas e instituições que incentivam o esporte e contribuem
+                para a formação de atletas.
+              </p>
+              <SponsorRow
+                brands={wall.published}
+                label="Marcas apoiadoras da ACEFF"
+              />
+            </>
           )}
+
+          {hasDemonstration && (
+            <div className={hasPublished ? 'mt-10' : undefined}>
+              <p className="mb-6 text-sm text-muted sm:mb-8">
+                Demonstração para aprovação institucional
+              </p>
+              <SponsorRow
+                brands={wall.demonstration}
+                label="Marcas da demonstração"
+              />
+            </div>
+          )}
+
+          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 bg-surface px-4 sm:px-6">
+            <img
+              src="/images/brand/logo.webp"
+              alt="Escudo da ACEFF Futsal"
+              width="150"
+              height="150"
+              loading="lazy"
+              decoding="async"
+              className="h-14 w-14 rounded-full sm:h-[4.5rem] sm:w-[4.5rem] lg:h-20 lg:w-20"
+            />
+          </div>
         </div>
 
-        {wall.published.length > 0 && (
-          <SponsorGrid
-            brands={wall.published}
-            label="Marcas apoiadoras da ACEFF"
-          />
-        )}
-
-        {wall.demonstration.length > 0 && (
-          <section aria-labelledby="sponsor-demo-heading" className="mt-10">
-            <div className="mb-5">
-              <h3
-                id="sponsor-demo-heading"
-                className="text-lg font-bold text-foreground"
-              >
-                Demonstração do mural de marcas
-              </h3>
-              <p className="mt-1 text-sm text-muted">
-                Nomes de referência para revisão visual. Os vínculos aguardam
-                confirmação da ACEFF.
-              </p>
-            </div>
-            <SponsorGrid
-              brands={wall.demonstration}
-              label="Marcas de referência da demonstração"
-            />
-          </section>
-        )}
-
-        <div className="mx-auto mt-10 max-w-3xl border-t border-line pt-8 text-center">
-          <h3 className="text-xl font-bold text-foreground sm:text-2xl">
-            Sua marca também pode fazer parte dessa história.
+        <div className="mx-auto mt-16 max-w-xl sm:mt-20">
+          <h3 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
+            Sua marca também pode apoiar o futsal.
           </h3>
-          <p className="mt-3 text-base text-muted">
+          <p className="mt-3 leading-relaxed text-muted">
             Apoie a formação esportiva e aproxime sua empresa da comunidade do
             futsal de Toledo.
           </p>

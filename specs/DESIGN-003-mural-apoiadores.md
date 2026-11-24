@@ -2,7 +2,8 @@
 
 ```yaml
 id: DESIGN-003
-status: approved
+status: superseded
+superseded_by: DESIGN-004
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-003
@@ -36,3 +37,5 @@ As células dão o mesmo peso visual às marcas. Uma caixa de mídia fixa e resp
 ## Aprovação G2
 
 Aprovado por Elessandro / EPMDEVTECH em 2026-11-24 na conversa da TASK-006.
+
+A composição foi substituída pelo [DESIGN-004](DESIGN-004-vitrine-de-apoiadores.md).

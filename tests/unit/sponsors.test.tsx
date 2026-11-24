@@ -4,15 +4,15 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { prepareSponsorWall } from '../../scripts/sponsor-wall';
-import { sponsors } from '@/data/sponsors';
 import type { SponsorRecord } from '@/content/schemas/sponsors';
 import { SponsorsSection } from '@/features/home/SponsorsSection';
 
-const localLogo = {
+const artwork = {
   src: '/images/sponsors/marca-teste.svg',
   width: 240,
   height: 80,
-  approved: true
+  source: 'https://example.com/brand',
+  variant: 'original' as const
 };
 const fixture: SponsorRecord = {
   id: 'marca-teste',
@@ -20,14 +20,17 @@ const fixture: SponsorRecord = {
   status: 'confirmed',
   publicationApproved: true,
   officialUrl: 'https://example.com/',
-  logo: localLogo
+  logo: { ...artwork, approved: true }
 };
+const svg =
+  '<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80"><path d="M0 0H240V80H0Z"/></svg>';
 const dirs: string[] = [];
 
-function publicFixture() {
+function publicFixture(content?: string) {
   const dir = mkdtempSync(join(tmpdir(), 'aceff-sponsors-'));
   dirs.push(dir);
   mkdirSync(join(dir, 'images', 'sponsors'), { recursive: true });
+  if (content) writeFileSync(join(dir, artwork.src), content);
   return dir;
 }
 
@@ -37,34 +40,58 @@ afterEach(() => {
 });
 
 describe('mural de apoiadores', () => {
-  it('mantém o inventário histórico privado e só inclui nomes na demonstração explícita', () => {
-    const dir = publicFixture();
-    const publicWall = prepareSponsorWall(sponsors, dir);
-    const demoWall = prepareSponsorWall(sponsors, dir, true);
-    expect(publicWall.demonstration).toEqual([]);
-    expect(demoWall.published).toEqual(publicWall.published);
-    expect(demoWall.demonstration).toEqual(
-      sponsors
-        .filter(({ status }) => status === 'pending')
-        .map(({ id, name }) => ({ id, name }))
-    );
-  });
-
-  it('só publica registros confirmados e autorizados, sem vínculos inativos', () => {
+  it('publica somente vínculos confirmados com autorização e arte disponível', () => {
+    const publicDir = publicFixture(svg);
     const wall = prepareSponsorWall(
       [
         fixture,
         { ...fixture, id: 'pendente', status: 'pending' },
         { ...fixture, id: 'sem-aceite', publicationApproved: false },
-        { ...fixture, id: 'inativa', status: 'inactive' }
+        { ...fixture, id: 'inativa', status: 'inactive' },
+        { ...fixture, id: 'sem-arte', logo: undefined },
+        {
+          ...fixture,
+          id: 'sem-arquivo',
+          logo: {
+            ...artwork,
+            src: '/images/sponsors/faltante.png',
+            approved: true
+          }
+        }
       ],
-      publicFixture()
+      publicDir
     );
     expect(wall.published.map(({ id }) => id)).toEqual([fixture.id]);
-    expect(wall.published[0].logo).toBeUndefined();
+    expect(wall.demonstration).toEqual([]);
   });
 
-  it('rejeita destinos inseguros, ids duplicados e arquivos sem aprovação', () => {
+  it('isola arquivos demonstrativos e omite links de vínculos pendentes', () => {
+    const records = [{ ...fixture, status: 'pending' }];
+    const publicDir = publicFixture();
+    const preview = {
+      directory: publicFixture(svg),
+      inventory: [{ ...artwork, id: fixture.id }]
+    };
+    expect(prepareSponsorWall(records, publicDir)).toEqual({
+      published: [],
+      demonstration: []
+    });
+    const wall = prepareSponsorWall(records, publicDir, preview);
+    expect(wall.published).toEqual([]);
+    expect(wall.demonstration.map(({ name, url }) => [name, url])).toEqual([
+      [fixture.name, undefined]
+    ]);
+    render(<SponsorsSection wall={wall} />);
+    expect(
+      screen.getByText('Demonstração para aprovação institucional')
+    ).toBeVisible();
+    expect(screen.getByRole('img', { name: fixture.name })).toBeVisible();
+    expect(
+      screen.queryByRole('link', { name: fixture.name })
+    ).not.toBeInTheDocument();
+  });
+
+  it('rejeita destinos inseguros, ids duplicados e arquivos órfãos', () => {
     const dir = publicFixture();
     expect(() =>
       prepareSponsorWall(
@@ -79,13 +106,27 @@ describe('mural de apoiadores', () => {
     expect(() => prepareSponsorWall([fixture], dir)).toThrow(/sem aprovação/);
   });
 
-  it('mantém proporções e nome acessível com imagem aprovada e usa texto em erro de mídia', () => {
-    const dir = publicFixture();
-    writeFileSync(
-      join(dir, localLogo.src),
-      '<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80"/>'
-    );
-    const wall = prepareSponsorWall([fixture], dir);
+  it.each([
+    [svg.replace('width="240"', 'width="241"'), /dimensões divergentes/],
+    [svg.replace('<path', '<path onload="alert(1)"'), /conteúdo não permitido/],
+    [
+      svg.replace(
+        '<path',
+        '<use href="https://example.com/imagem.svg" /><path'
+      ),
+      /conteúdo não permitido/
+    ]
+  ])(
+    'rejeita arte com metadados divergentes ou conteúdo ativo',
+    (content, error) => {
+      expect(() =>
+        prepareSponsorWall([fixture], publicFixture(content))
+      ).toThrow(error);
+    }
+  );
+
+  it('nomeia o link pela arte e retira o item quando a mídia falha', () => {
+    const wall = prepareSponsorWall([fixture], publicFixture(svg));
     render(<SponsorsSection wall={wall} />);
     const link = screen.getByRole('link', { name: fixture.name });
     expect(link).toHaveAttribute('href', fixture.officialUrl);
@@ -93,33 +134,27 @@ describe('mural de apoiadores', () => {
     expect(image).toHaveAttribute('width', '240');
     expect(image).toHaveAttribute('height', '80');
     expect(image).toHaveAttribute('loading', 'lazy');
-    expect(image).toHaveClass('object-contain');
     fireEvent.error(image);
-    expect(screen.queryByRole('img')).toBeNull();
-    expect(link).toHaveAccessibleName(fixture.name);
+    expect(
+      screen.queryByRole('img', { name: fixture.name })
+    ).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole('link', { name: fixture.name })
+    ).not.toBeInTheDocument();
+    expect(
+      screen.getByRole('img', { name: 'Escudo da ACEFF Futsal' })
+    ).toBeVisible();
   });
 
-  it('muda para um nome neutro sem link se não houver destino validado', () => {
-    render(
-      <SponsorsSection
-        wall={prepareSponsorWall(
-          [{ ...fixture, officialUrl: undefined }],
-          publicFixture()
-        )}
-      />
-    );
-    expect(screen.getByText(fixture.name)).toBeVisible();
-    expect(screen.queryByRole('link', { name: fixture.name })).toBeNull();
-  });
-
-  it('mantém o CTA e evita afirmação de apoio quando a lista pública está vazia', () => {
+  it('conserva escudo e captação no estado sem marcas', () => {
     render(<SponsorsSection wall={prepareSponsorWall([], publicFixture())} />);
     expect(
       screen.getByRole('heading', { name: 'Apoiadores da ACEFF' })
     ).toBeVisible();
+    expect(screen.queryByRole('list')).not.toBeInTheDocument();
     expect(
-      screen.queryByText(/empresas e instituições que acreditam/i)
-    ).toBeNull();
+      screen.queryByText(/empresas e instituições que incentivam/i)
+    ).not.toBeInTheDocument();
     expect(
       screen.getByRole('link', { name: 'Seja um apoiador' })
     ).toHaveAttribute('href', '#matricula');

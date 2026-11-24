@@ -2,7 +2,8 @@
 
 ```yaml
 id: SPEC-003
-status: verified
+status: superseded
+superseded_by: SPEC-004
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-24
@@ -41,3 +42,5 @@ Aprovado por Elessandro / EPMDEVTECH em 2026-11-24 na conversa da TASK-006. [TAS
 ## Implementação
 
 Implementação e QA local concluídos. Elessandro / EPMDEVTECH aprovou o G5 em 2026-11-24. A publicação de marcas depende da aprovação dos vínculos e das artes pela ACEFF. [REV-005](../reviews/REV-005-mural-apoiadores.md)
+
+A composição e a regra de publicação foram substituídas pela [SPEC-004](SPEC-004-vitrine-de-apoiadores.md).

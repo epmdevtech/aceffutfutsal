@@ -54,4 +54,4 @@ As razões usam a luminância relativa das cores sólidas conforme WCAG. No cód
 
 ## Mural de apoiadores
 
-A grade branca usa divisores de 1 px, sem elevação, e combina 2/3/4/5 colunas conforme o viewport. A caixa de cada marca mede 112 px de altura no mobile e 128 px nos demais tamanhos. A arte local usa `object-fit: contain`, dimensões explícitas e carregamento lazy. A célula mantém o mesmo espaço quando apresenta o nome. Use link apenas com destino oficial validado e mantenha o foco dentro da célula. [DESIGN-003](../specs/DESIGN-003-mural-apoiadores.md)
+A vitrine usa uma superfície clara contínua. Uma moldura neutra de 1 px encontra o título bordô no topo e o escudo da ACEFF na base. As artes são distribuídas em linhas centralizadas de 2, 3, 4 ou 5 marcas. Cada arte usa proporções próprias, área óptica limitada, `object-fit: contain`, dimensões explícitas e carregamento lazy. Destinos oficiais validados recebem links com foco visível e nome acessível pela marca. [DESIGN-004](../specs/DESIGN-004-vitrine-de-apoiadores.md)

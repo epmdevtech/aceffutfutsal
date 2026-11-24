@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { SponsorsSection } from '../../src/features/home/SponsorsSection';
@@ -33,8 +33,18 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
   const section = page.locator('#patrocinadores');
   await expect(section).toBeVisible();
   await expect(
-    section.getByRole('heading', { name: 'Demonstração do mural de marcas' })
+    section.getByText('Demonstração para aprovação institucional')
   ).toHaveCount(0);
+  await expect(
+    section.getByRole('img', { name: 'Escudo da ACEFF Futsal' })
+  ).toBeVisible();
+  await expect(section).toHaveCSS('background-color', 'rgb(247, 245, 245)');
+  await expect(section).toHaveCSS('background-image', 'none');
+  for (const { logo } of getSponsorWall('sponsor-demo').demonstration) {
+    expect(rawHtml).not.toContain(logo.src);
+    expect(publicJavaScript).not.toContain(logo.src);
+    expect(existsSync('dist' + logo.src)).toBe(false);
+  }
   const approvedNames = new Set(published.map(({ name }) => name));
   for (const { name } of sponsors) {
     if (approvedNames.has(name)) continue;
@@ -48,18 +58,18 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
         'href',
         url
       );
-    if (logo) {
-      const picture = section.getByRole('img', { name });
-      await picture.scrollIntoViewIfNeeded();
-      await expect(picture).toHaveCSS('object-fit', 'contain');
-      await expect
-        .poll(() =>
-          picture.evaluate((img: HTMLImageElement) => img.naturalWidth)
-        )
-        .toBeGreaterThan(0);
-    } else {
-      await expect(section.getByText(name, { exact: true })).toBeVisible();
-    }
+    const picture = section.getByRole('img', { name });
+    await picture.scrollIntoViewIfNeeded();
+    await expect(picture).toHaveAttribute('src', logo.src);
+    await expect(picture).toHaveCSS('object-fit', 'contain');
+    await expect
+      .poll(() =>
+        picture.evaluate((img: HTMLImageElement) => [
+          img.naturalWidth,
+          img.naturalHeight
+        ])
+      )
+      .toEqual([logo.width, logo.height]);
   }
   const cta = section.getByRole('link', { name: 'Seja um apoiador' });
   await expect(cta).toHaveAttribute('href', '#matricula');
@@ -74,7 +84,55 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
   expect(failures).toEqual([]);
 });
 
-test('mede a grade responsiva da demonstração isolada @sponsor-demo', async ({
+test('isola a demonstração e carrega as artes locais disponíveis @sponsor-demo', async ({
+  page
+}, testInfo) => {
+  test.skip(
+    process.env.ACEFF_SPONSOR_DEMO !== '1' ||
+      testInfo.project.use.viewport?.width !== 1366,
+    'Executado uma vez apenas no build demonstrativo'
+  );
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(error.message));
+  page.on('response', (res) => {
+    if (
+      new URL(res.url()).pathname.startsWith('/images/sponsors/') &&
+      res.status() >= 400
+    )
+      errors.push(res.url());
+  });
+  await page.route('https://www.google.com/maps/**', (route) => route.abort());
+  const response = await page.goto('/');
+  const section = page.locator('#patrocinadores');
+  const preview = getSponsorWall('sponsor-demo').demonstration;
+  await expect(page.locator('meta[name=robots]')).toHaveAttribute(
+    'content',
+    'noindex, nofollow'
+  );
+  const list = section.getByRole('list', { name: 'Marcas da demonstração' });
+  await expect(list).toHaveCount(preview.length ? 1 : 0);
+  await expect(
+    section.getByText('Demonstração para aprovação institucional')
+  ).toHaveCount(preview.length ? 1 : 0);
+  for (const { name, logo } of preview) {
+    expect(await response?.text()).toContain(logo.src);
+    const picture = list.getByRole('img', { name });
+    await picture.scrollIntoViewIfNeeded();
+    await expect(picture).toHaveCSS('object-fit', 'contain');
+    await expect
+      .poll(() =>
+        picture.evaluate((img: HTMLImageElement) => [
+          img.naturalWidth,
+          img.naturalHeight
+        ])
+      )
+      .toEqual([logo.width, logo.height]);
+  }
+  await expect(list.getByRole('link')).toHaveCount(0);
+  expect(errors).toEqual([]);
+});
+
+test('centraliza as linhas e mantém a superfície única em oito larguras @sponsor-demo', async ({
   page
 }, testInfo) => {
   test.skip(
@@ -83,40 +141,89 @@ test('mede a grade responsiva da demonstração isolada @sponsor-demo', async ({
     'Executado uma vez apenas no build demonstrativo'
   );
   await page.route('https://www.google.com/maps/**', (route) => route.abort());
-  const response = await page.goto('/');
-  const section = page.locator('#patrocinadores');
-  const grid = section.getByRole('list', {
-    name: 'Marcas de referência da demonstração'
-  });
-  await expect(grid).toBeVisible();
-  await expect(grid.getByRole('listitem')).toHaveCount(
-    getSponsorWall('sponsor-demo').demonstration.length
+  await page.goto('/');
+  const stylesheet = await page
+    .locator('link[rel=stylesheet]')
+    .first()
+    .getAttribute('href');
+  const brands = Array.from({ length: 14 }, (_, i) => ({
+    id: 'fixture-' + i,
+    name: 'Marca de teste ' + i,
+    logo: { src: '/fixture.svg', width: 240, height: 80 }
+  }));
+  await page.route('**/fixture.svg', (route) =>
+    route.fulfill({
+      contentType: 'image/svg+xml',
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80"><path d="M0 0H240V80H0Z"/></svg>'
+    })
   );
-  await expect(grid.getByRole('link')).toHaveCount(0);
-  await expect(grid.getByRole('img')).toHaveCount(0);
-  await expect(page.locator('meta[name=robots]')).toHaveAttribute(
-    'content',
-    'noindex, nofollow'
+  const markup = renderToStaticMarkup(
+    createElement(SponsorsSection, {
+      wall: { published: brands, demonstration: [] }
+    })
   );
-  expect(await response?.text()).toContain('Demonstração do mural de marcas');
+  await page.setContent(
+    `<!doctype html><link rel="stylesheet" href="${stylesheet}">${markup}`
+  );
+  const section = page.getByRole('region', { name: 'Apoiadores da ACEFF' });
+  const list = section.getByRole('list');
+  await expect(list.getByRole('img')).toHaveCount(14);
   for (const [width, columns] of [
+    [320, 2],
     [375, 2],
     [390, 2],
     [768, 3],
     [1024, 4],
-    [1366, 4],
+    [1366, 5],
+    [1440, 5],
     [1920, 5]
   ]) {
     await page.setViewportSize({ width, height: 900 });
-    const layout = await grid.evaluate((element) => ({
-      columns: getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/)
-        .length,
-      overflow: element.scrollWidth > element.clientWidth,
-      gradients: [element, ...element.querySelectorAll('li, li > div')].some(
-        (node) => getComputedStyle(node).backgroundImage.includes('gradient(')
-      )
-    }));
-    expect(layout).toEqual({ columns, overflow: false, gradients: false });
+    const layout = await list.evaluate((element) => {
+      const bounds = element.getBoundingClientRect();
+      const rows = new Map<number, Element[]>();
+      for (const item of element.querySelectorAll('li')) {
+        const top = item.getBoundingClientRect().top;
+        const row = rows.get(top) ?? [];
+        row.push(item);
+        rows.set(top, row);
+      }
+      return {
+        rows: [...rows.values()].map((row) => {
+          const { left } = row[0].getBoundingClientRect();
+          const { right } = row[row.length - 1].getBoundingClientRect();
+          return {
+            count: row.length,
+            skew: Math.abs(
+              (left + right) / 2 - (bounds.left + bounds.right) / 2
+            )
+          };
+        }),
+        overflow: document.documentElement.scrollWidth > window.innerWidth,
+        decorations: [
+          element,
+          ...element.querySelectorAll('li, li > span')
+        ].some((node) => {
+          const style = getComputedStyle(node);
+          return (
+            style.backgroundColor !== 'rgba(0, 0, 0, 0)' ||
+            style.backgroundImage !== 'none' ||
+            style.borderTopWidth !== '0px' ||
+            style.boxShadow !== 'none'
+          );
+        })
+      };
+    });
+    const sizes = Array.from({ length: Math.ceil(14 / columns) }, (_, row) =>
+      Math.min(columns, 14 - columns * row)
+    );
+    expect(
+      layout.rows.map(({ count }) => count),
+      `largura ${width}`
+    ).toEqual(sizes);
+    expect(layout.rows.every(({ skew }) => skew < 1)).toBe(true);
+    expect(layout.overflow).toBe(false);
+    expect(layout.decorations).toBe(false);
   }
 });
 

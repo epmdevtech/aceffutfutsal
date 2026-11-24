@@ -100,7 +100,8 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | --- | --- | --- | --- | --- |
 | [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático ACEFF Futsal | `verified` | Elessandro / EPMDEVTECH | 2026-11-23 |
 | [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento ACEFF Futsal | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-003](specs/SPEC-003-mural-apoiadores.md) | Mural institucional de apoiadores | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-003](specs/SPEC-003-mural-apoiadores.md) | Mural institucional de apoiadores | `superseded` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-004](specs/SPEC-004-vitrine-de-apoiadores.md) | Refatoração visual do mural da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005.
 
@@ -114,6 +115,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-004](tasks/TASK-004-cobertura-schemas-zod.md) | SPEC-001 | Completar a cobertura unitária dos schemas Zod | `done` |
 | [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo ACEFF | `in-progress` |
 | [TASK-006](tasks/TASK-006-mural-apoiadores.md) | SPEC-003 | Mural de apoiadores e patrocinadores | `done` |
+| [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) | SPEC-004 | Refatoração da vitrine de apoiadores | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -131,6 +133,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-003](reviews/REV-003-cobertura-schemas-zod.md) | TASK-004 / SPEC-001 | código | aprovado para `6cf6cbe` |
 | [REV-004](reviews/REV-004-identidade-visual-aceff.md) | TASK-005 / SPEC-002 | design + código | pendente |
 | [REV-005](reviews/REV-005-mural-apoiadores.md) | TASK-006 / SPEC-003 | design + código | aprovado |
+| [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) | TASK-007 / SPEC-004 | design + código | aprovado para a composição demonstrada |
 
 ---
 
@@ -182,6 +185,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Correção validada com dry-run e aprovada no G5 | EPMDEVTECH | resolvido |
 | 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente e aprovada na REV-003 | EPMDEVTECH | resolvido |
 | 8 | LCP móvel simulado de 2,98 s no refinamento da TASK-005 | Alto | Verificar a meta de 2 s antes do aceite G5. [Relatório](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) | EPMDEVTECH | aberto |
+| 9 | A vitrine de apoiadores depende das artes e autorizações institucionais | Médio | Confirmar vínculos, grafias, variantes e permissões. [Inventário](docs/audits/SPONSORS_VISUAL_REFACTOR.md) | ACEFF / EPMDEVTECH | aberto |
 
 ---
 
@@ -217,6 +221,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-24 | Abertura da TASK-006 com inventário e proposta do mural para revisão | [Inventário interno](docs/audits/SPONSOR_LOGO_WALL.md) |
 | 2026-11-24 | Implementação local e QA do mural de apoiadores e da demonstração isolada | [REV-005](reviews/REV-005-mural-apoiadores.md) |
 | 2026-11-24 | Aprovação G5 do mural e verificação da SPEC-003 | [REV-005](reviews/REV-005-mural-apoiadores.md) |
+| 2026-11-24 | Aprovação e implementação local da vitrine de apoiadores em superfície clara | [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) · [Auditoria](docs/audits/SPONSORS_VISUAL_REFACTOR.md) |
+| 2026-11-24 | G5 aprovado para a composição demonstrada na prévia local | [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) |
 
 ---
 
