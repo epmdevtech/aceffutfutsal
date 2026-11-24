@@ -6,8 +6,14 @@ import { loadEnv } from 'vite';
 import { formatDate } from '../src/lib/utils';
 import { publishedPosts } from '../src/data/posts';
 import { HeroSection } from '../src/features/home/HeroSection';
+import { SponsorsSection } from '../src/features/home/SponsorsSection';
+import { getSponsorWall, SPONSOR_DEMO_MODE } from './sponsor-wall';
 
-const DIST_DIR = path.resolve(process.cwd(), 'dist');
+const mode = process.argv.includes('--sponsor-demo')
+  ? SPONSOR_DEMO_MODE
+  : 'production';
+const demo = mode === SPONSOR_DEMO_MODE;
+const DIST_DIR = path.resolve(demo ? 'build/sponsor-demo' : 'dist');
 const BASE_HTML_PATH = path.join(DIST_DIR, 'index.html');
 const SITE_URL = (
   loadEnv('production', process.cwd(), 'VITE_').VITE_SITE_URL ||
@@ -42,11 +48,17 @@ function escapeHtml(str: string): string {
 function generateStaticPages(): void {
   if (!fs.existsSync(BASE_HTML_PATH)) {
     throw new Error(
-      `Arquivo base dist/index.html não encontrado! Execute "vite build" antes de gerar as páginas.`
+      `Arquivo base ${BASE_HTML_PATH} não encontrado! Execute "vite build" antes de gerar as páginas.`
     );
   }
 
-  const baseHtml = fs.readFileSync(BASE_HTML_PATH, 'utf-8');
+  const template = fs.readFileSync(BASE_HTML_PATH, 'utf-8');
+  const baseHtml = demo
+    ? template.replace(
+        '</head>',
+        '<meta name="robots" content="noindex, nofollow" />\n</head>'
+      )
+    : template;
   const pages: PageMetadata[] = [];
 
   // 1. Home
@@ -71,6 +83,7 @@ function generateStaticPages(): void {
             <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a ACEFF pelo Instagram</a>
           </nav>
         </section>
+        ${renderToStaticMarkup(createElement(SponsorsSection, { wall: getSponsorWall(mode) }))}
       </main>
     `
   });
@@ -321,7 +334,9 @@ function generateStaticPages(): void {
     .replace(/<meta name="description"[^>]*>/i, '')
     .replace(
       '</head>',
-      '  <meta name="robots" content="noindex, follow" />\n</head>'
+      demo
+        ? '</head>'
+        : '  <meta name="robots" content="noindex, follow" />\n</head>'
     )
     .replace(
       '<div id="root"></div>',
@@ -367,17 +382,21 @@ function generateStaticPages(): void {
 
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
   console.log(
-    `✓ Sitemap gerado em dist/sitemap.xml (${publishedPosts.length + 3} URLs públicas).`
+    `✓ Sitemap gerado em ${path.relative(process.cwd(), path.join(DIST_DIR, 'sitemap.xml'))} (${publishedPosts.length + 3} URLs).`
   );
 
   // Generate robots.txt
-  const robotsTxt = `User-agent: *
+  const robotsTxt = demo
+    ? 'User-agent: *\nDisallow: /\n'
+    : `User-agent: *
 Allow: /
 
 Sitemap: ${SITE_URL}/sitemap.xml
 `;
   fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), robotsTxt, 'utf-8');
-  console.log(`✓ robots.txt gerado em dist/robots.txt.`);
+  console.log(
+    `✓ robots.txt gerado em ${path.relative(process.cwd(), path.join(DIST_DIR, 'robots.txt'))}.`
+  );
 }
 
 generateStaticPages();

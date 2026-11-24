@@ -8,3 +8,5 @@ interface ImportMetaEnv {
 interface ImportMeta {
   readonly env: ImportMetaEnv;
 }
+
+declare const __SPONSOR_WALL__: import('./content/schemas/sponsors').SponsorWall;

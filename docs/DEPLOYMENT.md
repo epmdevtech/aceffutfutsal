@@ -30,3 +30,9 @@ Configure o ambiente GitHub `production` com revisor responsável, variáveis p�
 As URLs canônicas não têm barra final nas páginas internas. A configuração `drop-trailing-slash` serve o `index.html` da pasta correspondente. [Documentação de roteamento do Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/#drop-trailing-slashes)
 
 O build gera `dist/404.html` com links de recuperação e `noindex`. A opção `404-page` no Wrangler serve esse arquivo com HTTP 404 para rotas e artigos ausentes. Na verificação pós-deploy, confira também um caminho inexistente, além das páginas pré-renderizadas. [Roteamento estático e página 404 na Cloudflare](https://developers.cloudflare.com/workers/static-assets/routing/static-site-generation/)
+
+## Demonstração local do mural
+
+`pnpm build` gera `dist` para publicação e inclui apenas apoios confirmados e aprovados. `pnpm build:sponsor-demo` gera a demonstração identificada em `build/sponsor-demo`, com `noindex` e bloqueio de rastreamento. Sirva esse artefato com `pnpm preview:sponsor-demo` em `127.0.0.1:5219`. Execute uma prévia por vez, pois os dois modos usam a porta registrada. O Wrangler continua publicando apenas `dist`.
+
+Para incluir uma marca, registre a confirmação do vínculo, a aprovação de publicação e o destino HTTPS oficialmente validado no inventário. Registre aprovação e dimensões da arte antes de colocar o arquivo em `public/images/sponsors/`. A falta de arquivo autorizado mantém o nome na célula. Arquivos órfãos ou sem aprovação fazem a validação de conteúdo falhar. [Inventário de referência](audits/SPONSOR_LOGO_WALL.md)

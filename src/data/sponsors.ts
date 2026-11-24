@@ -1,28 +1,7 @@
-// src/data/sponsors.ts
-// Estrutura de patrocinadores e apoiadores institucionais identificados nos canais da ACEFF.
-// Aviso: Estrutura preparada para receber logotipos e vínculos contratuais após confirmação oficial.
+import type { SponsorRecord } from '../content/schemas/sponsors';
 
-export interface Sponsor {
-  id: string;
-  name: string;
-  handle: string;
-  role:
-    | 'Patrocinador Master'
-    | 'Apoiador Oficial'
-    | 'Parceiro Esportivo'
-    | 'Apoio Institucional';
-  category:
-    | 'Cooperativa & Finanças'
-    | 'Energia & Tecnologia'
-    | 'Comércio & Serviços'
-    | 'Agropecuária'
-    | 'Público';
-  instagramUrl?: string;
-  isConfirmed: boolean;
-  statusNote: string;
-}
-
-export const sponsors: Sponsor[] = [
+// Referências históricas para revisão da ACEFF.
+export const sponsors: SponsorRecord[] = [
   {
     id: 'sicredi-progresso',
     name: 'Sicredi Progresso',
@@ -30,7 +9,8 @@ export const sponsors: Sponsor[] = [
     role: 'Patrocinador Master',
     category: 'Cooperativa & Finanças',
     instagramUrl: 'https://www.instagram.com/sicrediprogresso/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Referência institucional presente nos uniformes'
   },
   {
@@ -40,7 +20,8 @@ export const sponsors: Sponsor[] = [
     role: 'Patrocinador Master',
     category: 'Energia & Tecnologia',
     instagramUrl: 'https://www.instagram.com/vertisynergygroup/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Referência institucional presente nos uniformes'
   },
   {
@@ -50,7 +31,8 @@ export const sponsors: Sponsor[] = [
     role: 'Patrocinador Master',
     category: 'Agropecuária',
     instagramUrl: 'https://www.instagram.com/primatocooperativa/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Referência institucional presente nos uniformes'
   },
   {
@@ -59,7 +41,8 @@ export const sponsors: Sponsor[] = [
     handle: '@smeltoledo',
     role: 'Apoio Institucional',
     category: 'Público',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Apoio ao fomento do desporto e categorias de base'
   },
   {
@@ -69,7 +52,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Comércio & Serviços',
     instagramUrl: 'https://www.instagram.com/fpanoramatoledo/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   },
   {
@@ -79,7 +63,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Comércio & Serviços',
     instagramUrl: 'https://www.instagram.com/mottinmateriaiseletricos/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   },
   {
@@ -89,7 +74,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Comércio & Serviços',
     instagramUrl: 'https://www.instagram.com/gafurimateriaisdeconstrucao/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   },
   {
@@ -99,7 +85,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Agropecuária',
     instagramUrl: 'https://www.instagram.com/meioesteinsumosagricolas/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   },
   {
@@ -109,7 +96,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Energia & Tecnologia',
     instagramUrl: 'https://www.instagram.com/omegasatoficial/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   },
   {
@@ -119,7 +107,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Agropecuária',
     instagramUrl: 'https://www.instagram.com/guidiagropecuaria/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   },
   {
@@ -129,7 +118,8 @@ export const sponsors: Sponsor[] = [
     role: 'Parceiro Esportivo',
     category: 'Comércio & Serviços',
     instagramUrl: 'https://www.instagram.com/goldesigncomunicacao/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Comunicação visual esportiva'
   },
   {
@@ -139,7 +129,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Comércio & Serviços',
     instagramUrl: 'https://www.instagram.com/jozinholopasso/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   },
   {
@@ -149,7 +140,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Comércio & Serviços',
     instagramUrl: 'https://www.instagram.com/maodeconcha/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   },
   {
@@ -159,7 +151,8 @@ export const sponsors: Sponsor[] = [
     role: 'Apoiador Oficial',
     category: 'Comércio & Serviços',
     instagramUrl: 'https://www.instagram.com/dalton.scherer/',
-    isConfirmed: false,
+    status: 'pending',
+    publicationApproved: false,
     statusNote: 'Identificado em divulgações esportivas'
   }
 ];

@@ -3,8 +3,11 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 import { existsSync, readFileSync } from 'node:fs';
+import { getSponsorWall, SPONSOR_DEMO_MODE } from './scripts/sponsor-wall';
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
+  define: { __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)) },
+  build: { outDir: mode === SPONSOR_DEMO_MODE ? 'build/sponsor-demo' : 'dist' },
   plugins: [
     tailwindcss(),
     react(),
@@ -52,11 +55,11 @@ export default defineConfig({
   preview: {
     port: 5219,
     strictPort: true,
-    host: true
+    host: mode === SPONSOR_DEMO_MODE ? '127.0.0.1' : true
   },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src')
     }
   }
-});
+}));

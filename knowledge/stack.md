@@ -66,6 +66,8 @@ O formulário usa o mesmo `EnrollmentSchema` que os testes unitários. A galeria
 
 A TASK-005 centralizou a paleta em `src/styles/globals.css` e passou a verificar estilos renderizados, CTAs, imagem, console e overflow nas rotas públicas. O build gera a página 404 para a prévia e para o roteamento estático do Wrangler. [Design system](../docs/DESIGN_SYSTEM.md) · [TASK-005](../tasks/TASK-005-auditoria-identidade-aceff.md)
 
+O inventário de apoiadores só entra no build após passar pelo filtro de publicação usado pelo Vite e pelo SSG. A demonstração usa o modo `sponsor-demo` e escreve em `build/sponsor-demo`. O Docker e o Wrangler continuam usando `dist`. [Operação](../docs/DEPLOYMENT.md) · [TASK-006](../tasks/TASK-006-mural-apoiadores.md)
+
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
 | Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |

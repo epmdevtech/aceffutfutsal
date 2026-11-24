@@ -50,7 +50,10 @@ export default defineConfig({
     }
   ],
   webServer: {
-    command: 'pnpm preview',
+    command:
+      process.env.ACEFF_SPONSOR_DEMO === '1'
+        ? 'pnpm preview:sponsor-demo'
+        : 'pnpm preview',
     port: 5219,
     reuseExistingServer: false,
     timeout: 60000

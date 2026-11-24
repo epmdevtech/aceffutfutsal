@@ -51,3 +51,7 @@ As razões usam a luminância relativa das cores sólidas conforme WCAG. No cód
 - Raio de 8 px para painéis de conteúdo e 6 px para controles. As ações primárias e secundárias partilham geometria e estados em `.action-primary` e `.action-secondary`.
 - Ações de texto sem SVG, setas ou pseudoelementos decorativos. Abrir rota no mapa e copiar endereço são exceções funcionais marcadas com `data-action-icon`.
 - O hero usa sobreposição sólida de `--brand-dark` a 75%. Galeria e legendas usam painéis sólidos ou sobreposição de cor uniforme. Telas estreitas e altas recebem a derivada WebP central da mesma fotografia. O código desta entrega não requer exceção para gradiente de fotografia.
+
+## Mural de apoiadores
+
+A grade branca usa divisores de 1 px, sem elevação, e combina 2/3/4/5 colunas conforme o viewport. A caixa de cada marca mede 112 px de altura no mobile e 128 px nos demais tamanhos. A arte local usa `object-fit: contain`, dimensões explícitas e carregamento lazy. A célula mantém o mesmo espaço quando apresenta o nome. Use link apenas com destino oficial validado e mantenha o foco dentro da célula. [DESIGN-003](../specs/DESIGN-003-mural-apoiadores.md)

@@ -53,8 +53,7 @@ test.describe('Página Inicial (Home)', () => {
     await expect(
       page
         .locator('#patrocinadores')
-        .getByRole('link', { name: /^Ver no Instagram\s*:\s*.+/ })
-        .first()
+        .getByRole('link', { name: 'Seja um apoiador' })
     ).toBeVisible();
     await expect(page.locator('#matricula')).toBeVisible();
     await expect(page.locator('#faq')).toBeVisible();

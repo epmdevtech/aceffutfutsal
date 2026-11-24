@@ -100,6 +100,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | --- | --- | --- | --- | --- |
 | [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático ACEFF Futsal | `verified` | Elessandro / EPMDEVTECH | 2026-11-23 |
 | [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento ACEFF Futsal | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-003](specs/SPEC-003-mural-apoiadores.md) | Mural institucional de apoiadores | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005.
 
@@ -112,6 +113,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-003](tasks/TASK-003-wrangler-assets-estaticos.md) | SPEC-001 | Corrigir configuração de assets estáticos no Wrangler | `done` |
 | [TASK-004](tasks/TASK-004-cobertura-schemas-zod.md) | SPEC-001 | Completar a cobertura unitária dos schemas Zod | `done` |
 | [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo ACEFF | `in-progress` |
+| [TASK-006](tasks/TASK-006-mural-apoiadores.md) | SPEC-003 | Mural de apoiadores e patrocinadores | `done` |
 
 ### 5.3 ADRs
 
@@ -128,6 +130,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-002](reviews/REV-002-wrangler-assets-estaticos.md) | TASK-003 / SPEC-001 | código | aprovado para `7167fbb` |
 | [REV-003](reviews/REV-003-cobertura-schemas-zod.md) | TASK-004 / SPEC-001 | código | aprovado para `6cf6cbe` |
 | [REV-004](reviews/REV-004-identidade-visual-aceff.md) | TASK-005 / SPEC-002 | design + código | pendente |
+| [REV-005](reviews/REV-005-mural-apoiadores.md) | TASK-006 / SPEC-003 | design + código | aprovado |
 
 ---
 
@@ -211,6 +214,9 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-23 | Cobertura unitária do CA-03 validada com 40 testes | TASK-004 / REV-003 |
 | 2026-11-24 | Aprovação do G5 para `6cf6cbe`, conclusão das TASK-001 e TASK-004 e verificação da SPEC-001 | REV-003 / Checklist de release |
 | 2026-11-24 | Diagnóstico visual e técnico da TASK-005 e aprovação humana dos gates G1, G2 e G3 | [Relatório de auditoria](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) |
+| 2026-11-24 | Abertura da TASK-006 com inventário e proposta do mural para revisão | [Inventário interno](docs/audits/SPONSOR_LOGO_WALL.md) |
+| 2026-11-24 | Implementação local e QA do mural de apoiadores e da demonstração isolada | [REV-005](reviews/REV-005-mural-apoiadores.md) |
+| 2026-11-24 | Aprovação G5 do mural e verificação da SPEC-003 | [REV-005](reviews/REV-005-mural-apoiadores.md) |
 
 ---
 

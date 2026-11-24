@@ -25,7 +25,7 @@ export const HomePage: React.FC = () => {
         <CompetitionsSection />
         <AthletesSection />
         <GallerySection />
-        <SponsorsSection />
+        <SponsorsSection wall={__SPONSOR_WALL__} />
         <EnrollmentSection />
         <FAQSection />
         <LocationSection />

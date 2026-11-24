@@ -9,6 +9,7 @@ import {
 } from '../src/content/schemas/post';
 import { GalleryInventorySchema } from '../src/content/schemas/gallery';
 import { galleryItems } from '../src/data/gallery';
+import { getSponsorWall } from './sponsor-wall';
 
 const POSTS_DIR = path.resolve(process.cwd(), 'src/content/posts');
 const PUBLIC_DIR = path.resolve(process.cwd(), 'public');
@@ -124,4 +125,5 @@ export function getRelatedPosts(currentSlug: string, category: string, limit = 3
 
 // Always run when invoked
 GalleryInventorySchema.parse(galleryItems);
+getSponsorWall('production');
 generatePostsDataFile();
