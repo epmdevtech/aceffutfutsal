@@ -88,7 +88,7 @@
 └── workflows/
 ```
 
-A aplicação React, o conteúdo Markdown, os testes e a configuração de build estão no workspace da branch `develop`, com revisão independente pendente. A [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) reúne as evidências e pendências.
+A aplicação React, o conteúdo Markdown, os testes e a configuração de build estão publicados nas branches `develop` e `main` no commit `c86fc31`. CI e Quality concluíram com sucesso na `main`. A [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) reúne as evidências e pendências para a revisão independente.
 
 ---
 
@@ -107,6 +107,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 | ID | Spec | Título | Status |
 | --- | --- | --- | --- |
 | [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático ACEFF Futsal | `in-progress` |
+| [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `ready` |
 
 ### 5.3 ADRs
 
@@ -167,6 +168,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2 | Matérias sobre campeonatos e títulos em revisão editorial | Médio | Validar fatos e citações com a instituição antes de publicar | EPMDEVTECH | aberto |
 | 3 | Critérios de aprovação de SPEC não acordados | Médio | Definir aprovadores | EPMDEVTECH | resolvido |
 | 4 | Licença não definida | Baixo | Definir antes de release pública | EPMDEVTECH | aberto |
+| 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Investigar e corrigir pela TASK-002 antes do aceite de G5 | EPMDEVTECH | aberto |
 
 ---
 
@@ -187,6 +189,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-23 | Criação do estado inicial do projeto e adoção do Universal SDD | commit `bc0ea47` / ADR-0001 |
 | 2026-11-23 | Início do desenvolvimento: aprovação de DISC-001, ADR-0002, SPEC-001 e TASK-001 na branch `develop` | SPEC-001 / TASK-001 |
 | 2026-11-23 | Aprovação do G2, QA local e contêiner web disponível | DESIGN-001 / TASK-001 / REV-001 |
+| 2026-11-23 | Integração em `main` e validação no GitHub Actions | [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/45304575512) e [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/45304575551) |
+| 2026-11-23 | Auditoria do build e abertura da TASK-002 para os achados de QA | REV-001 / TASK-002 |
 
 ---
 

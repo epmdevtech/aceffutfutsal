@@ -53,6 +53,8 @@ pnpm preview
 
 ## Ambientes
 
+Para medir LCP, sirva o resultado de `pnpm build` com `pnpm preview` e execute o Lighthouse sobre esse ambiente. Use os perfis móvel e desktop separadamente e registre o tempo de bloqueio quando o LCP variar entre execuções. [Linha de base da REV-001](../reviews/REV-001-site-institucional.md)
+
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
 | Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |

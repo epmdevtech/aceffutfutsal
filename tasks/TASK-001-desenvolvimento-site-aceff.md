@@ -162,3 +162,11 @@ state: parcial
 - `src/`, `scripts/`, `tests/` e configurações de build, Docker, Cloudflare e GitHub Actions.
 - `specs/DESIGN-001-site-institucional.md`, `specs/SPEC-001-site-institucional.md`, `PROJECT.md`, `knowledge/stack.md`, esta TASK e `reviews/REV-001-site-institucional.md`.
 - `docs/ARCHITECTURE.md`, `docs/EDITORIAL_WORKFLOW.md`, `docs/CONTENT_GUIDE.md` e `docs/DEPLOYMENT.md`.
+
+## Handoff de QA — 2026-11-23 — TASK-001
+
+- **Estado:** G5 pendente. CI e Quality verdes no commit `c86fc31` da `main`. [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/45304575512) e [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/45304575551)
+- **Feito:** troca para `develop`, auditorias Lighthouse no build de produção e conferência de teclado, árvore de acessibilidade e reflow. O contêiner temporário foi encerrado. O detalhe das medições está na [REV-001](../reviews/REV-001-site-institucional.md).
+- **Pendente:** corrigir contraste, títulos e nomes acessíveis, investigar a variação do LCP móvel e verificar o fluxo com leitor de tela.
+- **Próximo passo:** executar a [TASK-002](TASK-002-qa-desempenho-acessibilidade.md) e encaminhar as evidências para revisão independente.
+- **Arquivos tocados:** `PROJECT.md`, `reviews/REV-001-site-institucional.md`, `tasks/TASK-002-qa-desempenho-acessibilidade.md` e esta TASK.
