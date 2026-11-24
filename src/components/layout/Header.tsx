@@ -1,5 +1,5 @@
-import React, { useState, useEffect, useRef } from 'react';
-import { Menu, X, ChevronRight, Phone } from 'lucide-react';
+import React, { useState, useRef } from 'react';
+import { Menu, X } from 'lucide-react';
 
 interface HeaderProps {
   isSubpage?: boolean;
@@ -7,16 +7,7 @@ interface HeaderProps {
 
 export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isScrolled, setIsScrolled] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-    };
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
 
   const navLinks = [
     { label: 'Início', href: isSubpage ? '/#hero' : '#hero' },
@@ -45,42 +36,36 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
           menuButton.current?.focus();
         }
       }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? 'bg-slate-950/95 backdrop-blur-md border-b border-slate-800/80 shadow-lg py-3'
-          : 'bg-gradient-to-b from-slate-950/90 to-transparent py-5'
-      }`}
+      className="theme-dark fixed inset-x-0 top-0 z-50 border-b border-line bg-background py-3 text-foreground"
     >
       <a
         href="#main-content"
-        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-slate-950 focus:p-3 focus:text-white"
+        className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-background focus:p-3 focus:text-foreground"
       >
         Ir para o conteúdo
       </a>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-3">
-          {/* Logo / Brand */}
           <a
             href="/"
-            className="flex shrink-0 items-center gap-3 whitespace-nowrap group focus:outline-none focus:ring-2 focus:ring-amber-500 rounded-lg p-1"
+            className="flex shrink-0 items-center gap-3 whitespace-nowrap group rounded-lg p-1"
           >
             <img
               src="/images/brand/logo.webp"
               alt=""
-              className="w-10 h-10 object-contain rounded-full border border-amber-500/30 group-hover:border-amber-500 transition-colors"
+              className="w-10 h-10 object-contain rounded-panel border border-line group-hover:border-field transition-colors"
             />
             <div className="flex flex-col">
-              <span className="font-black text-xl tracking-wider text-slate-100 group-hover:text-amber-500 transition-colors uppercase">
-                ACEFF <span className="text-amber-500 font-bold">FUTSAL</span>
+              <span className="font-black text-xl tracking-wider text-foreground group-hover:text-accent-hover transition-colors uppercase">
+                ACEFF <span className="text-accent font-bold">FUTSAL</span>
               </span>
-              <span className="text-[10px] text-slate-400 font-medium tracking-widest uppercase">
+              <span className="text-[10px] text-muted font-medium tracking-widest uppercase">
                 Toledo • Paraná
               </span>
             </div>
             <span className="sr-only">Página inicial</span>
           </a>
 
-          {/* Desktop Navigation */}
           <nav
             className="hidden xl:flex items-center gap-3.5 2xl:gap-6 whitespace-nowrap"
             aria-label="Navegação Principal"
@@ -89,29 +74,26 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
               <a
                 key={link.label}
                 href={link.href}
-                className="text-xs uppercase font-bold tracking-wider text-slate-300 hover:text-amber-400 transition-colors py-1 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-amber-500 hover:after:w-full after:transition-all focus:outline-none focus:ring-2 focus:ring-amber-500 rounded"
+                className="rounded-control py-2 text-xs font-semibold text-muted hover:text-foreground hover:underline"
               >
                 {link.label}
               </a>
             ))}
           </nav>
 
-          {/* CTA Button */}
           <div className="hidden sm:flex shrink-0 items-center gap-4 whitespace-nowrap">
             <a
               href={isSubpage ? '/#matricula' : '#matricula'}
-              className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider px-5 py-2.5 rounded-full shadow-lg shadow-red-900/30 hover:shadow-amber-500/20 transform hover:-translate-y-0.5 transition-all focus:outline-none focus:ring-2 focus:ring-amber-400"
+              className="action-primary px-4 py-2 text-xs"
             >
-              <span>Quero Fazer Parte</span>
-              <ChevronRight className="w-4 h-4" />
+              <span>Informações sobre matrículas</span>
             </a>
           </div>
 
-          {/* Mobile Menu Button */}
           <button
             ref={menuButton}
             type="button"
-            className="xl:hidden p-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 hover:text-white focus:outline-none focus:ring-2 focus:ring-amber-500"
+            className="xl:hidden size-11 rounded-control border border-field grid place-items-center text-foreground hover:bg-surface"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-controls={isMobileMenuOpen ? 'mobile-menu' : undefined}
             aria-expanded={isMobileMenuOpen}
@@ -122,18 +104,17 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
             }
           >
             {isMobileMenuOpen ? (
-              <X className="w-6 h-6" />
+              <X className="size-5" />
             ) : (
-              <Menu className="w-6 h-6" />
+              <Menu className="size-5" />
             )}
           </button>
         </div>
       </div>
 
-      {/* Mobile Drawer */}
       {isMobileMenuOpen && (
         <div
-          className="xl:hidden fixed inset-x-0 top-[65px] max-h-[calc(100dvh-65px)] overflow-y-auto bg-slate-950/98 backdrop-blur-xl border-b border-slate-800 px-6 py-6 shadow-2xl animate-in slide-in-from-top-4 duration-200"
+          className="xl:hidden absolute inset-x-0 top-full max-h-[calc(100dvh-5rem)] overflow-y-auto bg-background border-b border-line px-6 py-4"
           id="mobile-menu"
         >
           <nav className="flex flex-col gap-3" aria-label="Navegação Mobile">
@@ -141,7 +122,7 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
               <a
                 key={link.label}
                 href={link.href}
-                className="text-sm uppercase font-bold tracking-wider text-slate-200 hover:text-amber-400 py-2 border-b border-slate-900/80 transition-colors"
+                className="text-sm uppercase font-bold tracking-wider text-foreground hover:underline py-2 border-b border-line transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {link.label}
@@ -149,11 +130,10 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
             ))}
             <a
               href={isSubpage ? '/#matricula' : '#matricula'}
-              className="mt-4 flex items-center justify-center gap-2 w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm uppercase py-3 rounded-lg shadow-lg"
+              className="action-primary mt-4 w-full px-4 py-2 text-sm"
               onClick={() => setIsMobileMenuOpen(false)}
             >
-              <Phone className="w-4 h-4" />
-              <span>Quero Fazer Parte</span>
+              <span>Informações sobre matrículas</span>
             </a>
           </nav>
         </div>

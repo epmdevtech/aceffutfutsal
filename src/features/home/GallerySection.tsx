@@ -6,7 +6,7 @@ import {
   type GalleryItem
 } from '@/data/gallery';
 import { LightboxModal } from './LightboxModal';
-import { ZoomIn, Camera } from 'lucide-react';
+import { ZoomIn } from 'lucide-react';
 
 export const GallerySection: React.FC = () => {
   const [selectedCategory, setSelectedCategory] =
@@ -40,25 +40,18 @@ export const GallerySection: React.FC = () => {
   return (
     <section
       id="galeria"
-      className="py-24 bg-slate-950 relative border-t border-slate-900"
+      className="py-16 md:py-20 bg-background relative border-t border-line"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4">
-            <Camera className="w-3.5 h-3.5" />
-            <span>Galeria de Imagens</span>
-          </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-100 uppercase tracking-tight">
-            Momentos Marcantes em Quadra
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-foreground tracking-tight">
+            Galeria de fotos
           </h2>
-          <p className="mt-4 text-slate-400 text-base leading-relaxed">
-            Fotografias reais que retratam o dia a dia, a vibração dos jogos, os
-            treinos de fundamento e as grandes comemorações da ACEFF Futsal.
+          <p className="mt-4 text-muted text-base leading-relaxed">
+            Fotos de treinos, jogos e comemorações da ACEFF.
           </p>
         </div>
 
-        {/* Category Filters */}
         <div
           className="flex flex-wrap items-center justify-center gap-2 mb-12"
           role="group"
@@ -72,10 +65,10 @@ export const GallerySection: React.FC = () => {
                 type="button"
                 aria-pressed={isSelected}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-amber-500 ${
+                className={`px-4 py-2 rounded-control text-sm font-semibold transition-colors ${
                   isSelected
-                    ? 'bg-amber-500 text-slate-950 shadow-md shadow-amber-500/20'
-                    : 'bg-slate-900 text-slate-400 hover:text-slate-100 hover:bg-slate-800 border border-slate-800'
+                    ? 'border border-primary bg-primary text-primary-foreground hover:bg-deep'
+                    : 'border border-field bg-background text-foreground hover:bg-accent-soft'
                 }`}
               >
                 {cat}
@@ -85,44 +78,45 @@ export const GallerySection: React.FC = () => {
         </div>
 
         {!filteredItems.length && (
-          <p role="status" className="mb-6 text-center text-slate-300">
+          <p role="status" className="mb-6 text-center text-muted">
             Nenhuma foto nesta categoria. Selecione “Todos” para ver a galeria.
           </p>
         )}
-        {/* Photos Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {filteredItems.map((item) => (
             <button
               key={item.id}
               type="button"
               onClick={() => setActiveItem(item)}
-              className="group relative rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 aspect-square text-left focus:outline-none focus:ring-2 focus:ring-amber-400 hover:border-amber-500/50 shadow-xl"
-              aria-label={`Ver imagem ampliada: ${item.title}`}
+              className="group relative rounded-panel overflow-hidden border border-line bg-surface aspect-square text-left hover:border-primary"
             >
+              <span className="sr-only">Ver imagem ampliada: </span>
               <img
                 src={item.thumbnail}
                 alt={item.alt}
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                aria-hidden="true"
+                className="w-full h-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
-                <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider">
-                  {item.category}
+              <div className="theme-dark absolute inset-x-0 bottom-0 flex items-center justify-between gap-3 bg-brand-dark/90 p-3">
+                <span>
+                  <span className="block text-xs font-bold text-accent">
+                    {item.category}
+                  </span>
+                  <span className="block text-sm font-bold text-foreground">
+                    {item.title}
+                  </span>
                 </span>
-                <p className="font-bold text-slate-100 text-sm mt-0.5 line-clamp-1">
-                  {item.title}
-                </p>
-                <div className="mt-2 flex items-center gap-1.5 text-xs text-amber-300 font-semibold">
-                  <ZoomIn className="w-3.5 h-3.5" />
-                  <span>Ampliar foto</span>
-                </div>
+                <ZoomIn
+                  aria-hidden="true"
+                  className="size-5 shrink-0 text-foreground"
+                />
               </div>
             </button>
           ))}
         </div>
       </div>
 
-      {/* Lightbox Modal */}
       {activeItem && (
         <LightboxModal
           item={activeItem}

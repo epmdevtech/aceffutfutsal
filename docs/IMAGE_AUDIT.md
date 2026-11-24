@@ -24,7 +24,7 @@ Este documento detalha o inventário, catalogação e plano de uso de todas as f
 
 ## Diretrizes de Uso no Front-end
 
-1. **Hero Principal**: Utiliza `/images/hero/hero-champion.webp` (alta resolução, formato horizontal 1170x780 com impacto visual imediato de conquista e equipe).
+1. **Hero Principal**: Usa `/images/hero/hero-champion.webp` (1170 × 780) e seleciona `/images/hero/hero-champion-portrait.webp` (650 × 780) em telas estreitas e altas. A derivada reproduz o recorte central da fotografia.
 2. **Sobre e Metodologia**:
    - `/images/institutional/idealizadores.webp` (Fundadores e coordenação)
    - `/images/institutional/treinador-orientacao.webp` (Acompanhamento e metodologia)

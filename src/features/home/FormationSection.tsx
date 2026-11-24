@@ -1,23 +1,18 @@
 import React from 'react';
 import { sportCategories } from '@/data/categories';
-import { CheckCircle2, ChevronRight, Info } from 'lucide-react';
+import { Info } from 'lucide-react';
 
 export const FormationSection: React.FC = () => {
   return (
-    <section id="formacao" className="py-24 bg-slate-950 relative">
+    <section id="formacao" className="py-16 md:py-20 bg-background relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto">
-          <span className="inline-block px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4">
-            Categorias de Base
-          </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-100 uppercase tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-foreground tracking-tight">
             Etapas da Formação Esportiva
           </h2>
-          <p className="mt-4 text-base sm:text-lg text-slate-400 leading-relaxed">
-            Estrutura pedagógica desenvolvida para respeitar a maturidade física
-            e cognitiva de cada atleta, garantindo aprendizado contínuo da
-            infância à adolescência.
+          <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
+            Exemplos de faixas etárias e atividades no futsal de base. Consulte
+            a ACEFF para confirmar as turmas disponíveis.
           </p>
         </div>
 
@@ -26,53 +21,45 @@ export const FormationSection: React.FC = () => {
           id="categorias"
           className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
         >
-          {sportCategories.map((cat, idx) => (
+          {sportCategories.map((cat) => (
             <div
               key={cat.id}
-              className="rounded-2xl bg-slate-900/80 border border-slate-800 p-6 flex flex-col justify-between hover:border-amber-500/50 hover:bg-slate-900 transition-all duration-300 group hover:-translate-y-1 shadow-lg"
+              className="border-t border-line py-5 flex flex-col justify-between"
             >
               <div>
-                <div className="flex items-center justify-between pb-4 border-b border-slate-800">
-                  <span className="font-black text-2xl text-amber-500 uppercase tracking-wider">
+                <div className="flex items-center justify-between pb-4 border-b border-line">
+                  <span className="font-black text-2xl text-accent uppercase tracking-wider">
                     {cat.name}
                   </span>
-                  <span className="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-bold">
+                  <span className="px-3 py-1 rounded-panel bg-accent-soft text-accent text-xs font-bold">
                     {cat.range}
                   </span>
                 </div>
 
                 <div className="mt-4">
-                  <h3 className="font-bold text-slate-100 text-sm uppercase group-hover:text-amber-400 transition-colors">
+                  <h3 className="font-bold text-foreground text-sm uppercase group-hover:text-accent-hover transition-colors">
                     {cat.focus}
                   </h3>
-                  <p className="mt-2 text-xs text-slate-400 leading-relaxed">
+                  <p className="mt-2 text-xs text-muted leading-relaxed">
                     {cat.description}
                   </p>
                 </div>
 
-                <ul className="mt-6 space-y-2.5">
+                <ul className="mt-5 list-disc space-y-1.5 pl-4">
                   {cat.highlights.map((h, i) => (
-                    <li
-                      key={i}
-                      className="flex items-start gap-2 text-xs text-slate-300"
-                    >
-                      <CheckCircle2 className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
+                    <li key={i} className="text-sm text-muted">
                       <span>{h}</span>
                     </li>
                   ))}
                 </ul>
               </div>
 
-              <div className="mt-8 pt-4 border-t border-slate-800/60 flex items-center justify-between">
-                <span className="text-[11px] text-slate-400 font-medium">
-                  Etapa {idx + 1} de 6
-                </span>
+              <div className="mt-8 pt-4 border-t border-line flex items-center justify-between">
                 <a
                   href="#matricula"
-                  className="inline-flex items-center gap-1 text-xs font-bold text-amber-400 hover:text-amber-300 uppercase tracking-wider group-hover:translate-x-1 transition-transform"
+                  className="text-sm font-semibold text-accent underline underline-offset-4"
                 >
                   <span>Consultar vaga</span>
-                  <ChevronRight className="w-3.5 h-3.5" />
                 </a>
               </div>
             </div>
@@ -80,14 +67,11 @@ export const FormationSection: React.FC = () => {
         </div>
 
         {/* Important Disclaimer Card */}
-        <div className="mt-12 p-4 sm:p-5 rounded-xl bg-slate-900/50 border border-slate-800 flex items-start gap-3 max-w-4xl mx-auto">
-          <Info className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
-          <p className="text-xs text-slate-400 leading-relaxed">
-            <strong>Aviso Institucional:</strong> Os dias de treino, horários e
-            disponibilidades de vagas para cada turma são informados e
-            confirmados diretamente pela coordenação da ACEFF Futsal via
-            atendimento no WhatsApp, adaptando-se ao ano letivo e ao calendário
-            de campeonatos.
+        <div className="mt-12 p-4 sm:p-5 rounded-panel bg-surface border border-line flex items-start gap-3 max-w-4xl mx-auto">
+          <Info className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+          <p className="text-xs text-muted leading-relaxed">
+            Confirme com a coordenação os dias de treino, os horários e a
+            disponibilidade de vagas.
           </p>
         </div>
       </div>

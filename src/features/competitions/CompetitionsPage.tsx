@@ -1,7 +1,6 @@
 import React from 'react';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
-import { Trophy, ChevronLeft } from 'lucide-react';
 import { publishedPosts } from '@/data/posts';
 import { BlogCard } from '@/features/blog/BlogCard';
 
@@ -13,7 +12,7 @@ export const CompetitionsPage: React.FC = () => {
   );
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col justify-between">
+    <div className="min-h-screen bg-background text-foreground flex flex-col justify-between">
       <Header isSubpage />
 
       <main
@@ -21,30 +20,21 @@ export const CompetitionsPage: React.FC = () => {
         tabIndex={-1}
         className="pt-28 pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex-1"
       >
-        {/* Back navigation */}
         <div className="mb-6">
           <a
             href="/"
-            className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-400 hover:text-amber-400 uppercase tracking-wider transition-colors"
+            className="inline-flex items-center gap-1.5 text-xs font-bold text-muted hover:text-accent-hover uppercase tracking-wider transition-colors"
           >
-            <ChevronLeft className="w-4 h-4" />
-            <span>Voltar ao Início</span>
+            <span>Voltar ao início</span>
           </a>
         </div>
 
-        {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4">
-            <Trophy className="w-3.5 h-3.5" />
-            <span>Futsal em Toledo</span>
-          </span>
-          <h1 className="text-4xl sm:text-5xl font-black text-slate-100 uppercase tracking-tight">
+          <h1 className="text-4xl sm:text-5xl font-black text-foreground tracking-tight">
             Competições da ACEFF
           </h1>
-          <p className="mt-4 text-slate-400 text-base leading-relaxed">
-            O histórico de participação em campeonatos regionais e estaduais,
-            valorizando o esforço dos atletas, a dedicação dos técnicos e a
-            torcida das famílias.
+          <p className="mt-4 text-muted text-base leading-relaxed">
+            Acompanhe as informações sobre campeonatos da ACEFF.
           </p>
         </div>
 
@@ -55,14 +45,14 @@ export const CompetitionsPage: React.FC = () => {
             ))}
           </div>
         ) : (
-          <div className="rounded-2xl border border-slate-800 bg-slate-900 p-8 text-center">
-            <p className="text-slate-300">
+          <div className="rounded-panel border border-line bg-surface p-8 text-center">
+            <p className="text-muted">
               As informações sobre competições serão publicadas após
               confirmação.
             </p>
             <a
               href="/noticias"
-              className="mt-4 inline-block font-bold text-amber-400 underline"
+              className="mt-4 inline-block font-bold text-accent underline"
             >
               Ver notícias
             </a>

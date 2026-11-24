@@ -1,7 +1,11 @@
 import fs from 'fs';
 import path from 'path';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
 import { loadEnv } from 'vite';
+import { formatDate } from '../src/lib/utils';
 import { publishedPosts } from '../src/data/posts';
+import { HeroSection } from '../src/features/home/HeroSection';
 
 const DIST_DIR = path.resolve(process.cwd(), 'dist');
 const BASE_HTML_PATH = path.join(DIST_DIR, 'index.html');
@@ -35,7 +39,7 @@ function escapeHtml(str: string): string {
     .replace(/'/g, '&#039;');
 }
 
-export function generateStaticPages(): void {
+function generateStaticPages(): void {
   if (!fs.existsSync(BASE_HTML_PATH)) {
     throw new Error(
       `Arquivo base dist/index.html não encontrado! Execute "vite build" antes de gerar as páginas.`
@@ -48,20 +52,25 @@ export function generateStaticPages(): void {
   // 1. Home
   pages.push({
     route: '/',
-    title:
-      'ACEFF Futsal | Formação de Atletas da Iniciação ao Rendimento em Toledo - PR',
+    title: 'ACEFF Futsal | Formação no futsal em Toledo',
     description:
-      'Mais que futsal, formação para a vida. Conheça as categorias de base, treinos, competições e galeria de fotos da ACEFF Futsal em Toledo – Paraná.',
+      'Conheça a ACEFF Futsal em Toledo, veja fotos e notícias e saiba como consultar as turmas de futsal.',
     canonical: `${SITE_URL}/`,
     image: `${SITE_URL}/images/hero/hero-champion.webp`,
     imageAlt: 'Equipe da ACEFF Futsal comemorando conquista de troféu',
     type: 'website',
     prerenderHtml: `
-      <main class="min-h-screen bg-slate-950 text-slate-100">
-        <header class="py-20 px-4 text-center">
-          <h1 class="text-4xl md:text-6xl font-black text-amber-500 uppercase tracking-tight">MAIS QUE FUTSAL. FORMAÇÃO PARA A VIDA.</h1>
-          <p class="mt-4 text-xl text-slate-300 max-w-2xl mx-auto">Da iniciação ao rendimento, formando atletas dentro e fora das quadras em Toledo – Paraná.</p>
-        </header>
+      <main id="main-content" class="min-h-screen bg-background text-foreground">
+        ${renderToStaticMarkup(createElement(HeroSection))}
+        <section id="sobre" class="mx-auto max-w-3xl px-4 py-12 text-center">
+          <h2 class="text-2xl font-bold">Sobre a ACEFF Futsal</h2>
+          <p class="mt-3 text-muted">Formação esportiva pelo futsal em Toledo, Paraná.</p>
+          <nav aria-label="Links da ACEFF" class="mt-6 flex flex-wrap justify-center gap-4">
+            <a class="text-accent underline" href="/noticias">Ver notícias</a>
+            <a class="text-accent underline" href="/campeonatos">Ver campeonatos</a>
+            <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a ACEFF pelo Instagram</a>
+          </nav>
+        </section>
       </main>
     `
   });
@@ -71,24 +80,24 @@ export function generateStaticPages(): void {
     route: '/noticias',
     title: 'Notícias e Atualizações | ACEFF Futsal',
     description:
-      'Acompanhe as últimas notícias, resultados de campeonatos, eventos e comunicados oficiais da ACEFF Futsal em Toledo – PR.',
+      'Notícias e artigos sobre a ACEFF Futsal, formação esportiva e competições em Toledo.',
     canonical: `${SITE_URL}/noticias`,
     image: `${SITE_URL}/images/championships/campeao-equipe.webp`,
     imageAlt: 'Notícias e campeonatos da ACEFF Futsal',
     type: 'website',
     prerenderHtml: `
-      <main class="min-h-screen bg-slate-950 text-slate-100 py-16 px-4 max-w-6xl mx-auto">
-        <h1 class="text-3xl md:text-5xl font-black text-amber-500">Notícias e Campeonatos</h1>
-        <p class="mt-2 text-slate-300">Acompanhe as rodadas, conquistas e eventos da ACEFF Futsal.</p>
+      <main class="min-h-screen bg-background text-foreground py-16 px-4 max-w-6xl mx-auto">
+        <h1 class="text-3xl md:text-5xl font-black text-accent">Notícias da ACEFF</h1>
+        <p class="mt-2 text-muted">Notícias sobre formação, atividades e competições da ACEFF Futsal.</p>
         <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           ${publishedPosts
             .map(
               (p) => `
-            <article class="p-6 rounded-xl bg-slate-900 border border-slate-800">
-              <span class="text-xs font-semibold text-amber-500">${escapeHtml(p.frontmatter.category)}</span>
+            <article class="p-6 rounded-panel bg-surface border border-line">
+              <span class="text-xs font-semibold text-accent">${escapeHtml(p.frontmatter.category)}</span>
               <h2 class="mt-2 text-xl font-bold"><a href="/noticias/${p.frontmatter.slug}">${escapeHtml(p.frontmatter.title)}</a></h2>
-              <p class="mt-2 text-sm text-slate-400">${escapeHtml(p.frontmatter.description)}</p>
-              <time class="mt-4 block text-xs text-slate-500">${p.frontmatter.publishedAt}</time>
+              <p class="mt-2 text-sm text-muted">${escapeHtml(p.frontmatter.description)}</p>
+              <time class="mt-4 block text-xs text-muted">${formatDate(p.frontmatter.publishedAt)}</time>
             </article>
           `
             )
@@ -103,15 +112,15 @@ export function generateStaticPages(): void {
     route: '/campeonatos',
     title: 'Competições e Campeonatos | ACEFF Futsal',
     description:
-      'Histórico de participações, títulos e desenvolvimento esportivo dos atletas da ACEFF em campeonatos de futsal.',
+      'Consulte as publicações sobre competições da ACEFF Futsal em Toledo.',
     canonical: `${SITE_URL}/campeonatos`,
     image: `${SITE_URL}/images/championships/volta-olimpica.webp`,
     imageAlt: 'Equipe da ACEFF Futsal dando volta olímpica com troféu',
     type: 'website',
     prerenderHtml: `
-      <main class="min-h-screen bg-slate-950 text-slate-100 py-16 px-4 max-w-6xl mx-auto">
-        <h1 class="text-3xl md:text-5xl font-black text-amber-500">Competições e Conquistas</h1>
-        <p class="mt-2 text-slate-300">O histórico de dedicação e espírito esportivo da ACEFF Futsal em quadra.</p>
+      <main class="min-h-screen bg-background text-foreground py-16 px-4 max-w-6xl mx-auto">
+        <h1 class="text-3xl md:text-5xl font-black text-accent">Competições da ACEFF</h1>
+        <p class="mt-2 text-muted">Acompanhe as informações sobre campeonatos da ACEFF.</p>
       </main>
     `
   });
@@ -133,33 +142,33 @@ export function generateStaticPages(): void {
       section: post.frontmatter.category,
       tags: post.frontmatter.tags,
       prerenderHtml: `
-        <article class="min-h-screen bg-slate-950 text-slate-100 py-16 px-4 max-w-4xl mx-auto">
-          <nav aria-label="Breadcrumb" class="text-xs text-slate-400 mb-6 flex gap-2">
+        <article class="min-h-screen bg-background text-foreground py-16 px-4 max-w-4xl mx-auto">
+          <nav aria-label="Breadcrumb" class="text-xs text-muted mb-6 flex gap-2">
             <a href="/" class="hover:underline">Início</a> &gt;
             <a href="/noticias" class="hover:underline">Notícias</a> &gt;
-            <span class="text-slate-200">${escapeHtml(post.frontmatter.category)}</span>
+            <span class="text-foreground">${escapeHtml(post.frontmatter.category)}</span>
           </nav>
           <header class="mb-8">
-            <span class="inline-block px-3 py-1 bg-amber-500/10 text-amber-500 rounded-full text-xs font-semibold mb-3">
+            <span class="inline-block px-3 py-1 bg-accent-soft text-accent rounded-panel text-xs font-semibold mb-3">
               ${escapeHtml(post.frontmatter.category)}
             </span>
-            <h1 class="text-3xl md:text-5xl font-extrabold text-slate-100 leading-tight">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-foreground leading-tight">
               ${escapeHtml(post.frontmatter.title)}
             </h1>
-            <p class="mt-4 text-lg text-slate-300 leading-relaxed">${escapeHtml(post.frontmatter.description)}</p>
-            <div class="mt-4 flex items-center gap-4 text-xs text-slate-400 border-b border-slate-800 pb-4">
+            <p class="mt-4 text-lg text-muted leading-relaxed">${escapeHtml(post.frontmatter.description)}</p>
+            <div class="mt-4 flex items-center gap-4 text-xs text-muted border-b border-line pb-4">
               <span>Por <strong>${escapeHtml(post.frontmatter.author)}</strong></span>
               <span>•</span>
-              <time datetime="${post.frontmatter.publishedAt}">Publicado em ${post.frontmatter.publishedAt}</time>
+              <time datetime="${post.frontmatter.publishedAt}">Publicado em ${formatDate(post.frontmatter.publishedAt)}</time>
               <span>•</span>
-              <span>Leitura de ~${post.readingTimeMinutes} min</span>
+              <span>${post.readingTimeMinutes} min de leitura</span>
             </div>
           </header>
-          <figure class="my-8 rounded-xl overflow-hidden border border-slate-800">
+          <figure class="my-8 rounded-panel overflow-hidden border border-line">
             <img src="${post.frontmatter.cover}" alt="${escapeHtml(post.frontmatter.coverAlt)}" class="w-full h-auto object-cover max-h-[500px]" />
-            <figcaption class="p-3 text-xs text-slate-400 bg-slate-900 text-center">${escapeHtml(post.frontmatter.coverAlt)}</figcaption>
+            <figcaption class="p-3 text-xs text-muted bg-surface text-center">${escapeHtml(post.frontmatter.coverAlt)}</figcaption>
           </figure>
-          <div class="prose prose-invert prose-slate max-w-none text-slate-200 leading-relaxed space-y-4">
+          <div class="article-content">
             ${post.htmlContent}
           </div>
         </article>
@@ -304,6 +313,26 @@ export function generateStaticPages(): void {
     console.log(`✓ Página pré-renderizada gerada: ${targetPath}`);
   }
 
+  const notFoundHtml = baseHtml
+    .replace(
+      /<title>[\s\S]*?<\/title>/i,
+      '<title>Página não encontrada | ACEFF Futsal</title>'
+    )
+    .replace(/<meta name="description"[^>]*>/i, '')
+    .replace(
+      '</head>',
+      '  <meta name="robots" content="noindex, follow" />\n</head>'
+    )
+    .replace(
+      '<div id="root"></div>',
+      `<div id="root"><main class="mx-auto max-w-xl px-4 py-16 text-center">
+        <h1 class="text-3xl font-black">Página não encontrada</h1>
+        <p class="mt-4 text-muted">O endereço pode ter mudado ou o conteúdo ainda não foi publicado.</p>
+        <p class="mt-6"><a class="text-accent underline" href="/">Voltar ao início</a> · <a class="text-accent underline" href="/noticias">Ver notícias</a></p>
+      </main></div>`
+    );
+  fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf-8');
+
   // Generate sitemap.xml
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -351,5 +380,4 @@ Sitemap: ${SITE_URL}/sitemap.xml
   console.log(`✓ robots.txt gerado em dist/robots.txt.`);
 }
 
-// Always run when invoked
 generateStaticPages();

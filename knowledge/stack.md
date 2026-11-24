@@ -15,7 +15,7 @@
 | Camada | Escolha | Origem |
 | --- | --- | --- |
 | Aplicação | React 19 + Vite 6 | ADR-0002 |
-| Estilização | Tailwind CSS 4 + Lucide React + Motion | ADR-0002 |
+| Estilização | Tailwind CSS 4 + Lucide React, com transições CSS | ADR-0002 / TASK-005 |
 | Blog & Conteúdo | Markdown estático com Frontmatter e Zod | ADR-0002 |
 | Formulários | React Hook Form + Zod | ADR-0002 |
 | Testes unitários | Vitest + React Testing Library | ADR-0002 |
@@ -37,7 +37,8 @@ pnpm test
 # testes E2E
 pnpm test:e2e
 
-# lint
+# auditoria estática e lint
+pnpm audit:design
 pnpm lint
 pnpm format:check
 
@@ -62,6 +63,8 @@ Quando o envio substitui o formulário por uma confirmação, o foco vai para o 
 O Wrangler 3.114.17 rejeita `assets.binding` em uma configuração que entrega apenas assets. A configuração corrigida passou no dry-run com o diretório `dist` e as regras de roteamento existentes. [TASK-003](../tasks/TASK-003-wrangler-assets-estaticos.md)
 
 O formulário usa o mesmo `EnrollmentSchema` que os testes unitários. A galeria usa `GalleryInventorySchema` em `pnpm validate:content`, antes de gerar os posts, e no Vitest. A categoria `Todos` pertence ao filtro da interface. Os itens do inventário usam as categorias de foto. [TASK-004](../tasks/TASK-004-cobertura-schemas-zod.md)
+
+A TASK-005 centralizou a paleta em `src/styles/globals.css` e passou a verificar estilos renderizados, CTAs, imagem, console e overflow nas rotas públicas. O build gera a página 404 para a prévia e para o roteamento estático do Wrangler. [Design system](../docs/DESIGN_SYSTEM.md) · [TASK-005](../tasks/TASK-005-auditoria-identidade-aceff.md)
 
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |

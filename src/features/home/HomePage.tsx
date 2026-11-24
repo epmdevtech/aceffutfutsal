@@ -15,7 +15,7 @@ import { LocationSection } from './LocationSection';
 
 export const HomePage: React.FC = () => {
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col justify-between selection:bg-amber-500 selection:text-slate-950">
+    <div className="min-h-screen bg-background text-foreground flex flex-col justify-between">
       <Header />
       <main id="main-content" tabIndex={-1} className="flex-1">
         <HeroSection />

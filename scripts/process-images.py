@@ -12,9 +12,9 @@ CATEGORIES = {
     "campeao_acefut.webp": {
         "dest": ["hero/hero-champion.webp", "championships/campeao-equipe.webp"],
         "category": "Campeonatos",
-        "title": "Equipe Campeã ACEFF Futsal",
-        "description": "Elenco reunido celebrando a conquista de campeonato regional de futsal.",
-        "alt": "Equipe da ACEFF Futsal comemorando título com troféu na quadra",
+        "title": "Equipe da ACEFF com troféu",
+        "description": "Equipe da ACEFF reunida na quadra com um troféu.",
+        "alt": "Equipe da ACEFF Futsal posada na quadra com um troféu",
         "featured": True,
         "is_hero": True,
         "tags": ["campeonato", "equipe", "trofeu", "conquista"]
@@ -22,9 +22,9 @@ CATEGORIES = {
     "campeao_acefut_2.webp": {
         "dest": ["championships/conquista-trofeu.webp"],
         "category": "Campeonatos",
-        "title": "Celebração do Título",
+        "title": "Celebração com o troféu",
         "description": "Atletas e comissão técnica erguendo o troféu em momento de celebração.",
-        "alt": "Atletas da ACEFF Futsal comemorando com o troféu de campeão",
+        "alt": "Atletas da ACEFF Futsal erguem um troféu",
         "featured": True,
         "is_hero": False,
         "tags": ["trofeu", "futsal", "campeonato"]
@@ -33,7 +33,7 @@ CATEGORIES = {
         "dest": ["championships/volta-olimpica.webp"],
         "category": "Campeonatos",
         "title": "Volta Olímpica e Comemoração",
-        "description": "Equipe celebrando a vitória com a torcida e familiares.",
+        "description": "Equipe e torcida reunidas no ginásio.",
         "alt": "Equipe da ACEFF dando volta olímpica com o troféu",
         "featured": True,
         "is_hero": False,
@@ -42,8 +42,8 @@ CATEGORIES = {
     "comemoracao-atleta.jpg": {
         "dest": ["celebrations/comemoracao-gol.webp"],
         "category": "Comemorações",
-        "title": "A Vibração da Vitória",
-        "description": "Vibração e alegria de atleta após lance decisivo em partida oficial.",
+        "title": "Comemoração em quadra",
+        "description": "Atleta da ACEFF em um momento de comemoração.",
         "alt": "Atleta da ACEFF vibrando em comemoração durante jogo de futsal",
         "featured": True,
         "is_hero": False,
@@ -63,7 +63,7 @@ CATEGORIES = {
         "dest": ["matches/formacao-time-quadra.webp"],
         "category": "Jogos",
         "title": "Formação em Quadra",
-        "description": "Equipe alinhada em quadra pronta para início da partida oficial.",
+        "description": "Atletas da ACEFF alinhados em quadra.",
         "alt": "Atletas da ACEFF perfilados na quadra antes do apito inicial",
         "featured": True,
         "is_hero": False,
@@ -193,6 +193,17 @@ for filename in sorted(os.listdir(SOURCE_DIR)):
 
             optimized_paths.append("/images/" + d)
 
+        if meta["is_hero"]:
+            # Match the centered object-fit crop of the hero on tall phones.
+            portrait_width = min(width, height * 5 // 6)
+            left = (width - portrait_width) // 2
+            portrait = img.crop((left, 0, left + portrait_width, height)).convert("RGB")
+            portrait.thumbnail((650, 780), Image.Resampling.LANCZOS)
+            portrait.save(
+                os.path.join(PUBLIC_IMAGES_DIR, "hero/hero-champion-portrait.webp"),
+                "WEBP", quality=72, method=6
+            )
+
         # Save thumbnail (max 480x480)
         thumb_name = os.path.splitext(os.path.basename(meta["dest"][0]))[0] + "-thumb.webp"
         thumb_out = os.path.join(PUBLIC_IMAGES_DIR, "thumbnails", thumb_name)
@@ -251,7 +262,7 @@ for r in audit_records:
 audit_md += """
 ## Diretrizes de Uso no Front-end
 
-1. **Hero Principal**: Utiliza `/images/hero/hero-champion.webp` (alta resolução, formato horizontal 1170x780 com impacto visual imediato de conquista e equipe).
+1. **Hero Principal**: Usa `/images/hero/hero-champion.webp` (1170 × 780) e seleciona `/images/hero/hero-champion-portrait.webp` (650 × 780) em telas estreitas e altas. A derivada reproduz o recorte central da fotografia.
 2. **Sobre e Metodologia**:
    - `/images/institutional/idealizadores.webp` (Fundadores e coordenação)
    - `/images/institutional/treinador-orientacao.webp` (Acompanhamento e metodologia)
@@ -277,7 +288,7 @@ with open("docs/IMAGE_AUDIT.md", "w", encoding="utf-8") as f:
 
 # Generate src/data/gallery.ts
 gallery_ts = """// src/data/gallery.ts
-// Inventário tipado de imagens reais da ACEFF Futsal gerado a partir da auditoria oficial.
+// Inventário tipado de imagens reais da ACEFF Futsal gerado a partir do inventário fotográfico.
 
 export interface GalleryItem {
   id: string;

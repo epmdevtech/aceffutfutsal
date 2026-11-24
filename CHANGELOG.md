@@ -14,12 +14,15 @@ que, antes de `1.0.0`, a API documental pode mudar.
 
 - Site institucional da ACEFF Futsal, blog estático em Markdown e fluxo de interesse em matrícula.
 - Build pré-renderizado, ambiente Docker e workflows para validação e publicação.
+- Verificações de identidade, conteúdo e regressão visual nas rotas públicas.
 
 ### Corrigido
 
 - Contraste, nomes acessíveis e hierarquia de títulos da home.
 - Anúncio da próxima foto na galeria e foco na confirmação e no reinício do formulário.
 - Seleção de imagens responsivas na seção Sobre.
+- Identidade bordô e vinho, CTAs tipográficos e acabamento editorial no protótipo comercial.
+- Resposta HTTP 404 para rotas e artigos ausentes no build estático.
 
 ### Planejado
 

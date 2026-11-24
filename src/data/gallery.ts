@@ -1,5 +1,5 @@
 // src/data/gallery.ts
-// Inventário tipado de imagens reais da ACEFF Futsal gerado a partir da auditoria oficial.
+// Inventário tipado de imagens reais da ACEFF Futsal gerado a partir do inventário fotográfico.
 
 export interface GalleryItem {
   id: string;
@@ -71,10 +71,9 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'campeao-acefut',
-    title: 'Equipe Campeã ACEFF Futsal',
-    description:
-      'Elenco reunido celebrando a conquista de campeonato regional de futsal.',
-    alt: 'Equipe da ACEFF Futsal comemorando título com troféu na quadra',
+    title: 'Equipe da ACEFF com troféu',
+    description: 'Equipe da ACEFF reunida na quadra com um troféu.',
+    alt: 'Equipe da ACEFF Futsal posada na quadra com um troféu',
     category: 'Campeonatos',
     src: '/images/hero/hero-champion.webp',
     thumbnail: '/images/thumbnails/hero-champion-thumb.webp',
@@ -85,10 +84,10 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'campeao-acefut-2',
-    title: 'Celebração do Título',
+    title: 'Celebração com o troféu',
     description:
       'Atletas e comissão técnica erguendo o troféu em momento de celebração.',
-    alt: 'Atletas da ACEFF Futsal comemorando com o troféu de campeão',
+    alt: 'Atletas da ACEFF Futsal erguem um troféu',
     category: 'Campeonatos',
     src: '/images/championships/conquista-trofeu.webp',
     thumbnail: '/images/thumbnails/conquista-trofeu-thumb.webp',
@@ -99,9 +98,8 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'comemoracao-atleta',
-    title: 'A Vibração da Vitória',
-    description:
-      'Vibração e alegria de atleta após lance decisivo em partida oficial.',
+    title: 'Comemoração em quadra',
+    description: 'Atleta da ACEFF em um momento de comemoração.',
     alt: 'Atleta da ACEFF vibrando em comemoração durante jogo de futsal',
     category: 'Comemorações',
     src: '/images/celebrations/comemoracao-gol.webp',
@@ -128,8 +126,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'formaçaõ-time',
     title: 'Formação em Quadra',
-    description:
-      'Equipe alinhada em quadra pronta para início da partida oficial.',
+    description: 'Atletas da ACEFF alinhados em quadra.',
     alt: 'Atletas da ACEFF perfilados na quadra antes do apito inicial',
     category: 'Jogos',
     src: '/images/matches/formacao-time-quadra.webp',
@@ -184,7 +181,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'volta-olimpica',
     title: 'Volta Olímpica e Comemoração',
-    description: 'Equipe celebrando a vitória com a torcida e familiares.',
+    description: 'Equipe e torcida reunidas no ginásio.',
     alt: 'Equipe da ACEFF dando volta olímpica com o troféu',
     category: 'Campeonatos',
     src: '/images/championships/volta-olimpica.webp',

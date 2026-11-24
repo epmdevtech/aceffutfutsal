@@ -23,6 +23,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm validate:content
+      - run: pnpm audit:design
       - run: pnpm lint
       - run: pnpm format:check
       - run: pnpm typecheck

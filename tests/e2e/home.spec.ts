@@ -13,7 +13,7 @@ test.describe('Página Inicial (Home)', () => {
   }) => {
     await expect(page).toHaveTitle(/ACEFF Futsal/i);
     const heroHeading = page.locator('h1');
-    await expect(heroHeading).toContainText('MAIS QUE FUTSAL');
+    await expect(heroHeading).toContainText('Formação no futsal em Toledo');
   });
 
   test('deve possuir navegação para as seções principais', async ({ page }) => {
@@ -73,7 +73,8 @@ test.describe('Página Inicial (Home)', () => {
 
     // Click on first gallery photo to open lightbox
     const firstPhoto = page
-      .locator('#galeria button[aria-label*="Ver imagem ampliada"]')
+      .locator('#galeria')
+      .getByRole('button', { name: /^Ver imagem ampliada:/ })
       .first();
     await expect(firstPhoto).toBeVisible();
     await firstPhoto.click();
@@ -154,7 +155,7 @@ test.describe('Página Inicial (Home)', () => {
       enrollment.getByRole('link', { name: /abrir conversa no whatsapp/i })
     ).toBeVisible();
     await enrollment
-      .getByRole('button', { name: 'Enviar Outro Contato' })
+      .getByRole('button', { name: 'Preparar outra mensagem' })
       .click();
     await expect(enrollment.locator('#parentName')).toBeFocused();
   });

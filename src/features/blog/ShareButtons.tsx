@@ -53,16 +53,16 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({ title, slug }) => {
   };
 
   return (
-    <div className="flex flex-wrap items-center gap-2 sm:gap-3 py-4 border-t border-b border-slate-800">
-      <span className="text-xs font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5 mr-2">
-        <Share2 className="w-4 h-4 text-amber-500" />
+    <div className="flex flex-wrap items-center gap-2 sm:gap-3 py-4 border-t border-b border-line">
+      <span className="text-xs font-bold uppercase tracking-wider text-muted flex items-center gap-1.5 mr-2">
+        <Share2 className="w-4 h-4 text-accent" />
         <span>Compartilhar:</span>
       </span>
 
       <button
         type="button"
         onClick={shareWhatsApp}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-green-600/10 hover:bg-green-600/20 text-green-400 border border-green-600/30 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-green-500"
+        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface hover:bg-accent-soft text-accent border border-line text-xs font-semibold transition-colors"
         aria-label="Compartilhar no WhatsApp"
       >
         <MessageCircle className="w-3.5 h-3.5" />
@@ -72,7 +72,7 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({ title, slug }) => {
       <button
         type="button"
         onClick={shareFacebook}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-blue-600/10 hover:bg-blue-600/20 text-blue-400 border border-blue-600/30 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500"
+        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface hover:bg-accent-soft text-accent border border-line text-xs font-semibold transition-colors"
         aria-label="Compartilhar no Facebook"
       >
         <span>Facebook</span>
@@ -81,27 +81,31 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({ title, slug }) => {
       <button
         type="button"
         onClick={shareTwitter}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400"
+        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent-soft hover:bg-accent-soft text-foreground border border-line text-xs font-semibold transition-colors"
         aria-label="Compartilhar no X (Twitter)"
       >
-        <span>X / Twitter</span>
+        <span>X</span>
       </button>
 
       <button
         type="button"
         onClick={handleCopy}
-        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs font-semibold transition-colors ml-auto focus:outline-none focus:ring-2 focus:ring-amber-500"
-        aria-label="Copiar link da notícia"
+        className="ml-auto inline-flex items-center gap-1.5 rounded-control border border-line bg-surface px-3 py-1.5 text-xs font-semibold text-accent transition-colors hover:bg-accent-soft"
+        aria-label={
+          copyStatus === 'copied'
+            ? 'Link copiado. Copiar link da notícia novamente'
+            : 'Copiar link da notícia'
+        }
       >
         {copyStatus === 'copied' ? (
           <>
-            <Check className="w-3.5 h-3.5 text-green-400" />
-            <span className="text-green-400">Link Copiado!</span>
+            <Check className="w-3.5 h-3.5 text-success" />
+            <span className="text-success">Link copiado</span>
           </>
         ) : (
           <>
             <Copy className="w-3.5 h-3.5" />
-            <span>Copiar Link</span>
+            <span>Copiar link</span>
           </>
         )}
       </button>
@@ -109,7 +113,7 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({ title, slug }) => {
         role="status"
         className={
           copyStatus === 'error'
-            ? 'w-full break-all text-sm text-slate-200'
+            ? 'w-full break-all text-sm text-foreground'
             : 'sr-only'
         }
       >

@@ -54,7 +54,7 @@
 | --- | --- | --- |
 | Linguagem | TypeScript 5.7+ (strict mode) | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
 | Framework de aplicação | React 19 + Vite 6 | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
-| Estilização | Tailwind CSS 4 + Lucide React + Motion | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
+| Estilização | Tailwind CSS 4 + Lucide React, com transições CSS no trabalho local da TASK-005 | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) · [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) |
 | Conteúdo / Blog | Markdown estático com Frontmatter e Zod | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
 | SSG / Prerendering | Script de build gerando HTML estático por rota | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
 | Testes | Vitest + React Testing Library + Playwright E2E | [`standards/testing.md`](standards/testing.md) |
@@ -99,8 +99,9 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | ID | Título | Status | Aprovada por | Data |
 | --- | --- | --- | --- | --- |
 | [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático ACEFF Futsal | `verified` | Elessandro / EPMDEVTECH | 2026-11-23 |
+| [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento ACEFF Futsal | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 
-O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de G2 registrada.
+O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005.
 
 ### 5.2 Tarefas
 
@@ -110,6 +111,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 | [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `done` |
 | [TASK-003](tasks/TASK-003-wrangler-assets-estaticos.md) | SPEC-001 | Corrigir configuração de assets estáticos no Wrangler | `done` |
 | [TASK-004](tasks/TASK-004-cobertura-schemas-zod.md) | SPEC-001 | Completar a cobertura unitária dos schemas Zod | `done` |
+| [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo ACEFF | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -125,6 +127,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 | [REV-001](reviews/REV-001-site-institucional.md) | TASK-001, TASK-002 / SPEC-001 | design + código | aprovado para `2429b3a` |
 | [REV-002](reviews/REV-002-wrangler-assets-estaticos.md) | TASK-003 / SPEC-001 | código | aprovado para `7167fbb` |
 | [REV-003](reviews/REV-003-cobertura-schemas-zod.md) | TASK-004 / SPEC-001 | código | aprovado para `6cf6cbe` |
+| [REV-004](reviews/REV-004-identidade-visual-aceff.md) | TASK-005 / SPEC-002 | design + código | pendente |
 
 ---
 
@@ -175,6 +178,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Correções validadas localmente e aprovadas no G5 | EPMDEVTECH | resolvido |
 | 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Correção validada com dry-run e aprovada no G5 | EPMDEVTECH | resolvido |
 | 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente e aprovada na REV-003 | EPMDEVTECH | resolvido |
+| 8 | LCP móvel simulado de 2,98 s no refinamento da TASK-005 | Alto | Verificar a meta de 2 s antes do aceite G5. [Relatório](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) | EPMDEVTECH | aberto |
 
 ---
 
@@ -206,6 +210,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-23 | Aceite dos controles nativos e registro da lacuna de cobertura do CA-03 | TASK-001 / TASK-004 |
 | 2026-11-23 | Cobertura unitária do CA-03 validada com 40 testes | TASK-004 / REV-003 |
 | 2026-11-24 | Aprovação do G5 para `6cf6cbe`, conclusão das TASK-001 e TASK-004 e verificação da SPEC-001 | REV-003 / Checklist de release |
+| 2026-11-24 | Diagnóstico visual e técnico da TASK-005 e aprovação humana dos gates G1, G2 e G3 | [Relatório de auditoria](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) |
 
 ---
 

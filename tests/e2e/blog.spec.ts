@@ -10,9 +10,9 @@ test.describe('Blog e Notícias Estáticas', () => {
     await expect(page.locator('article').first()).toBeVisible();
 
     // Search for a keyword
-    const searchInput = page.locator(
-      'input[placeholder*="Pesquisar notícias"]'
-    );
+    const searchInput = page.getByRole('searchbox', {
+      name: 'Pesquisar notícias'
+    });
     await searchInput.fill('rendimento');
 
     // Should still show matching post
@@ -51,8 +51,14 @@ test.describe('Blog e Notícias Estáticas', () => {
     await expect(
       page.getByRole('button', { name: 'Compartilhar no WhatsApp' })
     ).toBeVisible();
+    const copy = page.getByRole('button', { name: 'Copiar link da notícia' });
+    await expect(copy).toBeVisible();
+    await page
+      .context()
+      .grantPermissions(['clipboard-read', 'clipboard-write']);
+    await copy.click();
     await expect(
-      page.getByRole('button', { name: 'Copiar link da notícia' })
+      page.getByRole('button', { name: /^Link copiado/ })
     ).toBeVisible();
 
     // Check breadcrumbs

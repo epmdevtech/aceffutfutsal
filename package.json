@@ -15,20 +15,18 @@
     "lint": "eslint .",
     "format:check": "prettier --check src scripts tests *.ts *.json *.jsonc",
     "typecheck": "tsc --noEmit",
-    "validate:content": "node --import tsx scripts/validate-content.ts"
+    "validate:content": "node --import tsx scripts/validate-content.ts",
+    "audit:design": "node --import tsx scripts/audit-design.ts"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",
-    "clsx": "^2.1.1",
     "gray-matter": "^4.0.3",
     "lucide-react": "^0.475.0",
     "marked": "^15.0.7",
-    "motion": "^12.4.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-hook-form": "^7.54.2",
     "react-router-dom": "^7.1.5",
-    "tailwind-merge": "^3.0.1",
     "zod": "^3.24.2"
   },
   "devDependencies": {

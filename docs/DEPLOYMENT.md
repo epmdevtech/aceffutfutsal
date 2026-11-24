@@ -28,3 +28,5 @@ Os workflows CI e Quality validam código, build e navegador. Após G5 e aceite 
 Configure o ambiente GitHub `production` com revisor responsável, variáveis públicas de build e secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`. Cadastre o domínio canônico no Worker. Após a publicação, verifique as quatro rotas públicas, as tags Open Graph de uma notícia e a URL do sitemap. Em caso de regressão, selecione o deployment anterior já validado no painel Cloudflare.
 
 As URLs canônicas não têm barra final nas páginas internas. A configuração `drop-trailing-slash` serve o `index.html` da pasta correspondente. [Documentação de roteamento do Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/#drop-trailing-slashes)
+
+O build gera `dist/404.html` com links de recuperação e `noindex`. A opção `404-page` no Wrangler serve esse arquivo com HTTP 404 para rotas e artigos ausentes. Na verificação pós-deploy, confira também um caminho inexistente, além das páginas pré-renderizadas. [Roteamento estático e página 404 na Cloudflare](https://developers.cloudflare.com/workers/static-assets/routing/static-site-generation/)

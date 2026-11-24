@@ -3,36 +3,35 @@ import { Instagram, MapPin, Phone, ExternalLink } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-slate-950 border-t border-slate-900 text-slate-400 pt-16 pb-12">
+    <footer className="theme-dark bg-background border-t border-line text-muted pt-16 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-900">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-line">
           {/* Brand Info */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
               <img
                 src="/images/brand/logo.webp"
                 alt="Escudo Oficial ACEFF Futsal"
-                className="w-12 h-12 object-contain rounded-full border border-amber-500/30"
+                className="w-12 h-12 object-contain rounded-panel border border-line"
               />
               <div>
-                <span className="font-black text-xl tracking-wider text-slate-100 uppercase">
-                  ACEFF <span className="text-amber-500 font-bold">FUTSAL</span>
+                <span className="font-black text-xl tracking-wider text-foreground uppercase">
+                  ACEFF <span className="text-accent font-bold">FUTSAL</span>
                 </span>
-                <p className="text-xs text-slate-400 font-medium tracking-wider uppercase">
+                <p className="text-xs text-muted font-medium tracking-wider uppercase">
                   Toledo • Paraná
                 </p>
               </div>
             </div>
-            <p className="text-sm text-slate-400 leading-relaxed">
-              Mais que futsal, formação para a vida. Desenvolvendo atletas e
-              cidadãos da iniciação esportiva ao rendimento em Toledo – PR.
+            <p className="text-sm text-muted leading-relaxed">
+              Formação esportiva pelo futsal em Toledo, Paraná.
             </p>
             <div className="flex items-center gap-3 pt-2">
               <a
                 href="https://www.instagram.com/aceffutfutsal/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2.5 rounded-lg bg-slate-900 border border-slate-800 text-amber-500 hover:text-white hover:bg-red-700 transition-colors"
+                className="p-2.5 rounded-lg bg-surface border border-line text-accent hover:text-accent-hover hover:bg-accent-soft transition-colors"
                 aria-label="Perfil Oficial no Instagram @aceffutfutsal"
               >
                 <Instagram className="w-5 h-5" />
@@ -42,14 +41,14 @@ export const Footer: React.FC = () => {
 
           {/* Quick Links */}
           <div>
-            <h3 className="text-slate-200 font-bold text-sm uppercase tracking-wider mb-4 border-l-2 border-amber-500 pl-3">
+            <h2 className="text-foreground font-bold text-sm uppercase tracking-wider mb-4">
               Navegação
-            </h3>
+            </h2>
             <ul className="space-y-2 text-sm">
               <li>
                 <a
                   href="/#hero"
-                  className="hover:text-amber-400 transition-colors"
+                  className="hover:text-accent-hover transition-colors"
                 >
                   Início
                 </a>
@@ -57,7 +56,7 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="/#sobre"
-                  className="hover:text-amber-400 transition-colors"
+                  className="hover:text-accent-hover transition-colors"
                 >
                   A ACEFF e Fundadores
                 </a>
@@ -65,7 +64,7 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="/#formacao"
-                  className="hover:text-amber-400 transition-colors"
+                  className="hover:text-accent-hover transition-colors"
                 >
                   Metodologia e Valores
                 </a>
@@ -73,7 +72,7 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="/#categorias"
-                  className="hover:text-amber-400 transition-colors"
+                  className="hover:text-accent-hover transition-colors"
                 >
                   Categorias de Formação
                 </a>
@@ -81,7 +80,7 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="/campeonatos"
-                  className="hover:text-amber-400 transition-colors"
+                  className="hover:text-accent-hover transition-colors"
                 >
                   Competições e Títulos
                 </a>
@@ -89,7 +88,7 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="/noticias"
-                  className="hover:text-amber-400 transition-colors"
+                  className="hover:text-accent-hover transition-colors"
                 >
                   Notícias e Comunicados
                 </a>
@@ -97,7 +96,7 @@ export const Footer: React.FC = () => {
               <li>
                 <a
                   href="/#galeria"
-                  className="hover:text-amber-400 transition-colors"
+                  className="hover:text-accent-hover transition-colors"
                 >
                   Galeria de Fotos
                 </a>
@@ -107,12 +106,12 @@ export const Footer: React.FC = () => {
 
           {/* Institutional Contacts */}
           <div>
-            <h3 className="text-slate-200 font-bold text-sm uppercase tracking-wider mb-4 border-l-2 border-amber-500 pl-3">
+            <h2 className="text-foreground font-bold text-sm uppercase tracking-wider mb-4">
               Localização e Contato
-            </h3>
+            </h2>
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-amber-500 shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-accent shrink-0 mt-0.5" />
                 <span>
                   Av. Egydio Gerônymo Munaretto, 4000
                   <br />
@@ -122,8 +121,8 @@ export const Footer: React.FC = () => {
                 </span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-amber-500 shrink-0" />
-                <a href="/#matricula" className="hover:text-amber-400">
+                <Phone className="w-4 h-4 text-accent shrink-0" />
+                <a href="/#matricula" className="hover:text-accent-hover">
                   Canal de atendimento
                 </a>
               </li>
@@ -132,17 +131,17 @@ export const Footer: React.FC = () => {
 
           {/* Disclaimer & Transparency */}
           <div>
-            <h3 className="text-slate-200 font-bold text-sm uppercase tracking-wider mb-4 border-l-2 border-amber-500 pl-3">
+            <h2 className="text-foreground font-bold text-sm uppercase tracking-wider mb-4">
               Transparência
-            </h3>
-            <p className="text-xs text-slate-400 leading-relaxed">
+            </h2>
+            <p className="text-xs text-muted leading-relaxed">
               Este site institucional é uma proposta comercial e de presença
               digital desenvolvida para a <strong>ACEFF Futsal</strong>.
               Horários, vagas e dados específicos estão sujeitos a confirmação
               direta com a diretoria esportiva.
             </p>
-            <div className="mt-4 p-3 rounded bg-slate-900 border border-slate-800 text-xs text-slate-300">
-              <span className="font-semibold text-amber-400">
+            <div className="mt-4 p-3 rounded bg-surface border border-line text-xs text-muted">
+              <span className="font-semibold text-accent">
                 Atendimento a Pais e Atletas:
               </span>
               <p className="mt-1">
@@ -154,18 +153,18 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Credits */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-4">
           <p>
             © {new Date().getFullYear()} ACEFF Futsal. Todos os direitos
             reservados. Toledo – PR.
           </p>
-          <div className="flex items-center gap-1 text-slate-400">
-            <span>Desenvolvido com excelência por</span>
+          <div className="flex items-center gap-1 text-muted">
+            <span>Desenvolvimento por</span>
             <a
               href="https://github.com/epmdevtech"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-amber-500 font-bold hover:underline inline-flex items-center gap-1"
+              className="text-accent font-bold hover:underline inline-flex items-center gap-1"
             >
               EPM DevTech
               <ExternalLink className="w-3 h-3" />

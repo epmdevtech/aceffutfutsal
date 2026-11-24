@@ -1,0 +1,53 @@
+# Design system da ACEFF Futsal
+
+**Estado** · Aplicado na TASK-005 após G2. Revisão final G5 pendente. [DESIGN-002](../specs/DESIGN-002-refinamento-identidade-aceff.md) · [DESIGN-001](../specs/DESIGN-001-site-institucional.md)
+
+## Referência de marca
+
+O escudo de `icon-acefut.jpg` tem áreas em vinho, vermelho profundo e branco. O site usa a derivada WebP existente e o favicon do projeto. A paleta abaixo é uma interpretação digital para o protótipo comercial e depende de confirmação para uso como referência oficial. Aplicar as cores às superfícies da interface preservando os arquivos de marca e fotografia.
+
+## Cores e tokens
+
+| Token | Valor | Aplicação |
+| --- | --- | --- |
+| `--brand-primary` | `#700C12` | CTA principal, links e foco em superfície clara |
+| `--brand-deep` | `#420609` | Moldura do site e ação pressionada |
+| `--brand-accent` | `#981B24` | Ênfase e interação |
+| `--brand-dark` | `#210809` | Diálogo da galeria e sobreposição |
+| `--brand-white` | `#FFFFFF` | Fundo, cards e texto em superfície escura |
+| `--brand-subtle` | `#F3E7E8` | Seleção, realce discreto e hover secundário |
+| `--surface` | `#F7F5F5` | Seções alternadas |
+| `--foreground` | `#252122` | Texto principal |
+| `--muted-foreground` | `#71686A` | Texto secundário e borda de campo |
+| `--border` | `#E4DCDD` | Hairlines e contornos que dispensam contraste funcional |
+| `--primary-hover` | `#59090E` | CTA principal em hover |
+
+Os papéis semânticos ficam em `src/styles/globals.css`, com aliases Tailwind 4 em `@theme inline`. `--primary` aponta para o bordô, `--primary-active` para o vinho e `--primary-foreground` para o branco. Erro e sucesso usam `--danger`, `--success` e `--success-surface`. O token `--info` fica reservado a mensagens informativas. O tema do documento coincide com o bordô. `pnpm audit:design` e Playwright verificam essa relação.
+
+## Contrastes calculados para as combinações sólidas
+
+| Combinação | Razão | Uso |
+| --- | --- | --- |
+| Branco e bordô | 12,00:1 | CTA primário |
+| Branco e hover `#59090E` | 14,28:1 | CTA em hover |
+| Branco e vinho | 16,64:1 | CTA pressionado, navegação e rodapé |
+| Texto secundário e superfície | 4,97:1 | Texto normal e borda funcional |
+| Vermelho esportivo e branco | 8,34:1 | Interação em fundo claro |
+| Bordô e rosa suave | 9,95:1 | Ação secundária em hover |
+| Rosa suave e vinho | 13,80:1 | Foco em fundo vinho |
+| Divisor e branco | 1,35:1 | Separação ornamental |
+| Bordô e vinho | 1,39:1 | O contorno de foco nesse fundo deve usar uma cor clara |
+
+As razões usam a luminância relativa das cores sólidas conforme WCAG. No código, medir os contextos efetivamente renderizados, incluindo foto, transparência e borda adjacente ao controle. [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+
+## Padrões de uso
+
+- Tipografia de sistema, peso forte no título principal e largura de leitura contida em artigos. Caixa alta concentrada em ações e títulos que pedirem ênfase.
+- Ações comerciais com texto, cor, peso e geometria. Ações secundárias em bordô sobre superfície clara ou em branco sobre fundo escuro. Foco visível e áreas de interação compatíveis com teclado e toque.
+- Lucide React para ícones funcionais, com `currentColor`, traço consistente e dimensões de 16, 20 ou 24 px. O nome acessível pertence ao controle. [Lucide React](https://lucide.dev/guide/react)
+- Cards para unidades que o visitante precisa distinguir, como notícia e imagem. Agrupamentos abertos, divisores finos e raios contidos para conteúdo corrido.
+- Abertura de menu, diálogo, feedback e navegação preservam as transições úteis e respeitam movimento reduzido.
+
+- Raio de 8 px para painéis de conteúdo e 6 px para controles. As ações primárias e secundárias partilham geometria e estados em `.action-primary` e `.action-secondary`.
+- Ações de texto sem SVG, setas ou pseudoelementos decorativos. Abrir rota no mapa e copiar endereço são exceções funcionais marcadas com `data-action-icon`.
+- O hero usa sobreposição sólida de `--brand-dark` a 75%. Galeria e legendas usam painéis sólidos ou sobreposição de cor uniforme. Telas estreitas e altas recebem a derivada WebP central da mesma fotografia. O código desta entrega não requer exceção para gradiente de fotografia.
