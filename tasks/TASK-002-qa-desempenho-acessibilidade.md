@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-002
 title: Corrigir desempenho móvel e acessibilidade da home
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-001
 profile: default
@@ -45,8 +45,8 @@ Corrigir os desvios de acessibilidade e investigar a variação de desempenho m�
 
 ## Handoff
 
-- **Estado:** verificações técnicas concluídas na `develop` local. Revisão independente G5 pendente.
+- **Estado:** concluída. G5 aprovado por Elessandro / EPMDEVTECH em 2026-11-23 para o commit `2429b3a`.
 - **Feito:** ajustes de contraste, hierarquia e nomes acessíveis, imagens responsivas na seção Sobre, anúncio da troca de fotos e gerenciamento de foco na confirmação e no reinício do formulário.
 - **Evidência:** resultados comparados com a linha de base na [REV-001](../reviews/REV-001-site-institucional.md).
-- **Pendente:** registrar o parecer do revisor independente na REV-001.
+- **Próximo passo:** preparar a release com o candidato aprovado e o [checklist de G6](../docs/RELEASE-1.0.0.md).
 - **Arquivos tocados:** componentes da home e do cabeçalho e rodapé, `tests/e2e/home.spec.ts`, `docs/DEPLOYMENT.md`, `PROJECT.md`, `knowledge/stack.md`, a REV-001 e esta TASK.

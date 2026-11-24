@@ -59,6 +59,8 @@ Nas imagens da seção Sobre, `srcSet` usa as miniaturas auditadas e os originai
 
 Quando o envio substitui o formulário por uma confirmação, o foco vai para o título de confirmação. O reinício retorna ao primeiro campo. O título visível da foto no lightbox funciona como região de anúncio nas mudanças por teclado. [Verificação com Orca na REV-001](../reviews/REV-001-site-institucional.md)
 
+O Wrangler 3.114.17 rejeita `assets.binding` em uma configuração que entrega apenas assets. A preparação da release confirmou o comportamento com dry-run e validou a remoção do binding em uma cópia temporária. [TASK-003](../tasks/TASK-003-wrangler-assets-estaticos.md)
+
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
 | Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |

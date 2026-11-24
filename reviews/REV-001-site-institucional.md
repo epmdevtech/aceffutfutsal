@@ -5,10 +5,10 @@ id: REV-001
 task: TASK-001
 spec: SPEC-001
 type: design+code
-reviewer: pending
+reviewer: Elessandro / EPMDEVTECH
 author: EPMDEVTECH / Codex
 date: 2026-11-23
-result: pending
+result: approved
 ```
 
 ## Material para revisão
@@ -45,7 +45,7 @@ Medições da home com Lighthouse 13.4.0 em Chromium e limitação de rede e CPU
 
 - Conferir a renderização do artigo e os metadados na URL direta, a exclusão dos rascunhos e a configuração de build e deploy.
 - Revisar o conteúdo institucional com a ACEFF. A publicação dos rascunhos de campeonatos depende de validação editorial.
-- Registrar o resultado de G5 após a revisão independente. A aprovação de G2 está registrada no DESIGN-001.
+- A aprovação de G2 está registrada no DESIGN-001. O parecer desta revisão está registrado ao final.
 
 ## Revalidação da TASK-002
 
@@ -61,7 +61,7 @@ Resultados do build corrigido na `develop` local, medido nas mesmas condições 
 - O navegador selecionou duas miniaturas na seção Sobre. A transferência das três fotos medidas caiu de 764 kB para 335 kB no perfil móvel, uma redução de 56%.
 - Build, lint, formatação e tipos passaram. Vitest passou com 20 testes. Playwright passou com 55 testes em cada cenário de matrícula em Docker, cobrindo nomes acessíveis, hierarquia da FAQ e navegação por teclado.
 - No Chromium, o botão principal apresentou contraste de 9,44:1 em repouso e 11,70:1 com o ponteiro sobre ele. A home permaneceu sem rolagem horizontal a 320 e 683 px, e o link de salto levou o foco ao conteúdo principal.
-- A revisão independente G5 segue pendente.
+- A revisão independente G5 aprovou o commit das correções.
 
 ## Verificação com leitor de tela
 
@@ -80,9 +80,6 @@ O teste inicial revelou a ausência de anúncio da foto seguinte e a perda de fo
 
 ## Parecer independente G5
 
-Para revisar as correções da TASK-002, compare o commit de abertura `71df533` com o commit que inclui esta seção. Use a prévia local em `http://localhost:5219/` para conferir os fluxos.
+Elessandro / EPMDEVTECH aprovou em 2026-11-23 o commit local `2429b3a`, que entrega as correções da [TASK-002](../tasks/TASK-002-qa-desempenho-acessibilidade.md). O parecer humano foi registrado na conversa após a apresentação das evidências.
 
-- [ ] Conferir a interface com o DESIGN-001, incluindo contraste, navegação, galeria e matrícula.
-- [ ] Revisar o diff, o tratamento de foco e anúncios e a cobertura de regressão da TASK-002.
-- [ ] Conferir as evidências do build, dos testes, do Lighthouse e do Orca registradas acima.
-- [ ] Registrar o resultado, o nome do revisor, a data e eventuais ajustes solicitados.
+O material apresentado incluiu a interface em relação ao DESIGN-001, o diff da TASK-002, a cobertura de regressão e as evidências de build, Lighthouse e Orca registradas acima.

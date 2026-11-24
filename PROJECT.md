@@ -88,7 +88,7 @@
 └── workflows/
 ```
 
-A aplicação React, o conteúdo Markdown, os testes e a configuração de build estão publicados nas branches `develop` e `main` no commit `c86fc31`. CI e Quality concluíram com sucesso na `main`. A [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) reúne as evidências e pendências para a revisão independente.
+A implementação de base está publicada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main`. As correções da TASK-002 estão no commit local `2429b3a` da `develop`, com G5 aprovado. A preparação do lançamento está registrada no [checklist de release](docs/RELEASE-1.0.0.md).
 
 ---
 
@@ -107,7 +107,8 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 | ID | Spec | Título | Status |
 | --- | --- | --- | --- |
 | [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático ACEFF Futsal | `in-progress` |
-| [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `in-progress` |
+| [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `done` |
+| [TASK-003](tasks/TASK-003-wrangler-assets-estaticos.md) | SPEC-001 | Corrigir configuração de assets estáticos no Wrangler | `ready` |
 
 ### 5.3 ADRs
 
@@ -120,7 +121,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 
 | ID | Alvo | Tipo | Resultado |
 | --- | --- | --- | --- |
-| [REV-001](reviews/REV-001-site-institucional.md) | TASK-001 / SPEC-001 | design + código | pendente |
+| [REV-001](reviews/REV-001-site-institucional.md) | TASK-001, TASK-002 / SPEC-001 | design + código | aprovado para `2429b3a` |
 
 ---
 
@@ -168,7 +169,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2 | Matérias sobre campeonatos e títulos em revisão editorial | Médio | Validar fatos e citações com a instituição antes de publicar | EPMDEVTECH | aberto |
 | 3 | Critérios de aprovação de SPEC não acordados | Médio | Definir aprovadores | EPMDEVTECH | resolvido |
 | 4 | Licença não definida | Baixo | Definir antes de release pública | EPMDEVTECH | aberto |
-| 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Correções da TASK-002 validadas localmente, inclusive com leitor de tela. G5 pendente | EPMDEVTECH | em validação |
+| 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Correções validadas localmente e aprovadas no G5 | EPMDEVTECH | resolvido |
+| 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Corrigir e repetir o dry-run pela TASK-003 | EPMDEVTECH | aberto |
 
 ---
 
@@ -193,6 +195,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-23 | Auditoria do build e abertura da TASK-002 para os achados de QA | REV-001 / TASK-002 |
 | 2026-11-23 | Correções da TASK-002 verificadas no build local e nas duas suítes de matrícula | REV-001 / TASK-002 |
 | 2026-11-23 | Validação com Orca concluída após ajustes no anúncio da galeria e no foco da matrícula | REV-001 / TASK-002 |
+| 2026-11-23 | Aprovação do G5 para `2429b3a` e conclusão da TASK-002 | REV-001 / TASK-002 |
+| 2026-11-23 | Preparação da release 1.0.0 e registro de bloqueio no dry-run do Wrangler | Checklist de release / TASK-003 |
 
 ---
 

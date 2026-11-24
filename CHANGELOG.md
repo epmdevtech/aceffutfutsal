@@ -10,6 +10,17 @@ que, antes de `1.0.0`, a API documental pode mudar.
 
 ## [Unreleased]
 
+### Adicionado
+
+- Site institucional da ACEFF Futsal, blog estático em Markdown e fluxo de interesse em matrícula.
+- Build pré-renderizado, ambiente Docker e workflows para validação e publicação.
+
+### Corrigido
+
+- Contraste, nomes acessíveis e hierarquia de títulos da home.
+- Anúncio da próxima foto na galeria e foco na confirmação e no reinício do formulário.
+- Seleção de imagens responsivas na seção Sobre.
+
 ### Planejado
 
 - Perfis de rigor adicionais.
