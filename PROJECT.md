@@ -108,7 +108,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 | --- | --- | --- | --- |
 | [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático ACEFF Futsal | `in-progress` |
 | [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `done` |
-| [TASK-003](tasks/TASK-003-wrangler-assets-estaticos.md) | SPEC-001 | Corrigir configuração de assets estáticos no Wrangler | `ready` |
+| [TASK-003](tasks/TASK-003-wrangler-assets-estaticos.md) | SPEC-001 | Corrigir configuração de assets estáticos no Wrangler | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -122,6 +122,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de
 | ID | Alvo | Tipo | Resultado |
 | --- | --- | --- | --- |
 | [REV-001](reviews/REV-001-site-institucional.md) | TASK-001, TASK-002 / SPEC-001 | design + código | aprovado para `2429b3a` |
+| [REV-002](reviews/REV-002-wrangler-assets-estaticos.md) | TASK-003 / SPEC-001 | código | pendente |
 
 ---
 
@@ -170,7 +171,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 3 | Critérios de aprovação de SPEC não acordados | Médio | Definir aprovadores | EPMDEVTECH | resolvido |
 | 4 | Licença não definida | Baixo | Definir antes de release pública | EPMDEVTECH | aberto |
 | 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Correções validadas localmente e aprovadas no G5 | EPMDEVTECH | resolvido |
-| 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Corrigir e repetir o dry-run pela TASK-003 | EPMDEVTECH | aberto |
+| 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Correção local validada no dry-run. Revisão pendente na TASK-003 | EPMDEVTECH | em validação |
 
 ---
 
@@ -197,6 +198,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-23 | Validação com Orca concluída após ajustes no anúncio da galeria e no foco da matrícula | REV-001 / TASK-002 |
 | 2026-11-23 | Aprovação do G5 para `2429b3a` e conclusão da TASK-002 | REV-001 / TASK-002 |
 | 2026-11-23 | Preparação da release 1.0.0 e registro de bloqueio no dry-run do Wrangler | Checklist de release / TASK-003 |
+| 2026-11-23 | Correção do binding de assets verificada com o Wrangler | TASK-003 / Checklist de release |
 
 ---
 

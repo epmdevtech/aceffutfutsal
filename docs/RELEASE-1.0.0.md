@@ -16,7 +16,9 @@ A versão candidata vem do `package.json`. As mudanças do site estão em `Unrel
 - [x] G5 aprovado por Elessandro / EPMDEVTECH para `2429b3a`. [REV-001](../reviews/REV-001-site-institucional.md)
 - [x] TASK-002 concluída, com testes nos dois cenários de matrícula e evidências de Lighthouse e Orca. [TASK-002](../tasks/TASK-002-qa-desempenho-acessibilidade.md)
 - [x] Build local do candidato concluiu e gerou as quatro rotas, sitemap e robots.txt.
-- [ ] Corrigir a configuração de publicação. O Wrangler recusou o binding de assets sem script de Worker. O dry-run passou em uma cópia temporária após retirar o binding. [TASK-003](../tasks/TASK-003-wrangler-assets-estaticos.md)
+- [x] Corrigir a configuração de publicação. O Wrangler 3.114.17 concluiu o dry-run com código 0 usando `wrangler.jsonc` e os assets do build local. [TASK-003](../tasks/TASK-003-wrangler-assets-estaticos.md)
+- [x] Teste do emulador local com HTTP 200 nas quatro rotas, sitemap e robots.txt, metadados no artigo e redirecionamento canônico 307. O emulador usou a data de compatibilidade `2025-07-18`.
+- [ ] Revisar a correção da TASK-003 e identificar o SHA final do candidato. [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md)
 - [ ] Resolver a menção a shadcn/Radix no roteiro da TASK-001. O diálogo da galeria e os demais controles foram entregues com componentes nativos. Registrar o aceite dessa implementação na TASK-001 e concluir a verificação da SPEC-001. [TASK-001](../tasks/TASK-001-desenvolvimento-site-aceff.md)
 - [ ] Publicar o candidato e confirmar CI e Quality verdes para o SHA que entrar na `main`. As execuções remotas já registradas verificaram a versão de base `c86fc31`.
 - [ ] Confirmar a licença pendente registrada em `PROJECT.md` antes da publicação pública.
