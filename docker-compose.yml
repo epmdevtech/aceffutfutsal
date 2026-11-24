@@ -1,0 +1,35 @@
+services:
+  web:
+    build:
+      context: .
+      target: development
+    environment:
+      VITE_WHATSAPP_NUMBER: ${VITE_WHATSAPP_NUMBER:-}
+    volumes:
+      - ./src:/app/src
+      - ./scripts:/app/scripts
+      - ./public:/app/public
+    ports:
+      - "5219:5219"
+  preview:
+    profiles: [preview]
+    build:
+      context: .
+      target: preview
+      args:
+        VITE_SITE_URL: ${VITE_SITE_URL:-}
+        VITE_WHATSAPP_NUMBER: ${VITE_WHATSAPP_NUMBER:-}
+    ports:
+      - "5219:5219"
+  e2e:
+    profiles: [e2e]
+    build:
+      context: .
+      target: e2e
+      args:
+        VITE_WHATSAPP_NUMBER: ${VITE_WHATSAPP_NUMBER:-}
+    environment:
+      VITE_WHATSAPP_NUMBER: ${VITE_WHATSAPP_NUMBER:-}
+      CI: "true"
+    init: true
+    ipc: host

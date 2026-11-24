@@ -1,0 +1,5 @@
+src/data/posts.ts
+pnpm-lock.yaml
+dist
+playwright-report
+test-results

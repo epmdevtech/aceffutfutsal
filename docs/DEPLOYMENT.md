@@ -1,0 +1,28 @@
+# Desenvolvimento, QA e deploy
+
+## Ambiente local
+
+Use Node.js 22 e pnpm 10.33.0. Execute `pnpm install --frozen-lockfile` e `pnpm dev`. O endereço é `http://localhost:5219` ou `http://aceffutfutsal.localhost` com o Caddy local. Para conferir o build, use `pnpm build` e `pnpm preview`.
+
+| Variável | Valor |
+| --- | --- |
+| `VITE_SITE_URL` | Origem pública usada nos metadados e no sitemap. O padrão é `https://aceffutfutsal.com.br` |
+| `VITE_WHATSAPP_NUMBER` | Número oficial internacional com apenas dígitos. Sem ele, a seção apresenta o link institucional do Instagram |
+
+Variáveis `VITE_*` entram no build e são públicas. Defina-as antes do build ou em `.env.local`. Para testes do fluxo de matrícula, use um destino sintético com a interceptação da suíte Playwright.
+
+## Docker
+
+- Desenvolvimento com `docker compose up --build -d web`. Alterações em componentes e estilos de `src/` entram pelo Vite sem reconstruir a imagem. Depois de editar uma notícia Markdown, execute `docker compose exec web pnpm validate:content` para regenerar os dados.
+- Prévia estática com `docker compose up --build preview`.
+- E2E com `docker compose run --build --rm e2e`.
+
+Use um serviço HTTP por vez, pois `web` e `preview` publicam a porta 5219. O E2E usa a mesma porta dentro do próprio contêiner.
+
+## Cloudflare
+
+Os workflows CI e Quality validam código, build e navegador. Após G5 e aceite de release, o responsável dispara **Deploy Cloudflare** na branch `main`. O workflow repete as verificações antes de executar Wrangler.
+
+Configure o ambiente GitHub `production` com revisor responsável, variáveis públicas de build e secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`. Cadastre o domínio canônico no Worker. Após a publicação, verifique as quatro rotas públicas, as tags Open Graph de uma notícia e a URL do sitemap. Em caso de regressão, selecione o deployment anterior já validado no painel Cloudflare.
+
+As URLs canônicas não têm barra final nas páginas internas. A configuração `drop-trailing-slash` serve o `index.html` da pasta correspondente. [Documentação de roteamento do Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/#drop-trailing-slashes)

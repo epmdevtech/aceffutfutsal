@@ -14,7 +14,7 @@
 | Repositório | <https://github.com/epmdevtech/aceffutfutsal> |
 | Owner | EPMDEVTECH |
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
-| Status | `inicialização` |
+| Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
 | Última atualização | `2026-11-23` |
 
@@ -24,21 +24,13 @@
 
 **Nome:** aceffutfutsal
 
-**Objetivo do produto:** **a confirmar** com o cliente.
-
-> **Hipótese registrada (não validada):** o nome sugere uma plataforma ou site
-> relacionado a futsal (possivelmente ligado a uma federação, liga ou equipe
-> chamada "Aceffut"). Esta hipótese **não é requisito** e deve ser confirmada
-> antes de qualquer discovery, SPEC ou implementação.
->
-> Enquanto não houver confirmação, nenhum agente deve implementar funcionalidades
-> com base nesta hipótese.
+**Objetivo do produto:** Site institucional profissional e blog estático para a **ACEFF Futsal** (Toledo – PR), apresentando suas atividades de formação esportiva, categorias, atletas, comissão técnica, conquistas, apoiadores, galeria de fotos reais e canal de interesse em matrículas via WhatsApp, com fluxo editorial semanal via Markdown e publicação estática na Cloudflare.
 
 **Stakeholders conhecidos:**
 
 | Papel | Nome / Canal | Status |
 | --- | --- | --- |
-| Cliente | a confirmar | pendente |
+| Cliente | ACEFF Futsal (@aceffutfutsal) | contato comercial inicial |
 | Responsável técnico | EPMDEVTECH | confirmado |
 | Aprovador de SPEC | Elessandro / EPMDEVTECH | confirmado |
 | Aprovador de Design | Elessandro / EPMDEVTECH | confirmado |
@@ -50,12 +42,9 @@
 
 | Item | Estado |
 | --- | --- |
-| Escopo do produto | **não definido** |
-| Escopo da release atual | **não definido** |
-| Fora de escopo | **não definido** |
-
-Nenhuma funcionalidade está aprovada. O repositório contém, neste momento,
-apenas a estrutura do Universal SDD.
+| Escopo do produto | Site institucional one-page com seções completas + blog estático em Markdown + SSG + Galeria interativa + Formulário WhatsApp |
+| Escopo da release atual | MVP institucional completo, testado, conteinerizado e automatizado via CI/CD |
+| Fora de escopo | CMS administrativo, banco de dados, login de alunos, pagamentos/mensalidades |
 
 ---
 
@@ -63,16 +52,16 @@ apenas a estrutura do Universal SDD.
 
 | Camada | Decisão | Evidência |
 | --- | --- | --- |
-| Linguagem | **a definir** | — |
-| Framework de aplicação | **a definir** | — |
-| Banco de dados | **a definir** | — |
-| Frontend / Design System | **a definir** | — |
-| Infraestrutura / deploy | **a definir** | — |
-| Observabilidade | **a definir** | — |
-| Testes | **a definir** (mínimo exigido em [`standards/testing.md`](standards/testing.md)) | — |
-
-**Arquitetura:** não definida. A primeira decisão arquitetural relevante deve ser
-registrada como ADR em [`adr/`](adr/README.md).
+| Linguagem | TypeScript 5.7+ (strict mode) | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
+| Framework de aplicação | React 19 + Vite 6 | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
+| Estilização | Tailwind CSS 4 + Lucide React + Motion | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
+| Conteúdo / Blog | Markdown estático com Frontmatter e Zod | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
+| SSG / Prerendering | Script de build gerando HTML estático por rota | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
+| Testes | Vitest + React Testing Library + Playwright E2E | [`standards/testing.md`](standards/testing.md) |
+| Infraestrutura / deploy | Cloudflare Workers + Static Assets + Wrangler | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
+| Containerização | Docker + Docker Compose (web, e2e, preview) | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
+| Automação CI/CD | GitHub Actions (`ci.yml`, `quality.yml`, `deploy.yml`) | [`.github/workflows/`](.github/workflows/) |
+| Porta Local | `5219` estrita | `PORTS.md` |
 
 ---
 
@@ -80,20 +69,26 @@ registrada como ADR em [`adr/`](adr/README.md).
 
 ```
 .
-├── agents/
-├── workflows/
-├── profiles/
-├── knowledge/
-├── standards/
-├── templates/
-├── specs/
-├── tasks/
-├── reviews/
+├── .github/workflows/
 ├── adr/
-└── docs/
+├── agents/
+├── docs/
+├── knowledge/
+├── profiles/
+├── public/
+│   └── images/
+├── reviews/
+├── scripts/
+├── specs/
+├── src/
+├── standards/
+├── tasks/
+├── templates/
+├── tests/
+└── workflows/
 ```
 
-Nenhum código de aplicação existe ainda.
+A aplicação React, o conteúdo Markdown, os testes e a configuração de build estão no workspace da branch `develop`, com revisão independente pendente. A [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) reúne as evidências e pendências.
 
 ---
 
@@ -103,25 +98,28 @@ Nenhum código de aplicação existe ainda.
 
 | ID | Título | Status | Aprovada por | Data |
 | --- | --- | --- | --- | --- |
-| — | — | — | — | — |
+| [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático ACEFF Futsal | `approved` | Elessandro / EPMDEVTECH | 2026-11-23 |
+
+O [DESIGN-001](specs/DESIGN-001-site-institucional.md) tem aprovação humana de G2 registrada.
 
 ### 5.2 Tarefas
 
 | ID | Spec | Título | Status |
 | --- | --- | --- | --- |
-| — | — | — | — |
+| [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático ACEFF Futsal | `in-progress` |
 
 ### 5.3 ADRs
 
 | ID | Título | Status | Data |
 | --- | --- | --- | --- |
 | [ADR-0001](adr/0001-adotar-universal-sdd.md) | Adotar o Universal SDD como processo de desenvolvimento | `accepted` | 2026-11-23 |
+| [ADR-0002](adr/0002-stack-frontend-ssg.md) | Stack Front-end, SSG e Deploy na Cloudflare | `accepted` | 2026-11-23 |
 
 ### 5.4 Reviews
 
 | ID | Alvo | Tipo | Resultado |
 | --- | --- | --- | --- |
-| — | — | — | — |
+| [REV-001](reviews/REV-001-site-institucional.md) | TASK-001 / SPEC-001 | design + código | pendente |
 
 ---
 
@@ -145,7 +143,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Documento | Estado |
 | --- | --- |
 | [`knowledge/README.md`](knowledge/README.md) | criado (índice) |
-| [`knowledge/stack.md`](knowledge/stack.md) | vazio — aguarda definição da stack |
+| [`knowledge/stack.md`](knowledge/stack.md) | stack, comandos e ambientes |
 | [`knowledge/domain.md`](knowledge/domain.md) | vazio — aguarda discovery |
 | [`knowledge/conventions.md`](knowledge/conventions.md) | vazio — aguarda definição da stack |
 
@@ -155,7 +153,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 
 | Ambiente | URL | Status |
 | --- | --- | --- |
-| Local | a definir | — |
+| Local | `http://localhost:5219` | Docker ativo com porta estrita. Domínio Caddy registrado |
 | Staging | a definir | — |
 | Produção | a definir | — |
 
@@ -165,8 +163,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 
 | # | Descrição | Impacto | Ação | Dono | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Objetivo do produto não confirmado | Alto | Discovery com o cliente | EPMDEVTECH | aberto |
-| 2 | Stack não definida | Alto | ADR de stack | EPMDEVTECH | aberto |
+| 1 | Número oficial de WhatsApp pendente | Médio | Definir `VITE_WHATSAPP_NUMBER` com o número oficial | EPMDEVTECH | aberto |
+| 2 | Matérias sobre campeonatos e títulos em revisão editorial | Médio | Validar fatos e citações com a instituição antes de publicar | EPMDEVTECH | aberto |
 | 3 | Critérios de aprovação de SPEC não acordados | Médio | Definir aprovadores | EPMDEVTECH | resolvido |
 | 4 | Licença não definida | Baixo | Definir antes de release pública | EPMDEVTECH | aberto |
 
@@ -187,6 +185,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Data | Mudança | Evidência |
 | --- | --- | --- |
 | 2026-11-23 | Criação do estado inicial do projeto e adoção do Universal SDD | commit `bc0ea47` / ADR-0001 |
+| 2026-11-23 | Início do desenvolvimento: aprovação de DISC-001, ADR-0002, SPEC-001 e TASK-001 na branch `develop` | SPEC-001 / TASK-001 |
+| 2026-11-23 | Aprovação do G2, QA local e contêiner web disponível | DESIGN-001 / TASK-001 / REV-001 |
 
 ---
 

@@ -1,65 +1,69 @@
 # Stack
 
-> Estado: **a definir**. Este arquivo deve ser preenchido quando a stack for
-> escolhida e registrada em ADR.
+> Definida na [ADR-0002](../adr/0002-stack-frontend-ssg.md) e na [SPEC-001](../specs/SPEC-001-site-institucional.md).
 
 ## Linguagem e runtime
 
 | Item | Valor | Origem |
 | --- | --- | --- |
-| Linguagem principal | a definir | — |
-| Versão | a definir | — |
-| Gerenciador de pacotes | a definir | — |
+| Linguagem principal | TypeScript 5.7+ | ADR-0002 |
+| Runtime de desenvolvimento | Node.js 22 LTS | ADR-0002 |
+| Gerenciador de pacotes | pnpm 10.33.0 em CI e Docker | Dockerfile / workflows |
 
 ## Frameworks e bibliotecas
 
 | Camada | Escolha | Origem |
 | --- | --- | --- |
-| Aplicação | a definir | — |
-| Frontend | a definir | — |
-| Banco de dados | a definir | — |
-| Testes | a definir | — |
+| Aplicação | React 19 + Vite 6 | ADR-0002 |
+| Estilização | Tailwind CSS 4 + Lucide React + Motion | ADR-0002 |
+| Blog & Conteúdo | Markdown estático com Frontmatter e Zod | ADR-0002 |
+| Formulários | React Hook Form + Zod | ADR-0002 |
+| Testes unitários | Vitest + React Testing Library | ADR-0002 |
+| Testes E2E | Playwright | ADR-0002 |
+| SSG / Prerendering | HTML gerado no build por rota | ADR-0002 |
 
 ## Comandos
 
-> Estes comandos serão a fonte de verdade para agentes. Não invente comandos.
-
 ```bash
 # instalação de dependências
-<comando>
+pnpm install
 
-# executar em desenvolvimento
-<comando>
+# executar em desenvolvimento (porta 5219)
+pnpm dev
 
-# testes
-<comando>
+# testes unitários
+pnpm test
+
+# testes E2E
+pnpm test:e2e
 
 # lint
-<comando>
+pnpm lint
+pnpm format:check
 
 # typecheck
-<comando>
+pnpm typecheck
 
-# cobertura
-<comando>
+# build de produção + SSG
+pnpm build
 
-# build
-<comando>
+# preview do build
+pnpm preview
 ```
 
 ## Ambientes
 
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
-| Local | a definir | — | |
-| CI | a definir | — | |
-| Staging | a definir | — | |
-| Produção | a definir | — | |
+| Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |
+| Docker | `docker compose up --build` | `http://localhost:5219` | Conteinerizado |
+| Produção | Cloudflare Workers & Static Assets | Cloudflare | Deploy via GitHub Actions e Wrangler |
 
 ## Variáveis de ambiente
 
-> Apenas **nomes** e finalidade. Nunca valores.
-
 | Variável | Finalidade | Obrigatória |
 | --- | --- | --- |
-| a definir | | |
+| `VITE_WHATSAPP_NUMBER` | Número internacional com apenas dígitos para o WhatsApp da coordenação | Opcional. O Instagram é usado quando indisponível |
+| `VITE_SITE_URL` | URL canônica para SEO e Open Graph | Opcional. Padrão `https://aceffutfutsal.com.br` |
+| `CLOUDFLARE_API_TOKEN` | Token de deploy Cloudflare no CI/CD | Sim (no GitHub Secrets) |
+| `CLOUDFLARE_ACCOUNT_ID` | ID da conta Cloudflare no CI/CD | Sim (no GitHub Secrets) |
