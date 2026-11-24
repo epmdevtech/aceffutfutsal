@@ -5,7 +5,6 @@ import { HeroSection } from './HeroSection';
 import { AboutSection } from './AboutSection';
 import { FormationSection } from './FormationSection';
 import { MethodologySection } from './MethodologySection';
-import { CompetitionsSection } from './CompetitionsSection';
 import { GallerySection } from './GallerySection';
 import { SponsorsSection } from './SponsorsSection';
 import { EnrollmentSection } from './EnrollmentSection';
@@ -21,7 +20,6 @@ export const HomePage: React.FC = () => {
         <AboutSection />
         <FormationSection />
         <MethodologySection />
-        <CompetitionsSection />
         <GallerySection gallery={__GALLERY__} />
         <SponsorsSection wall={__SPONSOR_WALL__} />
         <EnrollmentSection />

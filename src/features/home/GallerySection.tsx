@@ -6,14 +6,51 @@ import {
 } from '../../content/schemas/gallery';
 import { LightboxModal } from './LightboxModal';
 
-const editorialSlots = [
-  'col-span-2 aspect-[4/3] sm:aspect-[2/1] lg:row-span-2 lg:aspect-auto',
-  'aspect-square lg:aspect-auto',
-  'aspect-square lg:aspect-auto',
-  'col-span-2 aspect-[16/10] lg:aspect-auto',
-  'aspect-[4/3] lg:col-span-2 lg:aspect-auto',
-  'aspect-[4/3] lg:col-span-2 lg:aspect-auto'
+const editorialFrames = [
+  'col-span-2 aspect-[3/2] md:row-span-2 md:aspect-auto',
+  'aspect-[7/6]',
+  'aspect-[7/6]',
+  'col-span-2 aspect-[4/3] md:aspect-[3/2]',
+  'aspect-[3/2] md:col-span-2',
+  'aspect-[3/2] md:col-span-2'
 ];
+
+const halfRow = 'w-[calc((100%_-_0.75rem)/2)]';
+const thirdRow = 'md:w-[calc((100%_-_1.5rem)/3)]';
+const leadRow = 'w-full md:w-[calc((100%_-_0.75rem)/2)]';
+const wideLeadRow = 'w-full md:w-[calc((200%_-_0.75rem)/3)]';
+const halfWidth = '(min-width: 1280px) 602px, 46vw';
+const thirdWidth = '(min-width: 1280px) 397px, (min-width: 768px) 31vw, 46vw';
+const editorialWide =
+  '(min-width: 1280px) 602px, (min-width: 768px) 46vw, 94vw';
+const editorialNarrow =
+  '(min-width: 1280px) 295px, (min-width: 768px) 23vw, 46vw';
+const editorialSizes = [
+  editorialWide,
+  editorialNarrow,
+  editorialNarrow,
+  editorialWide,
+  halfWidth,
+  halfWidth
+];
+
+function catalogFrames(count: number, complete: boolean) {
+  const thirds = complete || count >= 4;
+  const standard = thirds
+    ? { width: `${halfRow} ${thirdRow}`, sizes: thirdWidth }
+    : { width: halfRow, sizes: halfWidth };
+  const lead =
+    count === 1
+      ? { width: 'w-full max-w-xl', sizes: '(min-width: 640px) 576px, 94vw' }
+      : thirds
+        ? {
+            width: wideLeadRow,
+            sizes: '(min-width: 1280px) 807px, (min-width: 768px) 64vw, 94vw'
+          }
+        : { width: leadRow, sizes: editorialWide };
+
+  return { standard, lead: complete ? standard : lead };
+}
 
 const subtitle =
   'Jogos, conquistas e momentos que fazem parte da nossa trajetória.';
@@ -35,7 +72,11 @@ export function GallerySection({
   const editorial =
     !complete &&
     category === 'Todos' &&
-    filtered.length === editorialSlots.length;
+    filtered.length === editorialFrames.length;
+  const frames = catalogFrames(
+    filtered.length,
+    complete && category === 'Todos'
+  );
   const Heading = complete ? 'h1' : 'h2';
 
   function changePhoto(step: number) {
@@ -61,11 +102,6 @@ export function GallerySection({
           <p className="mt-3 text-base leading-relaxed text-muted">
             {subtitle}
           </p>
-          {gallery.demo && (
-            <p className="mt-2 text-sm text-muted">
-              Prévia editorial para aprovação
-            </p>
-          )}
         </div>
 
         {photos.length > 0 && (
@@ -104,45 +140,46 @@ export function GallerySection({
             role="list"
             className={
               editorial
-                ? 'grid grid-cols-2 gap-2 sm:gap-3 lg:aspect-[5/3] lg:grid-cols-4 lg:grid-rows-[minmax(0,1.15fr)_minmax(0,1.14fr)_minmax(0,0.91fr)]'
-                : 'grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 md:grid-cols-3 xl:grid-cols-4'
+                ? 'grid grid-cols-2 gap-2 sm:gap-3 md:grid-cols-4'
+                : 'flex flex-wrap items-start justify-center gap-3'
             }
           >
             {filtered.map((photo, index) => {
-              const focalPoint = photo.focalPoint;
-              const wide = editorial && [0, 3, 4, 5].includes(index);
-              const sizes = editorial
-                ? wide
-                  ? '(min-width: 1024px) 50vw, (min-width: 640px) 96vw, 94vw'
-                  : '(min-width: 1024px) 25vw, 46vw'
-                : '(min-width: 1280px) 25vw, (min-width: 768px) 32vw, (min-width: 360px) 48vw, 94vw';
+              const [x, y] = photo.focalPoint ?? [50, 50];
+              const frame = index === 0 ? frames.lead : frames.standard;
               return (
                 <li
                   key={photo.id}
-                  className={editorial ? editorialSlots[index] : 'aspect-[4/3]'}
+                  className={
+                    editorial
+                      ? `relative ${editorialFrames[index]}`
+                      : frame.width
+                  }
                 >
                   <button
                     type="button"
                     aria-label={`Ver imagem ampliada: ${photo.alt}`}
                     onClick={() => setActiveIndex(index)}
-                    className="block h-full w-full cursor-zoom-in overflow-hidden focus-visible:z-10 focus-visible:outline-offset-2"
+                    className={`block w-full cursor-zoom-in focus-visible:z-10 focus-visible:outline-offset-2 ${editorial ? 'absolute inset-0 h-full' : ''}`}
                   >
                     <img
                       src={photo.thumbnail}
                       srcSet={`${photo.thumbnailSmall} 320w, ${photo.thumbnail} ${photo.thumbnailWidth}w`}
-                      sizes={sizes}
+                      sizes={editorial ? editorialSizes[index] : frame.sizes}
                       width={photo.width}
                       height={photo.height}
                       alt={photo.alt}
                       aria-hidden="true"
-                      className="h-full w-full object-cover"
+                      className={
+                        editorial
+                          ? 'block h-full w-full object-cover'
+                          : 'block h-auto w-full'
+                      }
                       loading="lazy"
                       decoding="async"
                       style={
-                        focalPoint
-                          ? {
-                              objectPosition: `${focalPoint[0]}% ${focalPoint[1]}%`
-                            }
+                        editorial
+                          ? { objectPosition: `${x}% ${y}%` }
                           : undefined
                       }
                     />

@@ -14,7 +14,7 @@ export const galleryItems: GalleryItem[] = [
     thumbnailWidth: 600,
     publicationApproved: false,
     homeOrder: 2,
-    focalPoint: [50, 50]
+    focalPoint: [50, 42]
   },
   {
     id: 'atleta-destaque-1',
@@ -65,7 +65,7 @@ export const galleryItems: GalleryItem[] = [
     thumbnailWidth: 600,
     publicationApproved: false,
     homeOrder: 1,
-    focalPoint: [50, 42]
+    focalPoint: [66, 42]
   },
   {
     id: 'comemoracao-atleta',
@@ -93,8 +93,7 @@ export const galleryItems: GalleryItem[] = [
     thumbnailWidth: 600,
     sharedAssets: ['src', 'thumbnail'],
     publicationApproved: false,
-    homeOrder: 6,
-    focalPoint: [50, 48]
+    homeOrder: 6
   },
   {
     id: 'formaçaõ-time',
@@ -108,7 +107,7 @@ export const galleryItems: GalleryItem[] = [
     thumbnailWidth: 480,
     publicationApproved: false,
     homeOrder: 5,
-    focalPoint: [50, 44]
+    focalPoint: [50, 65]
   },
   {
     id: 'idealizadores-aceffutsal',
@@ -162,6 +161,6 @@ export const galleryItems: GalleryItem[] = [
     sharedAssets: ['src'],
     publicationApproved: false,
     homeOrder: 3,
-    focalPoint: [52, 50]
+    focalPoint: [54, 50]
   }
 ];

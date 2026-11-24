@@ -1,3 +1,4 @@
+import { PostCover } from './PostCover';
 import React from 'react';
 import { formatDate } from '@/lib/utils';
 import { useParams } from 'react-router-dom';
@@ -90,16 +91,7 @@ export const BlogPostPage: React.FC = () => {
           </div>
         </header>
 
-        <figure className="my-8 rounded-panel overflow-hidden border border-line bg-surface">
-          <img
-            src={frontmatter.cover}
-            alt={frontmatter.coverAlt}
-            className="w-full h-auto object-cover max-h-[520px]"
-          />
-          <figcaption className="p-3 text-xs text-muted bg-surface text-center border-t border-line">
-            {frontmatter.coverAlt}
-          </figcaption>
-        </figure>
+        <PostCover src={frontmatter.cover} alt={frontmatter.coverAlt} />
 
         <div
           className="article-content"

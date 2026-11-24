@@ -47,7 +47,6 @@ test.describe('Página Inicial (Home)', () => {
     await expect(page.locator('#sobre')).toBeVisible();
     await expect(page.locator('#formacao')).toBeVisible();
     await expect(page.locator('#categorias')).toBeVisible();
-    await expect(page.locator('#competicoes')).toBeVisible();
     await expect(page.locator('#galeria')).toBeVisible();
     await expect(page.locator('#patrocinadores')).toBeVisible();
     await expect(
@@ -67,6 +66,20 @@ test.describe('Página Inicial (Home)', () => {
     await expect(
       page.getByRole('heading', { name: 'Atletas da ACEFF' })
     ).toHaveCount(0);
+    await expect(page.locator('#competicoes')).toHaveCount(0);
+    await expect(
+      page.getByRole('heading', { name: 'A ACEFF em quadra' })
+    ).toHaveCount(0);
+    const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
+    if (await menu.isVisible()) await menu.click();
+    await expect(
+      page.locator('header a[href="/campeonatos"]:visible')
+    ).toBeVisible();
+    await expect(page.locator('footer a[href="/campeonatos"]')).toBeAttached();
+    await page.locator('header a[href="/campeonatos"]:visible').click();
+    await expect(
+      page.getByRole('heading', { name: 'Competições da ACEFF' })
+    ).toBeVisible();
   });
 
   test('usa somente o canal de matrícula configurado', async ({

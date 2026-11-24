@@ -1,4 +1,5 @@
 import React from 'react';
+import { institutionalPhotos } from '../../data/photo-frames';
 
 const trainingTopics = [
   {
@@ -49,17 +50,12 @@ export const MethodologySection: React.FC = () => {
           </div>
 
           <div className="space-y-6">
-            <figure className="overflow-hidden rounded-panel border border-line bg-background">
-              <img
-                src="/images/institutional/treinador-orientacao.webp"
-                alt="Treinador da ACEFF Futsal orientando atletas na quadra"
-                className="h-[400px] w-full object-cover"
-                loading="lazy"
-              />
-              <figcaption className="px-4 py-3 text-sm text-muted">
-                Orientação aos atletas durante uma atividade da ACEFF.
-              </figcaption>
-            </figure>
+            <img
+              {...institutionalPhotos.coaching}
+              alt="Treinador da ACEFF Futsal orientando atletas na quadra"
+              className="block h-auto w-full max-w-[23rem]"
+              loading="lazy"
+            />
 
             <div className="border-t border-line pt-4">
               <h3 className="font-bold">Treinos em Toledo</h3>

@@ -51,11 +51,13 @@ export default defineConfig({
   ],
   webServer: {
     command:
-      process.env.ACEFF_GALLERY_DEMO === '1'
-        ? 'pnpm preview:gallery-demo'
-        : process.env.ACEFF_SPONSOR_DEMO === '1'
-          ? 'pnpm preview:sponsor-demo'
-          : 'pnpm preview',
+      process.env.ACEFF_PROTOTYPE === '1'
+        ? 'pnpm preview:prototype'
+        : process.env.ACEFF_GALLERY_DEMO === '1'
+          ? 'pnpm preview:gallery-demo'
+          : process.env.ACEFF_SPONSOR_DEMO === '1'
+            ? 'pnpm preview:sponsor-demo'
+            : 'pnpm preview',
     port: 5219,
     reuseExistingServer: false,
     timeout: 60000

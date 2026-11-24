@@ -1,10 +1,13 @@
 import { describe, it, expect } from 'vitest';
+import { createElement } from 'react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import {
   GalleryInventorySchema,
   GalleryItemSchema,
   type GalleryItem
 } from '@/content/schemas/gallery';
 import { galleryItems } from '@/data/gallery';
+import { GallerySection } from '@/features/home/GallerySection';
 import { selectGallery, validateGallery } from '../../scripts/gallery';
 
 const item = {
@@ -84,5 +87,22 @@ describe('Galeria editorial', () => {
     );
     expect(curated.full).toHaveLength(7);
     expect(curated.full.some(({ id }) => id === item.id)).toBe(false);
+  });
+
+  it('permite voltar a Todos após selecionar uma categoria vazia', () => {
+    render(createElement(GallerySection, { gallery: selectGallery([item]) }));
+
+    fireEvent.click(screen.getByRole('button', { name: 'Institucional' }));
+    expect(screen.getByRole('status')).toHaveTextContent(
+      'Nenhuma foto nesta categoria'
+    );
+    expect(
+      screen.queryByRole('button', { name: /^Ver imagem ampliada:/ })
+    ).not.toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Todos' }));
+    expect(
+      screen.getByRole('button', { name: `Ver imagem ampliada: ${item.alt}` })
+    ).toBeInTheDocument();
   });
 });

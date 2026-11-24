@@ -33,7 +33,7 @@ O build gera `dist/404.html` com links de recuperação e `noindex`. A opção `
 
 ## Demonstração local do mural
 
-`pnpm build` gera `dist` para publicação e inclui apenas apoios confirmados e aprovados. `pnpm build:sponsor-demo` gera a demonstração identificada em `build/sponsor-demo`, com `noindex` e bloqueio de rastreamento. Sirva esse artefato com `pnpm preview:sponsor-demo` em `127.0.0.1:5219`. Execute uma prévia por vez, pois os dois modos usam a porta registrada. O Wrangler continua publicando apenas `dist`.
+`pnpm build` gera `dist` para publicação e inclui apenas apoios confirmados e aprovados. `pnpm build:sponsor-demo` gera a demonstração identificada em `build/sponsor-demo`, com `noindex` e bloqueio de rastreamento. Sirva esse artefato com `pnpm preview:sponsor-demo` em `127.0.0.1:5219`. Execute uma prévia por vez na porta registrada. O Wrangler continua publicando apenas `dist`.
 
 Para incluir uma marca no site, registre a confirmação do vínculo, a aprovação de publicação e o destino HTTPS validado, quando houver. Registre origem, variante, aprovação e dimensões da arte antes de colocar o arquivo em `public/images/sponsors/`. A marca aparece quando a arte autorizada está disponível. Arquivos públicos órfãos, com formato divergente ou com conteúdo ativo em SVG interrompem a validação.
 
@@ -44,3 +44,7 @@ Para a demonstração privada, coloque os arquivos em `build/sponsor-input/image
 `pnpm build:gallery-demo` gera a prévia de revisão em `build/gallery-demo`, com `noindex` e bloqueio de rastreamento. `pnpm preview:gallery-demo` serve a prévia em `127.0.0.1:5219`. Faça a revisão no próprio host, com uma prévia por vez na porta registrada.
 
 Ao confirmar autorização institucional, marque `publicationApproved` na foto em `src/data/gallery.ts`. O build público filtra os dados e os arquivos próprios da galeria, incluindo as miniaturas de 320 px. `sharedAssets` registra os arquivos já consumidos por outras superfícies e que continuam disponíveis nessas superfícies. `/galeria` e o CTA entram no build público se o acervo aprovado contiver mais fotos que a seleção da home. [Auditoria e curadoria](audits/GALLERY_EDITORIAL_REFACTOR.md)
+
+### Prévia combinada
+
+`pnpm build:prototype` gera `build/prototype` com a curadoria de fotos e as artes do manifesto local no mesmo site. `pnpm preview:prototype` serve essa saída em `http://127.0.0.1:5219`. A prévia recebe `noindex`, bloqueio de rastreamento e o aviso de demonstração no mural quando há marcas. [Auditoria de restauração](audits/PREMIUM_VISUAL_RESTORATION.md)

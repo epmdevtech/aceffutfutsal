@@ -8,17 +8,14 @@ import { publishedPosts } from '../src/data/posts';
 import { HeroSection } from '../src/features/home/HeroSection';
 import { SponsorsSection } from '../src/features/home/SponsorsSection';
 import { GallerySection } from '../src/features/home/GallerySection';
-import { getGallery, GALLERY_DEMO_MODE } from './gallery';
-import {
-  copySponsorPreviewAssets,
-  getSponsorWall,
-  SPONSOR_DEMO_MODE
-} from './sponsor-wall';
+import { PostCover } from '../src/features/blog/PostCover';
+import { getGallery } from './gallery';
+import { copySponsorPreviewAssets, getSponsorWall } from './sponsor-wall';
+import { previewModes } from './preview-modes';
 
 const mode =
-  [SPONSOR_DEMO_MODE, GALLERY_DEMO_MODE].find((mode) =>
-    process.argv.includes(`--${mode}`)
-  ) ?? 'production';
+  previewModes.find((mode) => process.argv.includes(`--${mode}`)) ??
+  'production';
 const demo = mode !== 'production';
 const DIST_DIR = path.resolve(demo ? `build/${mode}` : 'dist');
 const BASE_HTML_PATH = path.join(DIST_DIR, 'index.html');
@@ -62,8 +59,7 @@ function generateStaticPages(): void {
   const template = fs.readFileSync(BASE_HTML_PATH, 'utf-8');
   const sponsorWall = getSponsorWall(mode);
   const gallery = getGallery(mode);
-  if (mode === SPONSOR_DEMO_MODE)
-    copySponsorPreviewAssets(sponsorWall, DIST_DIR);
+  copySponsorPreviewAssets(sponsorWall, DIST_DIR);
   const baseHtml = demo
     ? template.replace(
         '</head>',
@@ -204,10 +200,7 @@ function generateStaticPages(): void {
               <span>${post.readingTimeMinutes} min de leitura</span>
             </div>
           </header>
-          <figure class="my-8 rounded-panel overflow-hidden border border-line">
-            <img src="${post.frontmatter.cover}" alt="${escapeHtml(post.frontmatter.coverAlt)}" class="w-full h-auto object-cover max-h-[500px]" />
-            <figcaption class="p-3 text-xs text-muted bg-surface text-center">${escapeHtml(post.frontmatter.coverAlt)}</figcaption>
-          </figure>
+          ${renderToStaticMarkup(createElement(PostCover, { src: post.frontmatter.cover, alt: post.frontmatter.coverAlt }))}
           <div class="article-content">
             ${post.htmlContent}
           </div>

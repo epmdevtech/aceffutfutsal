@@ -1,4 +1,5 @@
 import React from 'react';
+import { institutionalPhotos } from '../../data/photo-frames';
 
 export const AboutSection: React.FC = () => {
   return (
@@ -10,53 +11,41 @@ export const AboutSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Images Grid */}
           <div className="space-y-4">
-            <div className="relative rounded-panel overflow-hidden border border-line group">
+            <figure>
               <img
-                src="/images/institutional/idealizadores.webp"
-                srcSet="/images/thumbnails/idealizadores-thumb.webp 475w, /images/institutional/idealizadores.webp 1080w"
-                sizes="(min-width: 1280px) 37rem, (min-width: 1024px) calc(50vw - 4rem), calc(100vw - 2rem)"
+                {...institutionalPhotos.directors}
+                sizes="(min-width: 368px) 336px, calc(100vw - 2rem)"
                 alt="Idealizadores e liderança da ACEFF Futsal em momento institucional"
-                className="w-full h-[420px] object-cover object-top"
+                className="block h-auto w-full max-w-[21rem]"
                 loading="lazy"
                 decoding="async"
                 fetchPriority="low"
               />
 
-              <div className="absolute bottom-4 left-4 right-4 p-4 rounded-panel bg-background border border-line">
-                <span className="text-xs uppercase font-extrabold text-accent tracking-wider">
-                  Registro institucional
-                </span>
-                <p className="text-sm font-semibold text-foreground mt-0.5">
-                  Idealizadores e comunidade da ACEFF Futsal.
-                </p>
-              </div>
-            </div>
+              <figcaption className="mt-2 text-sm text-muted">
+                Idealizadores e comunidade da ACEFF Futsal.
+              </figcaption>
+            </figure>
 
-            <div className="grid grid-cols-2 gap-4">
-              <div className="rounded-panel overflow-hidden border border-line">
-                <img
-                  src="/images/institutional/familia-aceffut.webp"
-                  srcSet="/images/thumbnails/familia-aceffut-thumb.webp 600w, /images/institutional/familia-aceffut.webp 1170w"
-                  sizes="(min-width: 1280px) 18rem, (min-width: 1024px) calc(25vw - 2.5rem), calc(50vw - 1.5rem)"
-                  alt="Comunidade de pais, responsáveis e atletas da ACEFF Futsal reunidos"
-                  className="w-full h-40 object-cover"
-                  loading="lazy"
-                  decoding="async"
-                  fetchPriority="low"
-                />
-              </div>
-              <div className="rounded-panel overflow-hidden border border-line">
-                <img
-                  src="/images/institutional/treino-quadra.webp"
-                  srcSet="/images/thumbnails/treino-quadra-thumb.webp 600w, /images/institutional/treino-quadra.webp 1920w"
-                  sizes="(min-width: 1280px) 18rem, (min-width: 1024px) calc(25vw - 2.5rem), calc(50vw - 1.5rem)"
-                  alt="Treinamento e instrução técnica no ginásio de futsal"
-                  className="w-full h-40 object-cover"
-                  loading="lazy"
-                  decoding="async"
-                  fetchPriority="low"
-                />
-              </div>
+            <div className="grid grid-cols-2 items-start gap-4">
+              <img
+                {...institutionalPhotos.community}
+                sizes="(min-width: 1280px) 18rem, (min-width: 1024px) calc(25vw - 2.5rem), calc(50vw - 1.5rem)"
+                alt="Comunidade de pais, responsáveis e atletas da ACEFF Futsal reunidos"
+                className="block h-auto w-full"
+                loading="lazy"
+                decoding="async"
+                fetchPriority="low"
+              />
+              <img
+                {...institutionalPhotos.groupTraining}
+                sizes="(min-width: 1280px) 18rem, (min-width: 1024px) calc(25vw - 2.5rem), calc(50vw - 1.5rem)"
+                alt="Treinamento e instrução técnica no ginásio de futsal"
+                className="block h-auto w-full"
+                loading="lazy"
+                decoding="async"
+                fetchPriority="low"
+              />
             </div>
           </div>
 

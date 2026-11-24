@@ -43,18 +43,15 @@ async function checkPage(page: Page, route: string) {
       '#700c12'
     );
     if (route === '/') {
-      const portrait = await page.evaluate(
-        () => matchMedia('(max-width: 600px) and (min-height: 720px)').matches
+      const hero = page.locator('#hero img');
+      await expect(hero).toHaveAttribute('fetchpriority', 'high');
+      await expect(hero).toHaveAttribute(
+        'srcset',
+        /hero-champion-640\.webp 640w/
       );
       await expect
-        .poll(() =>
-          page
-            .locator('#hero img')
-            .evaluate((img: HTMLImageElement) => img.currentSrc)
-        )
-        .toMatch(
-          portrait ? /hero-champion-portrait\.webp$/ : /hero-champion\.webp$/
-        );
+        .poll(() => hero.evaluate((img: HTMLImageElement) => img.currentSrc))
+        .toMatch(/hero-champion(?:-640)?\.webp$/);
     }
 
     const rendered = await page.evaluate(async () => {

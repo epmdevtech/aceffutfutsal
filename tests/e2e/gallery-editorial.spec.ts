@@ -2,9 +2,13 @@ import { expect, test } from '@playwright/test';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { getGallery } from '../../scripts/gallery';
 import { galleryItems } from '../../src/data/gallery';
+import { GALLERY_CATEGORIES } from '../../src/content/schemas/gallery';
 
-const demo = process.env.ACEFF_GALLERY_DEMO === '1';
-const photos = getGallery(demo ? 'gallery-demo' : 'production');
+const prototype = process.env.ACEFF_PROTOTYPE === '1';
+const demo = process.env.ACEFF_GALLERY_DEMO === '1' || prototype;
+const photos = getGallery(
+  prototype ? 'prototype' : demo ? 'gallery-demo' : 'production'
+);
 
 test('build público filtra a galeria e mantém a âncora editorial', async ({
   page,
@@ -45,7 +49,7 @@ test('build público filtra a galeria e mantém a âncora editorial', async ({
   }
 });
 
-test('prévia editorial tem fotos únicas, recortes e CTA em oito larguras @gallery-demo', async ({
+test('prévia editorial tem fotos únicas, recortes e CTA em nove viewports @gallery-demo', async ({
   page
 }, testInfo) => {
   test.skip(
@@ -73,6 +77,9 @@ test('prévia editorial tem fotos únicas, recortes e CTA em oito larguras @gall
     section.getByRole('link', { name: 'Ver galeria completa' })
   ).toHaveAttribute('href', '/galeria');
   await expect(section.locator('svg')).toHaveCount(0);
+  await expect(
+    section.getByText('Prévia editorial para aprovação')
+  ).toHaveCount(0);
   expect(
     new Set(
       await assets.evaluateAll((items) =>
@@ -80,17 +87,44 @@ test('prévia editorial tem fotos únicas, recortes e CTA em oito larguras @gall
       )
     ).size
   ).toBe(6);
-  for (const width of [320, 375, 390, 768, 1024, 1366, 1440, 1920]) {
-    await page.setViewportSize({ width, height: 900 });
+  for (const [width, height] of [
+    [320, 568],
+    [375, 667],
+    [390, 844],
+    [430, 932],
+    [768, 1024],
+    [1024, 768],
+    [1366, 768],
+    [1440, 900],
+    [1920, 1080]
+  ]) {
+    await page.setViewportSize({ width, height });
     await expect(grid).toHaveCSS('display', 'grid');
     await expect(grid).toHaveCSS('background-image', 'none');
     const layout = await grid.evaluate((element) => ({
       overflow: document.documentElement.scrollWidth > innerWidth,
-      lead: element.children[0].getBoundingClientRect().width,
-      complement: element.children[1].getBoundingClientRect().width
+      tiles: [...element.children].map((tile) => {
+        const { x, y, width, height } = tile.getBoundingClientRect();
+        return { x, y, width, height };
+      })
     }));
     expect(layout.overflow, `viewport ${width}`).toBe(false);
-    expect(layout.lead, `viewport ${width}`).toBeGreaterThan(layout.complement);
+    const [lead, topLeft, topRight, middle, bottomLeft, bottomRight] =
+      layout.tiles;
+    expect(lead.width, `viewport ${width}`).toBeGreaterThan(topLeft.width);
+    if (width >= 768) {
+      expect(lead.height).toBeGreaterThan(lead.width);
+      expect(topLeft.y).toBe(topRight.y);
+      expect(topLeft.y).toBe(lead.y);
+      expect(middle.x).toBe(topLeft.x);
+      expect(middle.y).toBeGreaterThan(topLeft.y);
+      expect(bottomLeft.x).toBe(lead.x);
+      expect(bottomRight.x).toBe(middle.x);
+      expect(bottomLeft.y).toBe(bottomRight.y);
+    }
+    for (const tile of layout.tiles.slice(1)) {
+      expect(tile.width).toBeGreaterThan(tile.height);
+    }
   }
   for (const asset of await assets.all()) {
     await asset.scrollIntoViewIfNeeded();
@@ -99,6 +133,14 @@ test('prévia editorial tem fotos únicas, recortes e CTA em oito larguras @gall
     await asset.evaluate((image: HTMLImageElement) => image.decode());
   }
   expect(failures).toEqual([]);
+  const filters = section.getByRole('group', { name: 'Filtros da Galeria' });
+  for (const category of GALLERY_CATEGORIES) {
+    await filters.getByRole('button', { name: category, exact: true }).click();
+    const expected = photos.home.filter(
+      (photo) => category === 'Todos' || photo.categories.includes(category)
+    );
+    await expect(assets).toHaveCount(expected.length);
+  }
 });
 
 test('filtra Atletas e amplia com teclado, proporção e retorno de foco @gallery-demo', async ({
@@ -185,6 +227,22 @@ test('galeria completa abre pelo CTA, preserva rotas e entrega HTML estático @g
       .locator('#galeria')
       .getByRole('button', { name: /^Ver imagem ampliada:/ })
   ).toHaveCount(photos.full.length);
+  const ratios = await page
+    .locator('#galeria img')
+    .evaluateAll(async (images) =>
+      Promise.all(
+        images.map(async (image) => {
+          const photo = image as HTMLImageElement;
+          photo.loading = 'eager';
+          await photo.decode();
+          return Math.abs(
+            photo.clientWidth / photo.clientHeight -
+              photo.naturalWidth / photo.naturalHeight
+          );
+        })
+      )
+    );
+  for (const ratio of ratios) expect(ratio).toBeLessThan(0.02);
   const response = await request.get('/galeria');
   expect(response.ok()).toBe(true);
   const html = await response.text();

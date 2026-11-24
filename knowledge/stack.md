@@ -70,6 +70,10 @@ O Vite e o SSG usam o mesmo filtro para incluir uma marca com vínculo, publica�
 
 O inventário editorial da galeria é mantido em `src/data/gallery.ts`. O script de imagem gera as derivadas, e `pnpm validate:content` verifica a estrutura e os caminhos. Vite e SSG compartilham o filtro de autorização. Os arquivos exclusivos pendentes ficam fora de `dist`; a prévia de curadoria usa `pnpm build:gallery-demo` e `pnpm preview:gallery-demo`. [TASK-008](../tasks/TASK-008-galeria-editorial.md)
 
+Use `pnpm build:prototype` e `pnpm preview:prototype` para conferir o catálogo de revisão e as artes de `build/sponsor-input` na mesma prévia em loopback. `gallery-demo` e `sponsor-demo` também permitem conferir cada superfície isoladamente. O Wrangler publica `dist`. [Auditoria de restauração visual](../docs/audits/PREMIUM_VISUAL_RESTORATION.md)
+
+As dimensões e variantes das fotos institucionais ficam em `src/data/photo-frames.ts`. O hero usa variantes responsivas da equipe premiada, e a capa integral da notícia é renderizada pelo mesmo componente em React e SSG. [TASK-010](../tasks/TASK-010-restauracao-visual-aceff.md)
+
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
 | Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |

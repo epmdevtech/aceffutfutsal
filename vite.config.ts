@@ -3,21 +3,16 @@ import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 import { existsSync, readFileSync } from 'node:fs';
-import { getSponsorWall, SPONSOR_DEMO_MODE } from './scripts/sponsor-wall';
-import {
-  getGallery,
-  GALLERY_DEMO_MODE,
-  removeUnapprovedGalleryAssets
-} from './scripts/gallery';
-
-const demoModes = [SPONSOR_DEMO_MODE, GALLERY_DEMO_MODE];
+import { getSponsorWall } from './scripts/sponsor-wall';
+import { getGallery, removeUnapprovedGalleryAssets } from './scripts/gallery';
+import { includesGalleryPreview, previewModes } from './scripts/preview-modes';
 
 export default defineConfig(({ mode }) => ({
   define: {
     __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)),
     __GALLERY__: JSON.stringify(getGallery(mode))
   },
-  build: { outDir: demoModes.includes(mode) ? `build/${mode}` : 'dist' },
+  build: { outDir: previewModes.includes(mode) ? `build/${mode}` : 'dist' },
   plugins: [
     tailwindcss(),
     react(),
@@ -25,7 +20,7 @@ export default defineConfig(({ mode }) => ({
       name: 'gallery-publication-assets',
       apply: 'build',
       writeBundle(options) {
-        if (mode !== GALLERY_DEMO_MODE && options.dir) {
+        if (!includesGalleryPreview(mode) && options.dir) {
           removeUnapprovedGalleryAssets(options.dir);
         }
       }
@@ -69,12 +64,12 @@ export default defineConfig(({ mode }) => ({
   server: {
     port: 5219,
     strictPort: true,
-    host: mode === GALLERY_DEMO_MODE ? '127.0.0.1' : true
+    host: previewModes.includes(mode) ? '127.0.0.1' : true
   },
   preview: {
     port: 5219,
     strictPort: true,
-    host: demoModes.includes(mode) ? '127.0.0.1' : true
+    host: previewModes.includes(mode) ? '127.0.0.1' : true
   },
   resolve: {
     alias: {

@@ -7,6 +7,8 @@ import { getSponsorWall } from '../../scripts/sponsor-wall';
 import { sponsors } from '../../src/data/sponsors';
 
 const { published } = getSponsorWall('production');
+const prototype = process.env.ACEFF_PROTOTYPE === '1';
+const sponsorDemo = process.env.ACEFF_SPONSOR_DEMO === '1' || prototype;
 
 test('renderiza somente apoios autorizados e preserva o CTA institucional', async ({
   page
@@ -88,8 +90,7 @@ test('isola a demonstração e carrega as artes locais disponíveis @sponsor-dem
   page
 }, testInfo) => {
   test.skip(
-    process.env.ACEFF_SPONSOR_DEMO !== '1' ||
-      testInfo.project.use.viewport?.width !== 1366,
+    !sponsorDemo || testInfo.project.use.viewport?.width !== 1366,
     'Executado uma vez apenas no build demonstrativo'
   );
   const errors: string[] = [];
@@ -104,7 +105,18 @@ test('isola a demonstração e carrega as artes locais disponíveis @sponsor-dem
   await page.route('https://www.google.com/maps/**', (route) => route.abort());
   const response = await page.goto('/');
   const section = page.locator('#patrocinadores');
-  const preview = getSponsorWall('sponsor-demo').demonstration;
+  const preview = getSponsorWall(
+    prototype ? 'prototype' : 'sponsor-demo'
+  ).demonstration;
+  if (prototype) {
+    await expect(page.locator('#galeria li')).toHaveCount(6);
+    await expect(
+      page.getByRole('link', { name: 'Ver galeria completa' })
+    ).toBeVisible();
+    expect(preview.map(({ id }) => id)).toEqual(
+      getSponsorWall('sponsor-demo').demonstration.map(({ id }) => id)
+    );
+  }
   await expect(page.locator('meta[name=robots]')).toHaveAttribute(
     'content',
     'noindex, nofollow'
@@ -136,8 +148,7 @@ test('centraliza as linhas e mantém a superfície única em oito larguras @spon
   page
 }, testInfo) => {
   test.skip(
-    process.env.ACEFF_SPONSOR_DEMO !== '1' ||
-      testInfo.project.use.viewport?.width !== 1366,
+    !sponsorDemo || testInfo.project.use.viewport?.width !== 1366,
     'Executado uma vez apenas no build demonstrativo'
   );
   await page.route('https://www.google.com/maps/**', (route) => route.abort());

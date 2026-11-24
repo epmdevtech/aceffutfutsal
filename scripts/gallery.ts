@@ -1,13 +1,12 @@
 import { galleryItems } from '../src/data/gallery';
 import { existsSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
+import { includesGalleryPreview } from './preview-modes';
 import {
   GalleryInventorySchema,
   type Gallery,
   type GalleryItem
 } from '../src/content/schemas/gallery';
-
-export const GALLERY_DEMO_MODE = 'gallery-demo';
 
 export function selectGallery(items: GalleryItem[], demo = false): Gallery {
   const eligible = items.filter((photo) => demo || photo.publicationApproved);
@@ -53,7 +52,7 @@ export function selectGallery(items: GalleryItem[], demo = false): Gallery {
 export function getGallery(mode: string): Gallery {
   return selectGallery(
     GalleryInventorySchema.parse(galleryItems),
-    mode === GALLERY_DEMO_MODE
+    includesGalleryPreview(mode)
   );
 }
 

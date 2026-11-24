@@ -134,14 +134,12 @@ for filename in sorted(os.listdir(SOURCE_DIR)):
             optimized_paths.append("/images/" + d)
 
         if meta["is_hero"]:
-            # Match the centered object-fit crop of the hero on tall phones.
-            portrait_width = min(width, height * 5 // 6)
-            left = (width - portrait_width) // 2
-            portrait = img.crop((left, 0, left + portrait_width, height)).convert("RGB")
-            portrait.thumbnail((650, 780), Image.Resampling.LANCZOS)
-            portrait.save(
-                os.path.join(PUBLIC_IMAGES_DIR, "hero/hero-champion-portrait.webp"),
-                "WEBP", quality=72, method=6
+            narrow_hero = img.copy().convert("RGB")
+            narrow_hero.thumbnail((640, 780), Image.Resampling.LANCZOS)
+            narrow_hero.save(
+                os.path.join(PUBLIC_IMAGES_DIR, "hero/hero-champion-640.webp"),
+                "WEBP",
+                quality=80
             )
 
         # Derive the gallery thumbnail and the narrow variant.
@@ -191,7 +189,7 @@ for r in audit_records:
 audit_md += """
 ## Diretrizes de Uso no Front-end
 
-1. **Hero Principal**: Usa `/images/hero/hero-champion.webp` (1170 × 780) e seleciona `/images/hero/hero-champion-portrait.webp` (650 × 780) em telas estreitas e altas. A derivada reproduz o recorte central da fotografia.
+1. **Hero Principal**: Usa a composição integral em `/images/hero/hero-champion.webp` (1170 × 780) e na variante responsiva de 640 px.
 2. **Sobre e Metodologia**:
    - `/images/institutional/idealizadores.webp` (Fundadores e coordenação)
    - `/images/institutional/treinador-orientacao.webp` (Acompanhamento e metodologia)

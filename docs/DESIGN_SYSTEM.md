@@ -45,12 +45,12 @@ As razões usam a luminância relativa das cores sólidas conforme WCAG. No cód
 - Tipografia de sistema, peso forte no título principal e largura de leitura contida em artigos. Caixa alta concentrada em ações e títulos que pedirem ênfase.
 - Ações comerciais com texto, cor, peso e geometria. Ações secundárias em bordô sobre superfície clara ou em branco sobre fundo escuro. Foco visível e áreas de interação compatíveis com teclado e toque.
 - Lucide React para ícones funcionais, com `currentColor`, traço consistente e dimensões de 16, 20 ou 24 px. O nome acessível pertence ao controle. [Lucide React](https://lucide.dev/guide/react)
-- Cards para unidades que o visitante precisa distinguir, como notícia e imagem. Agrupamentos abertos, divisores finos e raios contidos para conteúdo corrido.
+- Agrupamentos abertos para fotografias e notícias. Divisores finos e raios contidos em controles e superfícies funcionais.
 - Abertura de menu, diálogo, feedback e navegação preservam as transições úteis e respeitam movimento reduzido.
 
 - Raio de 8 px para painéis de conteúdo e 6 px para controles. As ações primárias e secundárias partilham geometria e estados em `.action-primary` e `.action-secondary`.
 - Ações de texto sem SVG, setas ou pseudoelementos decorativos. Abrir rota no mapa e copiar endereço são exceções funcionais marcadas com `data-action-icon`.
-- O hero usa sobreposição sólida de `--brand-dark` a 75%. Galeria e legendas usam painéis sólidos ou sobreposição de cor uniforme. Telas estreitas e altas recebem a derivada WebP central da mesma fotografia. O código desta entrega não requer exceção para gradiente de fotografia.
+- O hero usa a foto de fundo e texto central no desktop. Em telas estreitas, a foto ocupa a largura disponível após as ações, com o grupo e a taça no quadro. O navegador escolhe entre variantes WebP integrais. [DESIGN-007](../specs/DESIGN-007-restauracao-visual-aceff.md)
 
 ## Mural de apoiadores
 
@@ -58,4 +58,4 @@ A vitrine usa uma superfície clara contínua. Uma moldura neutra de 1 px encont
 
 ## Galeria editorial
 
-A home apresenta uma fotografia principal e cinco complementares quando o acervo permite, em composição assimétrica de CSS Grid sobre fundo branco. Categorias usam rótulos tipográficos e uma linha bordô no filtro ativo. O foco aparece no botão da fotografia, e o lightbox mostra o arquivo completo sobre fundo sólido com controles de teclado. [DESIGN-005](../specs/DESIGN-005-galeria-editorial.md)
+A home apresenta uma fotografia principal e cinco complementares quando o acervo permite. Em telas largas, a principal ocupa as duas primeiras linhas à esquerda. Duas imagens menores e uma horizontal preenchem a direita, com outras duas horizontais na base. As fotos preenchidas usam pontos focais individuais. Filtros e catálogo completo usam as proporções dos arquivos. Categorias usam rótulos tipográficos e uma linha bordô no filtro ativo. O foco aparece no botão da fotografia, e o lightbox mostra o arquivo completo sobre fundo sólido com controles de teclado. [DESIGN-007](../specs/DESIGN-007-restauracao-visual-aceff.md)

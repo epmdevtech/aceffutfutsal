@@ -1,6 +1,7 @@
 import React from 'react';
 import { formatDate } from '@/lib/utils';
 import type { Post } from '@/content/schemas/post';
+import { photoDimensions } from '../../data/photo-frames';
 
 interface BlogCardProps {
   post: Post;
@@ -17,26 +18,25 @@ export const BlogCard: React.FC<BlogCardProps> = ({
 
   return (
     <article
-      className={`rounded-panel bg-surface border border-line overflow-hidden flex flex-col justify-between hover:border-primary transition-colors duration-300 group ${
-        featured ? 'md:col-span-2 lg:grid lg:grid-cols-2 lg:items-center' : ''
+      className={`group flex flex-col gap-5 ${
+        featured
+          ? 'md:col-span-2 lg:grid lg:grid-cols-[minmax(0,24rem)_1fr] lg:items-center lg:gap-10'
+          : ''
       }`}
     >
-      <div
-        className={`relative overflow-hidden ${featured ? 'h-64 lg:h-full' : 'h-52'}`}
-      >
-        <img
-          src={frontmatter.cover}
-          alt={frontmatter.coverAlt}
-          className="w-full h-full object-cover"
-          loading="lazy"
-        />
-        <div className="theme-dark absolute top-3 left-3 px-3 py-1 rounded-panel bg-background text-accent text-xs font-bold uppercase border border-line">
-          {frontmatter.category}
-        </div>
-      </div>
+      <img
+        src={frontmatter.cover}
+        alt={frontmatter.coverAlt}
+        {...photoDimensions(frontmatter.cover)}
+        className={`block h-auto w-auto max-w-full self-start ${featured ? 'max-h-[25rem]' : 'max-h-64'}`}
+        loading="lazy"
+      />
 
-      <div className="p-6 flex flex-col justify-between flex-1">
+      <div className="flex flex-1 flex-col justify-between">
         <div>
+          <p className="mb-3 text-xs font-bold uppercase text-accent">
+            {frontmatter.category}
+          </p>
           <div className="flex items-center gap-4 text-xs text-muted mb-3">
             <span className="flex items-center gap-1.5">
               <time dateTime={frontmatter.publishedAt}>

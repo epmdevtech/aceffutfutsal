@@ -14,8 +14,8 @@ import {
   type SponsorWall
 } from '../src/content/schemas/sponsors';
 import { sponsors } from '../src/data/sponsors';
+import { PROTOTYPE_MODE, SPONSOR_DEMO_MODE } from './preview-modes';
 
-export const SPONSOR_DEMO_MODE = 'sponsor-demo';
 const previewInput = 'build/sponsor-input';
 const logoFolder = 'images/sponsors';
 
@@ -179,7 +179,8 @@ export function prepareSponsorWall(
 export function getSponsorWall(mode: string): SponsorWall {
   const manifest = join(previewInput, 'manifest.json');
   const preview =
-    mode === SPONSOR_DEMO_MODE && existsSync(manifest)
+    (mode === SPONSOR_DEMO_MODE || mode === PROTOTYPE_MODE) &&
+    existsSync(manifest)
       ? {
           directory: previewInput,
           inventory: JSON.parse(readFileSync(manifest, 'utf8'))

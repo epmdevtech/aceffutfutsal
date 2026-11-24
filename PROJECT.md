@@ -103,6 +103,8 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-003](specs/SPEC-003-mural-apoiadores.md) | Mural institucional de apoiadores | `superseded` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-004](specs/SPEC-004-vitrine-de-apoiadores.md) | Refatoração visual do mural da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-005](specs/SPEC-005-galeria-editorial.md) | Consolidação da galeria editorial esportiva | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-006](specs/SPEC-006-enquadramento-fotografico.md) | Enquadramento fotográfico responsivo | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-007](specs/SPEC-007-restauracao-visual-aceff.md) | Restauração da direção de arte da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005.
 
@@ -118,6 +120,8 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-006](tasks/TASK-006-mural-apoiadores.md) | SPEC-003 | Mural de apoiadores e patrocinadores | `done` |
 | [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) | SPEC-004 | Refatoração da vitrine de apoiadores | `in-progress` |
 | [TASK-008](tasks/TASK-008-galeria-editorial.md) | SPEC-005 | Auditoria e refatoração da galeria editorial | `in-progress` |
+| [TASK-009](tasks/TASK-009-enquadramento-fotografico.md) | SPEC-006 | Enquadramento fotográfico responsivo | `in-progress` |
+| [TASK-010](tasks/TASK-010-restauracao-visual-aceff.md) | SPEC-007 | Restauração da direção de arte e prévia combinada | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -137,6 +141,8 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-005](reviews/REV-005-mural-apoiadores.md) | TASK-006 / SPEC-003 | design + código | aprovado |
 | [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) | TASK-007 / SPEC-004 | design + código | aprovado para a composição demonstrada |
 | [REV-007](reviews/REV-007-galeria-editorial.md) | TASK-008 / SPEC-005 | design + código | aprovado para a composição demonstrada |
+| [REV-008](reviews/REV-008-enquadramento-fotografico.md) | TASK-009 / SPEC-006 | design + código | pendente |
+| [REV-009](reviews/REV-009-restauracao-visual-aceff.md) | TASK-010 / SPEC-007 | design + código | pendente |
 
 ---
 
@@ -170,7 +176,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 
 | Ambiente | URL | Status |
 | --- | --- | --- |
-| Local | `http://localhost:5219` | Docker ativo com porta estrita. Domínio Caddy registrado |
+| Local | `http://localhost:5219` | Porta estrita para Vite ou Docker. Domínio Caddy registrado |
+| Prévia de revisão | `http://127.0.0.1:5219` | Build combinado em loopback. [Como executar](docs/DEPLOYMENT.md#prévia-combinada) |
 | Staging | a definir | — |
 | Produção | a definir | — |
 
@@ -229,6 +236,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-24 | G5 aprovado para a composição demonstrada na prévia local | [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) |
 | 2026-11-24 | Consolidação local de Atletas e Galeria em “ACEFF em imagens”, com prévia para G5 | [TASK-008](tasks/TASK-008-galeria-editorial.md) · [Auditoria](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) |
 | 2026-11-24 | G5 aprovado para a galeria editorial demonstrada no servidor local | [REV-007](reviews/REV-007-galeria-editorial.md) |
+| 2026-11-24 | Correção local de enquadramentos fotográficos no hero, na home, na galeria e em notícias | [Auditoria](docs/audits/IMAGE_FRAMING_AUDIT.md) |
+| 2026-11-24 | Restauração local da direção de arte, consolidação da home e prévia combinada da galeria e dos apoiadores | [Auditoria](docs/audits/PREMIUM_VISUAL_RESTORATION.md) · [REV-009](reviews/REV-009-restauracao-visual-aceff.md) |
 
 ---
 

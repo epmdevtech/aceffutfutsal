@@ -24,16 +24,16 @@ Este documento detalha o inventário, catalogação e plano de uso de todas as f
 
 ## Diretrizes de Uso no Front-end
 
-1. **Hero Principal**: Usa `/images/hero/hero-champion.webp` (1170 × 780) e seleciona `/images/hero/hero-champion-portrait.webp` (650 × 780) em telas estreitas e altas. A derivada reproduz o recorte central da fotografia.
+1. **Hero Principal**: Usa `/images/hero/hero-champion.webp` (1170 × 780) e sua variante integral de 640 px. O desktop recorta a área do fundo em torno do grupo e da taça. Em telas estreitas, a foto aparece na proporção original após as chamadas para ação.
 2. **Sobre e Metodologia**:
    - `/images/institutional/idealizadores.webp` (Fundadores e coordenação)
    - `/images/institutional/treinador-orientacao.webp` (Acompanhamento e metodologia)
    - `/images/institutional/treino-quadra.webp` (Treinamentos e disciplina)
    - `/images/institutional/familia-aceffut.webp` (Integração e comunidade)
-3. **Competições**:
-   - `/images/championships/campeao-equipe.webp`
-   - `/images/championships/conquista-trofeu.webp`
-   - `/images/championships/volta-olimpica.webp`
+3. **Campeonatos e galeria**:
+   - `/images/championships/conquista-trofeu.webp` na seleção da galeria.
+   - `/images/championships/volta-olimpica.webp` na galeria e nos metadados de Campeonatos.
+   - `/images/championships/campeao-equipe.webp` registrado no inventário histórico. A foto da equipe segue em uso no hero.
 4. **Atletas e Jogos**:
    - `/images/athletes/atleta-conducao-bola.webp`
    - `/images/athletes/atleta-destaque-1.webp`

@@ -20,7 +20,9 @@
     "build:sponsor-demo": "pnpm validate:content && vite build --mode sponsor-demo && node --import tsx scripts/generate-pages.ts --sponsor-demo",
     "preview:sponsor-demo": "vite preview --mode sponsor-demo --port 5219 --strictPort",
     "build:gallery-demo": "pnpm validate:content && vite build --mode gallery-demo && node --import tsx scripts/generate-pages.ts --gallery-demo",
-    "preview:gallery-demo": "vite preview --mode gallery-demo --port 5219 --strictPort"
+    "preview:gallery-demo": "vite preview --mode gallery-demo --port 5219 --strictPort",
+    "build:prototype": "pnpm validate:content && vite build --mode prototype && node --import tsx scripts/generate-pages.ts --prototype",
+    "preview:prototype": "vite preview --mode prototype --port 5219 --strictPort"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.1",
