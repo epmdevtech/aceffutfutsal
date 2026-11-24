@@ -2,14 +2,14 @@
 
 ```yaml
 version: 1.0.0
-candidate: 2429b3a
+candidate: 7167fbb
 prepared: 2026-11-23
 environment: production
 approver: pending
 status: preparation
 ```
 
-A versão candidata vem do `package.json`. As mudanças do site estão em `Unreleased` no [CHANGELOG](../CHANGELOG.md) até a publicação. O commit `2429b3a` está na `develop` local.
+A versão candidata vem do `package.json`. As mudanças do site estão em `Unreleased` no [CHANGELOG](../CHANGELOG.md) até a publicação. O commit `7167fbb` está na `develop` local e inclui as correções de acessibilidade e desempenho já aprovadas em `2429b3a`.
 
 ## Pré-requisitos
 
@@ -18,8 +18,9 @@ A versão candidata vem do `package.json`. As mudanças do site estão em `Unrel
 - [x] Build local do candidato concluiu e gerou as quatro rotas, sitemap e robots.txt.
 - [x] Corrigir a configuração de publicação. O Wrangler 3.114.17 concluiu o dry-run com código 0 usando `wrangler.jsonc` e os assets do build local. [TASK-003](../tasks/TASK-003-wrangler-assets-estaticos.md)
 - [x] Teste do emulador local com HTTP 200 nas quatro rotas, sitemap e robots.txt, metadados no artigo e redirecionamento canônico 307. O emulador usou a data de compatibilidade `2025-07-18`.
-- [ ] Revisar a correção da TASK-003 e identificar o SHA final do candidato. [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md)
-- [ ] Resolver a menção a shadcn/Radix no roteiro da TASK-001. O diálogo da galeria e os demais controles foram entregues com componentes nativos. Registrar o aceite dessa implementação na TASK-001 e concluir a verificação da SPEC-001. [TASK-001](../tasks/TASK-001-desenvolvimento-site-aceff.md)
+- [x] G5 da correção da TASK-003 aprovado por Elessandro / EPMDEVTECH para `7167fbb`. [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md)
+- [x] Aceite dos controles nativos registrado por Elessandro / EPMDEVTECH na TASK-001. [TASK-001](../tasks/TASK-001-desenvolvimento-site-aceff.md)
+- [ ] Completar a cobertura unitária exigida pelo CA-03, concluir a TASK-001 e registrar a verificação da SPEC-001. [TASK-004](../tasks/TASK-004-cobertura-schemas-zod.md)
 - [ ] Publicar o candidato e confirmar CI e Quality verdes para o SHA que entrar na `main`. As execuções remotas já registradas verificaram a versão de base `c86fc31`.
 - [ ] Confirmar a licença pendente registrada em `PROJECT.md` antes da publicação pública.
 

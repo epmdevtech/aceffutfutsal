@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-003
 title: Corrigir configuração de assets estáticos no Wrangler
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-001
 profile: default
@@ -35,6 +35,6 @@ Em uma cópia temporária do mesmo arquivo, a remoção de `assets.binding` perm
 
 ## Handoff
 
-- **Estado:** correção implementada e verificada na `develop` local. Revisão independente do ajuste pendente.
-- **Próximo passo:** registrar o parecer da correção na [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md) antes de promover o novo candidato à release.
+- **Estado:** concluída. G5 aprovado por Elessandro / EPMDEVTECH em 2026-11-23 para o commit `7167fbb`. [REV-002](../reviews/REV-002-wrangler-assets-estaticos.md)
+- **Próximo passo:** continuar a preparação de `7167fbb` pelo [checklist de release](../docs/RELEASE-1.0.0.md).
 - **Arquivos tocados:** `wrangler.jsonc`, checklist de release, `PROJECT.md`, `knowledge/stack.md` e esta tarefa.

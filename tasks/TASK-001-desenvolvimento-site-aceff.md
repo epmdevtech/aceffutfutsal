@@ -29,7 +29,7 @@ Executar o planejamento, estruturação, implementação, testes automatizados e
 ## 3. Passos de Execução
 
 1. [x] **Auditoria de Imagens**: Inspecionar e catalogar fotografias em `/home/elessandro/Imagens/aceffutsal`, gerando inventário e copiando/otimizando para `public/images/`.
-2. [ ] **Fundação do Projeto**: Criar `package.json`, configurar scripts, TypeScript strict, Vite (porta 5219), Tailwind CSS 4, shadcn/Radix UI e estrutura modular `src/`.
+2. [x] **Fundação do Projeto**: Criar `package.json`, configurar scripts, TypeScript strict, Vite (porta 5219), Tailwind CSS 4 e estrutura modular `src/`. O roteiro original previa shadcn/Radix. Elessandro / EPMDEVTECH aceitou em 2026-11-23 os controles nativos entregues e verificados com o Orca.
 3. [x] **Componentes & Seções Institucionais**: Implementar Header, Hero, Sobre, Formação, Metodologia, Competições, Atletas, Galeria com Lightbox e filtros, Patrocinadores, Formulário de Interesse (WhatsApp), FAQ, Localização e Footer.
 4. [x] **Blog Estático & SSG**: Implementar leitor de Markdown, validador Zod, listagem, página individual e script de pré-renderização estática de HTML no build com metadados SEO/OG/Schema.
 5. [x] **Testes Automatizados**: Escrever testes com Vitest (schemas, utilitários) e testes E2E com Playwright (viewports responsivos, navegação, lightbox, form e blog).
@@ -40,7 +40,7 @@ Executar o planejamento, estruturação, implementação, testes automatizados e
 
 - [x] CA-01: `pnpm build` conclui sem erros.
 - [x] CA-02: HTML pré-renderizado em `dist/noticias/:slug/index.html` com texto e meta tags.
-- [x] CA-03: Vitest aprovado 100% (20 testes em 5 arquivos).
+- [ ] CA-03: Vitest aprovou os 20 testes existentes. A cobertura direta dos schemas Zod do formulário e da galeria está na [TASK-004](TASK-004-cobertura-schemas-zod.md).
 - [x] CA-04: Playwright E2E aprovado 100%.
 - [x] CA-05: `sitemap.xml` gerado automaticamente.
 - [x] CA-06: Docker Compose executa na porta 5219.
@@ -170,3 +170,10 @@ state: parcial
 - **Pendente:** corrigir contraste, títulos e nomes acessíveis, investigar a variação do LCP móvel e verificar o fluxo com leitor de tela.
 - **Próximo passo:** executar a [TASK-002](TASK-002-qa-desempenho-acessibilidade.md) e encaminhar as evidências para revisão independente.
 - **Arquivos tocados:** `PROJECT.md`, `reviews/REV-001-site-institucional.md`, `tasks/TASK-002-qa-desempenho-acessibilidade.md` e esta TASK.
+
+## Handoff de verificação — 2026-11-23 — TASK-001
+
+- **Feito:** registrado o aceite humano dos controles nativos. As evidências da interface estão na [REV-001](../reviews/REV-001-site-institucional.md).
+- **Pendente:** a conferência do CA-03 identificou cobertura unitária direta de Zod para frontmatter, cobertura E2E para o formulário e testes estruturais para a galeria. A TASK-001 segue em andamento até a correção e revisão da cobertura exigida.
+- **Próximo passo:** executar a [TASK-004](TASK-004-cobertura-schemas-zod.md).
+- **Arquivos tocados:** esta TASK, TASK-004, `PROJECT.md` e o checklist da release.

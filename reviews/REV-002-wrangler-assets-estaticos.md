@@ -5,15 +5,15 @@ id: REV-002
 task: TASK-003
 spec: SPEC-001
 type: code
-reviewer: pending
+reviewer: Elessandro / EPMDEVTECH
 author: Codex
 date: 2026-11-23
-result: pending
+result: approved
 ```
 
 ## Alteração para revisão
 
-Compare `eef754a` com o commit que inclui esta revisão. A única alteração de execução é a remoção de `assets.binding` em `wrangler.jsonc`. O Worker entrega os arquivos de `dist` com as regras de roteamento existentes. [TASK-003](../tasks/TASK-003-wrangler-assets-estaticos.md) · [SPEC-001](../specs/SPEC-001-site-institucional.md)
+O diff revisado vai de `eef754a` a `7167fbb`. A única alteração de execução é a remoção de `assets.binding` em `wrangler.jsonc`. O Worker entrega os arquivos de `dist` com as regras de roteamento existentes. [TASK-003](../tasks/TASK-003-wrangler-assets-estaticos.md) · [SPEC-001](../specs/SPEC-001-site-institucional.md)
 
 ## Evidências
 
@@ -23,5 +23,4 @@ Compare `eef754a` com o commit que inclui esta revisão. A única alteração de
 
 ## Parecer independente G5
 
-- [ ] Conferir a alteração de configuração e as evidências do build e do roteamento.
-- [ ] Registrar o nome do revisor, a data e o resultado.
+Elessandro / EPMDEVTECH aprovou o commit `7167fbb` em 2026-11-23, após a apresentação do diff e das evidências de build, dry-run e roteamento. O parecer foi registrado na conversa.
