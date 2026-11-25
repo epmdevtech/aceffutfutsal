@@ -7,6 +7,7 @@ import { NotFoundPage } from '@/features/NotFoundPage';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { GallerySection } from '@/features/home/GallerySection';
+import '@/features/home/gallery-masonry.css';
 
 export const AppRoutes: React.FC = () => {
   return (

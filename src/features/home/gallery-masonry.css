@@ -1,0 +1,40 @@
+.gallery-masonry {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--masonry-gap);
+}
+
+@media (min-width: 390px) {
+  .gallery-masonry {
+    grid-template-columns: repeat(var(--masonry-columns-2), minmax(0, 1fr));
+  }
+
+  .gallery-masonry > li {
+    grid-row: 1;
+    grid-column: var(--masonry-column-2);
+    align-self: start;
+    margin-block-start: var(--masonry-offset-2);
+  }
+}
+
+@media (min-width: 1024px) {
+  .gallery-masonry {
+    grid-template-columns: repeat(var(--masonry-columns-3), minmax(0, 1fr));
+  }
+
+  .gallery-masonry > li {
+    grid-column: var(--masonry-column-3);
+    margin-block-start: var(--masonry-offset-3);
+  }
+}
+
+@media (min-width: 1280px) {
+  .gallery-masonry {
+    grid-template-columns: repeat(var(--masonry-columns-4), minmax(0, 1fr));
+  }
+
+  .gallery-masonry > li {
+    grid-column: var(--masonry-column-4);
+    margin-block-start: var(--masonry-offset-4);
+  }
+}

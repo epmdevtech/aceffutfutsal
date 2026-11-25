@@ -100,3 +100,5 @@ Em `#matricula`, a mensagem pronta é copiada pela Clipboard API. Quando o naveg
 Em `#localizacao`, as coordenadas e os identificadores do Google Maps acompanham cada polo em `src/data/location.ts`. A base OpenStreetMap é pedida diretamente pelo navegador quando o mapa se aproxima da viewport. A seleção dos polos altera os marcadores e as ações da seção. [ADR-0003](../adr/0003-mapa-dos-polos.md) · [REV-015](../reviews/REV-015-localizacao.md)
 
 O brasão da navegação e os favicons são gerados com `python3 scripts/generate-brand-icons.py`, a partir do JPEG preservado em `public/images/brand/`. Quando um ícone muda, use um novo nome de arquivo no HTML para evitar a reutilização do cache. [REV-016](../reviews/REV-016-acabamentos.md)
+
+Em `/galeria`, o Masonry usa a proporção registrada no catálogo para reservar espaço e mede a largura da lista para distribuir as fotos. A sequência do DOM permanece a mesma do lightbox e da tabulação. [REV-017](../reviews/REV-017-galeria-completa.md)

@@ -2,9 +2,11 @@ import { useState } from 'react';
 import {
   GALLERY_CATEGORIES,
   type Gallery,
-  type GalleryCategory
+  type GalleryCategory,
+  type GalleryPhoto
 } from '../../content/schemas/gallery';
 import { LightboxModal } from './LightboxModal';
+import { GalleryMasonry } from './GalleryMasonry';
 
 const editorialFrames = [
   'col-span-2 aspect-[3/2] md:row-span-2 md:aspect-auto',
@@ -34,8 +36,8 @@ const editorialSizes = [
   halfWidth
 ];
 
-function catalogFrames(count: number, complete: boolean) {
-  const thirds = complete || count >= 4;
+function catalogFrames(count: number) {
+  const thirds = count >= 4;
   const standard = thirds
     ? { width: `${halfRow} ${thirdRow}`, sizes: thirdWidth }
     : { width: halfRow, sizes: halfWidth };
@@ -49,7 +51,7 @@ function catalogFrames(count: number, complete: boolean) {
           }
         : { width: leadRow, sizes: editorialWide };
 
-  return { standard, lead: complete ? standard : lead };
+  return { standard, lead };
 }
 
 const subtitle =
@@ -73,15 +75,49 @@ export function GallerySection({
     !complete &&
     category === 'Todos' &&
     filtered.length === editorialFrames.length;
-  const frames = catalogFrames(
-    filtered.length,
-    complete && category === 'Todos'
-  );
+  const frames = catalogFrames(filtered.length);
   const Heading = complete ? 'h1' : 'h2';
 
   function changePhoto(step: number) {
     setActiveIndex((index) =>
       index === null ? null : (index + step + filtered.length) % filtered.length
+    );
+  }
+
+  function renderPhoto(photo: GalleryPhoto, index: number, sizes: string) {
+    const [x, y] = photo.focalPoint ?? [50, 50];
+    return (
+      <button
+        type="button"
+        aria-label={`Ver imagem ampliada: ${photo.alt}`}
+        onClick={() => setActiveIndex(index)}
+        className={`block w-full cursor-zoom-in focus-visible:z-10 focus-visible:outline-offset-2 ${editorial ? 'absolute inset-0 h-full' : ''}`}
+        style={
+          complete
+            ? { aspectRatio: `${photo.width} / ${photo.height}` }
+            : undefined
+        }
+      >
+        <img
+          src={photo.thumbnail}
+          srcSet={`${photo.thumbnailSmall} 320w, ${photo.thumbnail} ${photo.thumbnailWidth}w`}
+          sizes={sizes}
+          width={photo.width}
+          height={photo.height}
+          alt={photo.alt}
+          aria-hidden="true"
+          className={
+            editorial
+              ? 'block h-full w-full object-cover'
+              : complete
+                ? 'block h-full w-full object-contain'
+                : 'block h-auto w-full'
+          }
+          loading="lazy"
+          decoding="async"
+          style={editorial ? { objectPosition: `${x}% ${y}%` } : undefined}
+        />
+      </button>
     );
   }
 
@@ -135,60 +171,39 @@ export function GallerySection({
           </p>
         )}
 
-        {filtered.length > 0 && (
-          <ul
-            role="list"
-            className={
-              editorial
-                ? 'grid grid-cols-2 gap-2 sm:gap-3 md:grid-cols-4'
-                : 'flex flex-wrap items-start justify-center gap-3'
-            }
-          >
-            {filtered.map((photo, index) => {
-              const [x, y] = photo.focalPoint ?? [50, 50];
-              const frame = index === 0 ? frames.lead : frames.standard;
-              return (
-                <li
-                  key={photo.id}
-                  className={
-                    editorial
-                      ? `relative ${editorialFrames[index]}`
-                      : frame.width
-                  }
-                >
-                  <button
-                    type="button"
-                    aria-label={`Ver imagem ampliada: ${photo.alt}`}
-                    onClick={() => setActiveIndex(index)}
-                    className={`block w-full cursor-zoom-in focus-visible:z-10 focus-visible:outline-offset-2 ${editorial ? 'absolute inset-0 h-full' : ''}`}
+        {filtered.length > 0 &&
+          (complete ? (
+            <GalleryMasonry photos={filtered} renderPhoto={renderPhoto} />
+          ) : (
+            <ul
+              role="list"
+              className={
+                editorial
+                  ? 'grid grid-cols-2 gap-2 sm:gap-3 md:grid-cols-4'
+                  : 'flex flex-wrap items-start justify-center gap-3'
+              }
+            >
+              {filtered.map((photo, index) => {
+                const frame = index === 0 ? frames.lead : frames.standard;
+                return (
+                  <li
+                    key={photo.id}
+                    className={
+                      editorial
+                        ? `relative ${editorialFrames[index]}`
+                        : frame.width
+                    }
                   >
-                    <img
-                      src={photo.thumbnail}
-                      srcSet={`${photo.thumbnailSmall} 320w, ${photo.thumbnail} ${photo.thumbnailWidth}w`}
-                      sizes={editorial ? editorialSizes[index] : frame.sizes}
-                      width={photo.width}
-                      height={photo.height}
-                      alt={photo.alt}
-                      aria-hidden="true"
-                      className={
-                        editorial
-                          ? 'block h-full w-full object-cover'
-                          : 'block h-auto w-full'
-                      }
-                      loading="lazy"
-                      decoding="async"
-                      style={
-                        editorial
-                          ? { objectPosition: `${x}% ${y}%` }
-                          : undefined
-                      }
-                    />
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-        )}
+                    {renderPhoto(
+                      photo,
+                      index,
+                      editorial ? editorialSizes[index] : frame.sizes
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          ))}
 
         {!complete && gallery.full.length > 0 && (
           <div className="mt-8 text-center">

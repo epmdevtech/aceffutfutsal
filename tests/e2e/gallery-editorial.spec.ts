@@ -264,3 +264,159 @@ test('galeria completa abre pelo CTA, preserva rotas e entrega HTML estático @g
     page.locator('header nav a[href="/#galeria"]').first()
   ).toHaveText('Galeria');
 });
+
+test('galeria completa compacta as colunas e preserva a ordem do lightbox @gallery-demo', async ({
+  page
+}, testInfo) => {
+  test.skip(
+    !demo || testInfo.project.use.viewport?.width !== 1366,
+    'Matriz executada uma vez na prévia da galeria completa'
+  );
+  const failures: string[] = [];
+  page.on('pageerror', (error) => failures.push(error.message));
+  page.on('console', (message) => {
+    if (message.type() === 'error') failures.push(message.text());
+  });
+  let releaseThumbnails = () => {};
+  const thumbnailsReady = new Promise<void>((resolve) => {
+    releaseThumbnails = resolve;
+  });
+  await page.route('**/images/thumbnails/**', async (route) => {
+    await thumbnailsReady;
+    await route.continue();
+  });
+
+  try {
+    await page.goto('/galeria', { waitUntil: 'domcontentloaded' });
+    const gallery = page.getByRole('region', { name: 'ACEFF em imagens' });
+    const list = gallery.getByRole('list');
+    const filters = gallery.getByRole('group', { name: 'Filtros da Galeria' });
+    const photosOnPage = list.locator('img');
+    await expect(photosOnPage).toHaveCount(photos.full.length);
+
+    const readLayout = () =>
+      list.evaluate((element) => {
+        const frame = element.getBoundingClientRect();
+        return {
+          height: frame.height,
+          overflow: document.documentElement.scrollWidth > innerWidth,
+          tiles: [...element.children].map((tile) => {
+            const image = tile.querySelector('img')!;
+            const box = image.getBoundingClientRect();
+            return {
+              x: box.x - frame.x,
+              y: box.y - frame.y,
+              width: box.width,
+              height: box.height,
+              intrinsicRatio:
+                Number(image.getAttribute('width')) /
+                Number(image.getAttribute('height'))
+            };
+          })
+        };
+      });
+
+    const settleLayout = () =>
+      page.evaluate(
+        () =>
+          new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(resolve))
+          )
+      );
+
+    const viewports = [
+      [320, 568, 1],
+      [390, 844, 2],
+      [768, 1024, 2],
+      [1024, 768, 3],
+      [1366, 768, 4],
+      [1440, 900, 4]
+    ];
+    const reservedLayouts = new Map<
+      number,
+      Awaited<ReturnType<typeof readLayout>>
+    >();
+    for (const [width, height, columns] of viewports) {
+      await page.setViewportSize({ width, height });
+      for (const category of GALLERY_CATEGORIES) {
+        const expected = photos.full.filter(
+          (photo) => category === 'Todos' || photo.categories.includes(category)
+        );
+        await filters
+          .getByRole('button', { name: category, exact: true })
+          .click();
+        await expect(photosOnPage).toHaveCount(expected.length);
+        if (expected.length === 0) continue;
+        await settleLayout();
+        const layout = await readLayout();
+        if (category === 'Todos') reservedLayouts.set(width, layout);
+        expect(layout.overflow, `${width} / ${category}`).toBe(false);
+        const bottoms = new Map<number, number>();
+        let lastY = 0;
+        for (const tile of layout.tiles) {
+          const key = Math.round(tile.x);
+          const precedingBottom = bottoms.get(key);
+          const expectedY =
+            precedingBottom === undefined ? 0 : precedingBottom + 10;
+          expect(
+            Math.abs(tile.y - expectedY),
+            `${width} / ${category}`
+          ).toBeLessThan(1.5);
+          expect(tile.y + 0.5).toBeGreaterThanOrEqual(lastY);
+          expect(tile.width / tile.height).toBeCloseTo(tile.intrinsicRatio, 2);
+          bottoms.set(key, tile.y + tile.height);
+          lastY = tile.y;
+        }
+        expect(bottoms.size).toBe(Math.min(columns, expected.length));
+        expect(
+          Math.abs(layout.height - Math.max(...bottoms.values()))
+        ).toBeLessThan(1.5);
+      }
+    }
+
+    releaseThumbnails();
+    await filters.getByRole('button', { name: 'Todos', exact: true }).click();
+    for (const [width, height] of viewports) {
+      await page.setViewportSize({ width, height });
+      await photosOnPage.evaluateAll(async (images) => {
+        await Promise.all(
+          images.map((element) => {
+            const image = element as HTMLImageElement;
+            image.loading = 'eager';
+            return image.decode();
+          })
+        );
+      });
+      await settleLayout();
+      expect(await readLayout()).toEqual(reservedLayouts.get(width));
+    }
+    await filters.getByRole('button', { name: 'Atletas', exact: true }).click();
+    const tiles = list.getByRole('button');
+    await expect(tiles.first().locator('img')).toHaveCSS(
+      'object-fit',
+      'contain'
+    );
+    await tiles.first().focus();
+    await page.keyboard.press('Tab');
+    await expect(tiles.nth(1)).toBeFocused();
+    await page.keyboard.press('Enter');
+    const dialog = page.getByRole('dialog');
+    const athletes = photos.full.filter(({ categories }) =>
+      categories.includes('Atletas')
+    );
+    await expect(dialog.getByRole('img')).toHaveAttribute(
+      'src',
+      athletes[1].src
+    );
+    await page.keyboard.press('ArrowRight');
+    await expect(dialog.getByRole('img')).toHaveAttribute(
+      'src',
+      athletes[2].src
+    );
+    await page.keyboard.press('Escape');
+    await expect(tiles.nth(1)).toBeFocused();
+    expect(failures).toEqual([]);
+  } finally {
+    releaseThumbnails();
+  }
+});
