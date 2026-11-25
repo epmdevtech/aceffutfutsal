@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-013
-status: in-progress
+status: done
 spec: SPEC-010
 owner: EPMDEVTECH
 profile: default
@@ -12,7 +12,7 @@ created: 2026-11-25
 - [x] Registrar G1, G2 e G3 com referência visual, textos e escopo definidos pelo responsável. [DISC-010](../specs/DISC-010-sobre-aceff.md) · [DESIGN-010](../specs/DESIGN-010-sobre-aceff.md) · [SPEC-010](../specs/SPEC-010-sobre-aceff.md)
 - [x] Conferir os ativos de Sobre no acervo e definir validação via Playwright, tipagem e lint.
 - [x] Implementar e validar a seção.
-- [ ] Registrar a revisão humana G5.
+- [x] Registrar o aceite humano G5 da entrega integrada. [REV-012](../reviews/REV-012-sobre-aceff.md)
 
 ## Evidências
 
@@ -33,7 +33,7 @@ task: TASK-013
 spec: SPEC-010
 from: Codex
 to: Elessandro / EPMDEVTECH
-state: parcial
+state: concluída
 ```
 
 ### Feito
@@ -43,9 +43,10 @@ state: parcial
 - Build de produção, tipagem, lint e formatação pertinentes e checagem de carregamento, console e overflow no preview local pela porta 5219.
 - Caso fotográfico do Playwright passou em nove larguras no build final.
 
+- G5 aprovado por Elessandro / EPMDEVTECH para a entrega integrada em `b374c59`.
+
 ### Não feito / pendente
 
-- Revisão humana G5.
 - Confirmar com a ACEFF as autorizações de publicação para esta composição, incluindo os registros com menores. A reutilização local se apoia nos mesmos ativos que já eram exibidos em Sobre.
 
 ### Decisões tomadas
@@ -61,7 +62,7 @@ state: parcial
 
 ### Próximo passo
 
-Revisar as capturas, registrar o G5 e obter as autorizações de uso antes de publicar.
+Obter as autorizações de uso antes de publicar as três fotos.
 
 ### Arquivos tocados
 

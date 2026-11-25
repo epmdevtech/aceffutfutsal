@@ -107,7 +107,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-007](specs/SPEC-007-restauracao-visual-aceff.md) | Restauração da direção de arte da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-008](specs/SPEC-008-jornada-formacao.md) | Jornada interativa de formação esportiva | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-009](specs/SPEC-009-hero-navegacao.md) | Hero e navegação institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-010](specs/SPEC-010-sobre-aceff.md) | Refatoração editorial da seção Sobre a ACEFF | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-010](specs/SPEC-010-sobre-aceff.md) | Refatoração editorial da seção Sobre a ACEFF | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-011](specs/SPEC-011-metodologia.md) | Refatoração editorial de Como se aprende futsal | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-012](specs/SPEC-012-matricula.md) | Refatoração de Interesse em matrícula | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-013](specs/SPEC-013-localizacao.md) | Refatoração de Onde fica a ACEFF | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
@@ -131,7 +131,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-010](tasks/TASK-010-restauracao-visual-aceff.md) | SPEC-007 | Restauração da direção de arte e prévia combinada | `in-progress` |
 | [TASK-011](tasks/TASK-011-jornada-formacao.md) | SPEC-008 | Jornada de formação esportiva e consulta por categoria | `done` |
 | [TASK-012](tasks/TASK-012-hero-navegacao.md) | SPEC-009 | Hero e navegação institucional | `done` |
-| [TASK-013](tasks/TASK-013-sobre-aceff.md) | SPEC-010 | Sobre a ACEFF e idealizadores | `in-progress` |
+| [TASK-013](tasks/TASK-013-sobre-aceff.md) | SPEC-010 | Sobre a ACEFF e idealizadores | `done` |
 | [TASK-014](tasks/TASK-014-metodologia.md) | SPEC-011 | Como se aprende futsal | `in-progress` |
 | [TASK-015](tasks/TASK-015-matricula.md) | SPEC-012 | Interesse em matrícula | `in-progress` |
 | [TASK-016](tasks/TASK-016-localizacao.md) | SPEC-013 | Onde fica a ACEFF | `in-progress` |
@@ -160,7 +160,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-009](reviews/REV-009-restauracao-visual-aceff.md) | TASK-010 / SPEC-007 | design + código | pendente |
 | [REV-010](reviews/REV-010-jornada-formacao.md) | TASK-011 / SPEC-008 | design + código | aprovado |
 | [REV-011](reviews/REV-011-hero-navegacao.md) | TASK-012 / SPEC-009 | design + código | aprovado para a entrega local |
-| [REV-012](reviews/REV-012-sobre-aceff.md) | TASK-013 / SPEC-010 | design + código | pendente |
+| [REV-012](reviews/REV-012-sobre-aceff.md) | TASK-013 / SPEC-010 | design + código | aprovado para `b374c59` |
 | [REV-013](reviews/REV-013-metodologia.md) | TASK-014 / SPEC-011 | design + código | pendente |
 | [REV-014](reviews/REV-014-matricula.md) | TASK-015 / SPEC-012 | design + código | pendente |
 | [REV-015](reviews/REV-015-localizacao.md) | TASK-016 / SPEC-013 | design + código | pendente |
@@ -267,6 +267,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-25 | Implementação local do cabeçalho, navegação, Hero e faixa com QA visual em 12 resoluções | [TASK-012](tasks/TASK-012-hero-navegacao.md) · [Auditoria](docs/audits/HERO_NAVIGATION_REFACTOR.md) |
 | 2026-11-25 | G5 aprovado para a entrega local da TASK-012 | [REV-011](reviews/REV-011-hero-navegacao.md) |
 | 2026-11-25 | Refatoração local de Sobre com os idealizadores, os pilares e as fotos do acervo. QA da seção concluído. | [TASK-013](tasks/TASK-013-sobre-aceff.md) · [REV-012](reviews/REV-012-sobre-aceff.md) |
+| 2026-11-25 | G5 aprovado para a TASK-013, integrada em `b374c59` com CI e Quality verdes na `main` | [REV-012](reviews/REV-012-sobre-aceff.md) |
 | 2026-11-25 | Refatoração local da Metodologia com foto autorizada para a seção e QA responsivo registrado | [TASK-014](tasks/TASK-014-metodologia.md) · [REV-013](reviews/REV-013-metodologia.md) |
 | 2026-11-25 | Refatoração local de Interesse em matrícula com encaminhamento ao Instagram e cópia de mensagem | [TASK-015](tasks/TASK-015-matricula.md) · [REV-014](reviews/REV-014-matricula.md) |
 | 2026-11-25 | Refatoração local de Onde fica a ACEFF com dois polos e mapa interativo | [TASK-016](tasks/TASK-016-localizacao.md) · [REV-015](reviews/REV-015-localizacao.md) |

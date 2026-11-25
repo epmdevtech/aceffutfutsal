@@ -2,7 +2,7 @@
 
 ```yaml
 id: SPEC-010
-status: approved
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-25
@@ -21,3 +21,5 @@ related: [TASK-013]
 | CA-05 | Manter as demais seções, configurações e ativos. Fazer a entrega local, com evidências de Playwright e revisão humana pendente. |
 
 G3 registrado a partir do pedido explícito de implementação do brief de Elessandro / EPMDEVTECH. A confirmação de direitos de imagem para a publicação desta composição permanece pendente. A orientação específica de composição substitui a orientação de proporção integral do DESIGN-006 somente para as três fotos em `#sobre`.
+
+Aceite G5 da entrega integrada registrado na [REV-012](../reviews/REV-012-sobre-aceff.md).
