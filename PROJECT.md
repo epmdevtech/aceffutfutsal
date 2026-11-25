@@ -108,6 +108,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-008](specs/SPEC-008-jornada-formacao.md) | Jornada interativa de formação esportiva | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-009](specs/SPEC-009-hero-navegacao.md) | Hero e navegação institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-010](specs/SPEC-010-sobre-aceff.md) | Refatoração editorial da seção Sobre a ACEFF | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-011](specs/SPEC-011-metodologia.md) | Refatoração editorial de Como se aprende futsal | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -128,6 +129,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-011](tasks/TASK-011-jornada-formacao.md) | SPEC-008 | Jornada de formação esportiva e consulta por categoria | `done` |
 | [TASK-012](tasks/TASK-012-hero-navegacao.md) | SPEC-009 | Hero e navegação institucional | `done` |
 | [TASK-013](tasks/TASK-013-sobre-aceff.md) | SPEC-010 | Sobre a ACEFF e idealizadores | `in-progress` |
+| [TASK-014](tasks/TASK-014-metodologia.md) | SPEC-011 | Como se aprende futsal | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -152,6 +154,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-010](reviews/REV-010-jornada-formacao.md) | TASK-011 / SPEC-008 | design + código | aprovado |
 | [REV-011](reviews/REV-011-hero-navegacao.md) | TASK-012 / SPEC-009 | design + código | aprovado para a entrega local |
 | [REV-012](reviews/REV-012-sobre-aceff.md) | TASK-013 / SPEC-010 | design + código | pendente |
+| [REV-013](reviews/REV-013-metodologia.md) | TASK-014 / SPEC-011 | design + código | pendente |
 
 ---
 
@@ -254,6 +257,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-25 | Implementação local do cabeçalho, navegação, Hero e faixa com QA visual em 12 resoluções | [TASK-012](tasks/TASK-012-hero-navegacao.md) · [Auditoria](docs/audits/HERO_NAVIGATION_REFACTOR.md) |
 | 2026-11-25 | G5 aprovado para a entrega local da TASK-012 | [REV-011](reviews/REV-011-hero-navegacao.md) |
 | 2026-11-25 | Refatoração local de Sobre com os idealizadores, os pilares e as fotos do acervo. QA da seção concluído. | [TASK-013](tasks/TASK-013-sobre-aceff.md) · [REV-012](reviews/REV-012-sobre-aceff.md) |
+| 2026-11-25 | Refatoração local da Metodologia com foto autorizada para a seção e QA responsivo registrado | [TASK-014](tasks/TASK-014-metodologia.md) · [REV-013](reviews/REV-013-metodologia.md) |
 
 ---
 

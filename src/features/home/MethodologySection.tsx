@@ -1,5 +1,7 @@
 import React from 'react';
+import { ArrowRight } from 'lucide-react';
 import { institutionalPhotos } from '../../data/photo-frames';
+import './methodology.css';
 
 const trainingTopics = [
   {
@@ -25,48 +27,53 @@ const trainingTopics = [
   }
 ];
 
-export const MethodologySection: React.FC = () => {
-  return (
-    <section className="border-t border-line bg-surface py-16 md:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-2 lg:items-start lg:gap-16">
-          <div>
-            <h2 className="text-3xl font-black tracking-tight sm:text-4xl md:text-5xl">
-              Como se aprende futsal
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-muted">
-              A formação pelo futsal reúne prática com a bola, leitura de jogo e
-              convivência em equipe.
-            </p>
+export const MethodologySection: React.FC = () => (
+  <section className="aceff-methodology" aria-labelledby="methodology-title">
+    <div className="aceff-methodology__inner">
+      <header className="aceff-methodology__intro">
+        <div>
+          <p className="aceff-methodology__eyebrow">Metodologia</p>
+          <h2 id="methodology-title">
+            Como se aprende <span>futsal</span>
+          </h2>
+        </div>
+        <p className="aceff-methodology__lead">
+          A formação pelo futsal reúne prática com a bola, leitura de jogo e
+          convivência em equipe.
+        </p>
+      </header>
 
-            <dl className="mt-7">
-              {trainingTopics.map(({ title, description }) => (
-                <div key={title} className="border-t border-line py-3">
-                  <dt className="font-bold">{title}</dt>
-                  <dd className="mt-1 text-sm text-muted">{description}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
+      <div className="aceff-methodology__content">
+        <ol className="aceff-methodology__pillars" role="list">
+          {trainingTopics.map(({ title, description }, index) => (
+            <li key={title} className="aceff-methodology__pillar">
+              <span className="aceff-methodology__number" aria-hidden="true">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </li>
+          ))}
+        </ol>
 
-          <div className="space-y-6">
-            <img
-              {...institutionalPhotos.coaching}
-              alt="Treinador da ACEFF Futsal orientando atletas na quadra"
-              className="block h-auto w-full max-w-[23rem]"
-              loading="lazy"
-            />
-
-            <div className="border-t border-line pt-4">
-              <h3 className="font-bold">Treinos em Toledo</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted">
-                Consulte a ACEFF para saber como são as atividades e quais
-                turmas estão disponíveis.
-              </p>
-            </div>
-          </div>
+        <div className="aceff-methodology__training">
+          <img
+            {...institutionalPhotos.groupTraining}
+            className="aceff-methodology__photo"
+            sizes="(min-width: 1288px) 440px, (min-width: 768px) 36vw, (min-width: 488px) 440px, calc(100vw - 48px)"
+            alt="Treinador da ACEFF orienta os atletas reunidos junto à quadra"
+            loading="lazy"
+          />
+          <h3>Treinos em Toledo</h3>
+          <p>
+            Consulte a ACEFF para saber como são as atividades e quais turmas
+            estão disponíveis.
+          </p>
+          <a href="#formacao">
+            Ver etapas por idade <ArrowRight size={16} aria-hidden="true" />
+          </a>
         </div>
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);

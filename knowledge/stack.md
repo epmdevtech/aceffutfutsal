@@ -92,3 +92,5 @@ O cabeçalho reutiliza os destinos da home e os organiza em navegação principa
 | `VITE_SITE_URL` | URL canônica para SEO e Open Graph | Opcional. Padrão `https://aceffutfutsal.com.br` |
 | `CLOUDFLARE_API_TOKEN` | Token de deploy Cloudflare no CI/CD | Sim (no GitHub Secrets) |
 | `CLOUDFLARE_ACCOUNT_ID` | ID da conta Cloudflare no CI/CD | Sim (no GitHub Secrets) |
+
+A Metodologia reutiliza o ativo responsivo `groupTraining` com recorte local de 22:27. O CTA usa a âncora `#formacao` e o comportamento de rolagem global. A autorização da fotografia se aplica à composição registrada na [REV-013](../reviews/REV-013-metodologia.md).

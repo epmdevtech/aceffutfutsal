@@ -27,7 +27,7 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
     await page.setViewportSize({ width, height });
     const layout = await page.evaluate(async () => {
       const selector =
-        'main #hero img, main #sobre img, main img[src$="treinador-orientacao.webp"]';
+        'main #hero img, main #sobre img, main .aceff-methodology__photo';
       const photos = [...document.querySelectorAll<HTMLImageElement>(selector)];
       await Promise.all(
         photos.map((image) => {
@@ -113,24 +113,21 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
             offsetY + bottom * height <= box.height + 1
         };
       });
+      const trainingPhoto = photos.at(-1)!;
+      const trainingFrame = trainingPhoto.getBoundingClientRect();
       return {
         count: photos.length,
+        trainingRatio: trainingFrame.width / trainingFrame.height,
+        trainingFit: getComputedStyle(trainingPhoto).objectFit,
         overlapsFaces,
         subjectsVisible,
         overflow: document.documentElement.scrollWidth > window.innerWidth,
-        aboutPhotos,
-        ratios: photos
-          .slice(1)
-          .filter((photo) => !photo.closest('#sobre'))
-          .map((image) => {
-            const box = image.getBoundingClientRect();
-            return Math.abs(
-              box.width / box.height - image.naturalWidth / image.naturalHeight
-            );
-          })
+        aboutPhotos
       };
     });
     expect(layout.count, `viewport ${width}`).toBe(5);
+    expect(layout.trainingRatio).toBeCloseTo(22 / 27, 2);
+    expect(layout.trainingFit).toBe('cover');
     expect(layout.overlapsFaces, `viewport ${width}`).toBe(false);
     expect(layout.subjectsVisible, `viewport ${width}`).toBe(true);
     expect(layout.overflow, `viewport ${width}`).toBe(false);
@@ -142,7 +139,6 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
       );
       if (index > 0) expect(photo.ratio).toBeCloseTo(5 / 3, 2);
     }
-    for (const ratio of layout.ratios) expect(ratio).toBeLessThan(0.02);
   }
 });
 
