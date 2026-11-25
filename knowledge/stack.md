@@ -56,7 +56,7 @@ pnpm preview
 
 Para medir LCP, sirva o resultado de `pnpm build` com `pnpm preview` e execute o Lighthouse sobre esse ambiente. Use os perfis móvel e desktop separadamente e registre o tempo de bloqueio quando o LCP variar entre execuções. [Linha de base da REV-001](../reviews/REV-001-site-institucional.md)
 
-Nas imagens da seção Sobre, `srcSet` usa as miniaturas auditadas e os originais. `sizes` acompanha a largura das colunas. O relatório de rede do Lighthouse mostra quais arquivos o navegador escolheu em cada perfil. [Revalidação na REV-001](../reviews/REV-001-site-institucional.md)
+Em `#sobre`, `srcSet` usa as miniaturas auditadas e os WebP institucionais. `sizes` acompanha a largura das colunas. Os recortes locais usam `object-fit: cover`, com ponto focal próprio para o retrato e alinhamento superior para o treino. O teste fotográfico projeta no quadro as regiões dos rostos, do grupo e do troféu. [TASK-013](../tasks/TASK-013-sobre-aceff.md)
 
 Quando o envio substitui o formulário por uma confirmação, o foco vai para o título de confirmação. O reinício retorna ao primeiro campo. O título visível da foto no lightbox funciona como região de anúncio nas mudanças por teclado. [Verificação com Orca na REV-001](../reviews/REV-001-site-institucional.md)
 

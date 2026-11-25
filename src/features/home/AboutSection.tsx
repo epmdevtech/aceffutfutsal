@@ -1,107 +1,120 @@
 import React from 'react';
 import { institutionalPhotos } from '../../data/photo-frames';
+import './about.css';
 
-export const AboutSection: React.FC = () => {
-  return (
-    <section
-      id="sobre"
-      className="py-16 md:py-20 bg-surface relative overflow-hidden border-t border-b border-line"
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Images Grid */}
-          <div className="space-y-4">
-            <figure>
-              <img
-                {...institutionalPhotos.directors}
-                sizes="(min-width: 368px) 336px, calc(100vw - 2rem)"
-                alt="Idealizadores e liderança da ACEFF Futsal em momento institucional"
-                className="block h-auto w-full max-w-[21rem]"
-                loading="lazy"
-                decoding="async"
-                fetchPriority="low"
-              />
+const founders = ['Ironei', 'Joel'];
 
-              <figcaption className="mt-2 text-sm text-muted">
-                Idealizadores e comunidade da ACEFF Futsal.
-              </figcaption>
-            </figure>
+const pillars = [
+  {
+    number: '01',
+    title: 'Formação integral',
+    description:
+      'Fundamentos do futsal, respeito às regras e convivência em equipe.'
+  },
+  {
+    number: '02',
+    title: 'Integração familiar',
+    description:
+      'Pais e responsáveis podem acompanhar as atividades dos atletas.'
+  },
+  {
+    number: '03',
+    title: 'Futsal em Toledo',
+    description: 'Acompanhe as fotos e notícias das equipes da ACEFF.'
+  }
+];
 
-            <div className="grid grid-cols-2 items-start gap-4">
-              <img
-                {...institutionalPhotos.community}
-                sizes="(min-width: 1280px) 18rem, (min-width: 1024px) calc(25vw - 2.5rem), calc(50vw - 1.5rem)"
-                alt="Comunidade de pais, responsáveis e atletas da ACEFF Futsal reunidos"
-                className="block h-auto w-full"
-                loading="lazy"
-                decoding="async"
-                fetchPriority="low"
-              />
-              <img
-                {...institutionalPhotos.groupTraining}
-                sizes="(min-width: 1280px) 18rem, (min-width: 1024px) calc(25vw - 2.5rem), calc(50vw - 1.5rem)"
-                alt="Treinamento e instrução técnica no ginásio de futsal"
-                className="block h-auto w-full"
-                loading="lazy"
-                decoding="async"
-                fetchPriority="low"
-              />
-            </div>
-          </div>
+const scenes = [
+  {
+    photo: institutionalPhotos.community,
+    position: 'community',
+    alt: 'Grupo reunido ao redor de um troféu diante do gol do ginásio',
+    caption: 'Pais, responsáveis e atletas reunidos na quadra.'
+  },
+  {
+    photo: institutionalPhotos.groupTraining,
+    position: 'training',
+    alt: 'Treinador orienta os atletas reunidos em roda junto à quadra',
+    caption: 'Treinamento e instrução técnica no ginásio.'
+  }
+];
 
-          {/* Text Content */}
-          <div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-foreground tracking-tight leading-tight">
-              Sobre a ACEFF Futsal
-            </h2>
-            <p className="mt-6 text-muted leading-relaxed text-base sm:text-lg">
-              A ACEFF Futsal atua na formação esportiva de crianças e jovens em
-              Toledo, Paraná.
-            </p>
-            <p className="mt-4 text-base leading-relaxed text-muted">
-              As fotos registram treinos, jogos e encontros da comunidade.
-              Consulte a coordenação para conhecer as atividades.
-            </p>
+export const AboutSection: React.FC = () => (
+  <section id="sobre" className="aceff-about" aria-labelledby="sobre-title">
+    <div className="aceff-about__inner">
+      <div className="aceff-about__intro">
+        <div>
+          <p className="aceff-about__eyebrow">Sobre a ACEFF</p>
+          <h2 id="sobre-title" className="aceff-about__title">
+            Sobre a <span>ACEFF Futsal</span>
+          </h2>
+        </div>
+        <p className="aceff-about__lead">
+          A ACEFF atua na formação esportiva de crianças e jovens em Toledo,
+          Paraná, com fundamentos do futsal, respeito às regras e convivência em
+          equipe.
+        </p>
+      </div>
 
-            <div className="mt-8 space-y-4">
-              <div className="border-t border-line py-3">
-                <div>
-                  <h3 className="font-bold text-foreground text-sm uppercase">
-                    Formação Integral
-                  </h3>
-                  <p className="text-xs sm:text-sm text-muted mt-1">
-                    Fundamentos do futsal, respeito às regras e convivência em
-                    equipe.
-                  </p>
-                </div>
+      <div className="aceff-about__founders">
+        <div className="aceff-about__founders-photo">
+          <img
+            {...institutionalPhotos.directors}
+            sizes="(min-width: 1288px) 640px, (min-width: 768px) calc(52vw - 25px), calc(100vw - 40px)"
+            alt="Os dois idealizadores da ACEFF Futsal posam juntos com um troféu"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div className="aceff-about__panel">
+          <p className="aceff-about__eyebrow">Os idealizadores</p>
+          <h3 className="aceff-about__panel-title">
+            Quem idealizou a ACEFF e segue à frente dela
+          </h3>
+          <p className="aceff-about__statement">
+            Ironei e Joel são os idealizadores da ACEFF Futsal, um projeto
+            voltado à formação esportiva de crianças e jovens, valorizando o
+            aprendizado, o respeito e a convivência em equipe.
+          </p>
+
+          <dl className="aceff-about__founder-list">
+            {founders.map((name) => (
+              <div key={name}>
+                <dt>{name}</dt>
+                <dd>Idealizador da ACEFF Futsal</dd>
               </div>
-
-              <div className="border-t border-line py-3">
-                <div>
-                  <h3 className="font-bold text-foreground text-sm uppercase">
-                    Integração Familiar
-                  </h3>
-                  <p className="text-xs sm:text-sm text-muted mt-1">
-                    Pais e responsáveis podem acompanhar as atividades dos
-                    atletas.
-                  </p>
-                </div>
-              </div>
-
-              <div className="border-t border-line py-3">
-                <div>
-                  <h3 className="font-bold text-foreground text-sm uppercase">
-                    Futsal em Toledo
-                  </h3>
-                  <p className="text-xs sm:text-sm text-muted mt-1">
-                    Acompanhe as fotos e notícias das equipes da ACEFF.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+            ))}
+          </dl>
         </div>
       </div>
-    </section>
-  );
-};
+
+      <ul className="aceff-about__pillars" role="list">
+        {pillars.map(({ number, title, description }) => (
+          <li key={number}>
+            <p className="aceff-about__pillar-number" aria-hidden="true">
+              {number}
+            </p>
+            <h3>{title}</h3>
+            <p>{description}</p>
+          </li>
+        ))}
+      </ul>
+
+      <div className="aceff-about__scenes">
+        {scenes.map(({ photo, position, alt, caption }) => (
+          <figure key={position} className={`aceff-about__scene--${position}`}>
+            <img
+              {...photo}
+              sizes="(min-width: 1288px) 604px, (min-width: 768px) calc(50vw - 40px), calc(100vw - 40px)"
+              alt={alt}
+              loading="lazy"
+              decoding="async"
+            />
+            <figcaption>{caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+);

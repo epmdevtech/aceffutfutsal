@@ -79,23 +79,69 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
             faces.bottom > rect.top
         );
       });
+      // Normalized bounds marked on the About sources: faces and trophy,
+      // the assembled community, and the heads around the coach.
+      const aboutSubjects = [
+        [0.34, 0.27, 0.67, 0.62],
+        [0.04, 0.33, 0.95, 0.79],
+        [0.04, 0.035, 0.92, 0.33]
+      ];
+      const aboutPhotos = [
+        ...document.querySelectorAll<HTMLImageElement>('#sobre img')
+      ].map((photo, index) => {
+        const box = photo.getBoundingClientRect();
+        const { objectFit, objectPosition } = getComputedStyle(photo);
+        const [x, y] = objectPosition
+          .split(' ')
+          .map((position) => Number.parseFloat(position) / 100);
+        const scale = Math.max(
+          box.width / photo.naturalWidth,
+          box.height / photo.naturalHeight
+        );
+        const width = photo.naturalWidth * scale;
+        const height = photo.naturalHeight * scale;
+        const offsetX = (box.width - width) * x;
+        const offsetY = (box.height - height) * y;
+        const [left, top, right, bottom] = aboutSubjects[index];
+        return {
+          objectFit,
+          ratio: box.width / box.height,
+          subjectsVisible:
+            offsetX + left * width >= -1 &&
+            offsetY + top * height >= -1 &&
+            offsetX + right * width <= box.width + 1 &&
+            offsetY + bottom * height <= box.height + 1
+        };
+      });
       return {
         count: photos.length,
         overlapsFaces,
         subjectsVisible,
         overflow: document.documentElement.scrollWidth > window.innerWidth,
-        ratios: photos.slice(1).map((image) => {
-          const box = image.getBoundingClientRect();
-          return Math.abs(
-            box.width / box.height - image.naturalWidth / image.naturalHeight
-          );
-        })
+        aboutPhotos,
+        ratios: photos
+          .slice(1)
+          .filter((photo) => !photo.closest('#sobre'))
+          .map((image) => {
+            const box = image.getBoundingClientRect();
+            return Math.abs(
+              box.width / box.height - image.naturalWidth / image.naturalHeight
+            );
+          })
       };
     });
     expect(layout.count, `viewport ${width}`).toBe(5);
     expect(layout.overlapsFaces, `viewport ${width}`).toBe(false);
     expect(layout.subjectsVisible, `viewport ${width}`).toBe(true);
     expect(layout.overflow, `viewport ${width}`).toBe(false);
+    expect(layout.aboutPhotos, `viewport ${width}`).toHaveLength(3);
+    for (const [index, photo] of layout.aboutPhotos.entries()) {
+      expect(photo.objectFit).toBe('cover');
+      expect(photo.subjectsVisible, `foto ${index + 1} em ${width}px`).toBe(
+        true
+      );
+      if (index > 0) expect(photo.ratio).toBeCloseTo(5 / 3, 2);
+    }
     for (const ratio of layout.ratios) expect(ratio).toBeLessThan(0.02);
   }
 });
