@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { getGallery } from '../../scripts/gallery';
+import { getFormationMedia, getGallery } from '../../scripts/gallery';
 import { galleryItems } from '../../src/data/gallery';
 import { GALLERY_CATEGORIES } from '../../src/content/schemas/gallery';
 
@@ -26,15 +26,25 @@ test('build público filtra a galeria e mantém a âncora editorial', async ({
     .filter((file) => file.endsWith('.js'))
     .map((file) => readFileSync(`dist/assets/${file}`, 'utf-8'))
     .join('\n');
+  const formation = new Set(
+    getFormationMedia('production').photos.map(({ id }) => id)
+  );
   for (const photo of galleryItems.filter(
     ({ publicationApproved }) => !publicationApproved
   )) {
-    expect(html).not.toContain(photo.alt);
-    expect(bundle).not.toContain(photo.alt);
-    expect(existsSync('dist' + photo.thumbnailSmall)).toBe(false);
+    await expect(section.getByAltText(photo.alt, { exact: true })).toHaveCount(
+      0
+    );
+    const usedInFormation = formation.has(photo.id);
+    if (!usedInFormation) {
+      expect(html).not.toContain(photo.alt);
+      expect(bundle).not.toContain(photo.alt);
+    }
+    expect(existsSync('dist' + photo.thumbnailSmall)).toBe(usedInFormation);
     for (const field of ['src', 'thumbnail'] as const) {
+      const shared = photo.sharedAssets?.includes(field) ?? false;
       expect(existsSync('dist' + photo[field])).toBe(
-        photo.sharedAssets?.includes(field) ?? false
+        shared || (usedInFormation && field === 'thumbnail')
       );
     }
   }

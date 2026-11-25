@@ -6,10 +6,11 @@ import { loadEnv } from 'vite';
 import { formatDate } from '../src/lib/utils';
 import { publishedPosts } from '../src/data/posts';
 import { HeroSection } from '../src/features/home/HeroSection';
+import { FormationSection } from '../src/features/home/FormationSection';
 import { SponsorsSection } from '../src/features/home/SponsorsSection';
 import { GallerySection } from '../src/features/home/GallerySection';
 import { PostCover } from '../src/features/blog/PostCover';
-import { getGallery } from './gallery';
+import { getFormationMedia, getGallery } from './gallery';
 import { copySponsorPreviewAssets, getSponsorWall } from './sponsor-wall';
 import { previewModes } from './preview-modes';
 
@@ -90,6 +91,7 @@ function generateStaticPages(): void {
             <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a ACEFF pelo Instagram</a>
           </nav>
         </section>
+        ${renderToStaticMarkup(createElement(FormationSection, { media: getFormationMedia(mode) }))}
         ${renderToStaticMarkup(createElement(GallerySection, { gallery }))}
         ${renderToStaticMarkup(createElement(SponsorsSection, { wall: sponsorWall }))}
       </main>

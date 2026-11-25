@@ -72,6 +72,8 @@ O inventário editorial da galeria é mantido em `src/data/gallery.ts`. O script
 
 Use `pnpm build:prototype` e `pnpm preview:prototype` para conferir o catálogo de revisão e as artes de `build/sponsor-input` na mesma prévia em loopback. `gallery-demo` e `sponsor-demo` também permitem conferir cada superfície isoladamente. O Wrangler publica `dist`. [Auditoria de restauração visual](../docs/audits/PREMIUM_VISUAL_RESTORATION.md)
 
+A seção `#formacao` usa as seis fotos da jornada autorizadas em `src/data/categories.ts`. O build inclui as variantes WebP aprovadas para Formação e aplica a elegibilidade própria da galeria. O mesmo arquivo fornece os rótulos da jornada e do formulário. O CTA usa `#matricula` com a categoria selecionada. [TASK-011](../tasks/TASK-011-jornada-formacao.md)
+
 As dimensões e variantes das fotos institucionais ficam em `src/data/photo-frames.ts`. O hero usa variantes responsivas da equipe premiada, e a capa integral da notícia é renderizada pelo mesmo componente em React e SSG. [TASK-010](../tasks/TASK-010-restauracao-visual-aceff.md)
 
 O cabeçalho reutiliza os destinos da home e os organiza em navegação principal, menu Mais e painel móvel. A faixa do Hero recebe três valores editoriais. A fotografia de destaque usa variantes WebP locais e a família Barlow Condensed, servida localmente sob licença OFL, é restrita aos elementos de exibição. [TASK-012](../tasks/TASK-012-hero-navegacao.md)

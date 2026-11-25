@@ -105,6 +105,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-005](specs/SPEC-005-galeria-editorial.md) | Consolidação da galeria editorial esportiva | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-006](specs/SPEC-006-enquadramento-fotografico.md) | Enquadramento fotográfico responsivo | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-007](specs/SPEC-007-restauracao-visual-aceff.md) | Restauração da direção de arte da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-008](specs/SPEC-008-jornada-formacao.md) | Jornada interativa de formação esportiva | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-009](specs/SPEC-009-hero-navegacao.md) | Hero e navegação institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
@@ -123,6 +124,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-008](tasks/TASK-008-galeria-editorial.md) | SPEC-005 | Auditoria e refatoração da galeria editorial | `in-progress` |
 | [TASK-009](tasks/TASK-009-enquadramento-fotografico.md) | SPEC-006 | Enquadramento fotográfico responsivo | `in-progress` |
 | [TASK-010](tasks/TASK-010-restauracao-visual-aceff.md) | SPEC-007 | Restauração da direção de arte e prévia combinada | `in-progress` |
+| [TASK-011](tasks/TASK-011-jornada-formacao.md) | SPEC-008 | Jornada de formação esportiva e consulta por categoria | `done` |
 | [TASK-012](tasks/TASK-012-hero-navegacao.md) | SPEC-009 | Hero e navegação institucional | `done` |
 
 ### 5.3 ADRs
@@ -145,6 +147,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-007](reviews/REV-007-galeria-editorial.md) | TASK-008 / SPEC-005 | design + código | aprovado para a composição demonstrada |
 | [REV-008](reviews/REV-008-enquadramento-fotografico.md) | TASK-009 / SPEC-006 | design + código | pendente |
 | [REV-009](reviews/REV-009-restauracao-visual-aceff.md) | TASK-010 / SPEC-007 | design + código | pendente |
+| [REV-010](reviews/REV-010-jornada-formacao.md) | TASK-011 / SPEC-008 | design + código | aprovado |
 | [REV-011](reviews/REV-011-hero-navegacao.md) | TASK-012 / SPEC-009 | design + código | aprovado para a entrega local |
 
 ---
@@ -242,6 +245,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-24 | G5 aprovado para a galeria editorial demonstrada no servidor local | [REV-007](reviews/REV-007-galeria-editorial.md) |
 | 2026-11-24 | Correção local de enquadramentos fotográficos no hero, na home, na galeria e em notícias | [Auditoria](docs/audits/IMAGE_FRAMING_AUDIT.md) |
 | 2026-11-24 | Restauração local da direção de arte, consolidação da home e prévia combinada da galeria e dos apoiadores | [Auditoria](docs/audits/PREMIUM_VISUAL_RESTORATION.md) · [REV-009](reviews/REV-009-restauracao-visual-aceff.md) |
+| 2026-11-24 | Implementação local da jornada de formação e da consulta por categoria | [Auditoria](docs/audits/FORMATION_JOURNEY.md) · [REV-010](reviews/REV-010-jornada-formacao.md) |
+| 2026-11-24 | G5 aprovado e build público local validado com seis fotos autorizadas para Formação | [REV-010](reviews/REV-010-jornada-formacao.md) · [Auditoria](docs/audits/FORMATION_JOURNEY.md) |
 | 2026-11-25 | Implementação local do cabeçalho, navegação, Hero e faixa com QA visual em 12 resoluções | [TASK-012](tasks/TASK-012-hero-navegacao.md) · [Auditoria](docs/audits/HERO_NAVIGATION_REFACTOR.md) |
 | 2026-11-25 | G5 aprovado para a entrega local da TASK-012 | [REV-011](reviews/REV-011-hero-navegacao.md) |
 

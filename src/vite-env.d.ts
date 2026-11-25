@@ -11,3 +11,4 @@ interface ImportMeta {
 
 declare const __SPONSOR_WALL__: import('./content/schemas/sponsors').SponsorWall;
 declare const __GALLERY__: import('./content/schemas/gallery').Gallery;
+declare const __FORMATION_MEDIA__: import('./data/categories').FormationMedia;

@@ -3,8 +3,14 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { AlertCircle, CheckCircle2 } from 'lucide-react';
 import { EnrollmentSchema, type EnrollmentFormData } from './enrollment-schema';
+import { categoryOption, sportCategories } from '@/data/categories';
+import type { SportCategory } from '@/data/categories';
 
-export const EnrollmentSection: React.FC = () => {
+type EnrollmentSectionProps = { consultation?: { category: SportCategory } };
+
+export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
+  consultation
+}) => {
   const [submittedWhatsAppUrl, setSubmittedWhatsAppUrl] = useState<
     string | null
   >(null);
@@ -20,10 +26,19 @@ export const EnrollmentSection: React.FC = () => {
     handleSubmit,
     formState: { errors, isSubmitting },
     reset,
-    setFocus
+    setFocus,
+    setValue
   } = useForm<EnrollmentFormData>({
     resolver: zodResolver(EnrollmentSchema)
   });
+
+  useEffect(() => {
+    if (!consultation || !hasWhatsApp) return;
+    setSubmittedWhatsAppUrl(null);
+    setValue('category', categoryOption(consultation.category), {
+      shouldValidate: true
+    });
+  }, [consultation, hasWhatsApp, setValue]);
 
   useEffect(() => {
     if (submittedWhatsAppUrl) {
@@ -79,12 +94,20 @@ _Contato pelo site da ACEFF Futsal_`;
 
         <div className="rounded-panel bg-background border border-line p-6 sm:p-10 relative overflow-hidden">
           {!hasWhatsApp ? (
-            <a
-              href="https://www.instagram.com/aceffutfutsal/"
-              className="action-primary px-6 py-3 text-sm"
-            >
-              Fale com a ACEFF pelo Instagram
-            </a>
+            <>
+              {consultation && (
+                <p className="mb-3 text-sm text-foreground" role="status">
+                  Categoria de interesse:{' '}
+                  {categoryOption(consultation.category)}
+                </p>
+              )}
+              <a
+                href="https://www.instagram.com/aceffutfutsal/"
+                className="action-primary px-6 py-3 text-sm"
+              >
+                Fale com a ACEFF pelo Instagram
+              </a>
+            </>
           ) : submittedWhatsAppUrl ? (
             <div className="py-8 text-center space-y-4">
               <div className="w-16 h-16 rounded-panel bg-success-surface text-success mx-auto flex items-center justify-center">
@@ -260,24 +283,14 @@ _Contato pelo site da ACEFF Futsal_`;
                     className="w-full px-4 py-3 rounded-panel bg-surface border border-line text-foreground text-sm transition-colors"
                   >
                     <option value="">Selecione uma opção</option>
-                    <option value="Sub-07 (5 a 7 anos)">
-                      Sub-07 (5 a 7 anos)
-                    </option>
-                    <option value="Sub-09 (8 e 9 anos)">
-                      Sub-09 (8 e 9 anos)
-                    </option>
-                    <option value="Sub-11 (10 e 11 anos)">
-                      Sub-11 (10 e 11 anos)
-                    </option>
-                    <option value="Sub-13 (12 e 13 anos)">
-                      Sub-13 (12 e 13 anos)
-                    </option>
-                    <option value="Sub-15 (14 e 15 anos)">
-                      Sub-15 (14 e 15 anos)
-                    </option>
-                    <option value="Sub-17 (16 e 17 anos)">
-                      Sub-17 (16 e 17 anos)
-                    </option>
+                    {sportCategories.map((category) => (
+                      <option
+                        key={category.id}
+                        value={categoryOption(category)}
+                      >
+                        {categoryOption(category)}
+                      </option>
+                    ))}
                     <option value="Dúvida geral / Orientação de turma">
                       Outro / Orientação
                     </option>

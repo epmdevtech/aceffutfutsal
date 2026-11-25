@@ -60,6 +60,9 @@ A vitrine usa uma superfície clara contínua. Uma moldura neutra de 1 px encont
 
 A home apresenta uma fotografia principal e cinco complementares quando o acervo permite. Em telas largas, a principal ocupa as duas primeiras linhas à esquerda. Duas imagens menores e uma horizontal preenchem a direita, com outras duas horizontais na base. As fotos preenchidas usam pontos focais individuais. Filtros e catálogo completo usam as proporções dos arquivos. Categorias usam rótulos tipográficos e uma linha bordô no filtro ativo. O foco aparece no botão da fotografia, e o lightbox mostra o arquivo completo sobre fundo sólido com controles de teclado. [DESIGN-007](../specs/DESIGN-007-restauracao-visual-aceff.md)
 
+## Jornada de formação esportiva
+
+O cabeçalho e o nome da categoria usam serifa local. Três fases e seis controles compartilham uma linha horizontal. O ponto ativo combina anel, tamanho e centro preenchido. A seleção abre um painel em vinho com imagem na primeira região, número contornado e CTA em superfície clara. A foto depende da autorização de uso e usa um ponto focal por etapa. Em telas estreitas, imagem e texto ficam empilhados na mesma composição. [DESIGN-008](../specs/DESIGN-008-jornada-formacao.md)
 
 ## Cabeçalho e Hero institucional
 

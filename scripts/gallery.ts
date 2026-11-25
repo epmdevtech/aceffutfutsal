@@ -1,4 +1,5 @@
 import { galleryItems } from '../src/data/gallery';
+import { sportCategories, type FormationMedia } from '../src/data/categories';
 import { existsSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { includesGalleryPreview } from './preview-modes';
@@ -56,6 +57,40 @@ export function getGallery(mode: string): Gallery {
   );
 }
 
+function selectFormationMedia(
+  items: GalleryItem[],
+  demo: boolean
+): FormationMedia {
+  const inventory = new Map(items.map((photo) => [photo.id, photo]));
+  const photos = sportCategories.flatMap(({ photoId, photoApproved }) => {
+    if (!demo && !photoApproved) return [];
+    const photo = inventory.get(photoId);
+    if (!photo)
+      throw new Error(`Foto da Formação ausente no inventário: ${photoId}`);
+
+    const {
+      id,
+      alt,
+      thumbnail,
+      thumbnailSmall,
+      thumbnailWidth,
+      width,
+      height
+    } = photo;
+    return [
+      { id, alt, thumbnail, thumbnailSmall, thumbnailWidth, width, height }
+    ];
+  });
+  return { photos, demo };
+}
+
+export function getFormationMedia(mode: string): FormationMedia {
+  return selectFormationMedia(
+    GalleryInventorySchema.parse(galleryItems),
+    includesGalleryPreview(mode)
+  );
+}
+
 export function validateGallery(): void {
   for (const {
     id,
@@ -72,9 +107,16 @@ export function validateGallery(): void {
 }
 
 export function removeUnapprovedGalleryAssets(outputDir: string): void {
-  for (const photo of GalleryInventorySchema.parse(galleryItems)) {
+  const inventory = GalleryInventorySchema.parse(galleryItems);
+  const formationThumbnails = new Set(
+    selectFormationMedia(inventory, false).photos.flatMap(
+      ({ thumbnail, thumbnailSmall }) => [thumbnail, thumbnailSmall]
+    )
+  );
+  for (const photo of inventory) {
     if (photo.publicationApproved) continue;
     for (const field of ['src', 'thumbnail', 'thumbnailSmall'] as const) {
+      if (formationThumbnails.has(photo[field])) continue;
       if (field === 'thumbnailSmall' || !photo.sharedAssets?.includes(field)) {
         rmSync(join(outputDir, photo[field]), { force: true });
       }

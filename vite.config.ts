@@ -4,13 +4,18 @@ import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 import { existsSync, readFileSync } from 'node:fs';
 import { getSponsorWall } from './scripts/sponsor-wall';
-import { getGallery, removeUnapprovedGalleryAssets } from './scripts/gallery';
+import {
+  getFormationMedia,
+  getGallery,
+  removeUnapprovedGalleryAssets
+} from './scripts/gallery';
 import { includesGalleryPreview, previewModes } from './scripts/preview-modes';
 
 export default defineConfig(({ mode }) => ({
   define: {
     __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)),
-    __GALLERY__: JSON.stringify(getGallery(mode))
+    __GALLERY__: JSON.stringify(getGallery(mode)),
+    __FORMATION_MEDIA__: JSON.stringify(getFormationMedia(mode))
   },
   build: { outDir: previewModes.includes(mode) ? `build/${mode}` : 'dist' },
   plugins: [
