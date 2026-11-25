@@ -12,7 +12,7 @@ export const galleryItems: GalleryItem[] = [
     width: 1920,
     height: 1920,
     thumbnailWidth: 600,
-    publicationApproved: false,
+    publicationApproved: true,
     homeOrder: 2,
     focalPoint: [50, 42]
   },
@@ -26,7 +26,7 @@ export const galleryItems: GalleryItem[] = [
     width: 1920,
     height: 1920,
     thumbnailWidth: 600,
-    publicationApproved: false
+    publicationApproved: true
   },
   {
     id: 'atleta-destaque-2',
@@ -38,7 +38,7 @@ export const galleryItems: GalleryItem[] = [
     width: 960,
     height: 960,
     thumbnailWidth: 600,
-    publicationApproved: false
+    publicationApproved: true
   },
   {
     id: 'campeao-acefut',
@@ -51,7 +51,7 @@ export const galleryItems: GalleryItem[] = [
     height: 780,
     thumbnailWidth: 600,
     sharedAssets: ['src'],
-    publicationApproved: false
+    publicationApproved: true
   },
   {
     id: 'campeao-acefut-2',
@@ -63,7 +63,7 @@ export const galleryItems: GalleryItem[] = [
     width: 1170,
     height: 780,
     thumbnailWidth: 600,
-    publicationApproved: false,
+    publicationApproved: true,
     homeOrder: 1,
     focalPoint: [66, 42]
   },
@@ -77,7 +77,7 @@ export const galleryItems: GalleryItem[] = [
     width: 1920,
     height: 1920,
     thumbnailWidth: 600,
-    publicationApproved: false,
+    publicationApproved: true,
     homeOrder: 4,
     focalPoint: [55, 12]
   },
@@ -92,7 +92,7 @@ export const galleryItems: GalleryItem[] = [
     height: 780,
     thumbnailWidth: 600,
     sharedAssets: ['src', 'thumbnail'],
-    publicationApproved: false,
+    publicationApproved: true,
     homeOrder: 6
   },
   {
@@ -105,7 +105,7 @@ export const galleryItems: GalleryItem[] = [
     width: 1080,
     height: 1350,
     thumbnailWidth: 480,
-    publicationApproved: false,
+    publicationApproved: true,
     homeOrder: 5,
     focalPoint: [50, 65]
   },
@@ -120,7 +120,7 @@ export const galleryItems: GalleryItem[] = [
     height: 1363,
     thumbnailWidth: 475,
     sharedAssets: ['src', 'thumbnail'],
-    publicationApproved: false
+    publicationApproved: true
   },
   {
     id: 'quadra-tecnico',
@@ -133,7 +133,7 @@ export const galleryItems: GalleryItem[] = [
     height: 1920,
     thumbnailWidth: 600,
     sharedAssets: ['src', 'thumbnail'],
-    publicationApproved: false
+    publicationApproved: true
   },
   {
     id: 'treinador-time',
@@ -146,7 +146,7 @@ export const galleryItems: GalleryItem[] = [
     height: 1350,
     thumbnailWidth: 480,
     sharedAssets: ['src'],
-    publicationApproved: false
+    publicationApproved: true
   },
   {
     id: 'volta-olimpica',
@@ -159,7 +159,7 @@ export const galleryItems: GalleryItem[] = [
     height: 780,
     thumbnailWidth: 600,
     sharedAssets: ['src'],
-    publicationApproved: false,
+    publicationApproved: true,
     homeOrder: 3,
     focalPoint: [54, 50]
   }

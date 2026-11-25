@@ -114,6 +114,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-014](specs/SPEC-014-acabamentos.md) | Brasão, navegação, créditos e retorno ao topo | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-015](specs/SPEC-015-galeria-completa.md) | Masonry da galeria completa | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-016](specs/SPEC-016-equipe-identidade.md) | Equipe Aceffut e padronização institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-017](specs/SPEC-017-publicacao-conteudo.md) | Publicação de conteúdo autorizado | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -140,6 +141,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-017](tasks/TASK-017-acabamentos.md) | SPEC-014 | Quatro ajustes pontuais na Aceffut | `done` |
 | [TASK-018](tasks/TASK-018-galeria-completa.md) | SPEC-015 | Galeria completa | `in-progress` |
 | [TASK-019](tasks/TASK-019-equipe-identidade.md) | SPEC-016 | Equipe Aceffut e nome institucional | `done` |
+| [TASK-020](tasks/TASK-020-publicacao-conteudo.md) | SPEC-017 | Publicar galeria, marcas e Equipe demonstrativa | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -224,7 +226,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente e aprovada na REV-003 | EPMDEVTECH | resolvido |
 | 8 | LCP móvel simulado de 2,98 s no refinamento da TASK-005 | Alto | Verificar a meta de 2 s antes do aceite G5. [Relatório](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) | EPMDEVTECH | aberto |
 | 9 | A vitrine de apoiadores depende das artes e autorizações institucionais | Médio | Confirmar vínculos, grafias, variantes e permissões. [Inventário](docs/audits/SPONSORS_VISUAL_REFACTOR.md) | Aceffut / EPMDEVTECH | aberto |
-| 10 | A galeria editorial aguarda autorização de uso por foto | Médio | Confirmar o acervo aprovado da home e da rota completa. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | Aceffut / EPMDEVTECH | aberto |
+| 10 | A publicação da galeria dependia da autorização das fotos | Médio | Autorização concedida para as 12 fotos na SPEC-017. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | Aceffut / EPMDEVTECH | resolvido |
 | 11 | O Hero aguarda confirmação dos dados institucionais e da autorização da fotografia em destaque | Médio | Confirmar com a Aceffut antes de publicar. [REV-011](reviews/REV-011-hero-navegacao.md) | Aceffut / EPMDEVTECH | aberto |
 | 12 | A composição de Sobre aguarda confirmação dos direitos de uso das três fotos | Médio | Confirmar com a Aceffut antes de publicar, incluindo os registros com menores. [REV-012](reviews/REV-012-sobre-aceff.md) | Aceffut / EPMDEVTECH | aberto |
 

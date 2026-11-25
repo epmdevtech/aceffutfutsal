@@ -14,7 +14,7 @@ import { GallerySection } from '../src/features/home/GallerySection';
 import { PostCover } from '../src/features/blog/PostCover';
 import { getFormationMedia, getGallery } from './gallery';
 import { copySponsorPreviewAssets, getSponsorWall } from './sponsor-wall';
-import { previewModes, PROTOTYPE_MODE } from './preview-modes';
+import { previewModes } from './preview-modes';
 
 const mode =
   previewModes.find((mode) => process.argv.includes(`--${mode}`)) ??
@@ -63,7 +63,7 @@ function generateStaticPages(): void {
   const sponsorWall = getSponsorWall(mode);
   const gallery = getGallery(mode);
   copySponsorPreviewAssets(sponsorWall, DIST_DIR);
-  const team = getTeamProfiles(mode === PROTOTYPE_MODE);
+  const team = getTeamProfiles();
   const demoPhotos = team.filter(({ kind }) => kind === 'demonstrative');
   if (demoPhotos.length > 0) {
     const destination = path.join(DIST_DIR, 'images', 'team-demo');

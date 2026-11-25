@@ -1,8 +1,8 @@
-# Equipe Aceffut — prévia comercial
+# Equipe Aceffut — apresentação demonstrativa
 
-Os dez nomes, papéis, textos e retratos da prévia são fictícios. A instituição precisa fornecer o cadastro oficial e as autorizações das fotos antes de ativar a seção no build público. O catálogo `src/data/team.ts` aceita nome, retrato e respectiva procedência, função, formação, especializações, CREF quando aplicável, experiência, categorias, polo e apresentação. Preencha `officialTeam` com dados confirmados e use caminhos de imagens autorizadas em `public/images/`. O componente aceita o catálogo oficial sem o aviso demonstrativo.
+Os dez nomes, papéis, textos e retratos da prévia são fictícios. A exibição pública dos perfis fictícios foi autorizada na SPEC-017. O cadastro oficial e as autorizações dos retratos correspondentes são necessários para substituí-los. O catálogo `src/data/team.ts` aceita nome, retrato e respectiva procedência, função, formação, especializações, CREF quando aplicável, experiência, categorias, polo e apresentação. Preencha `officialTeam` com dados confirmados e use caminhos de imagens autorizadas em `public/images/`. O componente aceita o catálogo oficial sem o aviso demonstrativo.
 
-A composição fictícia está disponível no modo `prototype`. Os arquivos fontes localizados em `src/assets/team-demo/` são copiados para a prévia e ficam fora do artefato público. Não há requisições a servidores de fotos na renderização.
+Os arquivos em `src/assets/team-demo/` são copiados para o build público e para a prévia enquanto o catálogo demonstrativo estiver ativo. Não há requisições a servidores de fotos na renderização.
 
 ## Conferência editorial
 

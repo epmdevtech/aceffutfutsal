@@ -80,11 +80,11 @@ const demoTeam: TeamProfile[] = examples.map(([name, role, bio], index) => {
       src: `/images/team-demo/${id}.webp`,
       source: 'Retrato fictício gerado com OpenAI ImageGen para este projeto',
       terms: 'https://openai.com/policies/terms-of-use/',
-      usage: 'Prévia comercial da Aceffut'
+      usage: 'Apresentação institucional demonstrativa da Aceffut'
     }
   };
 });
 
-export function getTeamProfiles(prototype: boolean) {
-  return officialTeam.length > 0 || !prototype ? officialTeam : demoTeam;
+export function getTeamProfiles() {
+  return officialTeam.length > 0 ? officialTeam : demoTeam;
 }

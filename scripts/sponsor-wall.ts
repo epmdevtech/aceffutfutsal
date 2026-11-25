@@ -145,6 +145,7 @@ export function prepareSponsorWall(
         .filter(({ status }) => status === 'pending')
         .map(({ id, name }) => [id, name])
     );
+    const promoted = new Map(published.map(({ id, logo }) => [id, logo.src]));
     const usedFiles = new Set(approvedFiles);
     for (const {
       id,
@@ -153,6 +154,7 @@ export function prepareSponsorWall(
       height,
       visualWidth
     } of sponsorPreviewSchema.parse(preview.inventory)) {
+      if (promoted.get(id) === src) continue;
       const name = pending.get(id);
       if (
         !name ||

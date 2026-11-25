@@ -1,18 +1,12 @@
 import { expect, test } from '@playwright/test';
 
-const prototype = process.env.ACEFF_PROTOTYPE === '1';
 const article = '/noticias/metodologia-iniciacao-ao-rendimento';
 const oldName = /\b(?:acceffutsal|acceff|aceffutsal|aceff(?:\s+futsal)?)\b/i;
 
 test('padroniza o nome visível e os metadados e preserva o Instagram oficial', async ({
   page
 }) => {
-  for (const route of [
-    '/',
-    '/noticias',
-    article,
-    ...(prototype ? ['/galeria'] : [])
-  ]) {
+  for (const route of ['/', '/noticias', article, '/galeria']) {
     await page.goto(route);
     await expect(page.locator('.site-brand__name')).toHaveText('Aceffut');
     await expect(page).toHaveTitle(/Aceffut/);
@@ -56,7 +50,6 @@ test('padroniza o nome visível e os metadados e preserva o Instagram oficial', 
 test('exibe perfis demonstrativos no carrossel e permite navegar a partir do menu', async ({
   page
 }) => {
-  test.skip(!prototype, 'Perfis demonstrativos somente no protótipo');
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   const team = page.getByRole('region', {

@@ -20,9 +20,18 @@ export const sponsors: SponsorRecord[] = [
     role: 'Patrocinador Master',
     category: 'Energia & Tecnologia',
     instagramUrl: 'https://www.instagram.com/vertisynergygroup/',
-    status: 'pending',
-    publicationApproved: false,
-    statusNote: 'Referência institucional presente nos uniformes'
+    status: 'confirmed',
+    publicationApproved: true,
+    statusNote: 'Referência institucional presente nos uniformes',
+    logo: {
+      src: '/images/sponsors/vertys.png',
+      width: 169,
+      height: 40,
+      source: 'https://vertysgroup.com/uploads/logo-vertys.png',
+      variant: 'original',
+      visualWidth: 88,
+      approved: true
+    }
   },
   {
     id: 'primato',
@@ -31,9 +40,18 @@ export const sponsors: SponsorRecord[] = [
     role: 'Patrocinador Master',
     category: 'Agropecuária',
     instagramUrl: 'https://www.instagram.com/primatocooperativa/',
-    status: 'pending',
-    publicationApproved: false,
-    statusNote: 'Referência institucional presente nos uniformes'
+    status: 'confirmed',
+    publicationApproved: true,
+    statusNote: 'Referência institucional presente nos uniformes',
+    logo: {
+      src: '/images/sponsors/primato.png',
+      width: 1374,
+      height: 804,
+      source:
+        'https://www.primato.com.br/site/uploads/rar/20250617184643-logo-primato.png',
+      variant: 'original',
+      approved: true
+    }
   },
   {
     id: 'smel-toledo',
@@ -96,9 +114,19 @@ export const sponsors: SponsorRecord[] = [
     role: 'Apoiador Oficial',
     category: 'Energia & Tecnologia',
     instagramUrl: 'https://www.instagram.com/omegasatoficial/',
-    status: 'pending',
-    publicationApproved: false,
-    statusNote: 'Identificado em divulgações esportivas'
+    status: 'confirmed',
+    publicationApproved: true,
+    statusNote: 'Identificado em divulgações esportivas',
+    logo: {
+      src: '/images/sponsors/omegasat.png',
+      width: 311,
+      height: 46,
+      source:
+        'https://omegasat.com.br/wp-content/themes/omegasat/images/logo.png',
+      variant: 'original',
+      visualWidth: 88,
+      approved: true
+    }
   },
   {
     id: 'guidi-agropecuaria',
