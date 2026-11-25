@@ -1,64 +1,80 @@
 import React from 'react';
 import { institutionalPhotos } from '../../data/photo-frames';
 
-const formationTopics = [
+const highlights = [
   {
-    title: 'Iniciação ao rendimento',
-    description: 'Consulte as turmas por faixa etária'
+    value: '5–17',
+    label: ['anos de idade', 'atendidos']
   },
   {
-    title: 'Famílias e comunidade',
-    description: 'Acompanhe as atividades da ACEFF'
+    value: '06',
+    label: ['etapas de formação,', 'do SUB-07 ao SUB-17']
   },
   {
-    title: 'Trabalho em equipe',
-    description: 'Fundamentos e convivência em quadra'
+    value: 'PR',
+    label: ['Toledo,', 'Jardim Panorama']
   }
 ];
 
 export const HeroSection: React.FC = () => {
-  // The desktop crop and vertical space follow the team and trophy in the original.
   return (
-    <section
-      id="hero"
-      className="theme-dark relative flex min-h-[min(48rem,100svh)] items-center overflow-hidden bg-brand-dark pt-28 pb-16 sm:pt-32 lg:min-h-[max(48rem,calc(53.9vw+6rem))] lg:pt-[max(25rem,calc(25vw+6.5rem))]"
-    >
-      <div className="mx-auto w-full max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-        <div className="relative z-10">
-          <h1 className="mx-auto max-w-4xl text-balance text-4xl font-black tracking-tight text-foreground sm:text-6xl">
-            Formação no futsal em Toledo
+    <section id="hero" className="hero">
+      <div className="hero__stage">
+        <div className="hero__media">
+          <img
+            {...institutionalPhotos.hero}
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            alt="Elenco da ACEFF Futsal reunido em quadra com o troféu de campeão"
+            className="hero__image"
+            fetchPriority="high"
+            decoding="async"
+          />
+        </div>
+
+        <div className="hero__panel">
+          <p className="hero__eyebrow">ACEFF Futsal · Toledo, PR</p>
+
+          <h1 className="hero__title">
+            Do primeiro
+            <br />
+            drible à alta
+            <br />
+            competição.
           </h1>
-          <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-muted sm:text-lg">
-            Conheça a ACEFF Futsal e saiba como entrar em contato para consultar
-            as turmas.
+
+          <p className="hero__lead">
+            Formação esportiva no futsal para crianças e adolescentes de 5 a 17
+            anos, em Toledo.
           </p>
 
-          <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-            <a href="#matricula" className="action-primary px-6 py-3 text-sm">
-              Informações sobre matrículas
+          <div className="hero__actions">
+            <a
+              href="#matricula"
+              className="hero__cta action-primary"
+              data-action-icon
+            >
+              <span>Informações sobre matrículas</span>
+              <span className="hero__arrow" aria-hidden="true">
+                →
+              </span>
             </a>
-            <a href="#sobre" className="action-secondary px-6 py-3 text-sm">
+            <a href="#sobre" className="hero__link">
               Conheça a ACEFF
             </a>
           </div>
         </div>
+      </div>
 
-        <div className="pointer-events-none -mx-4 mt-8 sm:-mx-6 lg:absolute lg:inset-x-0 lg:top-[min(0px,calc(5.25rem-7.86vw))] lg:bottom-0 lg:m-0">
-          <img
-            {...institutionalPhotos.hero}
-            sizes="100vw"
-            alt="Equipe da ACEFF Futsal reunida em quadra com um troféu"
-            className="block h-auto w-full lg:min-h-full lg:object-cover lg:object-top"
-            fetchPriority="high"
-          />
-          <div className="absolute inset-0 hidden bg-brand-dark/68 lg:block" />
-        </div>
-
-        <dl className="relative z-10 mx-auto mt-8 grid max-w-4xl gap-4 border-t border-line pt-6 sm:grid-cols-3 lg:mt-12">
-          {formationTopics.map(({ title, description }) => (
-            <div key={title}>
-              <dt className="text-sm font-bold text-foreground">{title}</dt>
-              <dd className="mt-1 text-sm text-muted">{description}</dd>
+      <div className="hero-strip">
+        <dl className="hero-strip__inner">
+          {highlights.map(({ value, label }) => (
+            <div key={value} className="hero-strip__cell">
+              <dt className="hero-strip__value">{value}</dt>
+              <dd className="hero-strip__label">
+                {label.map((line) => (
+                  <span key={line}>{line}</span>
+                ))}
+              </dd>
             </div>
           ))}
         </dl>

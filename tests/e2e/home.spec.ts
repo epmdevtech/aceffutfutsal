@@ -13,14 +13,15 @@ test.describe('Página Inicial (Home)', () => {
   }) => {
     await expect(page).toHaveTitle(/ACEFF Futsal/i);
     const heroHeading = page.locator('h1');
-    await expect(heroHeading).toContainText('Formação no futsal em Toledo');
+    const visibleHeading = (await heroHeading.innerText()).replace(/\s+/g, ' ');
+    expect(visibleHeading).toMatch(/Do primeiro drible à alta competição\./i);
   });
 
   test('deve possuir navegação para as seções principais', async ({ page }) => {
     await expect(
       page
         .getByRole('banner')
-        .getByRole('link', { name: /^ACEFF Futsal Toledo • Paraná/i })
+        .getByRole('link', { name: /^ACEFF Futsal Toledo · Paraná/i })
     ).toBeVisible();
 
     const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });

@@ -38,9 +38,11 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
       const image = photos[0].getBoundingClientRect();
       const hero = document.querySelector('#hero')!.getBoundingClientRect();
       const header = document.querySelector('header')!.getBoundingClientRect();
-      // Regions marked on the 1170 × 780 source, relative to the top-aligned crop.
+      // Regions marked on the 1170 × 780 source.
       const scale = Math.max(image.width / 1170, image.height / 780);
-      const imageLeft = image.left + (image.width - 1170 * scale) / 2;
+      const positionX =
+        Number.parseFloat(getComputedStyle(photos[0]).objectPosition) / 100;
+      const imageLeft = image.left + (image.width - 1170 * scale) * positionX;
       const project = (
         left: number,
         top: number,

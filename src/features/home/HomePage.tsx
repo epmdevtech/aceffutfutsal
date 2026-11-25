@@ -10,6 +10,7 @@ import { SponsorsSection } from './SponsorsSection';
 import { EnrollmentSection } from './EnrollmentSection';
 import { FAQSection } from './FAQSection';
 import { LocationSection } from './LocationSection';
+import './hero.css';
 
 export const HomePage: React.FC = () => {
   return (

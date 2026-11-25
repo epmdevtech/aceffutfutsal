@@ -74,6 +74,8 @@ Use `pnpm build:prototype` e `pnpm preview:prototype` para conferir o catálogo 
 
 As dimensões e variantes das fotos institucionais ficam em `src/data/photo-frames.ts`. O hero usa variantes responsivas da equipe premiada, e a capa integral da notícia é renderizada pelo mesmo componente em React e SSG. [TASK-010](../tasks/TASK-010-restauracao-visual-aceff.md)
 
+O cabeçalho reutiliza os destinos da home e os organiza em navegação principal, menu Mais e painel móvel. A faixa do Hero recebe três valores editoriais. A fotografia de destaque usa variantes WebP locais e a família Barlow Condensed, servida localmente sob licença OFL, é restrita aos elementos de exibição. [TASK-012](../tasks/TASK-012-hero-navegacao.md)
+
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |
 | Local | `pnpm dev` | `http://localhost:5219` ou `http://aceffutfutsal.localhost` | Porta registrada em `PORTS.md` e Caddy |

@@ -59,3 +59,8 @@ A vitrine usa uma superfície clara contínua. Uma moldura neutra de 1 px encont
 ## Galeria editorial
 
 A home apresenta uma fotografia principal e cinco complementares quando o acervo permite. Em telas largas, a principal ocupa as duas primeiras linhas à esquerda. Duas imagens menores e uma horizontal preenchem a direita, com outras duas horizontais na base. As fotos preenchidas usam pontos focais individuais. Filtros e catálogo completo usam as proporções dos arquivos. Categorias usam rótulos tipográficos e uma linha bordô no filtro ativo. O foco aparece no botão da fotografia, e o lightbox mostra o arquivo completo sobre fundo sólido com controles de teclado. [DESIGN-007](../specs/DESIGN-007-restauracao-visual-aceff.md)
+
+
+## Cabeçalho e Hero institucional
+
+O cabeçalho branco mantém a marca oficial, a navegação principal, o menu Mais para destinos complementares e o CTA Matrículas. Em telas abaixo de 1280 px, os destinos passam ao menu móvel. O Hero usa a fotografia institucional existente, título localizado em Barlow Condensed, painel sólido bordô e uma faixa off-white com três informações. A fotografia fica sem filtros e usa enquadramento por breakpoint. Faixa etária e categorias aguardam confirmação da ACEFF antes da publicação. [DESIGN-009](../specs/DESIGN-009-hero-navegacao.md)

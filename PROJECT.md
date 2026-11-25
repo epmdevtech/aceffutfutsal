@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-11-24` |
+| Última atualização | `2026-11-25` |
 
 ---
 
@@ -105,8 +105,9 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-005](specs/SPEC-005-galeria-editorial.md) | Consolidação da galeria editorial esportiva | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-006](specs/SPEC-006-enquadramento-fotografico.md) | Enquadramento fotográfico responsivo | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-007](specs/SPEC-007-restauracao-visual-aceff.md) | Restauração da direção de arte da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-009](specs/SPEC-009-hero-navegacao.md) | Hero e navegação institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 
-O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005.
+O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
 ### 5.2 Tarefas
 
@@ -122,6 +123,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-008](tasks/TASK-008-galeria-editorial.md) | SPEC-005 | Auditoria e refatoração da galeria editorial | `in-progress` |
 | [TASK-009](tasks/TASK-009-enquadramento-fotografico.md) | SPEC-006 | Enquadramento fotográfico responsivo | `in-progress` |
 | [TASK-010](tasks/TASK-010-restauracao-visual-aceff.md) | SPEC-007 | Restauração da direção de arte e prévia combinada | `in-progress` |
+| [TASK-012](tasks/TASK-012-hero-navegacao.md) | SPEC-009 | Hero e navegação institucional | `done` |
 
 ### 5.3 ADRs
 
@@ -143,6 +145,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-007](reviews/REV-007-galeria-editorial.md) | TASK-008 / SPEC-005 | design + código | aprovado para a composição demonstrada |
 | [REV-008](reviews/REV-008-enquadramento-fotografico.md) | TASK-009 / SPEC-006 | design + código | pendente |
 | [REV-009](reviews/REV-009-restauracao-visual-aceff.md) | TASK-010 / SPEC-007 | design + código | pendente |
+| [REV-011](reviews/REV-011-hero-navegacao.md) | TASK-012 / SPEC-009 | design + código | aprovado para a entrega local |
 
 ---
 
@@ -197,6 +200,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 8 | LCP móvel simulado de 2,98 s no refinamento da TASK-005 | Alto | Verificar a meta de 2 s antes do aceite G5. [Relatório](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) | EPMDEVTECH | aberto |
 | 9 | A vitrine de apoiadores depende das artes e autorizações institucionais | Médio | Confirmar vínculos, grafias, variantes e permissões. [Inventário](docs/audits/SPONSORS_VISUAL_REFACTOR.md) | ACEFF / EPMDEVTECH | aberto |
 | 10 | A galeria editorial aguarda autorização de uso por foto | Médio | Confirmar o acervo aprovado da home e da rota completa. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | ACEFF / EPMDEVTECH | aberto |
+| 11 | O Hero aguarda confirmação dos dados institucionais e da autorização da fotografia em destaque | Médio | Confirmar com a ACEFF antes de publicar. [REV-011](reviews/REV-011-hero-navegacao.md) | ACEFF / EPMDEVTECH | aberto |
 
 ---
 
@@ -238,6 +242,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-24 | G5 aprovado para a galeria editorial demonstrada no servidor local | [REV-007](reviews/REV-007-galeria-editorial.md) |
 | 2026-11-24 | Correção local de enquadramentos fotográficos no hero, na home, na galeria e em notícias | [Auditoria](docs/audits/IMAGE_FRAMING_AUDIT.md) |
 | 2026-11-24 | Restauração local da direção de arte, consolidação da home e prévia combinada da galeria e dos apoiadores | [Auditoria](docs/audits/PREMIUM_VISUAL_RESTORATION.md) · [REV-009](reviews/REV-009-restauracao-visual-aceff.md) |
+| 2026-11-25 | Implementação local do cabeçalho, navegação, Hero e faixa com QA visual em 12 resoluções | [TASK-012](tasks/TASK-012-hero-navegacao.md) · [Auditoria](docs/audits/HERO_NAVIGATION_REFACTOR.md) |
+| 2026-11-25 | G5 aprovado para a entrega local da TASK-012 | [REV-011](reviews/REV-011-hero-navegacao.md) |
 
 ---
 
