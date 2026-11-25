@@ -19,7 +19,6 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
     { label: 'A ACEFF', href: anchor('sobre') },
     { label: 'Formação', href: anchor('formacao') },
     { label: 'Categorias', href: anchor('categorias') },
-    { label: 'Competições', href: '/campeonatos' },
     { label: 'Notícias', href: '/noticias' },
     { label: 'Galeria', href: anchor('galeria') }
   ];
@@ -106,10 +105,10 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
         <a className="site-brand" href="/">
           <img
             className="site-brand__crest"
-            src="/images/brand/logo.webp"
+            src="/images/brand/aceff-crest-v2.webp"
             alt=""
-            width="150"
-            height="150"
+            width="136"
+            height="136"
           />
           <span className="site-brand__text">
             <span className="site-brand__name">ACEFF Futsal</span>

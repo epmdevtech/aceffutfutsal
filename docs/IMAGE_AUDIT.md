@@ -42,4 +42,4 @@ Este documento detalha o inventário, catalogação e plano de uso de todas as f
    - `/images/celebrations/comemoracao-gol.webp`
 5. **Identidade Visual**:
    - `/images/brand/logo.webp` e `/images/brand/icon-acefut.jpg`
-   - `/favicon/favicon.png`
+   - `/images/brand/aceff-crest-v2.webp` e ícones de navegador gerados por `scripts/generate-brand-icons.py`

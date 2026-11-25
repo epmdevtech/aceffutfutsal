@@ -73,14 +73,14 @@ test.describe('Página Inicial (Home)', () => {
     ).toHaveCount(0);
     const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
     if (await menu.isVisible()) await menu.click();
+    await expect(page.getByRole('link', { name: 'Competições' })).toHaveCount(
+      0
+    );
     await expect(
-      page.locator('header a[href="/campeonatos"]:visible')
-    ).toBeVisible();
-    await expect(page.locator('footer a[href="/campeonatos"]')).toBeAttached();
-    await page.locator('header a[href="/campeonatos"]:visible').click();
-    await expect(
-      page.getByRole('heading', { name: 'Competições da ACEFF' })
-    ).toBeVisible();
+      page.locator(
+        'a[href="/campeonatos"], a[href="#competicoes"], a[href="/#competicoes"]'
+      )
+    ).toHaveCount(0);
   });
 
   test('abre o Instagram oficial da ACEFF em nova aba', async ({

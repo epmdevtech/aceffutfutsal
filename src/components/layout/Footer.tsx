@@ -1,5 +1,5 @@
 import React from 'react';
-import { Instagram, MapPin, Phone, ExternalLink } from 'lucide-react';
+import { Instagram, MapPin, Phone } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
@@ -79,14 +79,6 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <a
-                  href="/campeonatos"
-                  className="hover:text-accent-hover transition-colors"
-                >
-                  Competições e Títulos
-                </a>
-              </li>
-              <li>
-                <a
                   href="/noticias"
                   className="hover:text-accent-hover transition-colors"
                 >
@@ -153,23 +145,23 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom Credits */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-4">
+        <div className="site-footer-credits pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-4">
           <p>
             © {new Date().getFullYear()} ACEFF Futsal. Todos os direitos
             reservados. Toledo – PR.
           </p>
-          <div className="flex items-center gap-1 text-muted">
-            <span>Desenvolvimento por</span>
+          <p>
+            Desenvolvido por{' '}
             <a
-              href="https://github.com/epmdevtech"
+              href="https://epmdevtech.com.br/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-accent font-bold hover:underline inline-flex items-center gap-1"
+              className="text-accent font-semibold underline-offset-4 hover:text-accent-hover hover:underline transition-colors whitespace-nowrap"
             >
               EPM DevTech
-              <ExternalLink className="w-3 h-3" />
+              <span className="sr-only"> (abre em nova aba)</span>
             </a>
-          </div>
+          </p>
         </div>
       </div>
     </footer>

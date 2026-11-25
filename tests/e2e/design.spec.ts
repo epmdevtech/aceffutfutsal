@@ -3,8 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 const publicRoutes = [
   '/',
   '/noticias',
-  '/noticias/metodologia-iniciacao-ao-rendimento',
-  '/campeonatos'
+  '/noticias/metodologia-iniciacao-ao-rendimento'
 ];
 const burgundy = 'rgb(112, 12, 18)';
 const wine = 'rgb(66, 6, 9)';

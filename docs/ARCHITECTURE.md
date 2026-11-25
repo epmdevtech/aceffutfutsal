@@ -1,6 +1,6 @@
 # Arquitetura
 
-O site ACEFF Futsal usa React, TypeScript e Vite. A home reúne conteúdo institucional, galeria, interesse em matrícula, FAQ e localização. As rotas `/noticias`, `/noticias/:slug` e `/campeonatos` são públicas. A [ADR-0002](../adr/0002-stack-frontend-ssg.md) registra a decisão de arquitetura. O [DESIGN-001](../specs/DESIGN-001-site-institucional.md) detalha os fluxos.
+O site ACEFF Futsal usa React, TypeScript e Vite. A home reúne conteúdo institucional, galeria, interesse em matrícula, FAQ e localização. As rotas `/noticias` e `/noticias/:slug` são públicas. Notícias reúne as publicações sobre competições conforme a [SPEC-014](../specs/SPEC-014-acabamentos.md). A [ADR-0002](../adr/0002-stack-frontend-ssg.md) registra a decisão de arquitetura. O [DESIGN-001](../specs/DESIGN-001-site-institucional.md) detalha os fluxos.
 
 ## Build
 

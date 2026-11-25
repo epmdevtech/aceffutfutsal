@@ -90,7 +90,6 @@ CATEGORIES = {
 os.makedirs(DOCS_DIR, exist_ok=True)
 for sub in ["hero", "matches", "championships", "celebrations", "athletes", "institutional", "sponsors", "thumbnails", "brand"]:
     os.makedirs(os.path.join(PUBLIC_IMAGES_DIR, sub), exist_ok=True)
-os.makedirs("public/favicon", exist_ok=True)
 
 audit_records = []
 
@@ -154,11 +153,6 @@ for filename in sorted(os.listdir(SOURCE_DIR)):
             narrow_name = thumb_name.replace("-thumb.webp", "-320.webp")
             thumb_img.save(os.path.join(PUBLIC_IMAGES_DIR, "thumbnails", narrow_name), "WEBP", quality=80)
 
-        # If it's icon-acefut, also save favicon
-        if filename == "icon-acefut.jpg":
-            fav = img.copy().convert("RGBA")
-            fav.resize((64, 64), Image.Resampling.LANCZOS).save("public/favicon/favicon.png", "PNG")
-
         audit_records.append({
             "original_file": filename,
             "format": img_format,
@@ -207,7 +201,7 @@ audit_md += """
    - `/images/celebrations/comemoracao-gol.webp`
 5. **Identidade Visual**:
    - `/images/brand/logo.webp` e `/images/brand/icon-acefut.jpg`
-   - `/favicon/favicon.png`
+   - `/images/brand/aceff-crest-v2.webp` e ícones de navegador gerados por `scripts/generate-brand-icons.py`
 """
 
 with open("docs/IMAGE_AUDIT.md", "w", encoding="utf-8") as f:

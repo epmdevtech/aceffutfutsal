@@ -87,7 +87,6 @@ function generateStaticPages(): void {
           <p class="mt-3 text-muted">Formação esportiva pelo futsal em Toledo, Paraná.</p>
           <nav aria-label="Links da ACEFF" class="mt-6 flex flex-wrap justify-center gap-4">
             <a class="text-accent underline" href="/noticias">Ver notícias</a>
-            <a class="text-accent underline" href="/campeonatos">Ver campeonatos</a>
             <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a ACEFF pelo Instagram</a>
           </nav>
         </section>
@@ -145,25 +144,7 @@ function generateStaticPages(): void {
     `
   });
 
-  // 3. Competições
-  pages.push({
-    route: '/campeonatos',
-    title: 'Competições e Campeonatos | ACEFF Futsal',
-    description:
-      'Consulte as publicações sobre competições da ACEFF Futsal em Toledo.',
-    canonical: `${SITE_URL}/campeonatos`,
-    image: `${SITE_URL}/images/championships/volta-olimpica.webp`,
-    imageAlt: 'Equipe da ACEFF Futsal dando volta olímpica com troféu',
-    type: 'website',
-    prerenderHtml: `
-      <main class="min-h-screen bg-background text-foreground py-16 px-4 max-w-6xl mx-auto">
-        <h1 class="text-3xl md:text-5xl font-black text-accent">Competições da ACEFF</h1>
-        <p class="mt-2 text-muted">Acompanhe as informações sobre campeonatos da ACEFF.</p>
-      </main>
-    `
-  });
-
-  // 4. Cada notícia individual pré-renderizada
+  // 3. Cada notícia individual pré-renderizada
   for (const post of publishedPosts) {
     const slug = post.frontmatter.slug;
     pages.push({
@@ -383,11 +364,6 @@ function generateStaticPages(): void {
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
-  <url>
-    <loc>${SITE_URL}/campeonatos</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
   ${
     gallery.full.length > 0 && !demo
       ? `<url>
@@ -411,7 +387,7 @@ function generateStaticPages(): void {
 
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
   console.log(
-    `✓ Sitemap gerado em ${path.relative(process.cwd(), path.join(DIST_DIR, 'sitemap.xml'))} (${publishedPosts.length + 3 + Number(gallery.full.length > 0 && !demo)} URLs).`
+    `✓ Sitemap gerado em ${path.relative(process.cwd(), path.join(DIST_DIR, 'sitemap.xml'))} (${publishedPosts.length + 2 + Number(gallery.full.length > 0 && !demo)} URLs).`
   );
 
   // Generate robots.txt
