@@ -25,6 +25,8 @@ Se a troca de branch remover e recriar `src/`, `scripts/` ou `public/`, execute 
 
 Os workflows CI e Quality validam código, build e navegador. Após G5 e aceite de release, o responsável dispara **Deploy Cloudflare** na branch `main`. O workflow repete as verificações antes de executar Wrangler.
 
+No Workers Builds conectado diretamente ao repositório, selecione a branch `main` e use `pnpm build` no comando de build e `pnpm exec wrangler deploy` no comando de deploy. O campo `packageManager` fixa pnpm 10.33.0 antes da instalação congelada. A versão padrão 9.10.0 não lê o `pnpm-workspace.yaml` atual, que usa `allowBuilds`. [Imagem de build do Cloudflare Workers](https://developers.cloudflare.com/workers/ci-cd/builds/build-image/#pnpm-version-selection)
+
 Configure o ambiente GitHub `production` com revisor responsável, variáveis públicas de build e secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`. Cadastre o domínio canônico no Worker. Após a publicação, verifique as quatro rotas públicas, as tags Open Graph de uma notícia e a URL do sitemap. Em caso de regressão, selecione o deployment anterior já validado no painel Cloudflare.
 
 As URLs canônicas não têm barra final nas páginas internas. A configuração `drop-trailing-slash` serve o `index.html` da pasta correspondente. [Documentação de roteamento do Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/#drop-trailing-slashes)
