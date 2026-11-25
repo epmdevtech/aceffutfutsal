@@ -1,125 +1,139 @@
-import React, { useState } from 'react';
-import { locationInfo } from '@/data/location';
-import { MapPin, Navigation, Copy, Check } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { ArrowRight, Copy, Navigation } from 'lucide-react';
+import { directionsUrl, locationPoints } from '@/data/location';
+import { LocationMap } from './LocationMap';
+import './location.css';
 
 export const LocationSection: React.FC = () => {
-  const [copyStatus, setCopyStatus] = useState<'idle' | 'copied' | 'error'>(
-    'idle'
-  );
+  const [activeId, setActiveId] = useState(locationPoints[0].id);
+  const [copyStatus, setCopyStatus] = useState('');
+  const selectionVersion = useRef(0);
+  const focusPanel = useRef<string | null>(null);
+  const section = useRef<HTMLElement>(null);
 
-  const handleCopy = async () => {
+  useEffect(() => {
+    if (window.location.hash !== '#localizacao') return;
+    const frame = requestAnimationFrame(() =>
+      section.current?.scrollIntoView({ block: 'start', behavior: 'instant' })
+    );
+    return () => cancelAnimationFrame(frame);
+  }, []);
+
+  function select(id: string, focus = false) {
+    if (id === activeId) return;
+    selectionVersion.current += 1;
+    setCopyStatus('');
+    if (focus) focusPanel.current = id;
+    setActiveId(id);
+  }
+
+  async function copyAddress(address: string) {
+    const version = ++selectionVersion.current;
+    setCopyStatus('');
+    let status: string;
     try {
-      await navigator.clipboard.writeText(locationInfo.formattedAddress);
-      setCopyStatus('copied');
+      await navigator.clipboard.writeText(address);
+      status = 'Endereço copiado!';
     } catch {
-      setCopyStatus('error');
+      status = 'Selecione o endereço acima para copiá-lo manualmente.';
     }
-  };
+    if (selectionVersion.current === version) setCopyStatus(status);
+  }
 
   return (
     <section
       id="localizacao"
-      className="py-16 md:py-20 bg-background relative border-t border-line"
+      ref={section}
+      className="aceff-location"
+      aria-labelledby="location-title"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Address Details */}
-          <div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-foreground tracking-tight leading-tight">
-              Onde fica a ACEFF
-            </h2>
-            <p className="mt-4 text-muted text-base leading-relaxed">
-              O endereço fica no Jardim Panorama, em Toledo, Paraná.
-            </p>
+      <div className="aceff-location__inner">
+        <div>
+          <p className="aceff-location__eyebrow">Localização</p>
+          <h2 id="location-title">Onde fica a ACEFF</h2>
+          <p className="aceff-location__lead">
+            Atendemos em dois polos em Toledo, Paraná: o endereço principal e
+            uma parceria com o Colégio Vicentino Incomar.
+          </p>
 
-            <div className="mt-8 p-6 rounded-panel bg-surface border border-line space-y-4">
-              <div className="flex items-start gap-3">
-                <MapPin className="w-6 h-6 text-accent shrink-0 mt-1" />
-                <div>
-                  <h3 className="font-bold text-foreground text-base sm:text-lg">
-                    Endereço Principal
-                  </h3>
-                  <p className="text-sm text-muted mt-1 font-medium">
-                    {locationInfo.address}
-                  </p>
-                  <p className="text-xs text-muted">
-                    {locationInfo.neighborhood}, {locationInfo.city} (
-                    {locationInfo.state})
-                  </p>
-                  <p className="text-xs text-muted mt-0.5">
-                    CEP {locationInfo.postalCode} • {locationInfo.country}
-                  </p>
-                </div>
-              </div>
-
-              {/* Action Buttons */}
-              <div className="pt-4 border-t border-line flex flex-wrap items-center gap-3">
-                <a
-                  href={locationInfo.googleMapsUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  data-action-icon
-                  className="action-primary gap-2 px-5 py-2.5 text-sm"
+          <div className="aceff-location__poles">
+            {locationPoints.map((point) => {
+              const selected = point.id === activeId;
+              const headingId = `location-${point.id}-title`;
+              return (
+                <article
+                  key={point.id}
+                  aria-labelledby={headingId}
+                  className="aceff-location__pole"
+                  data-active={selected}
                 >
-                  <Navigation className="w-4 h-4" />
-                  <span>Traçar Rota no Mapa</span>
-                </a>
-
-                <button
-                  type="button"
-                  onClick={handleCopy}
-                  data-action-icon
-                  className="action-secondary gap-2 px-5 py-2.5 text-sm"
-                >
-                  {copyStatus === 'copied' ? (
-                    <>
-                      <Check className="w-4 h-4 text-success" />
-                      <span className="text-success font-bold">
-                        Endereço copiado
-                      </span>
-                    </>
+                  <div>
+                    <p className="aceff-location__eyebrow">{point.label}</p>
+                    <h3
+                      id={headingId}
+                      tabIndex={-1}
+                      ref={(heading) => {
+                        if (heading && focusPanel.current === point.id) {
+                          focusPanel.current = null;
+                          heading.focus({ preventScroll: true });
+                        }
+                      }}
+                    >
+                      {point.title}
+                    </h3>
+                    <address>
+                      <span>{point.street}</span>
+                      {selected ? <br /> : ' · '}
+                      <span>{point.locality}</span>
+                    </address>
+                  </div>
+                  {selected ? (
+                    <div className="aceff-location__details">
+                      <p>Categorias e horários: consulte a coordenação.</p>
+                      <div className="aceff-location__actions">
+                        <a
+                          href={directionsUrl(point)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <Navigation size={16} aria-hidden="true" />
+                          Traçar rota
+                          <span className="sr-only"> (abre em nova aba)</span>
+                        </a>
+                        <button
+                          type="button"
+                          onClick={() => void copyAddress(point.fullAddress)}
+                        >
+                          <Copy size={16} aria-hidden="true" />
+                          Copiar endereço
+                        </button>
+                      </div>
+                    </div>
                   ) : (
-                    <>
-                      <Copy className="w-4 h-4 text-muted" />
-                      <span>Copiar endereço</span>
-                    </>
+                    <button
+                      className="aceff-location__select"
+                      type="button"
+                      aria-describedby={headingId}
+                      aria-controls="aceff-location-map"
+                      onClick={() => select(point.id, true)}
+                    >
+                      <ArrowRight size={20} aria-hidden="true" />
+                      Ver no mapa
+                    </button>
                   )}
-                </button>
-              </div>
-              <p
-                role="status"
-                className={
-                  copyStatus === 'error' ? 'text-sm text-muted' : 'sr-only'
-                }
-              >
-                {copyStatus === 'copied' && 'Endereço copiado.'}
-                {copyStatus === 'error' &&
-                  'Selecione o endereço acima para copiá-lo manualmente.'}
-              </p>
-            </div>
-
-            <div className="mt-6 p-4 rounded-panel bg-surface border border-line text-xs text-muted">
-              Antes de comparecer, confirme o local, a turma e o horário com a
-              coordenação.
-            </div>
+                </article>
+              );
+            })}
           </div>
-
-          {/* Map Embed or Visual Card */}
-          <div className="rounded-panel overflow-hidden border border-line bg-surface h-[420px] relative">
-            <iframe
-              title="Localização da ACEFF Futsal no Google Maps"
-              src={locationInfo.googleMapsEmbedUrl}
-              className="w-full h-full border-0"
-              allowFullScreen={false}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
-            <div className="absolute bottom-4 left-4 right-4 p-3 rounded-control bg-background border border-line text-xs text-muted flex items-center justify-between pointer-events-none">
-              <span className="font-semibold text-accent">Toledo, Paraná</span>
-              <span className="text-muted">Jardim Panorama</span>
-            </div>
-          </div>
+          <p className="aceff-location__status" role="status">
+            {copyStatus}
+          </p>
+          <p className="aceff-location__notice">
+            Antes de comparecer, confirme o local, a turma e o horário com a
+            coordenação.
+          </p>
         </div>
+        <LocationMap activeId={activeId} onSelect={select} />
       </div>
     </section>
   );

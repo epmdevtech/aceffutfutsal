@@ -96,3 +96,5 @@ O cabeçalho reutiliza os destinos da home e os organiza em navegação principa
 A Metodologia reutiliza o ativo responsivo `groupTraining` com recorte local de 22:27. O CTA usa a âncora `#formacao` e o comportamento de rolagem global. A autorização da fotografia se aplica à composição registrada na [REV-013](../reviews/REV-013-metodologia.md).
 
 Em `#matricula`, a mensagem pronta é copiada pela Clipboard API. Quando o navegador recusa a cópia, o texto é selecionado para cópia manual e a região de status anuncia a orientação. [REV-014](../reviews/REV-014-matricula.md)
+
+Em `#localizacao`, as coordenadas e os identificadores do Google Maps acompanham cada polo em `src/data/location.ts`. A base OpenStreetMap é pedida diretamente pelo navegador quando o mapa se aproxima da viewport. A seleção dos polos altera os marcadores e as ações da seção. [ADR-0003](../adr/0003-mapa-dos-polos.md) · [REV-015](../reviews/REV-015-localizacao.md)

@@ -168,16 +168,111 @@ test.describe('Página Inicial (Home)', () => {
     await expect(firstFaq).toHaveAttribute('aria-expanded', 'true');
   });
 
-  test('deve exibir endereço oficial correto na seção de localização', async ({
-    page
+  test('sincroniza os polos entre os painéis e os marcadores', async ({
+    page,
+    context
   }) => {
-    const address = page.locator('#localizacao');
+    await page.route('https://tile.openstreetmap.org/**', (route) =>
+      route.fulfill({
+        contentType: 'image/svg+xml',
+        body: '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"/>'
+      })
+    );
+    const location = page.locator('#localizacao');
+    const map = location.getByRole('region', {
+      name: 'Mapa interativo dos polos da ACEFF'
+    });
+    const panorama = location.getByRole('article', { name: 'Jardim Panorama' });
+    const incomar = location.getByRole('article', {
+      name: 'Colégio Vicentino Incomar'
+    });
+    const firstMarker = map.getByRole('button', {
+      name: 'Polo 1 · Jardim Panorama'
+    });
+    const secondMarker = map.getByRole('button', { name: 'Polo 2 · Centro' });
+
+    await expect(panorama).toHaveAttribute('data-active', 'true');
     await expect(
-      address.getByText('Av. Egydio Gerônymo Munaretto, 4000', { exact: true })
+      panorama.getByText('Av. Egydio Gerônymo Munaretto, 4000', { exact: true })
     ).toBeVisible();
-    await expect(address.getByText('CEP 85911-000')).toBeVisible();
-    await expect(
-      address.getByRole('link', { name: 'Traçar Rota no Mapa' })
-    ).toHaveAttribute('href', /maps\.google\.com/);
+    await expect(panorama.getByText(/CEP 85911-000/)).toBeVisible();
+
+    const link = panorama.getByRole('link', { name: /traçar rota/i });
+    await expect(link).toHaveAttribute('target', '_blank');
+    await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    const route = new URL((await link.getAttribute('href'))!);
+    expect(route.origin + route.pathname).toBe(
+      'https://www.google.com/maps/dir/'
+    );
+    expect(route.searchParams.get('destination')).toContain('Munaretto, 4000');
+    expect(route.searchParams.get('destination_place_id')).toBe(
+      'ChIJr1-3L4GV85QR3ZTBwqCWQVU'
+    );
+
+    await map.scrollIntoViewIfNeeded();
+    await expect(firstMarker).toHaveAttribute('aria-pressed', 'true');
+    await expect(secondMarker).toHaveAttribute('aria-pressed', 'false');
+    await incomar.getByRole('button', { name: 'Ver no mapa' }).click();
+    await expect(incomar.getByRole('heading')).toBeFocused();
+    await expect(incomar).toHaveAttribute('data-active', 'true');
+    await expect(panorama).toHaveAttribute('data-active', 'false');
+    await expect(secondMarker).toHaveAttribute('aria-pressed', 'true');
+    const incomarLink = incomar.getByRole('link', { name: /traçar rota/i });
+    const incomarRoute = new URL((await incomarLink.getAttribute('href'))!);
+    expect(incomarRoute.searchParams.get('destination')).toBe(
+      'R. Rui Barbosa, 1324 - Centro, Toledo - PR, 85900-040, Brasil'
+    );
+
+    await context.route('https://www.google.com/maps/dir/**', (route) =>
+      route.fulfill({ body: 'Destino simulado' })
+    );
+    const popup = context.waitForEvent('page');
+    await incomarLink.click();
+    const routePage = await popup;
+    await expect(routePage).toHaveURL(incomarRoute.href);
+    expect(await routePage.evaluate(() => window.opener)).toBeNull();
+    await routePage.close();
+
+    await firstMarker.click();
+    await expect(firstMarker).toHaveAttribute('aria-pressed', 'true');
+    await expect(panorama).toHaveAttribute('data-active', 'true');
+    await expect(incomar).toHaveAttribute('data-active', 'false');
+  });
+
+  test('copia o endereço do polo ativo e orienta quando a cópia falha', async ({
+    page,
+    context
+  }) => {
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    const location = page.locator('#localizacao');
+    const copy = location.getByRole('button', { name: 'Copiar endereço' });
+
+    await copy.click();
+    await expect(location.getByText('Endereço copiado!')).toHaveAttribute(
+      'role',
+      'status'
+    );
+    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
+      'Av. Egydio Gerônymo Munaretto, 4000 - Jardim Panorama, Toledo - PR, 85911-000, Brasil'
+    );
+
+    await location.getByRole('button', { name: 'Ver no mapa' }).click();
+    await copy.click();
+    await expect(location.getByText('Endereço copiado!')).toBeVisible();
+    expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
+      'R. Rui Barbosa, 1324 - Centro, Toledo - PR, 85900-040, Brasil'
+    );
+
+    await page.evaluate(() => {
+      Object.defineProperty(navigator, 'clipboard', {
+        configurable: true,
+        value: undefined
+      });
+    });
+    await copy.click();
+    await expect(location.getByText(/copiá-lo manualmente/)).toHaveAttribute(
+      'role',
+      'status'
+    );
   });
 });

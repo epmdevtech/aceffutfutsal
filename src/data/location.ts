@@ -1,27 +1,47 @@
-// src/data/location.ts
-export interface LocationInfo {
-  address: string;
-  neighborhood: string;
-  city: string;
-  state: string;
-  postalCode: string;
-  country: string;
-  formattedAddress: string;
-  googleMapsUrl: string;
-  googleMapsEmbedUrl: string;
-}
-
-export const locationInfo: LocationInfo = {
-  address: 'Av. Egydio Gerônymo Munaretto, 4000',
-  neighborhood: 'Jardim Panorama',
-  city: 'Toledo',
-  state: 'PR',
-  postalCode: '85911-000',
-  country: 'Brasil',
-  formattedAddress:
-    'Av. Egydio Gerônymo Munaretto, 4000 - Jardim Panorama, Toledo - PR, 85911-000, Brasil',
-  googleMapsUrl:
-    'https://maps.google.com/?q=Av.+Egydio+Ger%C3%B4nymo+Munaretto,+4000+-+Jardim+Panorama,+Toledo+-+PR,+85911-000',
-  googleMapsEmbedUrl:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.328731393699!2d-53.7656911!3d-24.7171926!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94f3957eb653c899%3A0x63351a0210fa0958!2sAv.%20Egydio%20Ger%C3%B4nymo%20Munaretto%2C%204000%20-%20Jardim%20Panorama%2C%20Toledo%20-%20PR%2C%2085911-000!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr'
+export type LocationPoint = {
+  id: string;
+  label: string;
+  title: string;
+  marker: string;
+  street: string;
+  locality: string;
+  fullAddress: string;
+  coordinates: readonly [latitude: number, longitude: number];
+  placeId: string;
 };
+
+export const locationPoints: readonly LocationPoint[] = [
+  {
+    id: 'panorama',
+    label: 'Polo 1 · Endereço principal',
+    title: 'Jardim Panorama',
+    marker: 'Polo 1 · Jardim Panorama',
+    street: 'Av. Egydio Gerônymo Munaretto, 4000',
+    locality: 'Jardim Panorama, Toledo (PR) · CEP 85911-000',
+    fullAddress:
+      'Av. Egydio Gerônymo Munaretto, 4000 - Jardim Panorama, Toledo - PR, 85911-000, Brasil',
+    coordinates: [-24.7548668, -53.7353916],
+    placeId: 'ChIJr1-3L4GV85QR3ZTBwqCWQVU'
+  },
+  {
+    id: 'incomar',
+    label: 'Polo 2 · Parceria',
+    title: 'Colégio Vicentino Incomar',
+    marker: 'Polo 2 · Centro',
+    street: 'R. Rui Barbosa, 1324',
+    locality: 'Centro, Toledo (PR) · CEP 85900-040',
+    fullAddress:
+      'R. Rui Barbosa, 1324 - Centro, Toledo - PR, 85900-040, Brasil',
+    coordinates: [-24.7322573, -53.7369577],
+    placeId: 'ChIJVVUFnoCV85QRyTsL0-02DHQ'
+  }
+];
+
+export function directionsUrl(point: LocationPoint) {
+  const params = new URLSearchParams({
+    api: '1',
+    destination: point.fullAddress,
+    destination_place_id: point.placeId
+  });
+  return `https://www.google.com/maps/dir/?${params}`;
+}
