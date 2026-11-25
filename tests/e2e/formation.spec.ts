@@ -123,16 +123,10 @@ test('navega por teclado e leva a seleção até o contato existente', async ({
 
   const enrollment = page.locator('#matricula');
   const category = sportCategories[sportCategories.length - 1];
-  if (process.env.VITE_WHATSAPP_NUMBER) {
-    await expect(enrollment.locator('#category')).toHaveValue(
-      categoryOption(category)
-    );
-  } else {
-    await expect(enrollment.getByRole('status')).toContainText(
-      categoryOption(category)
-    );
-    await expect(
-      enrollment.getByRole('link', { name: /Instagram/ })
-    ).toHaveAttribute('href', 'https://www.instagram.com/aceffutfutsal/');
-  }
+  await expect(
+    enrollment.getByRole('status').filter({ hasText: 'Categoria de interesse' })
+  ).toContainText(categoryOption(category));
+  await expect(
+    enrollment.getByRole('link', { name: /Instagram/ })
+  ).toHaveAttribute('href', 'https://www.instagram.com/aceffutfutsal/');
 });

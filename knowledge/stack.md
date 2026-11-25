@@ -88,9 +88,11 @@ O cabeçalho reutiliza os destinos da home e os organiza em navegação principa
 
 | Variável | Finalidade | Obrigatória |
 | --- | --- | --- |
-| `VITE_WHATSAPP_NUMBER` | Número internacional com apenas dígitos para o WhatsApp da coordenação | Opcional. O Instagram é usado quando indisponível |
+| `VITE_WHATSAPP_NUMBER` | Número internacional com apenas dígitos para o WhatsApp da coordenação | Configuração legada. A seção de matrícula encaminha ao Instagram conforme a SPEC-012 |
 | `VITE_SITE_URL` | URL canônica para SEO e Open Graph | Opcional. Padrão `https://aceffutfutsal.com.br` |
 | `CLOUDFLARE_API_TOKEN` | Token de deploy Cloudflare no CI/CD | Sim (no GitHub Secrets) |
 | `CLOUDFLARE_ACCOUNT_ID` | ID da conta Cloudflare no CI/CD | Sim (no GitHub Secrets) |
 
 A Metodologia reutiliza o ativo responsivo `groupTraining` com recorte local de 22:27. O CTA usa a âncora `#formacao` e o comportamento de rolagem global. A autorização da fotografia se aplica à composição registrada na [REV-013](../reviews/REV-013-metodologia.md).
+
+Em `#matricula`, a mensagem pronta é copiada pela Clipboard API. Quando o navegador recusa a cópia, o texto é selecionado para cópia manual e a região de status anuncia a orientação. [REV-014](../reviews/REV-014-matricula.md)

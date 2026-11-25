@@ -24,7 +24,7 @@
 
 **Nome:** aceffutfutsal
 
-**Objetivo do produto:** Site institucional profissional e blog estático para a **ACEFF Futsal** (Toledo – PR), apresentando suas atividades de formação esportiva, categorias, atletas, comissão técnica, conquistas, apoiadores, galeria de fotos reais e canal de interesse em matrículas via WhatsApp, com fluxo editorial semanal via Markdown e publicação estática na Cloudflare.
+**Objetivo do produto:** Site institucional profissional e blog estático para a **ACEFF Futsal** (Toledo – PR), apresentando suas atividades de formação esportiva, categorias, atletas, comissão técnica, conquistas, apoiadores, galeria de fotos reais e canal de interesse em matrículas via Instagram, com fluxo editorial semanal via Markdown e publicação estática na Cloudflare.
 
 **Stakeholders conhecidos:**
 
@@ -42,7 +42,7 @@
 
 | Item | Estado |
 | --- | --- |
-| Escopo do produto | Site institucional one-page com seções completas + blog estático em Markdown + SSG + Galeria interativa + Formulário WhatsApp |
+| Escopo do produto | Site institucional one-page com seções completas + blog estático em Markdown + SSG + Galeria interativa + Interesse em matrícula via Instagram |
 | Escopo da release atual | MVP institucional completo, testado, conteinerizado e automatizado via CI/CD |
 | Fora de escopo | CMS administrativo, banco de dados, login de alunos, pagamentos/mensalidades |
 
@@ -109,6 +109,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-009](specs/SPEC-009-hero-navegacao.md) | Hero e navegação institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-010](specs/SPEC-010-sobre-aceff.md) | Refatoração editorial da seção Sobre a ACEFF | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-011](specs/SPEC-011-metodologia.md) | Refatoração editorial de Como se aprende futsal | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-012](specs/SPEC-012-matricula.md) | Refatoração de Interesse em matrícula | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -130,6 +131,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-012](tasks/TASK-012-hero-navegacao.md) | SPEC-009 | Hero e navegação institucional | `done` |
 | [TASK-013](tasks/TASK-013-sobre-aceff.md) | SPEC-010 | Sobre a ACEFF e idealizadores | `in-progress` |
 | [TASK-014](tasks/TASK-014-metodologia.md) | SPEC-011 | Como se aprende futsal | `in-progress` |
+| [TASK-015](tasks/TASK-015-matricula.md) | SPEC-012 | Interesse em matrícula | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -155,6 +157,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-011](reviews/REV-011-hero-navegacao.md) | TASK-012 / SPEC-009 | design + código | aprovado para a entrega local |
 | [REV-012](reviews/REV-012-sobre-aceff.md) | TASK-013 / SPEC-010 | design + código | pendente |
 | [REV-013](reviews/REV-013-metodologia.md) | TASK-014 / SPEC-011 | design + código | pendente |
+| [REV-014](reviews/REV-014-matricula.md) | TASK-015 / SPEC-012 | design + código | pendente |
 
 ---
 
@@ -199,7 +202,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 
 | # | Descrição | Impacto | Ação | Dono | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Número oficial de WhatsApp pendente | Médio | Definir `VITE_WHATSAPP_NUMBER` com o número oficial | EPMDEVTECH | aberto |
+| 1 | Canal de interesse em matrícula dependia do número oficial de WhatsApp | Médio | A seção passou a encaminhar ao Instagram oficial. [SPEC-012](specs/SPEC-012-matricula.md) | EPMDEVTECH | resolvido |
 | 2 | Matérias sobre campeonatos e títulos em revisão editorial | Médio | Validar fatos e citações com a instituição antes de publicar | EPMDEVTECH | aberto |
 | 3 | Critérios de aprovação de SPEC não acordados | Médio | Definir aprovadores | EPMDEVTECH | resolvido |
 | 4 | Licença não definida | Baixo | Definir antes de release pública | EPMDEVTECH | aberto |
@@ -258,6 +261,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-25 | G5 aprovado para a entrega local da TASK-012 | [REV-011](reviews/REV-011-hero-navegacao.md) |
 | 2026-11-25 | Refatoração local de Sobre com os idealizadores, os pilares e as fotos do acervo. QA da seção concluído. | [TASK-013](tasks/TASK-013-sobre-aceff.md) · [REV-012](reviews/REV-012-sobre-aceff.md) |
 | 2026-11-25 | Refatoração local da Metodologia com foto autorizada para a seção e QA responsivo registrado | [TASK-014](tasks/TASK-014-metodologia.md) · [REV-013](reviews/REV-013-metodologia.md) |
+| 2026-11-25 | Refatoração local de Interesse em matrícula com encaminhamento ao Instagram e cópia de mensagem | [TASK-015](tasks/TASK-015-matricula.md) · [REV-014](reviews/REV-014-matricula.md) |
 
 ---
 

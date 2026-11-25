@@ -83,58 +83,72 @@ test.describe('Página Inicial (Home)', () => {
     ).toBeVisible();
   });
 
-  test('usa somente o canal de matrícula configurado', async ({
+  test('abre o Instagram oficial da ACEFF em nova aba', async ({
     page,
     context
   }) => {
     const enrollment = page.locator('#matricula');
-    const number = process.env.VITE_WHATSAPP_NUMBER?.trim();
+    const instagram = 'https://www.instagram.com/aceffutfutsal/';
+    const link = enrollment.getByRole('link', {
+      name: 'Fale com a ACEFF pelo Instagram'
+    });
+    await expect(link).toHaveAttribute('href', instagram);
+    await expect(link).toHaveAttribute('target', '_blank');
+    await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    await expect(enrollment.locator('form')).toHaveCount(0);
 
-    if (!number || !/^[1-9][0-9]{7,14}$/.test(number)) {
-      await expect(
-        enrollment.getByRole('link', {
-          name: 'Fale com a ACEFF pelo Instagram'
-        })
-      ).toHaveAttribute('href', 'https://www.instagram.com/aceffutfutsal/');
-      await expect(enrollment.locator('form')).toHaveCount(0);
-      return;
-    }
-
-    const submit = enrollment.getByRole('button', { name: /enviar mensagem/i });
-    await submit.click();
-    await expect(
-      enrollment.getByText(
-        'Nome do responsável deve ter pelo menos 3 caracteres'
-      )
-    ).toBeVisible();
-    await expect(enrollment.locator('#parentName')).toBeFocused();
-
-    await enrollment.locator('#parentName').fill('Responsavel Teste');
-    await enrollment.locator('#athleteName').fill('Atleta Teste');
-    await enrollment.locator('#athleteAge').fill('10');
-    await enrollment.locator('#phone').fill('00000000000');
-    await enrollment.locator('#category').selectOption({ index: 1 });
-
-    await context.route('https://wa.me/**', (route) =>
+    await context.route(instagram, (route) =>
       route.fulfill({ body: 'Destino simulado' })
     );
-    const whatsappRequest = context.waitForEvent('request', {
-      predicate: (request) => request.url().startsWith('https://wa.me/')
+    const popup = context.waitForEvent('page');
+    await link.click();
+    const instagramPage = await popup;
+    await expect(instagramPage).toHaveURL(instagram);
+    expect(await instagramPage.evaluate(() => window.opener)).toBeNull();
+    await instagramPage.close();
+  });
+
+  test('copia a mensagem integral e anuncia o resultado', async ({
+    page,
+    context
+  }) => {
+    await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    const enrollment = page.locator('#matricula');
+    const copy = enrollment.getByRole('button', { name: 'Copiar mensagem' });
+    await copy.focus();
+    await expect(copy).toBeFocused();
+    await copy.press('Enter');
+
+    await expect(enrollment.getByText('Mensagem copiada!')).toHaveAttribute(
+      'role',
+      'status'
+    );
+    const clipboard = await page.evaluate(() => navigator.clipboard.readText());
+    expect(clipboard).toBe(
+      'Olá! Tenho interesse em matricular meu filho(a) na ACEFF Futsal. Ele(a) tem [idade] anos. Quais turmas estão disponíveis? Gostaria também de saber sobre a possibilidade de realizar uma aula experimental.'
+    );
+  });
+
+  test('mantém a mensagem selecionável quando a cópia falha', async ({
+    page
+  }) => {
+    await page.evaluate(() => {
+      Object.defineProperty(navigator, 'clipboard', {
+        configurable: true,
+        value: undefined
+      });
     });
-    await submit.click();
-    const url = new URL((await whatsappRequest).url());
-    expect(url.pathname).toBe('/' + number);
-    expect(url.searchParams.get('text')).toContain('Responsavel Teste');
+    const enrollment = page.locator('#matricula');
+    await enrollment.getByRole('button', { name: 'Copiar mensagem' }).click();
     await expect(
-      enrollment.getByRole('heading', { name: /sua mensagem está pronta/i })
-    ).toBeFocused();
-    await expect(
-      enrollment.getByRole('link', { name: /abrir conversa no whatsapp/i })
-    ).toBeVisible();
-    await enrollment
-      .getByRole('button', { name: 'Preparar outra mensagem' })
-      .click();
-    await expect(enrollment.locator('#parentName')).toBeFocused();
+      enrollment.getByText('Copie a mensagem manualmente.')
+    ).toHaveAttribute('role', 'status');
+    const selection = await page.evaluate(() =>
+      window.getSelection()?.toString()
+    );
+    expect(selection).toBe(
+      await enrollment.getByText(/^Olá! Tenho interesse/).textContent()
+    );
   });
 
   test('deve expandir e recolher perguntas no FAQ', async ({ page }) => {
