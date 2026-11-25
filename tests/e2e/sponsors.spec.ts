@@ -38,7 +38,7 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
     section.getByText('Demonstração para aprovação institucional')
   ).toHaveCount(0);
   await expect(
-    section.getByRole('img', { name: 'Escudo da ACEFF Futsal' })
+    section.getByRole('img', { name: 'Escudo da Aceffut' })
   ).toBeVisible();
   await expect(section).toHaveCSS('background-color', 'rgb(247, 245, 245)');
   await expect(section).toHaveCSS('background-image', 'none');
@@ -176,7 +176,7 @@ test('centraliza as linhas e mantém a superfície única em oito larguras @spon
   await page.setContent(
     `<!doctype html><link rel="stylesheet" href="${stylesheet}">${markup}`
   );
-  const section = page.getByRole('region', { name: 'Apoiadores da ACEFF' });
+  const section = page.getByRole('region', { name: 'Apoiadores da Aceffut' });
   const list = section.getByRole('list');
   await expect(list.getByRole('img')).toHaveCount(14);
   for (const [width, columns] of [

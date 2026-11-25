@@ -9,13 +9,19 @@ import {
   getGallery,
   removeUnapprovedGalleryAssets
 } from './scripts/gallery';
-import { includesGalleryPreview, previewModes } from './scripts/preview-modes';
+import {
+  includesGalleryPreview,
+  previewModes,
+  PROTOTYPE_MODE
+} from './scripts/preview-modes';
+import { getTeamProfiles } from './src/data/team';
 
 export default defineConfig(({ mode }) => ({
   define: {
     __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)),
     __GALLERY__: JSON.stringify(getGallery(mode)),
-    __FORMATION_MEDIA__: JSON.stringify(getFormationMedia(mode))
+    __FORMATION_MEDIA__: JSON.stringify(getFormationMedia(mode)),
+    __TEAM_PROFILES__: JSON.stringify(getTeamProfiles(mode === PROTOTYPE_MODE))
   },
   build: { outDir: previewModes.includes(mode) ? `build/${mode}` : 'dist' },
   plugins: [

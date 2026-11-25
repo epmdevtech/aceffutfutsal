@@ -221,7 +221,7 @@ export function LocationMap({ activeId, onSelect }: LocationMapProps) {
         id="aceff-location-map"
         className="aceff-location-map__viewport"
         role="region"
-        aria-label="Mapa interativo dos polos da ACEFF"
+        aria-label="Mapa interativo dos polos da Aceffut"
         aria-describedby="aceff-map-keyboard"
         tabIndex={0}
         ref={viewport}

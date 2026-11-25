@@ -61,12 +61,12 @@ export const MethodologySection: React.FC = () => (
             {...institutionalPhotos.groupTraining}
             className="aceff-methodology__photo"
             sizes="(min-width: 1288px) 440px, (min-width: 768px) 36vw, (min-width: 488px) 440px, calc(100vw - 48px)"
-            alt="Treinador da ACEFF orienta os atletas reunidos junto à quadra"
+            alt="Treinador da Aceffut orienta os atletas reunidos junto à quadra"
             loading="lazy"
           />
           <h3>Treinos em Toledo</h3>
           <p>
-            Consulte a ACEFF para saber como são as atividades e quais turmas
+            Consulte a Aceffut para saber como são as atividades e quais turmas
             estão disponíveis.
           </p>
           <a href="#formacao">

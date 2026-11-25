@@ -11,12 +11,12 @@ export const Footer: React.FC = () => {
             <div className="flex items-center gap-3">
               <img
                 src="/images/brand/logo.webp"
-                alt="Escudo Oficial ACEFF Futsal"
+                alt="Escudo Oficial Aceffut"
                 className="w-12 h-12 object-contain rounded-panel border border-line"
               />
               <div>
                 <span className="font-black text-xl tracking-wider text-foreground uppercase">
-                  ACEFF <span className="text-accent font-bold">FUTSAL</span>
+                  Aceffut
                 </span>
                 <p className="text-xs text-muted font-medium tracking-wider uppercase">
                   Toledo • Paraná
@@ -58,7 +58,7 @@ export const Footer: React.FC = () => {
                   href="/#sobre"
                   className="hover:text-accent-hover transition-colors"
                 >
-                  A ACEFF e Fundadores
+                  A Aceffut e Fundadores
                 </a>
               </li>
               <li>
@@ -77,6 +77,16 @@ export const Footer: React.FC = () => {
                   Categorias de Formação
                 </a>
               </li>
+              {__TEAM_PROFILES__.length > 0 && (
+                <li>
+                  <a
+                    href="/#equipe"
+                    className="hover:text-accent-hover transition-colors"
+                  >
+                    Equipe
+                  </a>
+                </li>
+              )}
               <li>
                 <a
                   href="/noticias"
@@ -128,9 +138,9 @@ export const Footer: React.FC = () => {
             </h2>
             <p className="text-xs text-muted leading-relaxed">
               Este site institucional é uma proposta comercial e de presença
-              digital desenvolvida para a <strong>ACEFF Futsal</strong>.
-              Horários, vagas e dados específicos estão sujeitos a confirmação
-              direta com a diretoria esportiva.
+              digital desenvolvida para a <strong>Aceffut</strong>. Horários,
+              vagas e dados específicos estão sujeitos a confirmação direta com
+              a diretoria esportiva.
             </p>
             <div className="mt-4 p-3 rounded bg-surface border border-line text-xs text-muted">
               <span className="font-semibold text-accent">
@@ -147,8 +157,8 @@ export const Footer: React.FC = () => {
         {/* Bottom Credits */}
         <div className="site-footer-credits pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-4">
           <p>
-            © {new Date().getFullYear()} ACEFF Futsal. Todos os direitos
-            reservados. Toledo – PR.
+            © {new Date().getFullYear()} Aceffut. Todos os direitos reservados.
+            Toledo – PR.
           </p>
           <p>
             Desenvolvido por{' '}

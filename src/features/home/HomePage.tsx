@@ -5,6 +5,7 @@ import { HeroSection } from './HeroSection';
 import { AboutSection } from './AboutSection';
 import { FormationSection } from './FormationSection';
 import { MethodologySection } from './MethodologySection';
+import { TeamSection } from './TeamSection';
 import { GallerySection } from './GallerySection';
 import { SponsorsSection } from './SponsorsSection';
 import { EnrollmentSection } from './EnrollmentSection';
@@ -13,6 +14,7 @@ import { LocationSection } from './LocationSection';
 import type { SportCategory } from '@/data/categories';
 import './formation.css';
 import './hero.css';
+import './team.css';
 
 export const HomePage: React.FC = () => {
   const [consultation, setConsultation] = useState<{
@@ -30,6 +32,9 @@ export const HomePage: React.FC = () => {
           onConsult={(category) => setConsultation({ category })}
         />
         <MethodologySection />
+        {__TEAM_PROFILES__.length > 0 && (
+          <TeamSection profiles={__TEAM_PROFILES__} />
+        )}
         <GallerySection gallery={__GALLERY__} />
         <SponsorsSection wall={__SPONSOR_WALL__} />
         <EnrollmentSection consultation={consultation} />

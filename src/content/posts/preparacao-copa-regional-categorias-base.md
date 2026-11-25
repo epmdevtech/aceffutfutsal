@@ -1,13 +1,13 @@
 ---
 title: 'Categorias de base intensificam treinos para os próximos desafios da temporada'
 slug: 'preparacao-copa-regional-categorias-base'
-description: 'Equipes de base da ACEFF Futsal realizam treinos técnicos e amistosos de preparação com foco em integração e ritmo de jogo.'
+description: 'Equipes de base da Aceffut realizam treinos técnicos e amistosos de preparação com foco em integração e ritmo de jogo.'
 category: 'Campeonatos'
 publishedAt: '2026-11-08'
 updatedAt: '2026-11-08'
-author: 'Comunicação ACEFF Futsal'
+author: 'Comunicação Aceffut'
 cover: '/images/institutional/treino-quadra.webp'
-coverAlt: 'Atletas da ACEFF Futsal em atividade tática no ginásio de treinamento'
+coverAlt: 'Atletas da Aceffut em atividade tática no ginásio de treinamento'
 tags:
   - treinos
   - base
@@ -16,7 +16,7 @@ tags:
 status: 'draft'
 ---
 
-O ginásio de treinamentos da **ACEFF Futsal** em Toledo tem sido palco de muito suor, concentração e união. Com o calendário esportivo regional avançando, todas as categorias intensificaram as rotinas de preparação técnica e física.
+O ginásio de treinamentos da **Aceffut** em Toledo tem sido palco de muito suor, concentração e união. Com o calendário esportivo regional avançando, todas as categorias intensificaram as rotinas de preparação técnica e física.
 
 ## Foco nos Detalhes Técnicos
 
@@ -26,6 +26,6 @@ Os treinamentos recentes deram ênfase à rapidez na transição defensiva, à s
 
 ## Espírito Esportivo e Respeito
 
-Além da preparação em quadra, a comissão técnica reforça constantemente o código de conduta esportiva da ACEFF: o respeito absoluto aos árbitros, aos adversários e à torcida. Representar Toledo e a nossa camisa é um privilégio que exige responsabilidade de todos.
+Além da preparação em quadra, a comissão técnica reforça constantemente o código de conduta esportiva da Aceffut: o respeito absoluto aos árbitros, aos adversários e à torcida. Representar Toledo e a nossa camisa é um privilégio que exige responsabilidade de todos.
 
 Convidamos a todos os pais e apoiadores a continuarem acompanhando de perto os treinos e incentivando a juventude no esporte!

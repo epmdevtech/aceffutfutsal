@@ -24,7 +24,7 @@ export const HeroSection: React.FC = () => {
           <img
             {...institutionalPhotos.hero}
             sizes="(min-width: 1024px) 50vw, 100vw"
-            alt="Elenco da ACEFF Futsal reunido em quadra com o troféu de campeão"
+            alt="Elenco da Aceffut reunido em quadra com o troféu de campeão"
             className="hero__image"
             fetchPriority="high"
             decoding="async"
@@ -32,7 +32,7 @@ export const HeroSection: React.FC = () => {
         </div>
 
         <div className="hero__panel">
-          <p className="hero__eyebrow">ACEFF Futsal · Toledo, PR</p>
+          <p className="hero__eyebrow">Aceffut · Toledo, PR</p>
 
           <h1 className="hero__title">
             Do primeiro
@@ -59,7 +59,7 @@ export const HeroSection: React.FC = () => {
               </span>
             </a>
             <a href="#sobre" className="hero__link">
-              Conheça a ACEFF
+              Conheça a Aceffut
             </a>
           </div>
         </div>

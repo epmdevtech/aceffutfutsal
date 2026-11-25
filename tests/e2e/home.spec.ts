@@ -11,7 +11,7 @@ test.describe('Página Inicial (Home)', () => {
   test('deve carregar a home com título e chamadas institucionais', async ({
     page
   }) => {
-    await expect(page).toHaveTitle(/ACEFF Futsal/i);
+    await expect(page).toHaveTitle(/Aceffut/i);
     const heroHeading = page.locator('h1');
     const visibleHeading = (await heroHeading.innerText()).replace(/\s+/g, ' ');
     expect(visibleHeading).toMatch(/Do primeiro drible à alta competição\./i);
@@ -21,7 +21,7 @@ test.describe('Página Inicial (Home)', () => {
     await expect(
       page
         .getByRole('banner')
-        .getByRole('link', { name: /^ACEFF Futsal Toledo · Paraná/i })
+        .getByRole('link', { name: /^Aceffut Toledo · Paraná/i })
     ).toBeVisible();
 
     const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
@@ -62,14 +62,14 @@ test.describe('Página Inicial (Home)', () => {
 
   test('consolida as fotografias em uma seção da home', async ({ page }) => {
     await expect(
-      page.getByRole('heading', { name: 'ACEFF em imagens' })
+      page.getByRole('heading', { name: 'Aceffut em imagens' })
     ).toHaveCount(1);
     await expect(
-      page.getByRole('heading', { name: 'Atletas da ACEFF' })
+      page.getByRole('heading', { name: 'Atletas da Aceffut' })
     ).toHaveCount(0);
     await expect(page.locator('#competicoes')).toHaveCount(0);
     await expect(
-      page.getByRole('heading', { name: 'A ACEFF em quadra' })
+      page.getByRole('heading', { name: 'A Aceffut em quadra' })
     ).toHaveCount(0);
     const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
     if (await menu.isVisible()) await menu.click();
@@ -83,14 +83,14 @@ test.describe('Página Inicial (Home)', () => {
     ).toHaveCount(0);
   });
 
-  test('abre o Instagram oficial da ACEFF em nova aba', async ({
+  test('abre o Instagram oficial da Aceffut em nova aba', async ({
     page,
     context
   }) => {
     const enrollment = page.locator('#matricula');
     const instagram = 'https://www.instagram.com/aceffutfutsal/';
     const link = enrollment.getByRole('link', {
-      name: 'Fale com a ACEFF pelo Instagram'
+      name: 'Fale com a Aceffut pelo Instagram'
     });
     await expect(link).toHaveAttribute('href', instagram);
     await expect(link).toHaveAttribute('target', '_blank');
@@ -125,7 +125,7 @@ test.describe('Página Inicial (Home)', () => {
     );
     const clipboard = await page.evaluate(() => navigator.clipboard.readText());
     expect(clipboard).toBe(
-      'Olá! Tenho interesse em matricular meu filho(a) na ACEFF Futsal. Ele(a) tem [idade] anos. Quais turmas estão disponíveis? Gostaria também de saber sobre a possibilidade de realizar uma aula experimental.'
+      'Olá! Tenho interesse em matricular meu filho(a) na Aceffut. Ele(a) tem [idade] anos. Quais turmas estão disponíveis? Gostaria também de saber sobre a possibilidade de realizar uma aula experimental.'
     );
   });
 
@@ -180,7 +180,7 @@ test.describe('Página Inicial (Home)', () => {
     );
     const location = page.locator('#localizacao');
     const map = location.getByRole('region', {
-      name: 'Mapa interativo dos polos da ACEFF'
+      name: 'Mapa interativo dos polos da Aceffut'
     });
     const panorama = location.getByRole('article', { name: 'Jardim Panorama' });
     const incomar = location.getByRole('article', {

@@ -20,7 +20,7 @@ const pillars = [
   {
     number: '03',
     title: 'Futsal em Toledo',
-    description: 'Acompanhe as fotos e notícias das equipes da ACEFF.'
+    description: 'Acompanhe as fotos e notícias das equipes da Aceffut.'
   }
 ];
 
@@ -44,13 +44,13 @@ export const AboutSection: React.FC = () => (
     <div className="aceff-about__inner">
       <div className="aceff-about__intro">
         <div>
-          <p className="aceff-about__eyebrow">Sobre a ACEFF</p>
+          <p className="aceff-about__eyebrow">Sobre a Aceffut</p>
           <h2 id="sobre-title" className="aceff-about__title">
-            Sobre a <span>ACEFF Futsal</span>
+            Sobre a <span>Aceffut</span>
           </h2>
         </div>
         <p className="aceff-about__lead">
-          A ACEFF atua na formação esportiva de crianças e jovens em Toledo,
+          A Aceffut atua na formação esportiva de crianças e jovens em Toledo,
           Paraná, com fundamentos do futsal, respeito às regras e convivência em
           equipe.
         </p>
@@ -61,7 +61,7 @@ export const AboutSection: React.FC = () => (
           <img
             {...institutionalPhotos.directors}
             sizes="(min-width: 1288px) 640px, (min-width: 768px) calc(52vw - 25px), calc(100vw - 40px)"
-            alt="Os dois idealizadores da ACEFF Futsal posam juntos com um troféu"
+            alt="Os dois idealizadores da Aceffut posam juntos com um troféu"
             loading="lazy"
             decoding="async"
           />
@@ -70,19 +70,19 @@ export const AboutSection: React.FC = () => (
         <div className="aceff-about__panel">
           <p className="aceff-about__eyebrow">Os idealizadores</p>
           <h3 className="aceff-about__panel-title">
-            Quem idealizou a ACEFF e segue à frente dela
+            Quem idealizou a Aceffut e segue à frente dela
           </h3>
           <p className="aceff-about__statement">
-            Ironei e Joel são os idealizadores da ACEFF Futsal, um projeto
-            voltado à formação esportiva de crianças e jovens, valorizando o
-            aprendizado, o respeito e a convivência em equipe.
+            Ironei e Joel são os idealizadores da Aceffut, um projeto voltado à
+            formação esportiva de crianças e jovens, valorizando o aprendizado,
+            o respeito e a convivência em equipe.
           </p>
 
           <dl className="aceff-about__founder-list">
             {founders.map((name) => (
               <div key={name}>
                 <dt>{name}</dt>
-                <dd>Idealizador da ACEFF Futsal</dd>
+                <dd>Idealizador da Aceffut</dd>
               </div>
             ))}
           </dl>

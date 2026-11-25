@@ -10,7 +10,7 @@ CATEGORIES = {
     "campeao_acefut.webp": {
         "dest": ["hero/hero-champion.webp", "championships/campeao-equipe.webp"],
         "category": "Campeonatos",
-        "title": "Equipe da ACEFF com troféu",
+        "title": "Equipe da Aceffut com troféu",
         "is_hero": True,
     },
     "campeao_acefut_2.webp": {
@@ -34,7 +34,7 @@ CATEGORIES = {
     "familia_aceffut.webp": {
         "dest": ["institutional/familia-aceffut.webp"],
         "category": "Institucional",
-        "title": "Família ACEFF e Comunidade",
+        "title": "Família Aceffut e Comunidade",
         "is_hero": False,
     },
     "formaçaõ_time.jpg": {
@@ -82,7 +82,7 @@ CATEGORIES = {
     "icon-acefut.jpg": {
         "dest": ["brand/logo.webp", "brand/icon-acefut.jpg"],
         "category": "Identidade",
-        "title": "Escudo Oficial ACEFF",
+        "title": "Escudo Oficial Aceffut",
         "is_hero": False,
     }
 }
@@ -165,11 +165,11 @@ for filename in sorted(os.listdir(SOURCE_DIR)):
         })
 
 # Generate docs/IMAGE_AUDIT.md
-audit_md = """# Auditoria e Inventário de Imagens — ACEFF Futsal
+audit_md = """# Auditoria e Inventário de Imagens — Aceffut
 
 Este documento detalha o inventário, catalogação e plano de uso de todas as fotografias fornecidas no diretório local `/home/elessandro/Imagens/aceffutsal`.
 
-> **Aviso de Privacidade e Ética:** Todas as imagens envolvem atletas, treinadores e torcedores da ACEFF. As imagens originais foram mantidas intactas em seu diretório de origem. No projeto web, as imagens foram convertidas para WebP responsivo de alta qualidade com tags `alt` descritivas e respeitosas.
+> **Aviso de Privacidade e Ética:** Todas as imagens envolvem atletas, treinadores e torcedores da Aceffut. As imagens originais foram mantidas intactas em seu diretório de origem. No projeto web, as imagens foram convertidas para WebP responsivo de alta qualidade com tags `alt` descritivas e respeitosas.
 
 ## Tabela de Inventário
 

@@ -16,7 +16,7 @@ test('build público filtra a galeria e mantém a âncora editorial', async ({
 }) => {
   test.skip(demo, 'Contrato do build público');
   const response = await page.goto('/');
-  const section = page.getByRole('region', { name: 'ACEFF em imagens' });
+  const section = page.getByRole('region', { name: 'Aceffut em imagens' });
   await expect(section).toHaveAttribute('id', 'galeria');
   await expect(
     section.getByRole('button', { name: /^Ver imagem ampliada:/ })
@@ -79,7 +79,7 @@ test('prévia editorial tem fotos únicas, recortes e CTA em nove viewports @gal
     route.fulfill({ status: 200, contentType: 'text/html', body: '' })
   );
   await page.goto('/');
-  const section = page.getByRole('region', { name: 'ACEFF em imagens' });
+  const section = page.getByRole('region', { name: 'Aceffut em imagens' });
   const grid = section.getByRole('list');
   const assets = grid.locator('img');
   await expect(assets).toHaveCount(6);
@@ -158,7 +158,7 @@ test('filtra Atletas e amplia com teclado, proporção e retorno de foco @galler
 }) => {
   test.skip(!demo, 'Interações com fotos reais ocorrem na prévia');
   await page.goto('/#galeria');
-  const section = page.getByRole('region', { name: 'ACEFF em imagens' });
+  const section = page.getByRole('region', { name: 'Aceffut em imagens' });
   const group = section.getByRole('group', { name: 'Filtros da Galeria' });
   const athletes = group.getByRole('button', { name: 'Atletas' });
   await athletes.focus();
@@ -230,7 +230,7 @@ test('galeria completa abre pelo CTA, preserva rotas e entrega HTML estático @g
   await page.getByRole('link', { name: 'Ver galeria completa' }).click();
   await expect(page).toHaveURL(/\/galeria$/);
   await expect(
-    page.getByRole('heading', { level: 1, name: 'ACEFF em imagens' })
+    page.getByRole('heading', { level: 1, name: 'Aceffut em imagens' })
   ).toBeVisible();
   await expect(
     page
@@ -256,7 +256,9 @@ test('galeria completa abre pelo CTA, preserva rotas e entrega HTML estático @g
   const response = await request.get('/galeria');
   expect(response.ok()).toBe(true);
   const html = await response.text();
-  expect(html).toContain('<title>ACEFF em imagens | Galeria de fotos</title>');
+  expect(html).toContain(
+    '<title>Aceffut em imagens | Galeria de fotos</title>'
+  );
   expect(html).toContain('noindex, nofollow');
   expect(html).toContain('/galeria"');
   expect(html).toContain(photos.full[0].thumbnail);
@@ -288,7 +290,7 @@ test('galeria completa compacta as colunas e preserva a ordem do lightbox @galle
 
   try {
     await page.goto('/galeria', { waitUntil: 'domcontentloaded' });
-    const gallery = page.getByRole('region', { name: 'ACEFF em imagens' });
+    const gallery = page.getByRole('region', { name: 'Aceffut em imagens' });
     const list = gallery.getByRole('list');
     const filters = gallery.getByRole('group', { name: 'Filtros da Galeria' });
     const photosOnPage = list.locator('img');

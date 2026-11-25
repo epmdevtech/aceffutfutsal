@@ -8,14 +8,14 @@ export interface FAQItem {
 export const faqItems: FAQItem[] = [
   {
     id: 'como-conhecer',
-    question: 'Como faço para conhecer a escolinha da ACEFF Futsal?',
+    question: 'Como faço para conhecer a escolinha da Aceffut?',
     answer:
-      'Use o canal indicado na seção de matrícula para conversar com a ACEFF e consultar a disponibilidade de aula experimental.',
+      'Use o canal indicado na seção de matrícula para conversar com a Aceffut e consultar a disponibilidade de aula experimental.',
     category: 'Matrículas'
   },
   {
     id: 'onde-ocorrem-treinos',
-    question: 'Onde fica a ACEFF?',
+    question: 'Onde fica a Aceffut?',
     answer:
       'O endereço informado é Av. Egydio Gerônymo Munaretto, 4000, Jardim Panorama, Toledo (PR). Confirme com a coordenação o local da sua turma.',
     category: 'Treinos'

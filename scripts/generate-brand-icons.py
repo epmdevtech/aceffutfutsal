@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the ACEFF navigation crest and browser icons from the original JPEG."""
+"""Generate the Aceffut navigation crest and browser icons from the original JPEG."""
 
 from math import hypot
 from pathlib import Path

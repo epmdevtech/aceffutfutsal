@@ -1,6 +1,6 @@
 import type { GalleryItem } from '../content/schemas/gallery';
 
-// Categorias de formação esportiva da ACEFF Futsal.
+// Categorias de formação esportiva da Aceffut.
 // Nota: Dias, horários específicos e vagas devem ser confirmados com a coordenação via WhatsApp.
 
 export interface SportCategory {

@@ -1,6 +1,6 @@
 import type { SponsorRecord } from '../content/schemas/sponsors';
 
-// Referências históricas para revisão da ACEFF.
+// Referências históricas para revisão da Aceffut.
 export const sponsors: SponsorRecord[] = [
   {
     id: 'sicredi-progresso',

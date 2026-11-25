@@ -4,12 +4,12 @@ import { PostFrontmatterSchema, POST_CATEGORIES } from '@/content/schemas/post';
 describe('PostFrontmatterSchema', () => {
   it('deve validar um frontmatter completo e válido', () => {
     const validData = {
-      title: 'Título Válido da Notícia ACEFF',
+      title: 'Título Válido da Notícia Aceffut',
       slug: 'titulo-valido-da-noticia-aceff',
       description: 'Esta é uma descrição válida com mais de dez caracteres.',
       category: 'Campeonatos',
       publishedAt: '2026-11-23',
-      author: 'Comunicação ACEFF',
+      author: 'Comunicação Aceffut',
       cover: '/images/championships/campeao-equipe.webp',
       coverAlt: 'Descrição da fotografia da equipe',
       tags: ['futsal', 'campeonato'],

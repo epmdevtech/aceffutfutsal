@@ -17,7 +17,7 @@ test('carrega o brasão transparente e os ícones atuais', async ({
 }) => {
   await page.goto(article);
   const brand = page.getByRole('link', {
-    name: /ACEFF Futsal Toledo.*Página inicial/i
+    name: /Aceffut Toledo.*Página inicial/i
   });
   await expect(brand).toHaveAttribute('href', '/');
   const crest = brand.locator('img');
@@ -96,7 +96,7 @@ test('remove Competições e mantém Notícias e os filtros da galeria', async (
   }
   await page.goto('/noticias');
   await expect(
-    page.getByRole('heading', { name: 'Notícias da ACEFF' })
+    page.getByRole('heading', { name: 'Notícias da Aceffut' })
   ).toBeVisible();
   await expect(
     page.locator(`article a[href="${article}"]`).first()

@@ -184,7 +184,7 @@ export function FormationSection({ media, onConsult }: FormationSectionProps) {
               <a href="#matricula" onClick={() => onConsult?.(category)}>
                 Consultar vagas para {name}
               </a>
-              <p>Consulte a ACEFF para confirmar as turmas disponíveis.</p>
+              <p>Consulte a Aceffut para confirmar as turmas disponíveis.</p>
               <small>Faixas etárias e atividades de referência.</small>
             </div>
           </div>

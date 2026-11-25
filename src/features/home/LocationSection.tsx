@@ -50,7 +50,7 @@ export const LocationSection: React.FC = () => {
       <div className="aceff-location__inner">
         <div>
           <p className="aceff-location__eyebrow">Localização</p>
-          <h2 id="location-title">Onde fica a ACEFF</h2>
+          <h2 id="location-title">Onde fica a Aceffut</h2>
           <p className="aceff-location__lead">
             Atendemos em dois polos em Toledo, Paraná: o endereço principal e
             uma parceria com o Colégio Vicentino Incomar.

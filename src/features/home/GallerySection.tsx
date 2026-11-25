@@ -133,7 +133,7 @@ export function GallerySection({
             id="galeria-title"
             className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl"
           >
-            ACEFF em imagens
+            Aceffut em imagens
           </Heading>
           <p className="mt-3 text-base leading-relaxed text-muted">
             {subtitle}

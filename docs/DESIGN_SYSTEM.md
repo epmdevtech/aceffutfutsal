@@ -1,4 +1,4 @@
-# Design system da ACEFF Futsal
+# Design system da Aceffut
 
 **Estado** · Aplicado na TASK-005 após G2. Revisão final G5 pendente. [DESIGN-002](../specs/DESIGN-002-refinamento-identidade-aceff.md) · [DESIGN-001](../specs/DESIGN-001-site-institucional.md)
 
@@ -54,7 +54,7 @@ As razões usam a luminância relativa das cores sólidas conforme WCAG. No cód
 
 ## Mural de apoiadores
 
-A vitrine usa uma superfície clara contínua. Uma moldura neutra de 1 px encontra o título bordô no topo e o escudo da ACEFF na base. As artes são distribuídas em linhas centralizadas de 2, 3, 4 ou 5 marcas. Cada arte usa proporções próprias, área óptica limitada, `object-fit: contain`, dimensões explícitas e carregamento lazy. Destinos oficiais validados recebem links com foco visível e nome acessível pela marca. [DESIGN-004](../specs/DESIGN-004-vitrine-de-apoiadores.md)
+A vitrine usa uma superfície clara contínua. Uma moldura neutra de 1 px encontra o título bordô no topo e o escudo da Aceffut na base. As artes são distribuídas em linhas centralizadas de 2, 3, 4 ou 5 marcas. Cada arte usa proporções próprias, área óptica limitada, `object-fit: contain`, dimensões explícitas e carregamento lazy. Destinos oficiais validados recebem links com foco visível e nome acessível pela marca. [DESIGN-004](../specs/DESIGN-004-vitrine-de-apoiadores.md)
 
 ## Galeria editorial
 
@@ -66,4 +66,4 @@ O cabeçalho e o nome da categoria usam serifa local. Três fases e seis control
 
 ## Cabeçalho e Hero institucional
 
-O cabeçalho branco mantém a marca oficial, a navegação principal, o menu Mais para destinos complementares e o CTA Matrículas. Em telas abaixo de 1280 px, os destinos passam ao menu móvel. O Hero usa a fotografia institucional existente, título localizado em Barlow Condensed, painel sólido bordô e uma faixa off-white com três informações. A fotografia fica sem filtros e usa enquadramento por breakpoint. Faixa etária e categorias aguardam confirmação da ACEFF antes da publicação. [DESIGN-009](../specs/DESIGN-009-hero-navegacao.md)
+O cabeçalho branco mantém a marca oficial, a navegação principal, o menu Mais para destinos complementares e o CTA Matrículas. Em telas abaixo de 1280 px, os destinos passam ao menu móvel. O Hero usa a fotografia institucional existente, título localizado em Barlow Condensed, painel sólido bordô e uma faixa off-white com três informações. A fotografia fica sem filtros e usa enquadramento por breakpoint. Faixa etária e categorias aguardam confirmação da Aceffut antes da publicação. [DESIGN-009](../specs/DESIGN-009-hero-navegacao.md)

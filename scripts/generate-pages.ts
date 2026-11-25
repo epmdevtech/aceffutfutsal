@@ -7,12 +7,14 @@ import { formatDate } from '../src/lib/utils';
 import { publishedPosts } from '../src/data/posts';
 import { HeroSection } from '../src/features/home/HeroSection';
 import { FormationSection } from '../src/features/home/FormationSection';
+import { TeamSection } from '../src/features/home/TeamSection';
+import { getTeamProfiles } from '../src/data/team';
 import { SponsorsSection } from '../src/features/home/SponsorsSection';
 import { GallerySection } from '../src/features/home/GallerySection';
 import { PostCover } from '../src/features/blog/PostCover';
 import { getFormationMedia, getGallery } from './gallery';
 import { copySponsorPreviewAssets, getSponsorWall } from './sponsor-wall';
-import { previewModes } from './preview-modes';
+import { previewModes, PROTOTYPE_MODE } from './preview-modes';
 
 const mode =
   previewModes.find((mode) => process.argv.includes(`--${mode}`)) ??
@@ -61,6 +63,19 @@ function generateStaticPages(): void {
   const sponsorWall = getSponsorWall(mode);
   const gallery = getGallery(mode);
   copySponsorPreviewAssets(sponsorWall, DIST_DIR);
+  const team = getTeamProfiles(mode === PROTOTYPE_MODE);
+  const demoPhotos = team.filter(({ kind }) => kind === 'demonstrative');
+  if (demoPhotos.length > 0) {
+    const destination = path.join(DIST_DIR, 'images', 'team-demo');
+    fs.mkdirSync(destination, { recursive: true });
+    for (const { portrait } of demoPhotos) {
+      const filename = path.basename(portrait.src);
+      fs.copyFileSync(
+        path.join('src/assets/team-demo', filename),
+        path.join(destination, filename)
+      );
+    }
+  }
   const baseHtml = demo
     ? template.replace(
         '</head>',
@@ -72,25 +87,26 @@ function generateStaticPages(): void {
   // 1. Home
   pages.push({
     route: '/',
-    title: 'ACEFF Futsal | Formação no futsal em Toledo',
+    title: 'Aceffut | Formação no futsal em Toledo',
     description:
-      'Conheça a ACEFF Futsal em Toledo, veja fotos e notícias e saiba como consultar as turmas de futsal.',
+      'Conheça a Aceffut em Toledo, veja fotos e notícias e saiba como consultar as turmas de futsal.',
     canonical: `${SITE_URL}/`,
     image: `${SITE_URL}/images/hero/hero-champion.webp`,
-    imageAlt: 'Equipe da ACEFF Futsal comemorando conquista de troféu',
+    imageAlt: 'Equipe da Aceffut comemorando conquista de troféu',
     type: 'website',
     prerenderHtml: `
       <main id="main-content" class="min-h-screen bg-background text-foreground">
         ${renderToStaticMarkup(createElement(HeroSection))}
         <section id="sobre" class="mx-auto max-w-3xl px-4 py-12 text-center">
-          <h2 class="text-2xl font-bold">Sobre a ACEFF Futsal</h2>
+          <h2 class="text-2xl font-bold">Sobre a Aceffut</h2>
           <p class="mt-3 text-muted">Formação esportiva pelo futsal em Toledo, Paraná.</p>
-          <nav aria-label="Links da ACEFF" class="mt-6 flex flex-wrap justify-center gap-4">
+          <nav aria-label="Links da Aceffut" class="mt-6 flex flex-wrap justify-center gap-4">
             <a class="text-accent underline" href="/noticias">Ver notícias</a>
-            <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a ACEFF pelo Instagram</a>
+            <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a Aceffut pelo Instagram</a>
           </nav>
         </section>
         ${renderToStaticMarkup(createElement(FormationSection, { media: getFormationMedia(mode) }))}
+        ${team.length ? renderToStaticMarkup(createElement(TeamSection, { profiles: team })) : ''}
         ${renderToStaticMarkup(createElement(GallerySection, { gallery }))}
         ${renderToStaticMarkup(createElement(SponsorsSection, { wall: sponsorWall }))}
       </main>
@@ -101,7 +117,7 @@ function generateStaticPages(): void {
     const cover = gallery.home[0];
     pages.push({
       route: '/galeria',
-      title: 'ACEFF em imagens | Galeria de fotos',
+      title: 'Aceffut em imagens | Galeria de fotos',
       description:
         'Jogos, conquistas e momentos que fazem parte da nossa trajetória.',
       canonical: `${SITE_URL}/galeria`,
@@ -115,17 +131,17 @@ function generateStaticPages(): void {
   // 2. Notícias Listing
   pages.push({
     route: '/noticias',
-    title: 'Notícias e Atualizações | ACEFF Futsal',
+    title: 'Notícias e Atualizações | Aceffut',
     description:
-      'Notícias e artigos sobre a ACEFF Futsal, formação esportiva e competições em Toledo.',
+      'Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.',
     canonical: `${SITE_URL}/noticias`,
     image: `${SITE_URL}/images/championships/campeao-equipe.webp`,
-    imageAlt: 'Notícias e campeonatos da ACEFF Futsal',
+    imageAlt: 'Notícias e campeonatos da Aceffut',
     type: 'website',
     prerenderHtml: `
       <main class="min-h-screen bg-background text-foreground py-16 px-4 max-w-6xl mx-auto">
-        <h1 class="text-3xl md:text-5xl font-black text-accent">Notícias da ACEFF</h1>
-        <p class="mt-2 text-muted">Notícias sobre formação, atividades e competições da ACEFF Futsal.</p>
+        <h1 class="text-3xl md:text-5xl font-black text-accent">Notícias da Aceffut</h1>
+        <p class="mt-2 text-muted">Notícias sobre formação, atividades e competições da Aceffut.</p>
         <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           ${publishedPosts
             .map(
@@ -149,7 +165,7 @@ function generateStaticPages(): void {
     const slug = post.frontmatter.slug;
     pages.push({
       route: `/noticias/${slug}`,
-      title: `${post.frontmatter.title} | ACEFF Futsal`,
+      title: `${post.frontmatter.title} | Aceffut`,
       description: post.frontmatter.description,
       canonical: `${SITE_URL}/noticias/${slug}`,
       image: `${SITE_URL}${post.frontmatter.cover}`,
@@ -235,7 +251,7 @@ function generateStaticPages(): void {
   <meta property="og:title" content="${escapeHtml(page.title)}" />
   <meta property="og:description" content="${escapeHtml(page.description)}" />
   <meta property="og:url" content="${page.canonical}" />
-  <meta property="og:site_name" content="ACEFF Futsal" />
+  <meta property="og:site_name" content="Aceffut" />
   <meta property="og:image" content="${page.image}" />
   <meta property="og:image:alt" content="${escapeHtml(page.imageAlt)}" />
   ${page.publishedAt ? `<meta property="article:published_time" content="${page.publishedAt}" />` : ''}
@@ -264,12 +280,12 @@ function generateStaticPages(): void {
     "dateModified": "${page.modifiedAt || page.publishedAt}",
     "author": {
       "@type": "Organization",
-      "name": "${escapeHtml(page.author || 'ACEFF Futsal')}",
+      "name": "${escapeHtml(page.author || 'Aceffut')}",
       "url": "${SITE_URL}"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "ACEFF Futsal",
+      "name": "Aceffut",
       "logo": {
         "@type": "ImageObject",
         "url": "${SITE_URL}/images/brand/logo.webp"
@@ -288,8 +304,7 @@ function generateStaticPages(): void {
   {
     "@context": "https://schema.org",
     "@type": "SportsClub",
-    "name": "ACEFF Futsal",
-    "alternateName": "Associação Cultural e Esportiva de Futsal de Toledo",
+    "name": "Aceffut",
     "url": "${SITE_URL}",
     "logo": "${SITE_URL}/images/brand/logo.webp",
     "image": "${SITE_URL}/images/hero/hero-champion.webp",
@@ -332,7 +347,7 @@ function generateStaticPages(): void {
   const notFoundHtml = baseHtml
     .replace(
       /<title>[\s\S]*?<\/title>/i,
-      '<title>Página não encontrada | ACEFF Futsal</title>'
+      '<title>Página não encontrada | Aceffut</title>'
     )
     .replace(/<meta name="description"[^>]*>/i, '')
     .replace(

@@ -1,4 +1,4 @@
-# Checklist de release — ACEFF Futsal 1.0.0
+# Checklist de release — Aceffut 1.0.0
 
 ```yaml
 version: 1.0.0

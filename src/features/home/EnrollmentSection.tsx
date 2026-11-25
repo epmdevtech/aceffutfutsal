@@ -13,17 +13,17 @@ const steps = [
   {
     title: 'Receba a indicação da categoria',
     description:
-      'A ACEFF orienta sobre a categoria adequada à idade do atleta e informa as turmas disponíveis.'
+      'A Aceffut orienta sobre a categoria adequada à idade do atleta e informa as turmas disponíveis.'
   },
   {
     title: 'Combine a aula experimental',
     description:
-      'Consulte a disponibilidade de uma aula experimental e combine os próximos passos diretamente com a ACEFF.'
+      'Consulte a disponibilidade de uma aula experimental e combine os próximos passos diretamente com a Aceffut.'
   }
 ];
 
 const message =
-  'Olá! Tenho interesse em matricular meu filho(a) na ACEFF Futsal. Ele(a) tem [idade] anos. Quais turmas estão disponíveis? Gostaria também de saber sobre a possibilidade de realizar uma aula experimental.';
+  'Olá! Tenho interesse em matricular meu filho(a) na Aceffut. Ele(a) tem [idade] anos. Quais turmas estão disponíveis? Gostaria também de saber sobre a possibilidade de realizar uma aula experimental.';
 
 export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
   consultation
@@ -61,7 +61,7 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
             Interesse em <span>matrícula</span>
           </h2>
           <p className="aceff-enrollment__lead">
-            O primeiro passo é uma conversa. Entre em contato com a ACEFF pelo
+            O primeiro passo é uma conversa. Entre em contato com a Aceffut pelo
             Instagram, informe a idade do atleta e conheça as categorias, os
             horários disponíveis e a possibilidade de realizar uma aula
             experimental.
@@ -74,7 +74,7 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
             aria-describedby="enrollment-instagram-detail"
           >
             <Instagram size={20} aria-hidden="true" />
-            Fale com a ACEFF pelo Instagram
+            Fale com a Aceffut pelo Instagram
           </a>
           <p
             id="enrollment-instagram-detail"

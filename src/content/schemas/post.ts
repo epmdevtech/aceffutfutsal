@@ -36,7 +36,7 @@ export const PostFrontmatterSchema = z.object({
       'Data de atualização deve seguir formato AAAA-MM-DD'
     )
     .optional(),
-  author: z.string().default('ACEFF Futsal'),
+  author: z.string().default('Aceffut'),
   cover: z.string().min(1, 'Caminho da imagem de capa é obrigatório'),
   coverAlt: z
     .string()

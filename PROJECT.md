@@ -22,15 +22,15 @@
 
 ## 1. Identidade e Objetivo
 
-**Nome:** aceffutfutsal
+**Nome:** Aceffut
 
-**Objetivo do produto:** Site institucional profissional e blog estático para a **ACEFF Futsal** (Toledo – PR), apresentando suas atividades de formação esportiva, categorias, atletas, comissão técnica, conquistas, apoiadores, galeria de fotos reais e canal de interesse em matrículas via Instagram, com fluxo editorial semanal via Markdown e publicação estática na Cloudflare.
+**Objetivo do produto:** Site institucional profissional e blog estático para a **Aceffut** (Toledo – PR), apresentando suas atividades de formação esportiva, categorias, atletas, comissão técnica, conquistas, apoiadores, galeria de fotos reais e canal de interesse em matrículas via Instagram, com fluxo editorial semanal via Markdown e publicação estática na Cloudflare.
 
 **Stakeholders conhecidos:**
 
 | Papel | Nome / Canal | Status |
 | --- | --- | --- |
-| Cliente | ACEFF Futsal (@aceffutfutsal) | contato comercial inicial |
+| Cliente | Aceffut (@aceffutfutsal) | contato comercial inicial |
 | Responsável técnico | EPMDEVTECH | confirmado |
 | Aprovador de SPEC | Elessandro / EPMDEVTECH | confirmado |
 | Aprovador de Design | Elessandro / EPMDEVTECH | confirmado |
@@ -98,21 +98,22 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 
 | ID | Título | Status | Aprovada por | Data |
 | --- | --- | --- | --- | --- |
-| [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático ACEFF Futsal | `verified` | Elessandro / EPMDEVTECH | 2026-11-23 |
-| [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento ACEFF Futsal | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-23 |
+| [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-003](specs/SPEC-003-mural-apoiadores.md) | Mural institucional de apoiadores | `superseded` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-004](specs/SPEC-004-vitrine-de-apoiadores.md) | Refatoração visual do mural da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-004](specs/SPEC-004-vitrine-de-apoiadores.md) | Refatoração visual do mural da Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-005](specs/SPEC-005-galeria-editorial.md) | Consolidação da galeria editorial esportiva | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-006](specs/SPEC-006-enquadramento-fotografico.md) | Enquadramento fotográfico responsivo | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-007](specs/SPEC-007-restauracao-visual-aceff.md) | Restauração da direção de arte da ACEFF | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-007](specs/SPEC-007-restauracao-visual-aceff.md) | Restauração da direção de arte da Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-008](specs/SPEC-008-jornada-formacao.md) | Jornada interativa de formação esportiva | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-009](specs/SPEC-009-hero-navegacao.md) | Hero e navegação institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-010](specs/SPEC-010-sobre-aceff.md) | Refatoração editorial da seção Sobre a ACEFF | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-010](specs/SPEC-010-sobre-aceff.md) | Refatoração editorial da seção Sobre a Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-011](specs/SPEC-011-metodologia.md) | Refatoração editorial de Como se aprende futsal | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-012](specs/SPEC-012-matricula.md) | Refatoração de Interesse em matrícula | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
-| [SPEC-013](specs/SPEC-013-localizacao.md) | Refatoração de Onde fica a ACEFF | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-013](specs/SPEC-013-localizacao.md) | Refatoração de Onde fica a Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-014](specs/SPEC-014-acabamentos.md) | Brasão, navegação, créditos e retorno ao topo | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-015](specs/SPEC-015-galeria-completa.md) | Masonry da galeria completa | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-016](specs/SPEC-016-equipe-identidade.md) | Equipe Aceffut e padronização institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -120,11 +121,11 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 
 | ID | Spec | Título | Status |
 | --- | --- | --- | --- |
-| [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático ACEFF Futsal | `done` |
+| [TASK-001](tasks/TASK-001-desenvolvimento-site-aceff.md) | SPEC-001 | Desenvolvimento do Site Institucional e Blog Estático Aceffut | `done` |
 | [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `done` |
 | [TASK-003](tasks/TASK-003-wrangler-assets-estaticos.md) | SPEC-001 | Corrigir configuração de assets estáticos no Wrangler | `done` |
 | [TASK-004](tasks/TASK-004-cobertura-schemas-zod.md) | SPEC-001 | Completar a cobertura unitária dos schemas Zod | `done` |
-| [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo ACEFF | `in-progress` |
+| [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo Aceffut | `in-progress` |
 | [TASK-006](tasks/TASK-006-mural-apoiadores.md) | SPEC-003 | Mural de apoiadores e patrocinadores | `done` |
 | [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) | SPEC-004 | Refatoração da vitrine de apoiadores | `in-progress` |
 | [TASK-008](tasks/TASK-008-galeria-editorial.md) | SPEC-005 | Auditoria e refatoração da galeria editorial | `in-progress` |
@@ -132,12 +133,13 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-010](tasks/TASK-010-restauracao-visual-aceff.md) | SPEC-007 | Restauração da direção de arte e prévia combinada | `in-progress` |
 | [TASK-011](tasks/TASK-011-jornada-formacao.md) | SPEC-008 | Jornada de formação esportiva e consulta por categoria | `done` |
 | [TASK-012](tasks/TASK-012-hero-navegacao.md) | SPEC-009 | Hero e navegação institucional | `done` |
-| [TASK-013](tasks/TASK-013-sobre-aceff.md) | SPEC-010 | Sobre a ACEFF e idealizadores | `done` |
+| [TASK-013](tasks/TASK-013-sobre-aceff.md) | SPEC-010 | Sobre a Aceffut e idealizadores | `done` |
 | [TASK-014](tasks/TASK-014-metodologia.md) | SPEC-011 | Como se aprende futsal | `in-progress` |
 | [TASK-015](tasks/TASK-015-matricula.md) | SPEC-012 | Interesse em matrícula | `in-progress` |
-| [TASK-016](tasks/TASK-016-localizacao.md) | SPEC-013 | Onde fica a ACEFF | `in-progress` |
-| [TASK-017](tasks/TASK-017-acabamentos.md) | SPEC-014 | Quatro ajustes pontuais na ACEFF | `done` |
+| [TASK-016](tasks/TASK-016-localizacao.md) | SPEC-013 | Onde fica a Aceffut | `in-progress` |
+| [TASK-017](tasks/TASK-017-acabamentos.md) | SPEC-014 | Quatro ajustes pontuais na Aceffut | `done` |
 | [TASK-018](tasks/TASK-018-galeria-completa.md) | SPEC-015 | Galeria completa | `in-progress` |
+| [TASK-019](tasks/TASK-019-equipe-identidade.md) | SPEC-016 | Equipe Aceffut e nome institucional | `done` |
 
 ### 5.3 ADRs
 
@@ -145,7 +147,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | --- | --- | --- | --- |
 | [ADR-0001](adr/0001-adotar-universal-sdd.md) | Adotar o Universal SDD como processo de desenvolvimento | `accepted` | 2026-11-23 |
 | [ADR-0002](adr/0002-stack-frontend-ssg.md) | Stack Front-end, SSG e Deploy na Cloudflare | `accepted` | 2026-11-23 |
-| [ADR-0003](adr/0003-mapa-dos-polos.md) | Cartografia interativa dos polos da ACEFF | proposta | 2026-11-25 |
+| [ADR-0003](adr/0003-mapa-dos-polos.md) | Cartografia interativa dos polos da Aceffut | proposta | 2026-11-25 |
 
 ### 5.4 Reviews
 
@@ -168,6 +170,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-015](reviews/REV-015-localizacao.md) | TASK-016 / SPEC-013 | design + código | pendente |
 | [REV-016](reviews/REV-016-acabamentos.md) | TASK-017 / SPEC-014 | design + código | aprovado para a entrega local |
 | [REV-017](reviews/REV-017-galeria-completa.md) | TASK-018 / SPEC-015 | design + código | pendente |
+| [REV-018](reviews/REV-018-equipe-identidade.md) | TASK-019 / SPEC-016 | design + código | aprovado |
 
 ---
 
@@ -220,10 +223,10 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Correção validada com dry-run e aprovada no G5 | EPMDEVTECH | resolvido |
 | 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente e aprovada na REV-003 | EPMDEVTECH | resolvido |
 | 8 | LCP móvel simulado de 2,98 s no refinamento da TASK-005 | Alto | Verificar a meta de 2 s antes do aceite G5. [Relatório](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) | EPMDEVTECH | aberto |
-| 9 | A vitrine de apoiadores depende das artes e autorizações institucionais | Médio | Confirmar vínculos, grafias, variantes e permissões. [Inventário](docs/audits/SPONSORS_VISUAL_REFACTOR.md) | ACEFF / EPMDEVTECH | aberto |
-| 10 | A galeria editorial aguarda autorização de uso por foto | Médio | Confirmar o acervo aprovado da home e da rota completa. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | ACEFF / EPMDEVTECH | aberto |
-| 11 | O Hero aguarda confirmação dos dados institucionais e da autorização da fotografia em destaque | Médio | Confirmar com a ACEFF antes de publicar. [REV-011](reviews/REV-011-hero-navegacao.md) | ACEFF / EPMDEVTECH | aberto |
-| 12 | A composição de Sobre aguarda confirmação dos direitos de uso das três fotos | Médio | Confirmar com a ACEFF antes de publicar, incluindo os registros com menores. [REV-012](reviews/REV-012-sobre-aceff.md) | ACEFF / EPMDEVTECH | aberto |
+| 9 | A vitrine de apoiadores depende das artes e autorizações institucionais | Médio | Confirmar vínculos, grafias, variantes e permissões. [Inventário](docs/audits/SPONSORS_VISUAL_REFACTOR.md) | Aceffut / EPMDEVTECH | aberto |
+| 10 | A galeria editorial aguarda autorização de uso por foto | Médio | Confirmar o acervo aprovado da home e da rota completa. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | Aceffut / EPMDEVTECH | aberto |
+| 11 | O Hero aguarda confirmação dos dados institucionais e da autorização da fotografia em destaque | Médio | Confirmar com a Aceffut antes de publicar. [REV-011](reviews/REV-011-hero-navegacao.md) | Aceffut / EPMDEVTECH | aberto |
+| 12 | A composição de Sobre aguarda confirmação dos direitos de uso das três fotos | Médio | Confirmar com a Aceffut antes de publicar, incluindo os registros com menores. [REV-012](reviews/REV-012-sobre-aceff.md) | Aceffut / EPMDEVTECH | aberto |
 
 ---
 
@@ -261,7 +264,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-24 | Aprovação G5 do mural e verificação da SPEC-003 | [REV-005](reviews/REV-005-mural-apoiadores.md) |
 | 2026-11-24 | Aprovação e implementação local da vitrine de apoiadores em superfície clara | [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) · [Auditoria](docs/audits/SPONSORS_VISUAL_REFACTOR.md) |
 | 2026-11-24 | G5 aprovado para a composição demonstrada na prévia local | [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) |
-| 2026-11-24 | Consolidação local de Atletas e Galeria em “ACEFF em imagens”, com prévia para G5 | [TASK-008](tasks/TASK-008-galeria-editorial.md) · [Auditoria](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) |
+| 2026-11-24 | Consolidação local de Atletas e Galeria em “Aceffut em imagens”, com prévia para G5 | [TASK-008](tasks/TASK-008-galeria-editorial.md) · [Auditoria](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) |
 | 2026-11-24 | G5 aprovado para a galeria editorial demonstrada no servidor local | [REV-007](reviews/REV-007-galeria-editorial.md) |
 | 2026-11-24 | Correção local de enquadramentos fotográficos no hero, na home, na galeria e em notícias | [Auditoria](docs/audits/IMAGE_FRAMING_AUDIT.md) |
 | 2026-11-24 | Restauração local da direção de arte, consolidação da home e prévia combinada da galeria e dos apoiadores | [Auditoria](docs/audits/PREMIUM_VISUAL_RESTORATION.md) · [REV-009](reviews/REV-009-restauracao-visual-aceff.md) |
@@ -273,9 +276,10 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-25 | G5 aprovado para a TASK-013, integrada em `b374c59` com CI e Quality verdes na `main` | [REV-012](reviews/REV-012-sobre-aceff.md) |
 | 2026-11-25 | Refatoração local da Metodologia com foto autorizada para a seção e QA responsivo registrado | [TASK-014](tasks/TASK-014-metodologia.md) · [REV-013](reviews/REV-013-metodologia.md) |
 | 2026-11-25 | Refatoração local de Interesse em matrícula com encaminhamento ao Instagram e cópia de mensagem | [TASK-015](tasks/TASK-015-matricula.md) · [REV-014](reviews/REV-014-matricula.md) |
-| 2026-11-25 | Refatoração local de Onde fica a ACEFF com dois polos e mapa interativo | [TASK-016](tasks/TASK-016-localizacao.md) · [REV-015](reviews/REV-015-localizacao.md) |
+| 2026-11-25 | Refatoração local de Onde fica a Aceffut com dois polos e mapa interativo | [TASK-016](tasks/TASK-016-localizacao.md) · [REV-015](reviews/REV-015-localizacao.md) |
 | 2026-11-25 | Brasão transparente, remoção da rota de Competições, assinatura EPM DevTech e retorno ao topo validados na prévia local, com G5 aprovado | [TASK-017](tasks/TASK-017-acabamentos.md) · [REV-016](reviews/REV-016-acabamentos.md) |
 | 2026-11-25 | Masonry responsivo da galeria completa com proporções naturais e navegação preservada | [TASK-018](tasks/TASK-018-galeria-completa.md) · [REV-017](reviews/REV-017-galeria-completa.md) |
+| 2026-11-25 | Padronização do nome Aceffut e seção Equipe demonstrativa na prévia comercial, com G5 aprovado | [TASK-019](tasks/TASK-019-equipe-identidade.md) · [REV-018](reviews/REV-018-equipe-identidade.md) |
 
 ---
 

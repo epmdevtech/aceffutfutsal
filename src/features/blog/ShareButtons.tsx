@@ -19,7 +19,7 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({ title, slug }) => {
 
   const shareWhatsApp = () => {
     const text = encodeURIComponent(
-      `${title}\n\nLeia no site da ACEFF Futsal:\n${postUrl}`
+      `${title}\n\nLeia no site da Aceffut:\n${postUrl}`
     );
     window.open(`https://wa.me/?text=${text}`, '_blank', 'noopener,noreferrer');
   };

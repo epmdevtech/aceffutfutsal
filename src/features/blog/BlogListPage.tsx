@@ -39,10 +39,10 @@ export const BlogListPage: React.FC = () => {
       >
         <div className="text-center max-w-3xl mx-auto mb-12">
           <h1 className="text-4xl sm:text-5xl font-black text-foreground tracking-tight">
-            Notícias da ACEFF
+            Notícias da Aceffut
           </h1>
           <p className="mt-4 text-muted text-base leading-relaxed">
-            Notícias sobre formação, atividades e competições da ACEFF Futsal.
+            Notícias sobre formação, atividades e competições da Aceffut.
           </p>
         </div>
 

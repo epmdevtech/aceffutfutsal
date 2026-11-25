@@ -102,3 +102,5 @@ Em `#localizacao`, as coordenadas e os identificadores do Google Maps acompanham
 O brasão da navegação e os favicons são gerados com `python3 scripts/generate-brand-icons.py`, a partir do JPEG preservado em `public/images/brand/`. Quando um ícone muda, use um novo nome de arquivo no HTML para evitar a reutilização do cache. [REV-016](../reviews/REV-016-acabamentos.md)
 
 Em `/galeria`, o Masonry usa a proporção registrada no catálogo para reservar espaço e mede a largura da lista para distribuir as fotos. A sequência do DOM permanece a mesma do lightbox e da tabulação. [REV-017](../reviews/REV-017-galeria-completa.md)
+
+A seção Equipe lê `src/data/team.ts`. O modo `prototype` inclui os perfis e retratos fictícios quando o catálogo oficial está vazio. O build público aguarda o cadastro aprovado. Identificadores técnicos e a URL do Instagram permanecem como cadastrados. [Operação e procedência](../docs/EQUIPE-ACEFFUT.md)

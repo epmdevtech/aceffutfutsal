@@ -1,10 +1,10 @@
 ---
-title: 'Planejamento preliminar para a próxima temporada de competições da ACEFF Futsal'
+title: 'Planejamento preliminar para a próxima temporada de competições da Aceffut'
 slug: 'rascunho-planejamento-temporada'
 description: 'Artigo interno de rascunho para validação de calendário esportivo e festivais de integração.'
 category: 'Notícias institucionais'
 publishedAt: '2026-11-23'
-author: 'Coordenação ACEFF'
+author: 'Coordenação Aceffut'
 cover: '/images/institutional/familia-aceffut.webp'
 coverAlt: 'Família e comissão técnica reunidas no ginásio'
 tags:

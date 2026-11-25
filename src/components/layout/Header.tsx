@@ -16,7 +16,7 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
 
   const primaryLinks = [
     { label: 'Início', href: isSubpage ? '/#hero' : '#hero' },
-    { label: 'A ACEFF', href: anchor('sobre') },
+    { label: 'A Aceffut', href: anchor('sobre') },
     { label: 'Formação', href: anchor('formacao') },
     { label: 'Categorias', href: anchor('categorias') },
     { label: 'Notícias', href: '/noticias' },
@@ -24,6 +24,9 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
   ];
 
   const moreLinks = [
+    ...(__TEAM_PROFILES__.length > 0
+      ? [{ label: 'Equipe', href: anchor('equipe') }]
+      : []),
     { label: 'Apoiadores', href: anchor('patrocinadores') },
     { label: 'Localização', href: anchor('localizacao') },
     { label: 'Contato', href: anchor('matricula') },
@@ -111,7 +114,7 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
             height="136"
           />
           <span className="site-brand__text">
-            <span className="site-brand__name">ACEFF Futsal</span>
+            <span className="site-brand__name">Aceffut</span>
             <span className="site-brand__place">Toledo · Paraná</span>
           </span>
           <span className="sr-only">Página inicial</span>

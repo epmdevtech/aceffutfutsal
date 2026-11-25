@@ -5,7 +5,7 @@ test.describe('Blog e Notícias Estáticas', () => {
     page
   }) => {
     await page.goto('/noticias', { waitUntil: 'domcontentloaded' });
-    await expect(page).toHaveTitle(/Notícias e Atualizações \| ACEFF Futsal/i);
+    await expect(page).toHaveTitle(/Notícias e Atualizações \| Aceffut/i);
 
     await expect(page.locator('article').first()).toBeVisible();
 

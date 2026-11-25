@@ -4,7 +4,7 @@ import type { GalleryItem } from '../content/schemas/gallery';
 export const galleryItems: GalleryItem[] = [
   {
     id: 'atleta-com-bola',
-    alt: 'Atleta da ACEFF conduz a bola em uma quadra de futsal',
+    alt: 'Atleta da Aceffut conduz a bola em uma quadra de futsal',
     categories: ['Jogos', 'Atletas'],
     src: '/images/athletes/atleta-conducao-bola.webp',
     thumbnail: '/images/thumbnails/atleta-conducao-bola-thumb.webp',
@@ -18,7 +18,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'atleta-destaque-1',
-    alt: 'Atleta da ACEFF posa com um troféu e uma medalha',
+    alt: 'Atleta da Aceffut posa com um troféu e uma medalha',
     categories: ['Atletas', 'Campeonatos'],
     src: '/images/athletes/atleta-destaque-1.webp',
     thumbnail: '/images/thumbnails/atleta-destaque-1-thumb.webp',
@@ -30,7 +30,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'atleta-destaque-2',
-    alt: 'Atleta uniformizado da ACEFF diante do painel de uma competição',
+    alt: 'Atleta uniformizado da Aceffut diante do painel de uma competição',
     categories: ['Atletas'],
     src: '/images/athletes/atleta-destaque-2.webp',
     thumbnail: '/images/thumbnails/atleta-destaque-2-thumb.webp',
@@ -42,7 +42,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'campeao-acefut',
-    alt: 'Equipe da ACEFF posa com um troféu na quadra',
+    alt: 'Equipe da Aceffut posa com um troféu na quadra',
     categories: ['Campeonatos', 'Atletas'],
     src: '/images/hero/hero-champion.webp',
     thumbnail: '/images/thumbnails/hero-champion-thumb.webp',
@@ -55,7 +55,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'campeao-acefut-2',
-    alt: 'Atletas da ACEFF erguem um troféu juntos',
+    alt: 'Atletas da Aceffut erguem um troféu juntos',
     categories: ['Campeonatos', 'Comemorações'],
     src: '/images/championships/conquista-trofeu.webp',
     thumbnail: '/images/thumbnails/conquista-trofeu-thumb.webp',
@@ -69,7 +69,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'comemoracao-atleta',
-    alt: 'Dois atletas da ACEFF comemoram na quadra',
+    alt: 'Dois atletas da Aceffut comemoram na quadra',
     categories: ['Comemorações', 'Jogos', 'Atletas'],
     src: '/images/celebrations/comemoracao-gol.webp',
     thumbnail: '/images/thumbnails/comemoracao-gol-thumb.webp',
@@ -83,7 +83,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'familia-aceffut',
-    alt: 'Atletas e comunidade da ACEFF reunidos no ginásio',
+    alt: 'Atletas e comunidade da Aceffut reunidos no ginásio',
     categories: ['Institucional'],
     src: '/images/institutional/familia-aceffut.webp',
     thumbnail: '/images/thumbnails/familia-aceffut-thumb.webp',
@@ -97,7 +97,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'formaçaõ-time',
-    alt: 'Atletas da ACEFF reunidos junto à quadra',
+    alt: 'Atletas da Aceffut reunidos junto à quadra',
     categories: ['Jogos', 'Atletas'],
     src: '/images/matches/formacao-time-quadra.webp',
     thumbnail: '/images/thumbnails/formacao-time-quadra-thumb.webp',
@@ -111,7 +111,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'idealizadores-aceffutsal',
-    alt: 'Representantes da ACEFF posam com um troféu',
+    alt: 'Representantes da Aceffut posam com um troféu',
     categories: ['Institucional'],
     src: '/images/institutional/idealizadores.webp',
     thumbnail: '/images/thumbnails/idealizadores-thumb.webp',
@@ -124,7 +124,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'quadra-tecnico',
-    alt: 'Atletas da ACEFF se reúnem ao redor do treinador',
+    alt: 'Atletas da Aceffut se reúnem ao redor do treinador',
     categories: ['Institucional', 'Atletas'],
     src: '/images/institutional/treino-quadra.webp',
     thumbnail: '/images/thumbnails/treino-quadra-thumb.webp',
@@ -137,7 +137,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'treinador-time',
-    alt: 'Treinador da ACEFF conversa com atletas junto à quadra',
+    alt: 'Treinador da Aceffut conversa com atletas junto à quadra',
     categories: ['Institucional', 'Atletas'],
     src: '/images/institutional/treinador-orientacao.webp',
     thumbnail: '/images/thumbnails/treinador-orientacao-thumb.webp',
@@ -150,7 +150,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'volta-olimpica',
-    alt: 'Equipe da ACEFF caminha na quadra com um troféu',
+    alt: 'Equipe da Aceffut caminha na quadra com um troféu',
     categories: ['Campeonatos', 'Comemorações'],
     src: '/images/championships/volta-olimpica.webp',
     thumbnail: '/images/thumbnails/volta-olimpica-thumb.webp',
