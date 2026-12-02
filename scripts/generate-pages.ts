@@ -8,13 +8,13 @@ import { publishedPosts } from '../src/data/posts';
 import { HeroSection } from '../src/features/home/HeroSection';
 import { FormationSection } from '../src/features/home/FormationSection';
 import { TeamSection } from '../src/features/home/TeamSection';
-import { getTeamProfiles } from '../src/data/team';
+import { getTeamPresentation } from '../src/data/team';
 import { SponsorsSection } from '../src/features/home/SponsorsSection';
 import { GallerySection } from '../src/features/home/GallerySection';
 import { PostCover } from '../src/features/blog/PostCover';
 import { getFormationMedia, getGallery } from './gallery';
 import { copySponsorPreviewAssets, getSponsorWall } from './sponsor-wall';
-import { previewModes } from './preview-modes';
+import { previewModes, PROTOTYPE_MODE } from './preview-modes';
 
 const mode =
   previewModes.find((mode) => process.argv.includes(`--${mode}`)) ??
@@ -63,8 +63,10 @@ function generateStaticPages(): void {
   const sponsorWall = getSponsorWall(mode);
   const gallery = getGallery(mode);
   copySponsorPreviewAssets(sponsorWall, DIST_DIR);
-  const team = getTeamProfiles();
-  const demoPhotos = team.filter(({ kind }) => kind === 'demonstrative');
+  const team = getTeamPresentation(mode === PROTOTYPE_MODE);
+  const demoPhotos = team.profiles.filter(
+    ({ kind }) => kind === 'demonstrative'
+  );
   if (demoPhotos.length > 0) {
     const destination = path.join(DIST_DIR, 'images', 'team-demo');
     fs.mkdirSync(destination, { recursive: true });
@@ -106,7 +108,7 @@ function generateStaticPages(): void {
           </nav>
         </section>
         ${renderToStaticMarkup(createElement(FormationSection, { media: getFormationMedia(mode) }))}
-        ${team.length ? renderToStaticMarkup(createElement(TeamSection, { profiles: team })) : ''}
+        ${team.profiles.length ? renderToStaticMarkup(createElement(TeamSection, team)) : ''}
         ${renderToStaticMarkup(createElement(GallerySection, { gallery }))}
         ${renderToStaticMarkup(createElement(SponsorsSection, { wall: sponsorWall }))}
       </main>

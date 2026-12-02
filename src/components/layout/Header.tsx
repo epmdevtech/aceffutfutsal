@@ -24,7 +24,7 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
   ];
 
   const moreLinks = [
-    ...(__TEAM_PROFILES__.length > 0
+    ...(__TEAM_PRESENTATION__.profiles.length > 0
       ? [{ label: 'Equipe', href: anchor('equipe') }]
       : []),
     { label: 'Apoiadores', href: anchor('patrocinadores') },

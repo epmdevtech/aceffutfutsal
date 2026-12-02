@@ -2,6 +2,9 @@ import { expect, test } from '@playwright/test';
 
 const article = '/noticias/metodologia-iniciacao-ao-rendimento';
 const oldName = /\b(?:acceffutsal|acceff|aceffutsal|aceff(?:\s+futsal)?)\b/i;
+const demoContent =
+  /Helena Vale|Os perfis e retratos são fictícios|Perfis demonstrativos|team-demo\//;
+const prototype = process.env.ACEFF_PROTOTYPE === '1';
 
 test('padroniza o nome visível e os metadados e preserva o Instagram oficial', async ({
   page
@@ -47,9 +50,69 @@ test('padroniza o nome visível e os metadados e preserva o Instagram oficial', 
   }
 });
 
-test('exibe perfis demonstrativos no carrossel e permite navegar a partir do menu', async ({
+test('omite perfis demonstrativos, atalhos e retratos do pacote público', async ({
+  page,
+  request
+}) => {
+  test.skip(
+    prototype ||
+      process.env.ACEFF_GALLERY_DEMO === '1' ||
+      process.env.ACEFF_SPONSOR_DEMO === '1',
+    'Verificação do build padrão'
+  );
+  await page.goto('/');
+  const menu = page.getByRole('button', { name: 'Mais', exact: true });
+  if (await menu.isVisible()) await menu.click();
+  else
+    await page.getByRole('button', { name: 'Abrir menu de navegação' }).click();
+  await expect(
+    page.getByRole('link', { name: 'Equipe', exact: true })
+  ).toHaveCount(0);
+  await expect(page.locator('#equipe, [href$="#equipe"]')).toHaveCount(0);
+
+  const html = await (await request.get('/')).text();
+  expect(html).not.toMatch(/id="equipe"|#equipe/);
+  expect(html).not.toMatch(demoContent);
+  const modules = await page
+    .locator('script[type="module"][src]')
+    .evaluateAll((scripts) =>
+      scripts.map((script) => (script as HTMLScriptElement).src)
+    );
+  expect(modules.length).toBeGreaterThan(0);
+  for (const url of modules) {
+    const response = await request.get(url);
+    expect(response.ok()).toBe(true);
+    expect(await response.text()).not.toMatch(demoContent);
+  }
+
+  for (const id of [
+    '01',
+    '02',
+    '03',
+    '04',
+    '05',
+    '06',
+    '07',
+    '08',
+    '09',
+    '10'
+  ]) {
+    expect((await request.get(`/images/team-demo/${id}.webp`)).status()).toBe(
+      404
+    );
+  }
+});
+
+test('exibe perfis demonstrativos no carrossel e permite navegar a partir do menu @prototype', async ({
+  request,
   page
 }) => {
+  test.skip(!prototype, 'Verificação da prévia combinada');
+  const html = await (await request.get('/')).text();
+  expect(html).toContain('id="equipe"');
+  expect(html).toContain('Os perfis e retratos são fictícios');
+  expect(html).toContain('/images/team-demo/01.webp');
+
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   const team = page.getByRole('region', {

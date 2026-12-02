@@ -32,8 +32,8 @@ export const HomePage: React.FC = () => {
           onConsult={(category) => setConsultation({ category })}
         />
         <MethodologySection />
-        {__TEAM_PROFILES__.length > 0 && (
-          <TeamSection profiles={__TEAM_PROFILES__} />
+        {__TEAM_PRESENTATION__.profiles.length > 0 && (
+          <TeamSection {...__TEAM_PRESENTATION__} />
         )}
         <GallerySection gallery={__GALLERY__} />
         <SponsorsSection wall={__SPONSOR_WALL__} />

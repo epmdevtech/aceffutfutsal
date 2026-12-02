@@ -103,4 +103,6 @@ O brasão da navegação e os favicons são gerados com `python3 scripts/generat
 
 Em `/galeria`, o Masonry usa a proporção registrada no catálogo para reservar espaço e mede a largura da lista para distribuir as fotos. A sequência do DOM permanece a mesma do lightbox e da tabulação. [REV-017](../reviews/REV-017-galeria-completa.md)
 
-A seção Equipe lê `src/data/team.ts`. Na ausência de cadastro oficial, a SPEC-017 autoriza a exibição dos perfis e retratos fictícios, com aviso demonstrativo, no build público e na prévia. Identificadores técnicos e a URL do Instagram permanecem como cadastrados. [Operação e procedência](../docs/EQUIPE-ACEFFUT.md)
+A seção Equipe lê `src/data/team.ts`. A SPEC-018 limita o catálogo fictício à prévia combinada `prototype`, com aviso demonstrativo. Sem perfis oficiais, o build padrão omite a seção, os atalhos e os retratos fictícios. Vite e SSG usam o mesmo seletor. Identificadores técnicos e a URL do Instagram permanecem como cadastrados. [Operação e procedência](../docs/EQUIPE-ACEFFUT.md)
+
+Para cobrir a equipe nos dois modos, execute `pnpm test:e2e tests/e2e/team-identity.spec.ts --grep-invert @prototype` após o build padrão e `ACEFF_PROTOTYPE=1 pnpm test:e2e tests/e2e/team-identity.spec.ts --grep @prototype` após o build da prévia. Rode os comandos em sequência para liberar a porta 5219 entre as execuções. [Evidências da TASK-021](../reviews/REV-019-publicacao-equipe.md)

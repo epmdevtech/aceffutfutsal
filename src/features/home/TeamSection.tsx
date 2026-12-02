@@ -1,15 +1,10 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import type { TeamProfile } from '../../data/team';
+import type { TeamPresentation } from '../../data/team';
 
 type VisibleProfiles = { first: number; last: number };
 
-export function TeamSection({
-  profiles
-}: {
-  profiles: readonly TeamProfile[];
-}) {
-  const demonstration = profiles.some(({ kind }) => kind === 'demonstrative');
+export function TeamSection({ profiles, demonstration }: TeamPresentation) {
   const section = useRef<HTMLElement>(null);
   const track = useRef<HTMLUListElement>(null);
   const [visible, setVisible] = useState<VisibleProfiles>({
@@ -111,11 +106,7 @@ export function TeamSection({
         </header>
         <div className="team-section__toolbar">
           {demonstration && (
-            <p className="team-section__notice">
-              Conteúdo demonstrativo para apresentação institucional. Os perfis
-              e retratos são fictícios e não representam a equipe oficial da
-              Aceffut.
-            </p>
+            <p className="team-section__notice">{demonstration.notice}</p>
           )}
           <div className="team-section__controls">
             <button
@@ -153,9 +144,7 @@ export function TeamSection({
           ref={track}
           className="team-section__profiles"
           role="list"
-          aria-label={
-            demonstration ? 'Perfis demonstrativos' : 'Perfis da equipe'
-          }
+          aria-label={demonstration?.listLabel ?? 'Perfis da equipe'}
           aria-describedby="team-keyboard"
           tabIndex={0}
           onScroll={updateVisible}

@@ -13,6 +13,11 @@ export type TeamProfile = {
   bio: string;
 };
 
+export type TeamPresentation = {
+  profiles: readonly TeamProfile[];
+  demonstration?: { notice: string; listLabel: string };
+};
+
 const officialTeam: TeamProfile[] = [];
 
 const examples = [
@@ -85,6 +90,19 @@ const demoTeam: TeamProfile[] = examples.map(([name, role, bio], index) => {
   };
 });
 
-export function getTeamProfiles() {
-  return officialTeam.length > 0 ? officialTeam : demoTeam;
+export function getTeamPresentation(
+  includeDemonstrative: boolean
+): TeamPresentation {
+  if (!includeDemonstrative || officialTeam.length > 0) {
+    return { profiles: officialTeam };
+  }
+
+  return {
+    profiles: demoTeam,
+    demonstration: {
+      notice:
+        'Conteúdo demonstrativo para apresentação institucional. Os perfis e retratos são fictícios e não representam a equipe oficial da Aceffut.',
+      listLabel: 'Perfis demonstrativos'
+    }
+  };
 }

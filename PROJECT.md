@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-11-25` |
+| Última atualização | `2026-12-02` |
 
 ---
 
@@ -115,6 +115,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-015](specs/SPEC-015-galeria-completa.md) | Masonry da galeria completa | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-016](specs/SPEC-016-equipe-identidade.md) | Equipe Aceffut e padronização institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-017](specs/SPEC-017-publicacao-conteudo.md) | Publicação de conteúdo autorizado | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-018](specs/SPEC-018-publicacao-equipe.md) | Publicação da equipe oficial | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -142,6 +143,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-018](tasks/TASK-018-galeria-completa.md) | SPEC-015 | Galeria completa | `in-progress` |
 | [TASK-019](tasks/TASK-019-equipe-identidade.md) | SPEC-016 | Equipe Aceffut e nome institucional | `done` |
 | [TASK-020](tasks/TASK-020-publicacao-conteudo.md) | SPEC-017 | Publicar galeria, marcas e Equipe demonstrativa | `in-progress` |
+| [TASK-021](tasks/TASK-021-publicacao-equipe.md) | SPEC-018 | Restringir perfis demonstrativos à prévia | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -173,6 +175,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-016](reviews/REV-016-acabamentos.md) | TASK-017 / SPEC-014 | design + código | aprovado para a entrega local |
 | [REV-017](reviews/REV-017-galeria-completa.md) | TASK-018 / SPEC-015 | design + código | pendente |
 | [REV-018](reviews/REV-018-equipe-identidade.md) | TASK-019 / SPEC-016 | design + código | aprovado |
+| [REV-019](reviews/REV-019-publicacao-equipe.md) | TASK-021 / SPEC-018 | design + código | QA validado, G5 pendente |
 
 ---
 
@@ -229,6 +232,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 10 | A publicação da galeria dependia da autorização das fotos | Médio | Autorização concedida para as 12 fotos na SPEC-017. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | Aceffut / EPMDEVTECH | resolvido |
 | 11 | O Hero aguarda confirmação dos dados institucionais e da autorização da fotografia em destaque | Médio | Confirmar com a Aceffut antes de publicar. [REV-011](reviews/REV-011-hero-navegacao.md) | Aceffut / EPMDEVTECH | aberto |
 | 12 | A composição de Sobre aguarda confirmação dos direitos de uso das três fotos | Médio | Confirmar com a Aceffut antes de publicar, incluindo os registros com menores. [REV-012](reviews/REV-012-sobre-aceff.md) | Aceffut / EPMDEVTECH | aberto |
+| 13 | A seção pública de equipe depende de perfis e retratos oficiais autorizados | Médio | Validar o catálogo com a diretoria. A demonstração está restrita à prévia combinada. | Aceffut / EPMDEVTECH | aberto |
 
 ---
 
@@ -282,6 +286,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-25 | Brasão transparente, remoção da rota de Competições, assinatura EPM DevTech e retorno ao topo validados na prévia local, com G5 aprovado | [TASK-017](tasks/TASK-017-acabamentos.md) · [REV-016](reviews/REV-016-acabamentos.md) |
 | 2026-11-25 | Masonry responsivo da galeria completa com proporções naturais e navegação preservada | [TASK-018](tasks/TASK-018-galeria-completa.md) · [REV-017](reviews/REV-017-galeria-completa.md) |
 | 2026-11-25 | Padronização do nome Aceffut e seção Equipe demonstrativa na prévia comercial, com G5 aprovado | [TASK-019](tasks/TASK-019-equipe-identidade.md) · [REV-018](reviews/REV-018-equipe-identidade.md) |
+| 2026-12-02 | Builds público e de prévia validados após restringir os perfis demonstrativos à prévia combinada | [TASK-021](tasks/TASK-021-publicacao-equipe.md) · [REV-019](reviews/REV-019-publicacao-equipe.md) |
 
 ---
 

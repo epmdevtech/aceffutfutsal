@@ -77,7 +77,7 @@ export const Footer: React.FC = () => {
                   Categorias de Formação
                 </a>
               </li>
-              {__TEAM_PROFILES__.length > 0 && (
+              {__TEAM_PRESENTATION__.profiles.length > 0 && (
                 <li>
                   <a
                     href="/#equipe"
