@@ -62,8 +62,15 @@ test.describe('Página Inicial (Home)', () => {
       page.getByRole('link', { name: 'Seja um apoiador' })
     ).toBeVisible();
 
-    await page.goto('/matriculas');
-    await expect(page.locator('#matricula')).toBeVisible();
+    await page.goto('/');
+    await page
+      .getByRole('link', { name: 'Informações sobre matrículas' })
+      .click();
+    const enrollment = page.locator('#matricula');
+    await expect(enrollment).toBeVisible();
+    await expect(
+      enrollment.getByRole('link', { name: 'Consultar categorias' })
+    ).toHaveAttribute('href', '/formacao#categorias');
     await expect(page.locator('#faq')).toBeVisible();
     await expect(page.locator('#localizacao')).toBeVisible();
   });
@@ -119,6 +126,26 @@ test.describe('Página Inicial (Home)', () => {
     await instagramPage.close();
   });
 
+  test('oferece consulta de categorias quando a categoria é inválida', async ({
+    page
+  }) => {
+    await page.goto('/matriculas?categoria=desconhecida');
+    const enrollment = page.locator('#matricula');
+    await expect(enrollment.getByText(/Categoria de interesse/)).toHaveCount(0);
+    await enrollment
+      .getByRole('link', { name: 'Fale com a Aceffut pelo Instagram' })
+      .focus();
+    await page.keyboard.press('Tab');
+    const categories = enrollment.getByRole('link', {
+      name: 'Consultar categorias'
+    });
+    await expect(categories).toBeFocused();
+    expect((await categories.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    await page.keyboard.press('Enter');
+    await expect(page).toHaveURL(/\/formacao#categorias$/);
+    await expect(page.locator('#categorias')).toBeInViewport();
+  });
+
   test('copia a mensagem integral e anuncia o resultado', async ({
     page,
     context
@@ -126,6 +153,21 @@ test.describe('Página Inicial (Home)', () => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
     await page.goto('/matriculas');
     const enrollment = page.locator('#matricula');
+    await expect(
+      enrollment.getByRole('heading', {
+        name: 'Envie uma mensagem pelo Instagram'
+      })
+    ).toBeVisible();
+    await expect(
+      enrollment.getByText('Abra o perfil da Aceffut e toque em Mensagem.', {
+        exact: false
+      })
+    ).toBeVisible();
+    await expect(
+      enrollment.getByText(
+        'Copie o texto, cole na conversa pelo Instagram e troque [idade] pela idade do atleta.'
+      )
+    ).toBeVisible();
     const copy = enrollment.getByRole('button', { name: 'Copiar mensagem' });
     await copy.focus();
     await expect(copy).toBeFocused();

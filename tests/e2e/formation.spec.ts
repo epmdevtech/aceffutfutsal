@@ -88,7 +88,8 @@ test('atualiza painel, fase e CTA para as seis categorias', async ({
 });
 
 test('navega por teclado e leva a seleção até o contato existente', async ({
-  page
+  page,
+  context
 }) => {
   const formation = page.locator('#formacao');
   const initial = formation.getByRole('tab', { name: /SUB-11/ });
@@ -133,4 +134,19 @@ test('navega por teclado e leva a seleção até o contato existente', async ({
   await expect(
     enrollment.getByRole('link', { name: /Instagram/ })
   ).toHaveAttribute('href', 'https://www.instagram.com/aceffutfutsal/');
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await enrollment.getByRole('button', { name: 'Copiar mensagem' }).click();
+  await expect(enrollment.getByText('Mensagem copiada!')).toBeVisible();
+  const clipboard = await page.evaluate(() => navigator.clipboard.readText());
+  expect(clipboard).toContain(
+    `A categoria de interesse é ${categoryOption(category)}.`
+  );
+  expect(clipboard).not.toContain('Copie o texto');
+
+  await enrollment.getByRole('link', { name: 'Ver outras categorias' }).click();
+  await expect(page).toHaveURL(/\/formacao#categorias$/);
+  await expect(page.locator('#categorias')).toBeInViewport();
+  await page.goBack();
+  await expect(page).toHaveURL(/\/matriculas\?categoria=sub-17$/);
+  await expect(enrollment.getByText(/Categoria de interesse/)).toBeVisible();
 });

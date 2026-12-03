@@ -100,6 +100,9 @@ test('entrega o conteúdo e a navegação de cada área sem JavaScript', async (
       page.getByRole('link', { name: /Fale com a Aceffut pelo Instagram/ })
     ).toBeVisible();
     await expect(
+      page.getByRole('link', { name: 'Consultar categorias' })
+    ).toHaveAttribute('href', '/formacao#categorias');
+    await expect(
       page.getByRole('link', { name: /Traçar rota/ }).first()
     ).toBeVisible();
     const response = await request.get('/equipe');

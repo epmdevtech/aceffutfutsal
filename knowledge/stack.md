@@ -114,3 +114,5 @@ Em `/sobre#historia`, Vite e SSG usam o seletor de `src/data/history.ts`. A seç
 Em `/sobre#pilares`, o título da seção é H2 e os três pilares são H3. O React e o SSG leem o mesmo conteúdo em `AboutSection.tsx`. O grid passa de uma para três colunas a 768 px. [SPEC-021](../specs/SPEC-021-pilares-institucionais.md)
 
 Em `/sobre#indicadores`, Vite e SSG usam o seletor de `src/data/indicators.ts`. A prévia `prototype` mostra os dois registros em `review` com aviso editorial. O build público só incorpora registros `published` e omite a seção sem registros elegíveis. Cada item apresenta valor, período, escopo e fonte. [SPEC-022](../specs/SPEC-022-indicadores-institucionais.md)
+
+Em `/matriculas`, `EnrollmentSection.tsx` oferece o retorno a `/formacao#categorias`. A categoria é resolvida pelo catálogo em `src/app/site-pages.tsx` e acrescentada ao modelo copiável somente com um ID válido. O HTML estático entrega o painel genérico, incluindo os links para categorias e para o Instagram. [SPEC-023](../specs/SPEC-023-jornada-matriculas.md)

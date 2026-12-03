@@ -120,6 +120,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-020](specs/SPEC-020-historia-institucional.md) | História institucional da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 | [SPEC-021](specs/SPEC-021-pilares-institucionais.md) | Pilares institucionais da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 | [SPEC-022](specs/SPEC-022-indicadores-institucionais.md) | Indicadores institucionais da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-023](specs/SPEC-023-jornada-matriculas.md) | Jornada de Matrículas | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -152,6 +153,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-023](tasks/TASK-023-historia-institucional.md) | SPEC-020 | História institucional em Sobre | `in-progress` |
 | [TASK-024](tasks/TASK-024-pilares-institucionais.md) | SPEC-021 | Pilares institucionais em Sobre | `in-progress` |
 | [TASK-025](tasks/TASK-025-indicadores-institucionais.md) | SPEC-022 | Indicadores institucionais em Sobre | `in-progress` |
+| [TASK-026](tasks/TASK-026-jornada-matriculas.md) | SPEC-023 | Jornada de Matrículas | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -188,6 +190,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-021](reviews/REV-021-historia-institucional.md) | TASK-023 / SPEC-020 | design + código | G5 pendente |
 | [REV-022](reviews/REV-022-pilares-institucionais.md) | TASK-024 / SPEC-021 | design + código | G5 pendente |
 | [REV-023](reviews/REV-023-indicadores-institucionais.md) | TASK-025 / SPEC-022 | design + código | G5 pendente |
+| [REV-024](reviews/REV-024-jornada-matriculas.md) | TASK-026 / SPEC-023 | design + código | G5 pendente |
 
 ---
 
@@ -304,6 +307,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-02 | Aceite editorial dos três marcos aplicado ao build público de Sobre | [SPEC-020](specs/SPEC-020-historia-institucional.md) · [REV-021](reviews/REV-021-historia-institucional.md) |
 | 2026-12-02 | Seção de pilares institucionais atualizada nos dois builds | [TASK-024](tasks/TASK-024-pilares-institucionais.md) · [REV-022](reviews/REV-022-pilares-institucionais.md) |
 | 2026-12-02 | Dois indicadores documentados disponíveis na prévia local de Sobre | [TASK-025](tasks/TASK-025-indicadores-institucionais.md) · [REV-023](reviews/REV-023-indicadores-institucionais.md) |
+| 2026-12-02 | Jornada de Matrículas orienta a consulta de categorias e o envio pelo Instagram nos dois builds locais | [TASK-026](tasks/TASK-026-jornada-matriculas.md) · [REV-024](reviews/REV-024-jornada-matriculas.md) |
 
 ---
 

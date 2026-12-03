@@ -6,8 +6,9 @@ type EnrollmentSectionProps = { consultation?: { category: SportCategory } };
 
 const steps = [
   {
-    title: 'Envie uma mensagem',
-    description: 'Informe o nome e a idade do atleta.'
+    title: 'Envie uma mensagem pelo Instagram',
+    description:
+      'Abra o perfil da Aceffut e toque em Mensagem. Informe o nome e a idade do atleta.'
   },
   {
     title: 'Receba a indicação da categoria',
@@ -90,6 +91,14 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
           <p className="aceff-enrollment__category" role="status">
             {selectedCategory && `Categoria de interesse: ${selectedCategory}`}
           </p>
+          <a
+            className="aceff-enrollment__category-link"
+            href="/formacao#categorias"
+          >
+            {selectedCategory
+              ? 'Ver outras categorias'
+              : 'Consultar categorias'}
+          </a>
         </div>
 
         <div className="aceff-enrollment__guide">
@@ -110,6 +119,10 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
 
           <div className="aceff-enrollment__message">
             <h2 className="aceff-enrollment__eyebrow">Mensagem pronta</h2>
+            <p className="aceff-enrollment__message-instructions">
+              Copie o texto, cole na conversa pelo Instagram e troque [idade]
+              pela idade do atleta.
+            </p>
             <p ref={messageText}>{message}</p>
             <div className="aceff-enrollment__copy">
               <button type="button" onClick={copyMessage}>

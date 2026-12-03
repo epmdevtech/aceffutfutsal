@@ -99,7 +99,8 @@
   background: var(--brand-white);
 }
 
-.aceff-enrollment__instagram:focus-visible {
+.aceff-enrollment__instagram:focus-visible,
+.aceff-enrollment__category-link:focus-visible {
   outline-color: var(--brand-white);
 }
 
@@ -111,6 +112,18 @@
 
 .aceff-enrollment__category:empty {
   margin: 0;
+}
+
+.aceff-enrollment__category-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  margin-top: 0.25rem;
+  color: var(--brand-white);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .aceff-enrollment__steps {
@@ -165,6 +178,10 @@
 
 .aceff-enrollment__message > p {
   margin-top: 0.625rem;
+}
+
+.aceff-enrollment__message-instructions {
+  color: var(--site-muted);
 }
 
 .aceff-enrollment__copy {
