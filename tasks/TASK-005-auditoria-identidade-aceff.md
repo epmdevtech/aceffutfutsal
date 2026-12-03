@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-005
 title: Auditoria e refinamento do protótipo ACEFF
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-002
 profile: default
@@ -34,8 +34,8 @@ Executar a auditoria do briefing em três lotes revisáveis, com a mesma estrutu
 - [x] CA-03 · Revisão editorial, exemplos sinalizados, rascunhos preservados e auditoria estática.
 - [x] CA-04 · Contraste, foco, teclado, Lighthouse e Orca nos fluxos críticos conferidos.
 - [x] CA-05 e CA-06 · Quatro rotas em nove larguras, imagens locais, ausência de overflow, acesso direto, SSG, SEO e 404.
-- [x] CA-07 · Com limitação aplicada diretamente no Chromium, a mediana do LCP móvel caiu de 2,532 s para 1,556 s, com 5 de 5 amostras abaixo da meta de 2 s no build com o ajuste G5. O perfil simulado do Lighthouse permaneceu acima de 2 s. [Comparação e condições](../reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03)
-- [ ] CA-08 · A versão integrada do refinamento passou no CI e nos dois cenários de Quality na `main`. A execução remota do candidato atual depende do SHA que será integrado. [Evidência remota](../reviews/REV-004-identidade-visual-aceff.md#revalidação-do-candidato-local-em-2026-12-03)
+- [x] CA-07 · Com limitação aplicada diretamente no Chromium, o build de `1d8b6be` registrou mediana de LCP móvel de 1,564 s e 5 de 5 amostras abaixo de 2 s. O perfil simulado do Lighthouse no build isolado anterior permaneceu acima de 2 s. [Comparação e condições](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop)
+- [x] CA-08 · CI e Quality passaram em `1d8b6be` na `develop`, incluindo os dois cenários Playwright e as suítes aplicáveis da galeria e do mural. O dry-run local do build desse SHA também passou. [Evidência](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop)
 - [x] CA-09 · Design system, relatório e capturas comparativas registrados.
 
 ## Handoff — 2026-11-24 — TASK-005
@@ -80,3 +80,18 @@ state: parcial
 
 - Hero, catálogo e gerador da foto, arte derivada, teste responsivo e documentação do projeto. Os logs do ajuste foram salvos em `.sdd/evidencias/desempenho-task-005/ajuste/`.
 - O `dist` revisado em `127.0.0.4:5219` manteve o hash da regressão integrada. O build ajustado foi gerado em `/tmp/aceff-task005-build.tMhbwIEa`, e o Vite Preview foi usado na porta 5219. [QA integrado](../reviews/REV-033-regressao-integrada.md)
+
+## Handoff de encerramento — 2026-12-03 — TASK-005
+
+```yaml
+task: TASK-005
+spec: SPEC-002
+from: Codex
+to: EPMDEVTECH
+state: concluída
+```
+
+- **Feito.** Elessandro / EPMDEVTECH autorizou o envio de `1d8b6be` para `develop`. CI e Quality passaram nesse SHA. O artefato recompilado passou no dry-run do Wrangler e registrou mediana de LCP móvel de 1,564 s na medição direta. [Evidência](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop)
+- **Decisões e riscos.** O CA-07 usa a medição direta com os dois builds no mesmo perfil. O resultado acima de 2 s no Lighthouse simulado permanece registrado para acompanhamento do candidato.
+- **Próximo passo.** A preparação da release segue o checklist próprio, que registra o SHA de `develop` e as verificações restantes para `main`. [Checklist](../docs/RELEASE-1.0.0-CANDIDATO.md)
+- **Arquivos.** Estado da TASK, da SPEC e do projeto, revisão REV-004 e checklist do candidato.

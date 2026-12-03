@@ -99,7 +99,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | ID | Título | Status | Aprovada por | Data |
 | --- | --- | --- | --- | --- |
 | [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-23 |
-| [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-003](specs/SPEC-003-mural-apoiadores.md) | Mural institucional de apoiadores | `superseded` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-004](specs/SPEC-004-vitrine-de-apoiadores.md) | Refatoração visual do mural da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-005](specs/SPEC-005-galeria-editorial.md) | Consolidação da galeria editorial esportiva | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
@@ -142,7 +142,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-002](tasks/TASK-002-qa-desempenho-acessibilidade.md) | SPEC-001 | Corrigir desempenho móvel e acessibilidade da home | `done` |
 | [TASK-003](tasks/TASK-003-wrangler-assets-estaticos.md) | SPEC-001 | Corrigir configuração de assets estáticos no Wrangler | `done` |
 | [TASK-004](tasks/TASK-004-cobertura-schemas-zod.md) | SPEC-001 | Completar a cobertura unitária dos schemas Zod | `done` |
-| [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo Aceffut | `in-progress` |
+| [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo Aceffut | `done` |
 | [TASK-006](tasks/TASK-006-mural-apoiadores.md) | SPEC-003 | Mural de apoiadores e patrocinadores | `done` |
 | [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) | SPEC-004 | Refatoração da vitrine de apoiadores | `done` |
 | [TASK-008](tasks/TASK-008-galeria-editorial.md) | SPEC-005 | Auditoria e refatoração da galeria editorial | `done` |
@@ -190,7 +190,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-001](reviews/REV-001-site-institucional.md) | TASK-001, TASK-002 / SPEC-001 | design + código | aprovado para `2429b3a` |
 | [REV-002](reviews/REV-002-wrangler-assets-estaticos.md) | TASK-003 / SPEC-001 | código | aprovado para `7167fbb` |
 | [REV-003](reviews/REV-003-cobertura-schemas-zod.md) | TASK-004 / SPEC-001 | código | aprovado para `6cf6cbe` |
-| [REV-004](reviews/REV-004-identidade-visual-aceff.md) | TASK-005 / SPEC-002 | design + código | G5 aprovado para o recorte local e para o ajuste da fotografia. CA-07 verificado localmente. CA-08 em aberto |
+| [REV-004](reviews/REV-004-identidade-visual-aceff.md) | TASK-005 / SPEC-002 | design + código | G5 aprovado para o recorte local e o ajuste da foto. CA-07 e CA-08 verificados em `1d8b6be` |
 | [REV-005](reviews/REV-005-mural-apoiadores.md) | TASK-006 / SPEC-003 | design + código | aprovado |
 | [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) | TASK-007 / SPEC-004 | design + código | aprovado para as composições demonstrada e pública local |
 | [REV-007](reviews/REV-007-galeria-editorial.md) | TASK-008 / SPEC-005 | design + código | aprovado para as composições demonstrada e pública local |
@@ -272,7 +272,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Correções validadas localmente e aprovadas no G5 | EPMDEVTECH | resolvido |
 | 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Correção validada com dry-run e aprovada no G5 | EPMDEVTECH | resolvido |
 | 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente e aprovada na REV-003 | EPMDEVTECH | resolvido |
-| 8 | LCP móvel acima de 2 s na simulação do Lighthouse | Alto | O build isolado com WebP de 800 px atendeu à meta do CA-07 em cinco amostras com limitação aplicada pelo Chromium. Conferir o resultado no artefato gerado para o SHA final. [Comparação](reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03) | EPMDEVTECH | aberto |
+| 8 | LCP móvel acima de 2 s na simulação do Lighthouse | Alto | O build de `1d8b6be` atendeu à meta do CA-07 em cinco amostras com limitação aplicada pelo Chromium. Acompanhar a diferença entre os métodos na preparação da release. [Medições](reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop) | EPMDEVTECH | aberto |
 | 9 | A vitrine de apoiadores depende das artes e autorizações institucionais | Médio | Confirmar vínculos, grafias, variantes e permissões. [Inventário](docs/audits/SPONSORS_VISUAL_REFACTOR.md) | Aceffut / EPMDEVTECH | aberto |
 | 10 | A publicação da galeria dependia da autorização das fotos | Médio | Autorização concedida para as 12 fotos na SPEC-017. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | Aceffut / EPMDEVTECH | resolvido |
 | 11 | Autorização da fotografia e confirmação da faixa etária e das categorias de formação do Hero | Médio | Elessandro confirmou em 2026-12-03 a autorização da Aceffut para a fotografia e a publicação dos dados de 5 a 17 anos e das seis categorias do Sub-07 ao Sub-17. [REV-011](reviews/REV-011-hero-navegacao.md) | Aceffut / EPMDEVTECH | resolvido |
@@ -359,6 +359,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-03 | LCP móvel da TASK-005 revalidado. Ajuste local adicionou variante intermediária para a foto do Hero. CI e Quality confirmados para a versão integrada do refinamento | [REV-004](reviews/REV-004-identidade-visual-aceff.md#revalidação-do-candidato-local-em-2026-12-03) |
 | 2026-12-03 | Elessandro / EPMDEVTECH aprovou o G5 do ajuste local da fotografia do Hero da TASK-005 | [Parecer do ajuste](reviews/REV-004-identidade-visual-aceff.md#aceite-g5-do-ajuste-da-fotografia-em-2026-12-03) |
 | 2026-12-03 | CA-07 da TASK-005 validado com cinco medições móveis diretas no Chromium, com mediana de 1,556 s no build ajustado | [Comparação](reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03) |
+| 2026-12-03 | TASK-005 concluída e SPEC-002 verificada após CI e Quality passarem em `1d8b6be` na `develop` | [REV-004](reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop) |
 
 ---
 

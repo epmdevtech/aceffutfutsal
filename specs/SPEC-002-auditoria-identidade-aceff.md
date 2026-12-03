@@ -3,11 +3,11 @@
 ```yaml
 id: SPEC-002
 title: Auditoria transversal e refinamento ACEFF Futsal
-status: implemented
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-03
 discovery: DISC-002
 design: DESIGN-002
 adrs: [ADR-0002]
@@ -47,7 +47,7 @@ Elessandro / EPMDEVTECH aprovou o G3 em 2026-11-24 na conversa da TASK-005.
 
 ## Estado do QA
 
-Implementação local concluída. O G5 e a execução remota aguardam a avaliação do LCP móvel e a autorização de integração. [REV-004](../reviews/REV-004-identidade-visual-aceff.md)
+Em 2026-11-24, a implementação local estava concluída e a avaliação de LCP, o G5 e a execução remota estavam pendentes. Em 2026-12-03, Elessandro / EPMDEVTECH aprovou o G5 do recorte local e do ajuste da fotografia. O build de `1d8b6be` atendeu à meta móvel pela medição direta e passou em CI e Quality na `develop`. [REV-004](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop)
 
 ## Rastreabilidade
 

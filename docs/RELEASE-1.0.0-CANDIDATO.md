@@ -5,7 +5,7 @@ version_reference: 1.0.0
 prepared: 2026-12-03
 environment: production
 local_base: e825920
-candidate_sha: pending
+candidate_sha: 1d8b6be0c1b4d098ba18812f823fd93c79004ea0
 release_approver: Elessandro / EPMDEVTECH
 status: preparation
 ```
@@ -17,10 +17,10 @@ Este checklist trata do build público avaliado na TASK-035 e do trabalho necess
 | Campo | Registro |
 | --- | --- |
 | Checkout inspecionado | `develop` sobre `e825920a49a0f0270b6aef6050735bb36c34f710`, com alterações locais que incluem implementação, testes e documentos. O índice do Git estava vazio na inspeção. |
-| Referências remotas locais | `origin/main` em `8a54f5f` e `origin/develop` em `2e04c9b`. O `HEAD` local tem 7 e 9 commits adicionais, respectivamente. As referências foram lidas no checkout. |
+| Referências remotas na inspeção inicial | `origin/main` em `8a54f5f` e `origin/develop` em `2e04c9b`. O `HEAD` local tinha 7 e 9 commits adicionais, respectivamente. |
 | Artefato público inspecionado | `dist/`, com 8 páginas e 8 URLs no sitemap, 12 fotos na galeria e três marcas de apoiadores. O resumo SHA-256 do manifesto de arquivos coincidiu com o da regressão integrada. |
 | QA aplicável | 62 casos Vitest e 280 casos Playwright públicos aprovados. A matriz da prévia teve 293 casos aprovados e um timeout da galeria, que passou em reteste isolado. A REV-033 recebeu G5 para a regressão local. |
-| Identificação da release | SHA do candidato, resultado de CI/Quality para esse SHA e tag pendentes. A evidência local está vinculada ao checkout e ao artefato medidos. |
+| Candidato validado em `develop` | `1d8b6be0c1b4d098ba18812f823fd93c79004ea0` passou em [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47205883482) e [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47205883378). O SHA a publicar na `main` e a tag seguem pendentes. |
 
 Evidências e método de verificação. [Inventário de `dist`](../.sdd/evidencias/preparacao-release/dist-inventario.json) · [Registro de ambiente](../.sdd/evidencias/regressao-final/ambiente.log) · [REV-033](../reviews/REV-033-regressao-integrada.md)
 
@@ -39,7 +39,7 @@ A coluna de parecer identifica o aceite registrado para cada entrega. Elessandro
 | `/matriculas` | Jornada por categoria, mensagem copiável, Instagram, polos e FAQ | G5 registrado para a jornada (SPEC-023 / TASK-026 / REV-024), a seção de interesse (SPEC-012 / TASK-015 / REV-014) e os polos (SPEC-013 / TASK-016 / REV-015). O canal entregue aponta ao Instagram da instituição. Confirmar a atualidade dos dados de atendimento incluídos. |
 | Metadados, sitemap e 404 | Canonical nas oito páginas, `robots.txt` com sitemap e 404 com `noindex, follow` | SPEC-030 / TASK-033 / REV-031 e SPEC-032 / TASK-035 / REV-033 têm G5 local. SPEC-014 / TASK-017 / REV-016 registra o aceite dos ajustes gerais e da retirada de Competições. |
 
-O recorte local também recebeu G5 para identidade visual (SPEC-002 / TASK-005 / REV-004), enquadramento fotográfico (SPEC-006 / TASK-009 / REV-008) e restauração visual (SPEC-007 / TASK-010 / REV-009). O ajuste posterior da foto de destaque recebeu G5 e atendeu localmente ao CA-07 pela medição móvel direta no Chromium. A TASK-005 segue aberta para o CA-08 até a validação remota do SHA atualizado. [Parecer do ajuste](../reviews/REV-004-identidade-visual-aceff.md#aceite-g5-do-ajuste-da-fotografia-em-2026-12-03) · [TASK-005](../tasks/TASK-005-auditoria-identidade-aceff.md) · [Riscos e pendências](../PROJECT.md#9-riscos-e-pendências)
+O recorte local também recebeu G5 para identidade visual (SPEC-002 / TASK-005 / REV-004), enquadramento fotográfico (SPEC-006 / TASK-009 / REV-008) e restauração visual (SPEC-007 / TASK-010 / REV-009). O ajuste posterior da foto de destaque recebeu G5. A TASK-005 foi concluída com o CA-07 medido no build de `1d8b6be` e o CA-08 verificado no GitHub Actions para o mesmo SHA. [REV-004](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop) · [TASK-005](../tasks/TASK-005-auditoria-identidade-aceff.md)
 
 ## 3. Conteúdo reservado à prévia e regras compartilhadas
 
@@ -58,12 +58,13 @@ As verificações de ausência conferem o pacote público. As regras de disponib
 - [x] Identificar as rotas, as regras de visibilidade e as evidências do build já avaliado. [REV-033](../reviews/REV-033-regressao-integrada.md)
 - [x] Revisar e aprovar a preparação documental do candidato. [REV-034](../reviews/REV-034-preparacao-candidato-release.md#parecer-g5)
 - [x] Registrar os 20 pareceres G5 do lote e os aceites das composições públicas de Galeria e Apoiadores. [Pareceres registrados](../.sdd/28-pareceres-candidato-publico.md)
-- [ ] Fechar o recorte da versão e resolver os critérios remanescentes nas tarefas abertas, incluindo CA-08 da TASK-005 e a verificação em Worker da TASK-020. [Fluxo de release](../workflows/release.md)
+- [x] Registrar o CA-08 da TASK-005 com CI e Quality aprovados para o candidato em `develop`. [REV-004](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop)
+- [ ] Fechar o recorte da versão e resolver os critérios remanescentes das tarefas abertas, incluindo a verificação em Worker da TASK-020. [Fluxo de release](../workflows/release.md)
 - [x] Registrar a autorização da Aceffut para uso público da foto da Home e das três fotos de Sobre. [REV-011](../reviews/REV-011-hero-navegacao.md) · [REV-012](../reviews/REV-012-sobre-aceff.md)
 - [x] Confirmar o atendimento de 5 a 17 anos e as seis categorias de formação exibidas na Home. [REV-011](../reviews/REV-011-hero-navegacao.md)
 - [x] Registrar a licença MIT definida por Elessandro / EPMDEVTECH em 2026-12-03 para o código-fonte e a documentação de autoria da EPMDEVTECH. [LICENSE](../LICENSE) · [Escopo da licença](../README.md#licença)
 - [ ] Confirmar as demais pendências institucionais do recorte público. [PROJECT.md](../PROJECT.md#9-riscos-e-pendências)
-- [ ] Registrar a decisão sobre o timeout da prévia e validar o desempenho no artefato do SHA final. O build isolado com a foto de 800 px atingiu a meta de 2 s em cinco amostras com limitação móvel aplicada pelo Chromium. O Lighthouse simulado permaneceu acima da meta. [REV-033](../reviews/REV-033-regressao-integrada.md#desempenho-móvel) · [REV-004](../reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03)
+- [ ] Registrar a decisão sobre o timeout da prévia e validar o desempenho no artefato do SHA de release. O build de `1d8b6be` atingiu a meta de 2 s em cinco amostras com limitação móvel aplicada pelo Chromium. O Lighthouse simulado no build isolado anterior permaneceu acima da meta. [REV-033](../reviews/REV-033-regressao-integrada.md#desempenho-móvel) · [REV-004](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop)
 - [ ] Identificar o SHA que entrará na `main`. Confirmar build público, CI e Quality verdes para esse SHA e registrar os links das execuções. [CI](../.github/workflows/ci.yml) · [Quality](../.github/workflows/quality.yml)
 - [ ] Conferir no candidato final o conteúdo autorizado, os arquivos que entram no artefato, o recorte editorial e a ausência de segredos e dados reais de teste. [Modelo de checklist](../templates/release-check.md)
 - [ ] Confirmar a versão de referência `1.0.0`, atualizar o `CHANGELOG.md` com o recorte aprovado e registrar a tag que corresponde ao SHA de release. [CHANGELOG](../CHANGELOG.md)
