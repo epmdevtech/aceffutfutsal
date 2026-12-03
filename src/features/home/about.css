@@ -125,20 +125,25 @@
 }
 
 .aceff-about__history,
-.aceff-about__values {
+.aceff-about__values,
+.aceff-about__indicators {
   margin-top: var(--about-spacing);
 }
 
 .aceff-about__history h2,
 .aceff-about__history h3,
 .aceff-about__history time,
-.aceff-about__pillars-title {
+.aceff-about__pillars-title,
+.aceff-about__indicators h2,
+.aceff-about__indicators h3,
+.aceff-about__indicator-value {
   font-family: var(--font-display);
   font-weight: 700;
 }
 
 .aceff-about__history h2,
-.aceff-about__pillars-title {
+.aceff-about__pillars-title,
+.aceff-about__indicators h2 {
   font-size: clamp(2.25rem, 4vw, 3.25rem);
   line-height: 1.05;
 }
@@ -209,6 +214,47 @@
   line-height: 1.65;
 }
 
+.aceff-about__indicators p {
+  margin-block: 0.5rem;
+  color: var(--about-body);
+  line-height: 1.65;
+}
+
+.aceff-about__indicator-notice {
+  font-size: 0.9375rem;
+}
+
+.aceff-about__indicator-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem clamp(1.5rem, 3.33vw, 3rem);
+  margin-top: 1.5rem;
+}
+
+.aceff-about__indicator-list li {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.aceff-about__indicators h3 {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  line-height: 1.15;
+}
+
+.aceff-about__indicators .aceff-about__indicator-value {
+  color: var(--hero-wine);
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.05;
+}
+
+.aceff-about__indicators a {
+  display: inline-block;
+  margin-top: 0.25rem;
+  color: var(--hero-wine);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .aceff-about__scenes {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -243,6 +289,7 @@
   .aceff-about__intro,
   .aceff-about__founders,
   .aceff-about__pillars,
+  .aceff-about__indicator-list,
   .aceff-about__scenes {
     grid-template-columns: minmax(0, 1fr);
   }

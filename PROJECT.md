@@ -119,6 +119,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-019](specs/SPEC-019-navegacao-por-paginas.md) | Navegação por páginas e Home compacta | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 | [SPEC-020](specs/SPEC-020-historia-institucional.md) | História institucional da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 | [SPEC-021](specs/SPEC-021-pilares-institucionais.md) | Pilares institucionais da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-022](specs/SPEC-022-indicadores-institucionais.md) | Indicadores institucionais da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -150,6 +151,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-022](tasks/TASK-022-navegacao-por-paginas.md) | SPEC-019 | Navegação por páginas e Home compacta | `in-progress` |
 | [TASK-023](tasks/TASK-023-historia-institucional.md) | SPEC-020 | História institucional em Sobre | `in-progress` |
 | [TASK-024](tasks/TASK-024-pilares-institucionais.md) | SPEC-021 | Pilares institucionais em Sobre | `in-progress` |
+| [TASK-025](tasks/TASK-025-indicadores-institucionais.md) | SPEC-022 | Indicadores institucionais em Sobre | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -185,6 +187,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-020](reviews/REV-020-navegacao-por-paginas.md) | TASK-022 / SPEC-019 | design + código | G5 pendente |
 | [REV-021](reviews/REV-021-historia-institucional.md) | TASK-023 / SPEC-020 | design + código | G5 pendente |
 | [REV-022](reviews/REV-022-pilares-institucionais.md) | TASK-024 / SPEC-021 | design + código | G5 pendente |
+| [REV-023](reviews/REV-023-indicadores-institucionais.md) | TASK-025 / SPEC-022 | design + código | G5 pendente |
 
 ---
 
@@ -300,6 +303,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-02 | Três marcos com fontes oficiais incluídos na prévia local de Sobre | [TASK-023](tasks/TASK-023-historia-institucional.md) · [REV-021](reviews/REV-021-historia-institucional.md) |
 | 2026-12-02 | Aceite editorial dos três marcos aplicado ao build público de Sobre | [SPEC-020](specs/SPEC-020-historia-institucional.md) · [REV-021](reviews/REV-021-historia-institucional.md) |
 | 2026-12-02 | Seção de pilares institucionais atualizada nos dois builds | [TASK-024](tasks/TASK-024-pilares-institucionais.md) · [REV-022](reviews/REV-022-pilares-institucionais.md) |
+| 2026-12-02 | Dois indicadores documentados disponíveis na prévia local de Sobre | [TASK-025](tasks/TASK-025-indicadores-institucionais.md) · [REV-023](reviews/REV-023-indicadores-institucionais.md) |
 
 ---
 

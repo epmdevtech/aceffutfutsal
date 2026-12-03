@@ -2,6 +2,7 @@ import type { Gallery } from '../content/schemas/gallery';
 import type { SponsorWall } from '../content/schemas/sponsors';
 import { sportCategories, type FormationMedia } from '../data/categories';
 import type { HistoryPresentation } from '../data/history';
+import type { IndicatorPresentation } from '../data/indicators';
 import type { TeamPresentation } from '../data/team';
 import { AboutSection } from '../features/home/AboutSection';
 import { EnrollmentSection } from '../features/home/EnrollmentSection';
@@ -19,6 +20,7 @@ export type SitePageData = {
   gallery: Gallery;
   formation: FormationMedia;
   history: HistoryPresentation;
+  indicators: IndicatorPresentation;
   sponsors: SponsorWall;
   team: TeamPresentation;
 };
@@ -27,12 +29,13 @@ export const browserPageData = () => ({
   gallery: __GALLERY__,
   formation: __FORMATION_MEDIA__,
   history: __HISTORY_PRESENTATION__,
+  indicators: __INDICATOR_PRESENTATION__,
   sponsors: __SPONSOR_WALL__,
   team: __TEAM_PRESENTATION__
 });
 
 export function getSitePages(data: SitePageData, search = '') {
-  const { gallery, formation, history, sponsors, team } = data;
+  const { gallery, formation, history, indicators, sponsors, team } = data;
   const links = getSiteNavigation({
     hasTeam: team.profiles.length > 0,
     hasGallery: gallery.full.length > 0
@@ -53,7 +56,7 @@ export function getSitePages(data: SitePageData, search = '') {
         'Conheça a Aceffut, seus idealizadores e a formação esportiva pelo futsal em Toledo.',
       content: (
         <main id="main-content" tabIndex={-1} className="site-content">
-          <AboutSection history={history} />
+          <AboutSection history={history} indicators={indicators} />
           <div className="site-content__action">
             <a className="action-secondary px-5 py-2" href="/formacao">
               Conheça a formação

@@ -112,3 +112,5 @@ A TASK-022 define menu e condições de publicação em `src/app/site-navigation
 Em `/sobre#historia`, Vite e SSG usam o seletor de `src/data/history.ts`. A seção aparece com pelo menos dois registros elegíveis. Os três marcos receberam aceite editorial e estão em `published`, visíveis no build público e na prévia. A prévia indica revisão quando inclui um registro em `review`. [SPEC-020](../specs/SPEC-020-historia-institucional.md)
 
 Em `/sobre#pilares`, o título da seção é H2 e os três pilares são H3. O React e o SSG leem o mesmo conteúdo em `AboutSection.tsx`. O grid passa de uma para três colunas a 768 px. [SPEC-021](../specs/SPEC-021-pilares-institucionais.md)
+
+Em `/sobre#indicadores`, Vite e SSG usam o seletor de `src/data/indicators.ts`. A prévia `prototype` mostra os dois registros em `review` com aviso editorial. O build público só incorpora registros `published` e omite a seção sem registros elegíveis. Cada item apresenta valor, período, escopo e fonte. [SPEC-022](../specs/SPEC-022-indicadores-institucionais.md)

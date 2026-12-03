@@ -16,6 +16,7 @@ import {
 } from './scripts/preview-modes';
 import { getTeamPresentation } from './src/data/team';
 import { getHistoryPresentation } from './src/data/history';
+import { getIndicatorPresentation } from './src/data/indicators';
 
 export default defineConfig(({ mode }) => ({
   define: {
@@ -24,6 +25,9 @@ export default defineConfig(({ mode }) => ({
     __FORMATION_MEDIA__: JSON.stringify(getFormationMedia(mode)),
     __HISTORY_PRESENTATION__: JSON.stringify(
       getHistoryPresentation(mode === PROTOTYPE_MODE)
+    ),
+    __INDICATOR_PRESENTATION__: JSON.stringify(
+      getIndicatorPresentation(mode === PROTOTYPE_MODE)
     ),
     __TEAM_PRESENTATION__: JSON.stringify(
       getTeamPresentation(mode === PROTOTYPE_MODE)

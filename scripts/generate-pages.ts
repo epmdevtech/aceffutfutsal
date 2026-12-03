@@ -5,6 +5,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { loadEnv } from 'vite';
 import { formatDate } from '../src/lib/utils';
 import { getHistoryPresentation } from '../src/data/history';
+import { getIndicatorPresentation } from '../src/data/indicators';
 import { publishedPosts } from '../src/data/posts';
 import { getTeamPresentation } from '../src/data/team';
 import { getSitePages } from '../src/app/site-pages';
@@ -92,6 +93,7 @@ function generateStaticPages(): void {
     gallery,
     formation: getFormationMedia(mode),
     history: getHistoryPresentation(mode === PROTOTYPE_MODE),
+    indicators: getIndicatorPresentation(mode === PROTOTYPE_MODE),
     sponsors: sponsorWall,
     team
   });

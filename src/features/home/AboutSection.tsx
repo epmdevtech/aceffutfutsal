@@ -1,5 +1,6 @@
 import React from 'react';
 import type { HistoryPresentation } from '../../data/history';
+import type { IndicatorPresentation } from '../../data/indicators';
 import { institutionalPhotos } from '../../data/photo-frames';
 
 const founders = ['Ironei', 'Joel'];
@@ -37,9 +38,10 @@ const scenes = [
   }
 ];
 
-export const AboutSection: React.FC<{ history: HistoryPresentation }> = ({
-  history
-}) => (
+export const AboutSection: React.FC<{
+  history: HistoryPresentation;
+  indicators: IndicatorPresentation;
+}> = ({ history, indicators }) => (
   <section id="sobre" className="aceff-about" aria-labelledby="sobre-title">
     <div className="aceff-about__inner">
       <div className="aceff-about__intro">
@@ -135,6 +137,39 @@ export const AboutSection: React.FC<{ history: HistoryPresentation }> = ({
           ))}
         </ul>
       </section>
+
+      {indicators.items.length > 0 && (
+        <section
+          id="indicadores"
+          className="aceff-about__indicators"
+          aria-labelledby="indicators-title"
+        >
+          <h2 id="indicators-title">Aceffut em números</h2>
+          <p>Os números abaixo registram períodos e atividades diferentes.</p>
+          {indicators.editorialReview && (
+            <p className="aceff-about__indicator-notice">
+              Indicadores em revisão editorial
+            </p>
+          )}
+          <ul role="list" className="aceff-about__indicator-list">
+            {indicators.items.map(
+              ({ id, title, minimum, scope, period, source }) => (
+                <li key={id}>
+                  <h3>{title}</h3>
+                  <p className="aceff-about__indicator-value">
+                    Mais de {minimum}
+                  </p>
+                  <p>{scope}</p>
+                  <a href={source.href}>
+                    {source.label} ·{' '}
+                    <time dateTime={period.dateTime}>{period.label}</time>
+                  </a>
+                </li>
+              )
+            )}
+          </ul>
+        </section>
+      )}
 
       <div className="aceff-about__scenes">
         {scenes.map(({ photo, position, alt, caption }) => (
