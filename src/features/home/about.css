@@ -31,8 +31,7 @@
 .aceff-about__title,
 .aceff-about__panel-title,
 .aceff-about__founder-list dt,
-.aceff-about__pillars h2,
-.aceff-about__pillar-number {
+.aceff-about__pillars h3 {
   font-family: var(--font-display);
   font-weight: 700;
   text-transform: uppercase;
@@ -113,7 +112,7 @@
 }
 
 .aceff-about__founder-list dt,
-.aceff-about__pillars h2 {
+.aceff-about__pillars h3 {
   font-size: clamp(1.625rem, 2.35vw, 2.125rem);
   line-height: 1.05;
 }
@@ -125,18 +124,21 @@
   line-height: 1.4;
 }
 
-.aceff-about__history {
+.aceff-about__history,
+.aceff-about__values {
   margin-top: var(--about-spacing);
 }
 
 .aceff-about__history h2,
 .aceff-about__history h3,
-.aceff-about__history time {
+.aceff-about__history time,
+.aceff-about__pillars-title {
   font-family: var(--font-display);
   font-weight: 700;
 }
 
-.aceff-about__history h2 {
+.aceff-about__history h2,
+.aceff-about__pillars-title {
   font-size: clamp(2.25rem, 4vw, 3.25rem);
   line-height: 1.05;
 }
@@ -191,7 +193,7 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(1.5rem, 3.33vw, 3rem);
-  margin-top: var(--about-spacing);
+  margin-top: 1.5rem;
   list-style: none;
 }
 
@@ -200,15 +202,7 @@
   border-top: 3px solid var(--site-ink);
 }
 
-.aceff-about__pillar-number {
-  margin-bottom: 0.625rem;
-  color: var(--hero-wine);
-  font-size: 1.25rem;
-  line-height: 1.2;
-  letter-spacing: 0.04em;
-}
-
-.aceff-about__pillars h2 + p {
+.aceff-about__pillars h3 + p {
   margin-top: 0.625rem;
   color: var(--about-body);
   font-size: clamp(1rem, 1.2vw, 1.0625rem);

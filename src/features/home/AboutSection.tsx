@@ -6,21 +6,19 @@ const founders = ['Ironei', 'Joel'];
 
 const pillars = [
   {
-    number: '01',
     title: 'Formação integral',
     description:
-      'Fundamentos do futsal, respeito às regras e convivência em equipe.'
+      'A prática do futsal reúne fundamentos do jogo, respeito às regras e convivência em equipe.'
   },
   {
-    number: '02',
     title: 'Integração familiar',
     description:
-      'Pais e responsáveis podem acompanhar as atividades dos atletas.'
+      'Pais e responsáveis fazem parte da formação e podem acompanhar as atividades dos atletas.'
   },
   {
-    number: '03',
-    title: 'Futsal em Toledo',
-    description: 'Acompanhe as fotos e notícias das equipes da Aceffut.'
+    title: 'Esporte e comunidade',
+    description:
+      'O futsal aproxima atletas, famílias e a comunidade esportiva de Toledo.'
   }
 ];
 
@@ -120,17 +118,23 @@ export const AboutSection: React.FC<{ history: HistoryPresentation }> = ({
         </section>
       )}
 
-      <ul className="aceff-about__pillars" role="list">
-        {pillars.map(({ number, title, description }) => (
-          <li key={number}>
-            <p className="aceff-about__pillar-number" aria-hidden="true">
-              {number}
-            </p>
-            <h2>{title}</h2>
-            <p>{description}</p>
-          </li>
-        ))}
-      </ul>
+      <section
+        id="pilares"
+        className="aceff-about__values"
+        aria-labelledby="pillars-title"
+      >
+        <h2 id="pillars-title" className="aceff-about__pillars-title">
+          Pilares da Aceffut
+        </h2>
+        <ul className="aceff-about__pillars" role="list">
+          {pillars.map(({ title, description }) => (
+            <li key={title}>
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <div className="aceff-about__scenes">
         {scenes.map(({ photo, position, alt, caption }) => (
