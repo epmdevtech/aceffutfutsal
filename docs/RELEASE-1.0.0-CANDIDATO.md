@@ -68,7 +68,7 @@ As verificações de ausência conferem o pacote público. As regras de disponib
 - [ ] Identificar o SHA que entrará na `main`. Confirmar build público, CI e Quality verdes para esse SHA e registrar os links das execuções. [CI](../.github/workflows/ci.yml) · [Quality](../.github/workflows/quality.yml)
 - [ ] Conferir no candidato final o conteúdo autorizado, os arquivos que entram no artefato, o recorte editorial e a ausência de segredos e dados reais de teste. [Modelo de checklist](../templates/release-check.md)
 - [ ] Confirmar a versão de referência `1.0.0`, atualizar o `CHANGELOG.md` com o recorte aprovado e registrar a tag que corresponde ao SHA de release. [CHANGELOG](../CHANGELOG.md)
-- [ ] Confirmar o ambiente GitHub `production`, o revisor e a presença das configurações de Cloudflare exigidas pelo workflow. Confirmar o domínio e o valor público de `VITE_SITE_URL`. [Workflow de deploy](../.github/workflows/deploy.yml) · [Operação](DEPLOYMENT.md)
+- [ ] Configurar o ambiente GitHub `production` e o revisor. O ambiente e os dois secrets de Cloudflare não constavam no repositório em 2026-12-03. Confirmar o domínio e o valor público de `VITE_SITE_URL`. [Workflow de deploy](../.github/workflows/deploy.yml) · [Operação](DEPLOYMENT.md)
 - [ ] Registrar o responsável operacional, o deployment anterior ou o destino DNS vigente e o tempo alvo de rollback. [Fluxo de release](../workflows/release.md#4-plano-de-rollback)
 - [ ] Obter o aceite de release, registrar a janela autorizada e completar o G6 com a verificação pós-publicação. [Quality gates](../standards/quality-gates.md#8-g6--release)
 
@@ -104,6 +104,6 @@ Se uma rota essencial falhar, Matrículas perder o canal de contato, material re
 | --- | --- |
 | Aprovador de release | Elessandro / EPMDEVTECH, conforme `PROJECT.md` |
 | Responsável pela execução e pelo rollback | A confirmar antes da publicação |
-| Deployment anterior, configuração anterior do domínio e tempo alvo de restauração | A registrar antes da publicação |
+| Deployment anterior, configuração anterior do domínio e tempo alvo de restauração | Deployment `fac601b9-85f2-4b63-ad01-79e11b190553` e CNAME `4e76427ea895ee7d.vercel-dns-017.com.` observados em 2026-12-03. Confirmar o tempo alvo de restauração antes da publicação. [Evidência](../tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
 | SHA, tag e URL final | Pendentes |
 | Autorização de release e evidência pós-publicação | Pendentes |

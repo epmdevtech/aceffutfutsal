@@ -157,7 +157,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-017](tasks/TASK-017-acabamentos.md) | SPEC-014 | Quatro ajustes pontuais na Aceffut | `done` |
 | [TASK-018](tasks/TASK-018-galeria-completa.md) | SPEC-015 | Galeria completa | `done` |
 | [TASK-019](tasks/TASK-019-equipe-identidade.md) | SPEC-016 | Equipe Aceffut e nome institucional | `done` |
-| [TASK-020](tasks/TASK-020-publicacao-conteudo.md) | SPEC-017 | Publicar galeria, marcas e Equipe demonstrativa | `in-progress` |
+| [TASK-020](tasks/TASK-020-publicacao-conteudo.md) | SPEC-017 | Publicação de conteúdo autorizado | `in-progress`, verificação no Worker pendente |
 | [TASK-021](tasks/TASK-021-publicacao-equipe.md) | SPEC-018 | Restringir perfis demonstrativos à prévia | `done` |
 | [TASK-022](tasks/TASK-022-navegacao-por-paginas.md) | SPEC-019 | Navegação por páginas e Home compacta | `done` |
 | [TASK-023](tasks/TASK-023-historia-institucional.md) | SPEC-020 | História institucional em Sobre | `done` |
@@ -257,6 +257,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Local | `http://localhost:5219` | Porta estrita para Vite ou Docker. Domínio Caddy registrado |
 | Prévia de revisão | `http://127.0.0.1:5219` | Build combinado em loopback. [Como executar](docs/DEPLOYMENT.md#prévia-combinada) |
 | Staging | a definir | — |
+| Domínio canônico observado | `https://aceffut.epmdevtech.com.br` | Servido pela Vercel em 2026-12-03. [Evidência da TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
 | Produção | a definir | — |
 
 ---
@@ -280,6 +281,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 13 | A seção pública de equipe depende de perfis e retratos oficiais autorizados | Médio | Validar o catálogo com a diretoria. A demonstração está restrita à prévia combinada. | Aceffut / EPMDEVTECH | aberto |
 | 14 | A Aceffut precisa confirmar o canal público de patrocínio | Médio | Revisar o fluxo no Instagram na prévia e confirmar quem recebe propostas de apoio. [SPEC-028](specs/SPEC-028-contato-de-patrocinio.md) | Aceffut / EPMDEVTECH | aberto |
 | 15 | O acervo de Transparência depende do aceite público e dos documentos institucionais autorizados | Médio | Validar as três referências da prévia e indicar as versões de estatuto, instrumentos, relatórios e prestações aptas à publicação. [SPEC-029](specs/SPEC-029-transparencia.md) | Aceffut / EPMDEVTECH | aberto |
+| 16 | A versão servida pela Vercel no domínio canônico expõe os perfis demonstrativos da equipe | Alto | Preparar a publicação do candidato já validado em `develop` e repetir a verificação no Worker. [TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) | EPMDEVTECH | aberto |
 
 ---
 
@@ -360,6 +362,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-03 | Elessandro / EPMDEVTECH aprovou o G5 do ajuste local da fotografia do Hero da TASK-005 | [Parecer do ajuste](reviews/REV-004-identidade-visual-aceff.md#aceite-g5-do-ajuste-da-fotografia-em-2026-12-03) |
 | 2026-12-03 | CA-07 da TASK-005 validado com cinco medições móveis diretas no Chromium, com mediana de 1,556 s no build ajustado | [Comparação](reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03) |
 | 2026-12-03 | TASK-005 concluída e SPEC-002 verificada após CI e Quality passarem em `1d8b6be` na `develop` | [REV-004](reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop) |
+| 2026-12-03 | TASK-020 conferida no domínio público e no Worker local. O candidato passou no emulador e a verificação após publicação permanece pendente | [TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
 
 ---
 
