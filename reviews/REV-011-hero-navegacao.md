@@ -20,6 +20,10 @@ Elessandro / EPMDEVTECH aprovou a entrega local da TASK-012 em 2026-11-25 e auto
 - [x] Suíte Playwright completa: 112 passaram, 38 ignorados conforme escopos/condições dos testes.
 - [x] Auditoria estática de design e conteúdo.
 - [x] Preview de produção construído com páginas estáticas e Sitemap.
-- [ ] Confirmação ACEFF da faixa etária, número de etapas e conteúdo institucional.
-- [ ] Confirmação ACEFF de autorização e direitos para esta aplicação da foto no Hero.
+- [x] Confirmação da Aceffut para publicar o atendimento de 5 a 17 anos e as seis categorias de formação, registrada por Elessandro / EPMDEVTECH em 2026-12-03.
+- [x] Confirmação da Aceffut para uso público da foto no Hero, registrada por Elessandro / EPMDEVTECH em 2026-12-03.
 - [x] Aprovação G5 humana da entrega local.
+
+Em 2026-12-03, Elessandro / EPMDEVTECH confirmou em conversa que a Aceffut autorizou a foto de premiação em destaque na Home pública. O registro abrange o uso de `hero-champion.webp` e `hero-champion-640.webp` nesse contexto. [Checklist do candidato](../docs/RELEASE-1.0.0-CANDIDATO.md#confirmação-institucional-das-fotos-do-candidato)
+
+Na mesma data, Elessandro / EPMDEVTECH confirmou para publicação o atendimento de 5 a 17 anos e as categorias Sub-07, Sub-09, Sub-11, Sub-13, Sub-15 e Sub-17. Os valores foram conferidos no HTML público da Home e de Formação.

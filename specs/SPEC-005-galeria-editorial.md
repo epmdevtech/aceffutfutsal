@@ -2,7 +2,7 @@
 
 ```yaml
 id: SPEC-005
-status: implemented
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-24
@@ -38,3 +38,7 @@ A criação de `/galeria` depende da aprovação de conteúdo útil além da sel
 **G3** · Aprovado por Elessandro / EPMDEVTECH em 2026-11-24.
 
 A implementação inclui a prévia completa, aprovada no G5. A publicação das fotos e a validação do catálogo público dependem das autorizações institucionais. [REV-007](../reviews/REV-007-galeria-editorial.md)
+
+## Verificação de 2026-12-03
+
+Aceite adicional da composição pública da galeria com as 12 fotos autorizadas pela SPEC-017. A disposição atual segue a navegação por páginas da SPEC-019. [Parecer G5](../reviews/REV-007-galeria-editorial.md#aceite-de-2026-12-03).

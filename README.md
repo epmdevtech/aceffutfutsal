@@ -199,4 +199,4 @@ O planejamento detalhado e seu status são mantidos em [`ROADMAP.md`](ROADMAP.md
 
 ## Licença
 
-A definir antes da primeira release pública. Ver [`ROADMAP.md`](ROADMAP.md).
+O código-fonte e a documentação de autoria da EPMDEVTECH neste repositório são distribuídos sob a [licença MIT](LICENSE). A fonte Barlow Condensed segue a [SIL Open Font License](public/fonts/OFL.txt). As fotografias, o escudo da Aceffut e as marcas de apoiadores seguem as respectivas autorizações de uso.

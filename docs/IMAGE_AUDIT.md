@@ -24,7 +24,7 @@ Este documento detalha o inventário, catalogação e plano de uso de todas as f
 
 ## Diretrizes de Uso no Front-end
 
-1. **Hero Principal**: Usa `/images/hero/hero-champion.webp` (1170 × 780) e sua variante integral de 640 px. O desktop recorta a área do fundo em torno do grupo e da taça. Em telas estreitas, a foto aparece na proporção original após as chamadas para ação.
+1. **Hero Principal** usa `/images/hero/hero-champion.webp` (1170 × 780) e as variantes integrais de 640 e 800 px. O quadro ocupa toda a largura até 1279 px e metade da largura a partir de 1280 px.
 2. **Sobre e Metodologia**:
    - `/images/institutional/idealizadores.webp` (Fundadores e coordenação)
    - `/images/institutional/treinador-orientacao.webp` (Acompanhamento e metodologia)

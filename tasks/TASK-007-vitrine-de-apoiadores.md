@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-007
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-004
 profile: default
@@ -26,3 +26,7 @@ created: 2026-11-24
 - **Decisões abertas** · Aprovação institucional de vínculos e artes e confirmação de grafias.
 - **Próximo passo** · Acompanhar o CI e o Quality da `develop`. Receber os arquivos faltantes e validar a composição com o inventário aprovado.
 - **Arquivos tocados** · Componente da home, schema de apoiadores, pipeline SSG e preparação do mural, testes Vitest e Playwright, documentação de operação e artefatos SDD.
+
+## Encerramento de 2026-12-03
+
+Aceite adicional da composição pública da vitrine com as três artes autorizadas pela SPEC-017. O inventário elegível da entrega é o apresentado no build público local. [Parecer G5](../reviews/REV-006-vitrine-de-apoiadores.md#aceite-de-2026-12-03).

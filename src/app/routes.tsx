@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { BlogListPage } from '@/features/blog/BlogListPage';
 import { BlogPostPage } from '@/features/blog/BlogPostPage';
@@ -6,12 +6,41 @@ import { NotFoundPage } from '@/features/NotFoundPage';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { getLegacyDestination } from './site-navigation';
+import {
+  applyDocumentMetadata,
+  getRuntimeSiteUrl,
+  resolveRouteMetadata
+} from './site-metadata';
 import { browserPageData, getSitePages } from './site-pages';
 
 export function AppRoutes() {
   const { pathname: rawPathname, search, hash } = useLocation();
   const pathname = rawPathname.replace(/\/+$/, '') || '/';
-  const { links, pages } = getSitePages(browserPageData(), search);
+  const data = browserPageData();
+  const { links, pages, hasAchievements, resultsByNews } = getSitePages(
+    data,
+    search
+  );
+  const preserveNoIndexRef = useRef<boolean | null>(null);
+
+  useEffect(() => {
+    if (preserveNoIndexRef.current === null) {
+      const robots =
+        document
+          .querySelector('meta[name="robots"]')
+          ?.getAttribute('content') ?? '';
+      preserveNoIndexRef.current =
+        robots.includes('noindex') && robots.includes('nofollow');
+    }
+
+    const metadata = resolveRouteMetadata({
+      pathname,
+      siteUrl: getRuntimeSiteUrl(),
+      pages,
+      posts: data.posts
+    });
+    applyDocumentMetadata(document, metadata, preserveNoIndexRef.current);
+  }, [data.posts, pages, pathname]);
 
   useEffect(() => {
     if (!hash) return;
@@ -40,8 +69,21 @@ export function AppRoutes() {
         {pages.map(({ path, content }) => (
           <Route key={path} path={path} element={content} />
         ))}
-        <Route path="/noticias" element={<BlogListPage />} />
-        <Route path="/noticias/:slug" element={<BlogPostPage />} />
+        <Route
+          path="/noticias"
+          element={
+            <BlogListPage
+              hasAchievements={hasAchievements}
+              posts={data.posts}
+            />
+          }
+        />
+        <Route
+          path="/noticias/:slug"
+          element={
+            <BlogPostPage posts={data.posts} resultsByNews={resultsByNews} />
+          }
+        />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
       <Footer links={links} pathname={pathname} />

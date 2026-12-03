@@ -13,7 +13,14 @@ export const POST_CATEGORIES = [
 
 export type PostCategory = (typeof POST_CATEGORIES)[number];
 
-export const PostFrontmatterSchema = z.object({
+const publicationDate = z
+  .string()
+  .regex(
+    /^\d{4}-\d{2}-\d{2}$/,
+    'Data de publicação deve seguir formato AAAA-MM-DD'
+  );
+
+const postFields = z.object({
   title: z.string().min(5, 'Título deve ter pelo menos 5 caracteres'),
   slug: z
     .string()
@@ -23,12 +30,7 @@ export const PostFrontmatterSchema = z.object({
     .string()
     .min(10, 'Descrição deve ter pelo menos 10 caracteres'),
   category: z.enum(POST_CATEGORIES),
-  publishedAt: z
-    .string()
-    .regex(
-      /^\d{4}-\d{2}-\d{2}$/,
-      'Data de publicação deve seguir formato AAAA-MM-DD'
-    ),
+  publishedAt: publicationDate.optional(),
   updatedAt: z
     .string()
     .regex(
@@ -42,8 +44,16 @@ export const PostFrontmatterSchema = z.object({
     .string()
     .min(5, 'Texto alternativo da capa deve ter pelo menos 5 caracteres'),
   tags: z.array(z.string()).min(1, 'Pelo menos uma tag é necessária'),
-  status: z.enum(['draft', 'published']).default('published')
+  achievementIds: z.array(z.string().min(1)).optional()
 });
+
+export const PostFrontmatterSchema = z.union([
+  postFields.extend({ status: z.literal('review') }),
+  postFields.extend({
+    publishedAt: publicationDate,
+    status: z.enum(['draft', 'published']).default('published')
+  })
+]);
 
 export type PostFrontmatter = z.infer<typeof PostFrontmatterSchema>;
 

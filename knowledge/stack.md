@@ -66,6 +66,10 @@ O formulário usa o mesmo `EnrollmentSchema` que os testes unitários. A galeria
 
 A TASK-005 centralizou a paleta em `src/styles/globals.css` e passou a verificar estilos renderizados, CTAs, imagem, console e overflow nas rotas públicas. O build gera a página 404 para a prévia e para o roteamento estático do Wrangler. [Design system](../docs/DESIGN_SYSTEM.md) · [TASK-005](../tasks/TASK-005-auditoria-identidade-aceff.md)
 
+Ao medir o Hero com o Lighthouse móvel, confira a largura e o DPR do perfil, além do arquivo efetivamente pedido. Em 412 px com DPR 1,75, a seleção das opções de 640 e 1170 px transferia o arquivo maior. A derivada de 800 px cobre essa faixa. O `sizes` deve acompanhar o ponto de mudança para meia largura no CSS, atualmente em 1280 px. [REV-004](../reviews/REV-004-identidade-visual-aceff.md#experimento-com-a-fotografia-do-hero)
+
+A verificação direta da TASK-005 usou cinco pares de navegações com limitação de CPU e rede aplicada pelo Chromium, cache frio e o mesmo perfil nos dois builds. Registre a medição direta e o resultado simulado do Lighthouse quando houver divergência. [Condições e dados do CA-07](../reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03)
+
 O Vite e o SSG usam o mesmo filtro para incluir uma marca com vínculo, publicação e arquivo aprovados. A demonstração opt-in lê artes e manifest em `build/sponsor-input` e escreve em `build/sponsor-demo`. Verifique `dist` para confirmar a separação das artes. [Operação](../docs/DEPLOYMENT.md) · [TASK-007](../tasks/TASK-007-vitrine-de-apoiadores.md)
 
 O inventário editorial da galeria é mantido em `src/data/gallery.ts`. O script de imagem gera as derivadas, e `pnpm validate:content` verifica a estrutura e os caminhos. Vite e SSG compartilham o filtro de autorização. Os arquivos exclusivos pendentes ficam fora de `dist`; a prévia de curadoria usa `pnpm build:gallery-demo` e `pnpm preview:gallery-demo`. [TASK-008](../tasks/TASK-008-galeria-editorial.md)
@@ -89,7 +93,7 @@ O cabeçalho reutiliza os destinos da home e os organiza em navegação principa
 | Variável | Finalidade | Obrigatória |
 | --- | --- | --- |
 | `VITE_WHATSAPP_NUMBER` | Número internacional com apenas dígitos para o WhatsApp da coordenação | Configuração legada. A seção de matrícula encaminha ao Instagram conforme a SPEC-012 |
-| `VITE_SITE_URL` | URL canônica para SEO e Open Graph | Opcional. Padrão `https://aceffutfutsal.com.br` |
+| `VITE_SITE_URL` | URL canônica para SEO e Open Graph | Opcional. Padrão `https://aceffut.epmdevtech.com.br` |
 | `CLOUDFLARE_API_TOKEN` | Token de deploy Cloudflare no CI/CD | Sim (no GitHub Secrets) |
 | `CLOUDFLARE_ACCOUNT_ID` | ID da conta Cloudflare no CI/CD | Sim (no GitHub Secrets) |
 
@@ -116,3 +120,23 @@ Em `/sobre#pilares`, o título da seção é H2 e os três pilares são H3. O Re
 Em `/sobre#indicadores`, Vite e SSG usam o seletor de `src/data/indicators.ts`. A prévia `prototype` mostra os dois registros em `review` com aviso editorial. O build público só incorpora registros `published` e omite a seção sem registros elegíveis. Cada item apresenta valor, período, escopo e fonte. [SPEC-022](../specs/SPEC-022-indicadores-institucionais.md)
 
 Em `/matriculas`, `EnrollmentSection.tsx` oferece o retorno a `/formacao#categorias`. A categoria é resolvida pelo catálogo em `src/app/site-pages.tsx` e acrescentada ao modelo copiável somente com um ID válido. O HTML estático entrega o painel genérico, incluindo os links para categorias e para o Instagram. [SPEC-023](../specs/SPEC-023-jornada-matriculas.md)
+
+Em `/conquistas`, Vite e SSG usam o seletor de `src/data/achievements.ts` para apresentar os resultados por temporada. Cada registro em `review` só entra no modo `prototype` e aciona o aviso editorial. A aprovação para o build público é aplicada por registro em `publication`. A lista de temporadas elegíveis determina a rota, o link em Notícias e a inclusão no sitemap público. [SPEC-024](../specs/SPEC-024-acervo-esportivo.md)
+
+A integração entre Notícias e Conquistas usa os `achievementIds` opcionais do frontmatter. O seletor em `scripts/post-content.ts` monta o catálogo elegível e valida as referências. React e SSG compartilham os vínculos calculados em `src/app/editorial-links.ts`. Para verificar uma nota em `review`, gere a prévia com `pnpm build:prototype`. [Fluxo editorial](../docs/EDITORIAL_WORKFLOW.md) · [SPEC-025](../specs/SPEC-025-integracao-editorial.md)
+
+`src/data/trajectory-demo.ts` fornece a página de Trajetórias esportivas e o link em Formação somente ao modo `prototype`. Vite e SSG usam o mesmo seletor e `getSitePages` determina se a rota existe. O build público retorna 404 para `/atletas-revelados`. [SPEC-026](../specs/SPEC-026-trajetorias-esportivas.md)
+
+`src/data/social-program.ts` seleciona o registro histórico de Projetos sociais para Vite e SSG. `getSitePages` usa a seleção para a rota `/projetos-sociais` e o link em Sobre. Um registro em `review` entra na prévia `prototype` com aviso editorial. A publicação no build padrão é controlada pelo campo `publication`. [SPEC-027](../specs/SPEC-027-projetos-sociais.md)
+
+Em `/apoiadores#patrocinio`, Vite e SSG usam `src/data/sponsor-inquiry.ts` para carregar a orientação de contato no modo `prototype`. O link HTML abre o perfil institucional em nova aba. A composição pública de Apoiadores segue o destino em Matrículas até o aceite do canal comercial. [SPEC-028](../specs/SPEC-028-contato-de-patrocinio.md)
+
+`src/data/transparency.ts` seleciona por publicação os registros de `/transparencia` no Vite e no SSG. O catálogo agrupa as referências por tipo e as ordena por ano. O comunicado mantém o ano do ciclo e a data da publicação em campos distintos. `getSitePages` ativa a rota e o acesso em Sobre quando há referências elegíveis. [SPEC-029](../specs/SPEC-029-transparencia.md)
+
+`src/app/site-metadata.ts` centraliza a origem canônica padrão (`https://aceffut.epmdevtech.com.br`), a normalização de `VITE_SITE_URL` e a resolução de metadados compartilhada entre `scripts/generate-pages.ts`, `ShareButtons.tsx` e a sincronização client-side em `src/app/routes.tsx`. As prévias preservam `noindex, nofollow`, `sitemap.xml` vazio e `robots.txt` com `Disallow: /`. [SPEC-030](../specs/SPEC-030-host-canonico-metadados.md)
+
+A Home recebe a primeira notícia do catálogo elegível já ordenado por data e usa a mesma condição de existência da rota de Conquistas. `getSitePages` entrega essa composição ao React e ao SSG. Na prévia, um destaque em revisão mantém o aviso editorial. Para verificar a Home, rode `pnpm test:e2e tests/e2e/home-editorial.spec.ts` após o build público e repita com `ACEFF_PROTOTYPE=1` após gerar a prévia. [SPEC-031](../specs/SPEC-031-destinos-editoriais-da-home.md)
+
+Na matriz integrada, gere `dist` com `pnpm build` e `build/prototype` com `pnpm build:prototype`. Execute `pnpm test:e2e` e repita com `ACEFF_PROTOTYPE=1`, preservando relatórios por modo e a porta 5219 dentro dos contêineres de QA. O teste de 404 espera `noindex, follow` no público e `noindex, nofollow` nas prévias. Se o teste responsivo de compactação da galeria exceder 30 s na matriz, execute-o isoladamente no mesmo build e conserve os dois resultados. [REV-033](../reviews/REV-033-regressao-integrada.md)
+
+O checklist do candidato diferencia o SHA do Git do resumo SHA-256 dos arquivos em `dist`. O resumo igual ao da regressão vincula as evidências ao mesmo artefato local. O deploy exige o SHA da `main` com CI e Quality correspondentes. [Checklist do candidato público](../docs/RELEASE-1.0.0-CANDIDATO.md)

@@ -1,15 +1,22 @@
 import React, { useState } from 'react';
-import { publishedPosts } from '@/data/posts';
-import { POST_CATEGORIES, type PostCategory } from '@/content/schemas/post';
+import {
+  POST_CATEGORIES,
+  type Post,
+  type PostCategory
+} from '@/content/schemas/post';
 import { BlogCard } from './BlogCard';
 import { Search, Filter } from 'lucide-react';
+import { AchievementsLink } from '../achievements/AchievementsArchive';
 
-export const BlogListPage: React.FC = () => {
+export const BlogListPage: React.FC<{
+  hasAchievements: boolean;
+  posts: readonly Post[];
+}> = ({ hasAchievements, posts }) => {
   const [selectedCategory, setSelectedCategory] = useState<string>('Todas');
   const [searchQuery, setSearchQuery] = useState<string>('');
 
   const normalizedQuery = searchQuery.trim().toLowerCase();
-  const filteredPosts = publishedPosts.filter((post) => {
+  const filteredPosts = posts.filter((post) => {
     const matchesCategory =
       selectedCategory === 'Todas' ||
       post.frontmatter.category === selectedCategory;
@@ -40,6 +47,7 @@ export const BlogListPage: React.FC = () => {
           <p className="mt-4 text-muted text-base leading-relaxed">
             Notícias sobre formação, atividades e competições da Aceffut.
           </p>
+          {hasAchievements && <AchievementsLink />}
         </div>
 
         <div className="bg-surface border border-line rounded-panel p-4 sm:p-6 mb-12 space-y-4">

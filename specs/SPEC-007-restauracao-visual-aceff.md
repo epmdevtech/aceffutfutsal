@@ -3,7 +3,7 @@
 ```yaml
 id: SPEC-007
 title: Restaurar a direção de arte premium da ACEFF
-status: implemented
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-24
@@ -57,3 +57,7 @@ Recuperar o hero seletivamente, encaixar a curadoria editorial, remover as caixa
 G3 aprovado por Elessandro / EPMDEVTECH em 2026-11-24. A execução segue na [TASK-010](../tasks/TASK-010-restauracao-visual-aceff.md).
 
 Implementação local registrada na [auditoria](../docs/audits/PREMIUM_VISUAL_RESTORATION.md). A revisão G5 está pendente na [REV-009](../reviews/REV-009-restauracao-visual-aceff.md).
+
+## Verificação de 2026-12-03
+
+Aceite da restauração visual no recorte local apresentado. A retirada posterior de Competições e a navegação por páginas seguem as SPECs 014 e 019. [Parecer G5](../reviews/REV-009-restauracao-visual-aceff.md#aceite-de-2026-12-03).

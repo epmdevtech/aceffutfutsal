@@ -47,7 +47,12 @@ test.describe('Página Inicial (Home)', () => {
   test('mantém a Home compacta e as áreas acessíveis por página', async ({
     page
   }) => {
-    await expect(page.locator('main > section')).toHaveCount(1);
+    const homeSections = page.locator('main > section');
+    await expect(homeSections).toHaveCount(2);
+    await expect(homeSections.first()).toHaveAttribute('id', 'hero');
+    await expect(homeSections.last()).toHaveAccessibleName(
+      'Notícias da Aceffut'
+    );
     await expect(page.locator('main .hero-strip')).toBeVisible();
 
     await page.goto('/sobre');
@@ -59,7 +64,12 @@ test.describe('Página Inicial (Home)', () => {
     await page.goto('/apoiadores');
     await expect(page.locator('#patrocinadores')).toBeVisible();
     await expect(
-      page.getByRole('link', { name: 'Seja um apoiador' })
+      page.getByRole('link', {
+        name:
+          process.env.ACEFF_PROTOTYPE === '1'
+            ? 'Fale sobre patrocínio no Instagram'
+            : 'Seja um apoiador'
+      })
     ).toBeVisible();
 
     await page.goto('/');

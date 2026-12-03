@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-018
-status: in-progress
+status: done
 spec: SPEC-015
 owner: EPMDEVTECH
 profile: default
@@ -11,7 +11,7 @@ created: 2026-11-25
 
 - [x] G1, G2 e G3 registrados com referência e brief aprovados.
 - [x] Corrigir e validar exclusivamente a galeria completa.
-- [ ] Registrar aceite humano G5.
+- [x] Aceite humano G5 registrado em 2026-12-03.
 
 ## Evidências
 
@@ -50,3 +50,7 @@ Revisar a prévia e registrar o aceite na REV-017.
 
 - `GallerySection.tsx`, `GalleryMasonry.tsx`, `gallery-masonry.css`, importação dos estilos em `src/app/routes.tsx` e teste direcionado em `tests/e2e/gallery-editorial.spec.ts`.
 - DISC-015, DESIGN-015, SPEC-015, TASK-018, REV-017, `PROJECT.md` e `knowledge/stack.md`.
+
+## Encerramento de 2026-12-03
+
+Aceite da galeria pública responsiva no recorte local apresentado. [Parecer G5](../reviews/REV-017-galeria-completa.md#aceite-de-2026-12-03).

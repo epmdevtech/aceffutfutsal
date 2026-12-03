@@ -4,7 +4,7 @@
 id: TASK-023
 owner: EPMDEVTECH
 created: 2026-12-02
-status: in-progress
+status: done
 spec: SPEC-020
 profile: default
 ```
@@ -39,3 +39,7 @@ state: parcial
 - **Decisão:** os três marcos da SPEC-020 foram liberados para o build público. As datas, fontes e redação da cronologia aprovada regem a exibição.
 - **Próximo passo:** revisar a entrega na REV-021 e seguir para Pilares institucionais conforme o plano incremental.
 - **Arquivos tocados:** catálogo de marcos, teste Playwright e documentação SDD.
+
+## Encerramento de 2026-12-03
+
+Aceite da implementação da história institucional com os três marcos que já tinham liberação editorial para o build público. [Parecer G5](../reviews/REV-021-historia-institucional.md#aceite-de-2026-12-03).

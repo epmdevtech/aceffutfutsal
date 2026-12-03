@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-016
-status: in-progress
+status: done
 spec: SPEC-013
 owner: EPMDEVTECH
 profile: default
@@ -12,7 +12,7 @@ created: 2026-11-25
 - [x] G1, G2 e G3 registrados com a referência e o brief aprovados.
 - [x] Verificar as posições de ambos os polos.
 - [x] Implementar e validar a seção em Playwright.
-- [ ] Registrar aceite humano G5.
+- [x] Aceite humano G5 registrado em 2026-12-03.
 
 ## Evidências
 
@@ -49,3 +49,7 @@ Revisar a prévia e registrar o aceite na REV-015.
 
 - `src/data/location.ts`, `src/features/home/LocationSection.tsx`, `src/features/home/LocationMap.tsx`, `src/features/home/location.css` e `tests/e2e/home.spec.ts`.
 - DISC-013, DESIGN-013, SPEC-013, TASK-016, REV-015, ADR-0003, `PROJECT.md` e `knowledge/stack.md`.
+
+## Encerramento de 2026-12-03
+
+Aceite da implementação de polos, mapa e ações de localização no recorte local apresentado. [Parecer G5](../reviews/REV-015-localizacao.md#aceite-de-2026-12-03).

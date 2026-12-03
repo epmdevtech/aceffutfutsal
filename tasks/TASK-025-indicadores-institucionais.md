@@ -4,7 +4,7 @@
 id: TASK-025
 owner: EPMDEVTECH
 created: 2026-12-02
-status: in-progress
+status: done
 spec: SPEC-022
 profile: default
 ```
@@ -27,3 +27,7 @@ state: parcial
 - **Risco:** as duas medidas têm populações e períodos distintos. A unidade e o escopo acompanham cada valor.
 - **Próximo passo:** conferir `http://localhost:5219/sobre#indicadores` e registrar o parecer na REV-023.
 - **Arquivos tocados:** catálogo de indicadores, página Sobre, estilos, seleção Vite/SSG, Playwright e artefatos SDD.
+
+## Encerramento de 2026-12-03
+
+Aceite da implementação local nos dois modos. Os indicadores em revisão permanecem restritos à prévia. [Parecer G5](../reviews/REV-023-indicadores-institucionais.md#aceite-de-2026-12-03).

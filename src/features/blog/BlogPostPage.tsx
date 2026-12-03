@@ -6,18 +6,25 @@ import { getPostBySlug, getRelatedPosts } from '@/data/posts';
 import { ShareButtons } from './ShareButtons';
 import { BlogCard } from './BlogCard';
 import { NotFoundPage } from '@/features/NotFoundPage';
+import type { Post } from '@/content/schemas/post';
+import type { NavigationLink } from '@/app/site-navigation';
+import { EditorialResults, EditorialReviewNotice } from './EditorialLinks';
 
-export const BlogPostPage: React.FC = () => {
+export const BlogPostPage: React.FC<{
+  posts: readonly Post[];
+  resultsByNews: ReadonlyMap<string, readonly NavigationLink[]>;
+}> = ({ posts, resultsByNews }) => {
   const { slug } = useParams<{ slug: string }>();
 
-  const post = slug ? getPostBySlug(slug) : undefined;
+  const post = slug ? getPostBySlug(slug, posts) : undefined;
   if (!post) return <NotFoundPage />;
 
   const { frontmatter, htmlContent, readingTimeMinutes } = post;
   const relatedPosts = getRelatedPosts(
     frontmatter.slug,
     frontmatter.category,
-    3
+    3,
+    posts
   );
 
   return (
@@ -76,11 +83,13 @@ export const BlogPostPage: React.FC = () => {
                 Por <strong>{frontmatter.author}</strong>
               </span>
             </span>
-            <span className="flex items-center gap-1.5">
+            {frontmatter.status === 'review' ? (
+              <EditorialReviewNotice />
+            ) : (
               <time dateTime={frontmatter.publishedAt}>
                 {formatDate(frontmatter.publishedAt)}
               </time>
-            </span>
+            )}
             <span className="flex items-center gap-1.5">
               <span>{readingTimeMinutes} min de leitura</span>
             </span>
@@ -93,6 +102,7 @@ export const BlogPostPage: React.FC = () => {
           className="article-content"
           dangerouslySetInnerHTML={{ __html: htmlContent }}
         />
+        <EditorialResults links={resultsByNews.get(frontmatter.slug)} />
 
         {/* Tags */}
         <div className="mt-10 pt-6 border-t border-line flex flex-wrap items-center gap-2">

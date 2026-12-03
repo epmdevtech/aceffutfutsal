@@ -140,6 +140,14 @@ for filename in sorted(os.listdir(SOURCE_DIR)):
                 "WEBP",
                 quality=80
             )
+            medium_hero = img.copy().convert("RGB")
+            medium_hero.thumbnail((800, 800), Image.Resampling.LANCZOS)
+            medium_hero.save(
+                os.path.join(PUBLIC_IMAGES_DIR, "hero/hero-champion-800.webp"),
+                "WEBP",
+                quality=70,
+                method=6,
+            )
 
         # Derive the gallery thumbnail and the narrow variant.
         thumb_name = os.path.splitext(os.path.basename(meta["dest"][0]))[0] + "-thumb.webp"
@@ -183,7 +191,7 @@ for r in audit_records:
 audit_md += """
 ## Diretrizes de Uso no Front-end
 
-1. **Hero Principal**: Usa a composição integral em `/images/hero/hero-champion.webp` (1170 × 780) e na variante responsiva de 640 px.
+1. **Hero Principal**: Usa a composição integral em `/images/hero/hero-champion.webp` (1170 × 780) e nas variantes responsivas de 640 e 800 px.
 2. **Sobre e Metodologia**:
    - `/images/institutional/idealizadores.webp` (Fundadores e coordenação)
    - `/images/institutional/treinador-orientacao.webp` (Acompanhamento e metodologia)

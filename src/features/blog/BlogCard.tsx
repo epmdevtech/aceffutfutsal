@@ -2,6 +2,7 @@ import React from 'react';
 import { formatDate } from '@/lib/utils';
 import type { Post } from '@/content/schemas/post';
 import { photoDimensions } from '../../data/photo-frames';
+import { EditorialReviewNotice } from './EditorialLinks';
 
 interface BlogCardProps {
   post: Post;
@@ -15,6 +16,7 @@ export const BlogCard: React.FC<BlogCardProps> = ({
   headingLevel: Heading = 'h2'
 }) => {
   const { frontmatter, readingTimeMinutes } = post;
+  const { status, publishedAt } = frontmatter;
 
   return (
     <article
@@ -38,11 +40,11 @@ export const BlogCard: React.FC<BlogCardProps> = ({
             {frontmatter.category}
           </p>
           <div className="flex items-center gap-4 text-xs text-muted mb-3">
-            <span className="flex items-center gap-1.5">
-              <time dateTime={frontmatter.publishedAt}>
-                {formatDate(frontmatter.publishedAt)}
-              </time>
-            </span>
+            {status === 'review' ? (
+              <EditorialReviewNotice />
+            ) : (
+              <time dateTime={publishedAt}>{formatDate(publishedAt)}</time>
+            )}
             <span className="flex items-center gap-1.5">
               <span>{readingTimeMinutes} min de leitura</span>
             </span>

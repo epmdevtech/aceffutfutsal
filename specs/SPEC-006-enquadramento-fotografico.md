@@ -2,7 +2,7 @@
 
 ```yaml
 id: SPEC-006
-status: implemented
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-24
@@ -26,3 +26,7 @@ Restringir as alterações aos componentes e ativos fotográficos identificados 
 **G3** · Aprovado por Elessandro / EPMDEVTECH em 2026-11-24.
 
 Correções e inspeção visual registradas na [auditoria](../docs/audits/IMAGE_FRAMING_AUDIT.md). O parecer humano G5 permanece pendente. [REV-008](../reviews/REV-008-enquadramento-fotografico.md)
+
+## Verificação de 2026-12-03
+
+Aceite dos enquadramentos da entrega local que permanecem no recorte apresentado. [Parecer G5](../reviews/REV-008-enquadramento-fotografico.md#aceite-de-2026-12-03).

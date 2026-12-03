@@ -69,3 +69,7 @@ Obter as autorizações de uso antes de publicar as três fotos.
 - `src/features/home/AboutSection.tsx` e `src/features/home/about.css`.
 - `tests/e2e/photo-framing.spec.ts`, com a expectativa de enquadramento de Sobre ajustada à nova proporção.
 - DISC-010, DESIGN-010, SPEC-010, TASK-013, REV-012, `PROJECT.md` e `knowledge/stack.md`.
+
+## Atualização de 2026-12-03
+
+Elessandro / EPMDEVTECH confirmou a autorização da Aceffut para uso público das três fotografias na composição de Sobre. [REV-012](../reviews/REV-012-sobre-aceff.md)

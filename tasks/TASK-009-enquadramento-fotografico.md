@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-009
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-006
 profile: default
@@ -26,3 +26,7 @@ created: 2026-11-24
 - **Decisões abertas** · Aceite G5, revisão das margens que já existem nos originais e confirmação do desempenho fora do ensaio local.
 - **Próximo passo** · Revisar a prévia e as capturas no G5. As autorizações do catálogo público continuam registradas na TASK-008.
 - **Arquivos tocados** · Componentes fotográficos da home e do blog, inventário e variantes, capa no SSG, script de derivação, testes e artefatos SDD.
+
+## Encerramento de 2026-12-03
+
+Aceite dos enquadramentos da entrega local que permanecem no recorte apresentado. [Parecer G5](../reviews/REV-008-enquadramento-fotografico.md#aceite-de-2026-12-03).

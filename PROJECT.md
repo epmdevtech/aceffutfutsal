@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-12-02` |
+| Última atualização | `2026-12-03` |
 
 ---
 
@@ -88,7 +88,7 @@
 └── workflows/
 ```
 
-A implementação de base está publicada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main`. O candidato local `6cf6cbe` da `develop` reúne as correções das TASK-002, TASK-003 e TASK-004, com G5 aprovado. A preparação do lançamento está registrada no [checklist de release](docs/RELEASE-1.0.0.md).
+A implementação de base foi validada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main` para esse commit. O [checklist histórico](docs/RELEASE-1.0.0.md) registra o candidato `6cf6cbe` com as correções das TASK-002, TASK-003 e TASK-004. O [checklist do candidato atual](docs/RELEASE-1.0.0-CANDIDATO.md) reúne o recorte público validado localmente, os G5 aplicáveis e as pendências para identificar e aprovar o SHA de release.
 
 ---
 
@@ -101,26 +101,36 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-001](specs/SPEC-001-site-institucional.md) | Site Institucional e Blog Estático Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-23 |
 | [SPEC-002](specs/SPEC-002-auditoria-identidade-aceff.md) | Auditoria transversal e refinamento Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-003](specs/SPEC-003-mural-apoiadores.md) | Mural institucional de apoiadores | `superseded` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-004](specs/SPEC-004-vitrine-de-apoiadores.md) | Refatoração visual do mural da Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-005](specs/SPEC-005-galeria-editorial.md) | Consolidação da galeria editorial esportiva | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-006](specs/SPEC-006-enquadramento-fotografico.md) | Enquadramento fotográfico responsivo | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
-| [SPEC-007](specs/SPEC-007-restauracao-visual-aceff.md) | Restauração da direção de arte da Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-004](specs/SPEC-004-vitrine-de-apoiadores.md) | Refatoração visual do mural da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-005](specs/SPEC-005-galeria-editorial.md) | Consolidação da galeria editorial esportiva | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-006](specs/SPEC-006-enquadramento-fotografico.md) | Enquadramento fotográfico responsivo | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
+| [SPEC-007](specs/SPEC-007-restauracao-visual-aceff.md) | Restauração da direção de arte da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-008](specs/SPEC-008-jornada-formacao.md) | Jornada interativa de formação esportiva | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-009](specs/SPEC-009-hero-navegacao.md) | Hero e navegação institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-24 |
 | [SPEC-010](specs/SPEC-010-sobre-aceff.md) | Refatoração editorial da seção Sobre a Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
-| [SPEC-011](specs/SPEC-011-metodologia.md) | Refatoração editorial de Como se aprende futsal | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
-| [SPEC-012](specs/SPEC-012-matricula.md) | Refatoração de Interesse em matrícula | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
-| [SPEC-013](specs/SPEC-013-localizacao.md) | Refatoração de Onde fica a Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-011](specs/SPEC-011-metodologia.md) | Refatoração editorial de Como se aprende futsal | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-012](specs/SPEC-012-matricula.md) | Refatoração de Interesse em matrícula | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-013](specs/SPEC-013-localizacao.md) | Refatoração de Onde fica a Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-014](specs/SPEC-014-acabamentos.md) | Brasão, navegação, créditos e retorno ao topo | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
-| [SPEC-015](specs/SPEC-015-galeria-completa.md) | Masonry da galeria completa | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-015](specs/SPEC-015-galeria-completa.md) | Masonry da galeria completa | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-016](specs/SPEC-016-equipe-identidade.md) | Equipe Aceffut e padronização institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-017](specs/SPEC-017-publicacao-conteudo.md) | Publicação de conteúdo autorizado | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
-| [SPEC-018](specs/SPEC-018-publicacao-equipe.md) | Publicação da equipe oficial | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
-| [SPEC-019](specs/SPEC-019-navegacao-por-paginas.md) | Navegação por páginas e Home compacta | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
-| [SPEC-020](specs/SPEC-020-historia-institucional.md) | História institucional da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
-| [SPEC-021](specs/SPEC-021-pilares-institucionais.md) | Pilares institucionais da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
-| [SPEC-022](specs/SPEC-022-indicadores-institucionais.md) | Indicadores institucionais da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
-| [SPEC-023](specs/SPEC-023-jornada-matriculas.md) | Jornada de Matrículas | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-018](specs/SPEC-018-publicacao-equipe.md) | Publicação da equipe oficial | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-019](specs/SPEC-019-navegacao-por-paginas.md) | Navegação por páginas e Home compacta | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-020](specs/SPEC-020-historia-institucional.md) | História institucional da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-021](specs/SPEC-021-pilares-institucionais.md) | Pilares institucionais da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-022](specs/SPEC-022-indicadores-institucionais.md) | Indicadores institucionais da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-023](specs/SPEC-023-jornada-matriculas.md) | Jornada de Matrículas | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-024](specs/SPEC-024-acervo-esportivo.md) | Acervo esportivo por temporada | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-025](specs/SPEC-025-integracao-editorial.md) | Integração editorial do acervo esportivo | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-026](specs/SPEC-026-trajetorias-esportivas.md) | Trajetórias esportivas | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-027](specs/SPEC-027-projetos-sociais.md) | Projetos sociais | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-028](specs/SPEC-028-contato-de-patrocinio.md) | Contato de patrocínio | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-029](specs/SPEC-029-transparencia.md) | Transparência | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-030](specs/SPEC-030-host-canonico-metadados.md) | Host canônico e metadados | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-031](specs/SPEC-031-destinos-editoriais-da-home.md) | Destinos editoriais da Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-032](specs/SPEC-032-regressao-integrada.md) | Regressão integrada dos builds locais | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-033](specs/SPEC-033-preparacao-candidato-release.md) | Preparação do candidato público a release | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -134,26 +144,36 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-004](tasks/TASK-004-cobertura-schemas-zod.md) | SPEC-001 | Completar a cobertura unitária dos schemas Zod | `done` |
 | [TASK-005](tasks/TASK-005-auditoria-identidade-aceff.md) | SPEC-002 | Auditoria e refinamento do protótipo Aceffut | `in-progress` |
 | [TASK-006](tasks/TASK-006-mural-apoiadores.md) | SPEC-003 | Mural de apoiadores e patrocinadores | `done` |
-| [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) | SPEC-004 | Refatoração da vitrine de apoiadores | `in-progress` |
-| [TASK-008](tasks/TASK-008-galeria-editorial.md) | SPEC-005 | Auditoria e refatoração da galeria editorial | `in-progress` |
-| [TASK-009](tasks/TASK-009-enquadramento-fotografico.md) | SPEC-006 | Enquadramento fotográfico responsivo | `in-progress` |
-| [TASK-010](tasks/TASK-010-restauracao-visual-aceff.md) | SPEC-007 | Restauração da direção de arte e prévia combinada | `in-progress` |
+| [TASK-007](tasks/TASK-007-vitrine-de-apoiadores.md) | SPEC-004 | Refatoração da vitrine de apoiadores | `done` |
+| [TASK-008](tasks/TASK-008-galeria-editorial.md) | SPEC-005 | Auditoria e refatoração da galeria editorial | `done` |
+| [TASK-009](tasks/TASK-009-enquadramento-fotografico.md) | SPEC-006 | Enquadramento fotográfico responsivo | `done` |
+| [TASK-010](tasks/TASK-010-restauracao-visual-aceff.md) | SPEC-007 | Restauração da direção de arte e prévia combinada | `done` |
 | [TASK-011](tasks/TASK-011-jornada-formacao.md) | SPEC-008 | Jornada de formação esportiva e consulta por categoria | `done` |
 | [TASK-012](tasks/TASK-012-hero-navegacao.md) | SPEC-009 | Hero e navegação institucional | `done` |
 | [TASK-013](tasks/TASK-013-sobre-aceff.md) | SPEC-010 | Sobre a Aceffut e idealizadores | `done` |
-| [TASK-014](tasks/TASK-014-metodologia.md) | SPEC-011 | Como se aprende futsal | `in-progress` |
-| [TASK-015](tasks/TASK-015-matricula.md) | SPEC-012 | Interesse em matrícula | `in-progress` |
-| [TASK-016](tasks/TASK-016-localizacao.md) | SPEC-013 | Onde fica a Aceffut | `in-progress` |
+| [TASK-014](tasks/TASK-014-metodologia.md) | SPEC-011 | Como se aprende futsal | `done` |
+| [TASK-015](tasks/TASK-015-matricula.md) | SPEC-012 | Interesse em matrícula | `done` |
+| [TASK-016](tasks/TASK-016-localizacao.md) | SPEC-013 | Onde fica a Aceffut | `done` |
 | [TASK-017](tasks/TASK-017-acabamentos.md) | SPEC-014 | Quatro ajustes pontuais na Aceffut | `done` |
-| [TASK-018](tasks/TASK-018-galeria-completa.md) | SPEC-015 | Galeria completa | `in-progress` |
+| [TASK-018](tasks/TASK-018-galeria-completa.md) | SPEC-015 | Galeria completa | `done` |
 | [TASK-019](tasks/TASK-019-equipe-identidade.md) | SPEC-016 | Equipe Aceffut e nome institucional | `done` |
 | [TASK-020](tasks/TASK-020-publicacao-conteudo.md) | SPEC-017 | Publicar galeria, marcas e Equipe demonstrativa | `in-progress` |
-| [TASK-021](tasks/TASK-021-publicacao-equipe.md) | SPEC-018 | Restringir perfis demonstrativos à prévia | `in-progress` |
-| [TASK-022](tasks/TASK-022-navegacao-por-paginas.md) | SPEC-019 | Navegação por páginas e Home compacta | `in-progress` |
-| [TASK-023](tasks/TASK-023-historia-institucional.md) | SPEC-020 | História institucional em Sobre | `in-progress` |
-| [TASK-024](tasks/TASK-024-pilares-institucionais.md) | SPEC-021 | Pilares institucionais em Sobre | `in-progress` |
-| [TASK-025](tasks/TASK-025-indicadores-institucionais.md) | SPEC-022 | Indicadores institucionais em Sobre | `in-progress` |
-| [TASK-026](tasks/TASK-026-jornada-matriculas.md) | SPEC-023 | Jornada de Matrículas | `in-progress` |
+| [TASK-021](tasks/TASK-021-publicacao-equipe.md) | SPEC-018 | Restringir perfis demonstrativos à prévia | `done` |
+| [TASK-022](tasks/TASK-022-navegacao-por-paginas.md) | SPEC-019 | Navegação por páginas e Home compacta | `done` |
+| [TASK-023](tasks/TASK-023-historia-institucional.md) | SPEC-020 | História institucional em Sobre | `done` |
+| [TASK-024](tasks/TASK-024-pilares-institucionais.md) | SPEC-021 | Pilares institucionais em Sobre | `done` |
+| [TASK-025](tasks/TASK-025-indicadores-institucionais.md) | SPEC-022 | Indicadores institucionais em Sobre | `done` |
+| [TASK-026](tasks/TASK-026-jornada-matriculas.md) | SPEC-023 | Jornada de Matrículas | `done` |
+| [TASK-027](tasks/TASK-027-acervo-esportivo.md) | SPEC-024 | Acervo esportivo por temporada | `done` |
+| [TASK-028](tasks/TASK-028-integracao-editorial.md) | SPEC-025 | Integração editorial do acervo esportivo | `done` |
+| [TASK-029](tasks/TASK-029-trajetorias-esportivas.md) | SPEC-026 | Demonstração de trajetórias esportivas | `done` |
+| [TASK-030](tasks/TASK-030-projetos-sociais.md) | SPEC-027 | Registros históricos de projetos sociais | `done` |
+| [TASK-031](tasks/TASK-031-contato-de-patrocinio.md) | SPEC-028 | Contato de patrocínio na prévia | `done` |
+| [TASK-032](tasks/TASK-032-transparencia.md) | SPEC-029 | Referências oficiais em Transparência | `done` |
+| [TASK-033](tasks/TASK-033-host-canonico-metadados.md) | SPEC-030 | Host canônico e metadados | `done` |
+| [TASK-034](tasks/TASK-034-destinos-editoriais-da-home.md) | SPEC-031 | Destinos editoriais da Home | `done` |
+| [TASK-035](tasks/TASK-035-regressao-integrada.md) | SPEC-032 | Regressão integrada dos builds locais | `done` |
+| [TASK-036](tasks/TASK-036-preparacao-candidato-release.md) | SPEC-033 | Preparação do candidato público a release | `done` |
 
 ### 5.3 ADRs
 
@@ -170,27 +190,37 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-001](reviews/REV-001-site-institucional.md) | TASK-001, TASK-002 / SPEC-001 | design + código | aprovado para `2429b3a` |
 | [REV-002](reviews/REV-002-wrangler-assets-estaticos.md) | TASK-003 / SPEC-001 | código | aprovado para `7167fbb` |
 | [REV-003](reviews/REV-003-cobertura-schemas-zod.md) | TASK-004 / SPEC-001 | código | aprovado para `6cf6cbe` |
-| [REV-004](reviews/REV-004-identidade-visual-aceff.md) | TASK-005 / SPEC-002 | design + código | pendente |
+| [REV-004](reviews/REV-004-identidade-visual-aceff.md) | TASK-005 / SPEC-002 | design + código | G5 aprovado para o recorte local e para o ajuste da fotografia. CA-07 verificado localmente. CA-08 em aberto |
 | [REV-005](reviews/REV-005-mural-apoiadores.md) | TASK-006 / SPEC-003 | design + código | aprovado |
-| [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) | TASK-007 / SPEC-004 | design + código | aprovado para a composição demonstrada |
-| [REV-007](reviews/REV-007-galeria-editorial.md) | TASK-008 / SPEC-005 | design + código | aprovado para a composição demonstrada |
-| [REV-008](reviews/REV-008-enquadramento-fotografico.md) | TASK-009 / SPEC-006 | design + código | pendente |
-| [REV-009](reviews/REV-009-restauracao-visual-aceff.md) | TASK-010 / SPEC-007 | design + código | pendente |
+| [REV-006](reviews/REV-006-vitrine-de-apoiadores.md) | TASK-007 / SPEC-004 | design + código | aprovado para as composições demonstrada e pública local |
+| [REV-007](reviews/REV-007-galeria-editorial.md) | TASK-008 / SPEC-005 | design + código | aprovado para as composições demonstrada e pública local |
+| [REV-008](reviews/REV-008-enquadramento-fotografico.md) | TASK-009 / SPEC-006 | design + código | aprovado para o recorte local |
+| [REV-009](reviews/REV-009-restauracao-visual-aceff.md) | TASK-010 / SPEC-007 | design + código | aprovado para o recorte local |
 | [REV-010](reviews/REV-010-jornada-formacao.md) | TASK-011 / SPEC-008 | design + código | aprovado |
 | [REV-011](reviews/REV-011-hero-navegacao.md) | TASK-012 / SPEC-009 | design + código | aprovado para a entrega local |
 | [REV-012](reviews/REV-012-sobre-aceff.md) | TASK-013 / SPEC-010 | design + código | aprovado para `b374c59` |
-| [REV-013](reviews/REV-013-metodologia.md) | TASK-014 / SPEC-011 | design + código | pendente |
-| [REV-014](reviews/REV-014-matricula.md) | TASK-015 / SPEC-012 | design + código | pendente |
-| [REV-015](reviews/REV-015-localizacao.md) | TASK-016 / SPEC-013 | design + código | pendente |
+| [REV-013](reviews/REV-013-metodologia.md) | TASK-014 / SPEC-011 | design + código | aprovado para o recorte local |
+| [REV-014](reviews/REV-014-matricula.md) | TASK-015 / SPEC-012 | design + código | aprovado para o recorte local |
+| [REV-015](reviews/REV-015-localizacao.md) | TASK-016 / SPEC-013 | design + código | aprovado para o recorte local |
 | [REV-016](reviews/REV-016-acabamentos.md) | TASK-017 / SPEC-014 | design + código | aprovado para a entrega local |
-| [REV-017](reviews/REV-017-galeria-completa.md) | TASK-018 / SPEC-015 | design + código | pendente |
+| [REV-017](reviews/REV-017-galeria-completa.md) | TASK-018 / SPEC-015 | design + código | aprovado para o recorte local |
 | [REV-018](reviews/REV-018-equipe-identidade.md) | TASK-019 / SPEC-016 | design + código | aprovado |
-| [REV-019](reviews/REV-019-publicacao-equipe.md) | TASK-021 / SPEC-018 | design + código | QA validado, G5 pendente |
-| [REV-020](reviews/REV-020-navegacao-por-paginas.md) | TASK-022 / SPEC-019 | design + código | G5 pendente |
-| [REV-021](reviews/REV-021-historia-institucional.md) | TASK-023 / SPEC-020 | design + código | G5 pendente |
-| [REV-022](reviews/REV-022-pilares-institucionais.md) | TASK-024 / SPEC-021 | design + código | G5 pendente |
-| [REV-023](reviews/REV-023-indicadores-institucionais.md) | TASK-025 / SPEC-022 | design + código | G5 pendente |
-| [REV-024](reviews/REV-024-jornada-matriculas.md) | TASK-026 / SPEC-023 | design + código | G5 pendente |
+| [REV-019](reviews/REV-019-publicacao-equipe.md) | TASK-021 / SPEC-018 | design + código | aprovado para o recorte local |
+| [REV-020](reviews/REV-020-navegacao-por-paginas.md) | TASK-022 / SPEC-019 | design + código | aprovado para o recorte local |
+| [REV-021](reviews/REV-021-historia-institucional.md) | TASK-023 / SPEC-020 | design + código | aprovado para o recorte local |
+| [REV-022](reviews/REV-022-pilares-institucionais.md) | TASK-024 / SPEC-021 | design + código | aprovado para o recorte local |
+| [REV-023](reviews/REV-023-indicadores-institucionais.md) | TASK-025 / SPEC-022 | design + código | aprovado para o recorte local |
+| [REV-024](reviews/REV-024-jornada-matriculas.md) | TASK-026 / SPEC-023 | design + código | aprovado para o recorte local |
+| [REV-025](reviews/REV-025-acervo-esportivo.md) | TASK-027 / SPEC-024 | design + código | aprovado para o recorte local |
+| [REV-026](reviews/REV-026-integracao-editorial.md) | TASK-028 / SPEC-025 | design + código | aprovado para o recorte local |
+| [REV-027](reviews/REV-027-trajetorias-esportivas.md) | TASK-029 / SPEC-026 | design + código | aprovado para o recorte local |
+| [REV-028](reviews/REV-028-projetos-sociais.md) | TASK-030 / SPEC-027 | design + código | aprovado para o recorte local |
+| [REV-029](reviews/REV-029-contato-de-patrocinio.md) | TASK-031 / SPEC-028 | design + código | aprovado para o recorte local |
+| [REV-030](reviews/REV-030-transparencia.md) | TASK-032 / SPEC-029 | design + código | aprovado para o recorte local |
+| [REV-031](reviews/REV-031-host-canonico-metadados.md) | TASK-033 / SPEC-030 | design + código | aprovado |
+| [REV-032](reviews/REV-032-destinos-editoriais-da-home.md) | TASK-034 / SPEC-031 | design + código | aprovado para o recorte local |
+| [REV-033](reviews/REV-033-regressao-integrada.md) | TASK-035 / SPEC-032 | código + QA | aprovado para a entrega local |
+| [REV-034](reviews/REV-034-preparacao-candidato-release.md) | TASK-036 / SPEC-033 | documentação + QA | aprovado para a preparação documental |
 
 ---
 
@@ -238,16 +268,18 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 1 | Canal de interesse em matrícula dependia do número oficial de WhatsApp | Médio | A seção passou a encaminhar ao Instagram oficial. [SPEC-012](specs/SPEC-012-matricula.md) | EPMDEVTECH | resolvido |
 | 2 | Matérias sobre campeonatos e títulos em revisão editorial | Médio | Validar fatos e citações com a instituição antes de publicar | EPMDEVTECH | aberto |
 | 3 | Critérios de aprovação de SPEC não acordados | Médio | Definir aprovadores | EPMDEVTECH | resolvido |
-| 4 | Licença não definida | Baixo | Definir antes de release pública | EPMDEVTECH | aberto |
+| 4 | Licença do repositório | Baixo | Elessandro / EPMDEVTECH definiu a licença MIT em 2026-12-03. [LICENSE](LICENSE) · [Escopo da licença](README.md#licença) | EPMDEVTECH | resolvido |
 | 5 | Variação de desempenho móvel e desvios de acessibilidade na home | Alto | Correções validadas localmente e aprovadas no G5 | EPMDEVTECH | resolvido |
 | 6 | Wrangler rejeita o binding no Worker só de assets | Alto | Correção validada com dry-run e aprovada no G5 | EPMDEVTECH | resolvido |
 | 7 | Cobertura unitária incompleta no CA-03 | Médio | Cobertura validada localmente e aprovada na REV-003 | EPMDEVTECH | resolvido |
-| 8 | LCP móvel simulado de 2,98 s no refinamento da TASK-005 | Alto | Verificar a meta de 2 s antes do aceite G5. [Relatório](docs/audits/VISUAL_AND_CODE_QUALITY_AUDIT.md) | EPMDEVTECH | aberto |
+| 8 | LCP móvel acima de 2 s na simulação do Lighthouse | Alto | O build isolado com WebP de 800 px atendeu à meta do CA-07 em cinco amostras com limitação aplicada pelo Chromium. Conferir o resultado no artefato gerado para o SHA final. [Comparação](reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03) | EPMDEVTECH | aberto |
 | 9 | A vitrine de apoiadores depende das artes e autorizações institucionais | Médio | Confirmar vínculos, grafias, variantes e permissões. [Inventário](docs/audits/SPONSORS_VISUAL_REFACTOR.md) | Aceffut / EPMDEVTECH | aberto |
 | 10 | A publicação da galeria dependia da autorização das fotos | Médio | Autorização concedida para as 12 fotos na SPEC-017. [Inventário](docs/audits/GALLERY_EDITORIAL_REFACTOR.md) | Aceffut / EPMDEVTECH | resolvido |
-| 11 | O Hero aguarda confirmação dos dados institucionais e da autorização da fotografia em destaque | Médio | Confirmar com a Aceffut antes de publicar. [REV-011](reviews/REV-011-hero-navegacao.md) | Aceffut / EPMDEVTECH | aberto |
-| 12 | A composição de Sobre aguarda confirmação dos direitos de uso das três fotos | Médio | Confirmar com a Aceffut antes de publicar, incluindo os registros com menores. [REV-012](reviews/REV-012-sobre-aceff.md) | Aceffut / EPMDEVTECH | aberto |
+| 11 | Autorização da fotografia e confirmação da faixa etária e das categorias de formação do Hero | Médio | Elessandro confirmou em 2026-12-03 a autorização da Aceffut para a fotografia e a publicação dos dados de 5 a 17 anos e das seis categorias do Sub-07 ao Sub-17. [REV-011](reviews/REV-011-hero-navegacao.md) | Aceffut / EPMDEVTECH | resolvido |
+| 12 | Direitos de uso das três fotos na página Sobre | Médio | Elessandro confirmou a autorização da Aceffut para a composição pública em 2026-12-03. [REV-012](reviews/REV-012-sobre-aceff.md) | Aceffut / EPMDEVTECH | resolvido |
 | 13 | A seção pública de equipe depende de perfis e retratos oficiais autorizados | Médio | Validar o catálogo com a diretoria. A demonstração está restrita à prévia combinada. | Aceffut / EPMDEVTECH | aberto |
+| 14 | A Aceffut precisa confirmar o canal público de patrocínio | Médio | Revisar o fluxo no Instagram na prévia e confirmar quem recebe propostas de apoio. [SPEC-028](specs/SPEC-028-contato-de-patrocinio.md) | Aceffut / EPMDEVTECH | aberto |
+| 15 | O acervo de Transparência depende do aceite público e dos documentos institucionais autorizados | Médio | Validar as três referências da prévia e indicar as versões de estatuto, instrumentos, relatórios e prestações aptas à publicação. [SPEC-029](specs/SPEC-029-transparencia.md) | Aceffut / EPMDEVTECH | aberto |
 
 ---
 
@@ -308,6 +340,25 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-02 | Seção de pilares institucionais atualizada nos dois builds | [TASK-024](tasks/TASK-024-pilares-institucionais.md) · [REV-022](reviews/REV-022-pilares-institucionais.md) |
 | 2026-12-02 | Dois indicadores documentados disponíveis na prévia local de Sobre | [TASK-025](tasks/TASK-025-indicadores-institucionais.md) · [REV-023](reviews/REV-023-indicadores-institucionais.md) |
 | 2026-12-02 | Jornada de Matrículas orienta a consulta de categorias e o envio pelo Instagram nos dois builds locais | [TASK-026](tasks/TASK-026-jornada-matriculas.md) · [REV-024](reviews/REV-024-jornada-matriculas.md) |
+| 2026-12-03 | Prévia local de Conquistas reúne três resultados de 2025 e 2026 com acesso por Notícias | [TASK-027](tasks/TASK-027-acervo-esportivo.md) · [REV-025](reviews/REV-025-acervo-esportivo.md) |
+| 2026-12-03 | Prévia local vincula duas notas de Notícias aos três resultados exatos em Conquistas | [TASK-028](tasks/TASK-028-integracao-editorial.md) · [REV-026](reviews/REV-026-integracao-editorial.md) |
+| 2026-12-03 | Prévia local demonstra uma trajetória fictícia e anônima com acesso por Formação | [TASK-029](tasks/TASK-029-trajetorias-esportivas.md) · [REV-027](reviews/REV-027-trajetorias-esportivas.md) |
+| 2026-12-03 | Prévia local de Projetos sociais reúne dois registros do futsal no contraturno escolar, com acesso por Sobre | [TASK-030](tasks/TASK-030-projetos-sociais.md) · [REV-028](reviews/REV-028-projetos-sociais.md) |
+| 2026-12-03 | Prévia local de Apoiadores orienta o primeiro contato de patrocínio pelo Instagram institucional | [TASK-031](tasks/TASK-031-contato-de-patrocinio.md) · [REV-029](reviews/REV-029-contato-de-patrocinio.md) |
+| 2026-12-03 | Prévia local de Transparência reúne duas referências de utilidade pública e o comunicado do Esporte Cidadão 2026, com acesso por Sobre | [TASK-032](tasks/TASK-032-transparencia.md) · [REV-030](reviews/REV-030-transparencia.md) |
+| 2026-12-03 | Host canônico atualizado para `https://aceffut.epmdevtech.com.br` em SSG, `ShareButtons`, docs e navegação React, com QA validada em builds público e `prototype` e G5 aprovado | [TASK-033](tasks/TASK-033-host-canonico-metadados.md) · [REV-031](reviews/REV-031-host-canonico-metadados.md) |
+| 2026-12-03 | Home mostra a notícia mais recente do catálogo elegível e oferece acesso direto a Conquistas quando o acervo está disponível | [TASK-034](tasks/TASK-034-destinos-editoriais-da-home.md) · [REV-032](reviews/REV-032-destinos-editoriais-da-home.md) |
+| 2026-12-03 | Regressão integrada dos builds em Docker. A asserção da 404 passou nos dois modos e a galeria passou no reteste isolado após timeout na rodada concorrente | [TASK-035](tasks/TASK-035-regressao-integrada.md) · [REV-033](reviews/REV-033-regressao-integrada.md) |
+| 2026-12-03 | G5 aprovado para a regressão integrada local e TASK-035 concluída | [Parecer G5 da REV-033](reviews/REV-033-regressao-integrada.md#parecer-g5) |
+| 2026-12-03 | Checklist do candidato público 1.0.0 preparado com matriz de escopo, evidência do artefato e pendências de publicação | [TASK-036](tasks/TASK-036-preparacao-candidato-release.md) · [REV-034](reviews/REV-034-preparacao-candidato-release.md) |
+| 2026-12-03 | G5 aprovado para a preparação documental do candidato 1.0.0 e TASK-036 concluída | [Parecer G5 da REV-034](reviews/REV-034-preparacao-candidato-release.md#parecer-g5) |
+| 2026-12-03 | Registrados 20 pareceres G5 e os dois aceites adicionais de Galeria e Apoiadores para o recorte local do candidato 1.0.0 | [Registro de pareceres](.sdd/28-pareceres-candidato-publico.md) |
+| 2026-12-03 | Registrada a autorização da Aceffut para uso público das fotografias do Hero e de Sobre | [REV-011](reviews/REV-011-hero-navegacao.md) · [REV-012](reviews/REV-012-sobre-aceff.md) |
+| 2026-12-03 | Confirmados para publicação o atendimento de 5 a 17 anos e as seis categorias de formação exibidas na Home | [REV-011](reviews/REV-011-hero-navegacao.md) |
+| 2026-12-03 | Licença MIT definida para o código-fonte e a documentação de autoria da EPMDEVTECH | [LICENSE](LICENSE) · [Checklist do candidato](docs/RELEASE-1.0.0-CANDIDATO.md#4-checklist-antes-da-publicação) |
+| 2026-12-03 | LCP móvel da TASK-005 revalidado. Ajuste local adicionou variante intermediária para a foto do Hero. CI e Quality confirmados para a versão integrada do refinamento | [REV-004](reviews/REV-004-identidade-visual-aceff.md#revalidação-do-candidato-local-em-2026-12-03) |
+| 2026-12-03 | Elessandro / EPMDEVTECH aprovou o G5 do ajuste local da fotografia do Hero da TASK-005 | [Parecer do ajuste](reviews/REV-004-identidade-visual-aceff.md#aceite-g5-do-ajuste-da-fotografia-em-2026-12-03) |
+| 2026-12-03 | CA-07 da TASK-005 validado com cinco medições móveis diretas no Chromium, com mediana de 1,556 s no build ajustado | [Comparação](reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03) |
 
 ---
 

@@ -3,7 +3,7 @@
 - SPEC [SPEC-019](../specs/SPEC-019-navegacao-por-paginas.md).
 - Tarefa [TASK-022](../tasks/TASK-022-navegacao-por-paginas.md).
 - Design [DESIGN-018](../specs/DESIGN-018-navegacao-por-paginas.md).
-- Revisão independente de design e código (G5) pendente.
+- G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-03.
 
 ## Escopo para revisão
 
@@ -21,3 +21,7 @@ A Home usa o Hero e a faixa institucional como entrada. Cabeçalho, painel móve
 ## Pendências de revisão
 
 - Validação humana independente do design, do código e do percurso com leitor de tela específico. O QA automatizado verificou nomes acessíveis, títulos e estado atual do menu no Chromium.
+
+## Aceite de 2026-12-03
+
+Elessandro / EPMDEVTECH aprovou em conversa o escopo apresentado para a revisão do candidato local 1.0.0. Aceite da navegação por páginas no recorte local apresentado. [Registro do lote](../.sdd/28-pareceres-candidato-publico.md) · [QA integrado](REV-033-regressao-integrada.md)

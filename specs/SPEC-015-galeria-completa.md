@@ -2,7 +2,7 @@
 
 ```yaml
 id: SPEC-015
-status: approved
+status: verified
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-25
 discovery: DISC-015
@@ -18,3 +18,7 @@ O brief e a instrução explícita de execução registram G3. A SPEC complement
 | CA-02 | Adaptar as colunas à largura e à quantidade filtrada. Reservar espaço antes da decodificação das imagens. |
 | CA-03 | Preservar filtros, teclado, sequência do lightbox, retorno de foco e regras de publicação do acervo. |
 | CA-04 | Registrar capturas e verificações Playwright em desktop, tablet e mobile. |
+
+## Verificação de 2026-12-03
+
+Aceite da galeria pública responsiva no recorte local apresentado. [Parecer G5](../reviews/REV-017-galeria-completa.md#aceite-de-2026-12-03).

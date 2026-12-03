@@ -4,7 +4,7 @@
 id: SPEC-020
 owner: EPMDEVTECH
 created: 2026-12-02
-status: approved
+status: verified
 approved_at: 2026-12-02
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-019
@@ -27,3 +27,7 @@ Aceite registrado na conversa para a prévia local em 2026-12-02.
 ## Aceite editorial para o build público
 
 Em 2026-12-02, Elessandro / EPMDEVTECH autorizou incluir os três marcos da TASK-023 no build público. O catálogo marca esses registros como `published`. Em ambos os modos, o HTML e a interface passam a exibir os três marcos com as mesmas fontes e datas. O aviso de CA-HIS-01 aplica-se quando a prévia inclui pelo menos um marco em revisão.
+
+## Verificação de 2026-12-03
+
+Aceite da implementação da história institucional com os três marcos que já tinham liberação editorial para o build público. [Parecer G5](../reviews/REV-021-historia-institucional.md#aceite-de-2026-12-03).

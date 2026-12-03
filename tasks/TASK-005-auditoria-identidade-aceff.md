@@ -8,7 +8,7 @@ owner: EPMDEVTECH
 spec: SPEC-002
 profile: default
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-12-03
 ```
 
 ## Objetivo
@@ -34,8 +34,8 @@ Executar a auditoria do briefing em três lotes revisáveis, com a mesma estrutu
 - [x] CA-03 · Revisão editorial, exemplos sinalizados, rascunhos preservados e auditoria estática.
 - [x] CA-04 · Contraste, foco, teclado, Lighthouse e Orca nos fluxos críticos conferidos.
 - [x] CA-05 e CA-06 · Quatro rotas em nove larguras, imagens locais, ausência de overflow, acesso direto, SSG, SEO e 404.
-- [ ] CA-07 · Limpeza técnica e bundles menores verificados. O LCP móvel simulado excedeu 2 s.
-- [ ] CA-08 · Lint, formato, tipos, conteúdo, build, unitários, Playwright nos dois cenários, Docker e dry-run verdes localmente. Execução remota depende de publicação autorizada.
+- [x] CA-07 · Com limitação aplicada diretamente no Chromium, a mediana do LCP móvel caiu de 2,532 s para 1,556 s, com 5 de 5 amostras abaixo da meta de 2 s no build com o ajuste G5. O perfil simulado do Lighthouse permaneceu acima de 2 s. [Comparação e condições](../reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03)
+- [ ] CA-08 · A versão integrada do refinamento passou no CI e nos dois cenários de Quality na `main`. A execução remota do candidato atual depende do SHA que será integrado. [Evidência remota](../reviews/REV-004-identidade-visual-aceff.md#revalidação-do-candidato-local-em-2026-12-03)
 - [x] CA-09 · Design system, relatório e capturas comparativas registrados.
 
 ## Handoff — 2026-11-24 — TASK-005
@@ -45,3 +45,38 @@ Executar a auditoria do briefing em três lotes revisáveis, com a mesma estrutu
 - **Pendências** · Verificação remota, parecer humano G5 e meta móvel de LCP. Confirmar institucionalmente slogan, categorias, vínculos e autorizações de publicação.
 - **Próximo passo** · Acompanhar o critério de performance móvel e submeter o diff e as evidências à [REV-004](../reviews/REV-004-identidade-visual-aceff.md).
 - **Arquivos tocados** · Conteúdo, CSS e componentes públicos, gerador SSG, testes, workflow CI, lockfile, ativo derivado e documentação rastreada no relatório.
+
+## Parecer G5 de 2026-12-03
+
+Aceite da implementação local de identidade no recorte apresentado. A TASK-005 segue em andamento com CA-07 e CA-08 em aberto, incluindo a meta móvel da auditoria e a execução remota. [Parecer G5](../reviews/REV-004-identidade-visual-aceff.md#aceite-de-2026-12-03).
+
+## Handoff — 2026-12-03 — TASK-005
+
+```yaml
+task: TASK-005
+spec: SPEC-002
+from: Codex
+to: EPMDEVTECH
+state: parcial
+```
+
+### Feito
+
+- Revalidado o LCP móvel do candidato público. O teste controlado comparou três versões e o build isolado com a derivada de 800 px ficou em 2,221 s de mediana.
+- Confirmado CI e Quality verdes na `main` para versões que incluem o refinamento original. [REV-004](../reviews/REV-004-identidade-visual-aceff.md#revalidação-do-candidato-local-em-2026-12-03)
+- Elessandro / EPMDEVTECH aprovou o G5 do ajuste local da fotografia. [Parecer do ajuste](../reviews/REV-004-identidade-visual-aceff.md#aceite-g5-do-ajuste-da-fotografia-em-2026-12-03)
+
+### Pendências e riscos
+
+- O CA-07 foi validado pela medição direta no Chromium. O Lighthouse simulado seguiu acima de 2 s e sinalizou a calibração de CPU. [Comparação dos métodos](../reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03)
+- CA-08 segue aberto para o SHA do candidato atualizado. A execução depende de autorização de integração e da confirmação de CI e Quality nesse SHA.
+
+### Decisões e próximo passo
+
+- O ajuste inclui a derivada de 800 px e alinha `sizes` a 1280 px. O cenário com redução de prioridade do JavaScript apresentou TBT mais alto e ficou no experimento. [CA-07 da SPEC-002](../specs/SPEC-002-auditoria-identidade-aceff.md#requisitos-e-critérios-de-aceite) · [Resultados](../reviews/REV-004-identidade-visual-aceff.md#experimento-com-a-fotografia-do-hero)
+- Confirmar o SHA do candidato atualizado, repetir a medição direta no artefato gerado e conferir CI e Quality nesse SHA.
+
+### Arquivos e contexto para retomar
+
+- Hero, catálogo e gerador da foto, arte derivada, teste responsivo e documentação do projeto. Os logs do ajuste foram salvos em `.sdd/evidencias/desempenho-task-005/ajuste/`.
+- O `dist` revisado em `127.0.0.4:5219` manteve o hash da regressão integrada. O build ajustado foi gerado em `/tmp/aceff-task005-build.tMhbwIEa`, e o Vite Preview foi usado na porta 5219. [QA integrado](../reviews/REV-033-regressao-integrada.md)

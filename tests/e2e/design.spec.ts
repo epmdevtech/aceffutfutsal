@@ -47,12 +47,16 @@ async function checkPage(page: Page, route: string) {
       const hero = page.locator('#hero img');
       await expect(hero).toHaveAttribute('fetchpriority', 'high');
       await expect(hero).toHaveAttribute(
+        'sizes',
+        '(min-width: 1280px) 50vw, 100vw'
+      );
+      await expect(hero).toHaveAttribute(
         'srcset',
-        /hero-champion-640\.webp 640w/
+        /hero-champion-640\.webp 640w, .*hero-champion-800\.webp 800w/
       );
       await expect
         .poll(() => hero.evaluate((img: HTMLImageElement) => img.currentSrc))
-        .toMatch(/hero-champion(?:-640)?\.webp$/);
+        .toMatch(/hero-champion(?:-640|-800)?\.webp$/);
     }
 
     const rendered = await page.evaluate(async () => {
@@ -181,6 +185,11 @@ test('entrega HTTP 404 e conteúdo legível para rota e notícia ausentes', asyn
   baseURL,
   request
 }) => {
+  const isPreview = [
+    process.env.ACEFF_PROTOTYPE,
+    process.env.ACEFF_GALLERY_DEMO,
+    process.env.ACEFF_SPONSOR_DEMO
+  ].some((enabled) => enabled === '1');
   const context = await browser.newContext({
     javaScriptEnabled: false,
     baseURL
@@ -199,7 +208,7 @@ test('entrega HTTP 404 e conteúdo legível para rota e notícia ausentes', asyn
       ).toBeVisible();
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
         'content',
-        'noindex, follow'
+        isPreview ? 'noindex, nofollow' : 'noindex, follow'
       );
       await expect(
         page.getByRole('link', { name: 'Ver notícias' })

@@ -6,7 +6,7 @@ title: Publicação da equipe oficial
 owner: EPMDEVTECH
 created: 2026-12-02
 updated: 2026-12-02
-status: approved
+status: verified
 approvers: [Elessandro / EPMDEVTECH]
 approved_at: 2026-12-02
 discovery: DISC-017
@@ -40,3 +40,7 @@ Substitui a autorização de publicação dos perfis fictícios da SPEC-017. As 
 Sem dados oficiais, a Home segue da metodologia à galeria. A inclusão futura da equipe depende de cadastro validado e autorização de uso dos retratos. Um desacordo entre HTML e JavaScript poderia deixar atalhos órfãos ou manifestar dados fictícios no pacote.
 
 Escopo limitado à seleção e distribuição da equipe em React/Vite e Cloudflare Workers, conforme ADR-0002. Novos perfis, domínio, redesign, deploy e outras fases ficam fora desta entrega. G3 aprovado na conversa de execução em 2026-12-02.
+
+## Verificação de 2026-12-03
+
+Aceite da seleção de Equipe nos dois modos. Perfis e retratos demonstrativos ficam na prévia combinada. [Parecer G5](../reviews/REV-019-publicacao-equipe.md#aceite-de-2026-12-03).

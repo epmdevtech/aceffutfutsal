@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-014
-status: in-progress
+status: done
 spec: SPEC-011
 owner: EPMDEVTECH
 profile: default
@@ -12,7 +12,7 @@ created: 2026-11-25
 - [x] G1, G2 e G3 registrados com referência e brief aprovados.
 - [x] Acervo inspecionado e autorização da fotografia confirmada pelo responsável.
 - [x] Implementar e validar em Playwright.
-- [ ] Registrar aceite humano G5.
+- [x] Aceite humano G5 registrado em 2026-12-03.
 
 ## Evidências
 
@@ -49,3 +49,7 @@ Revisar a seção na prévia e registrar o aceite na REV-013.
 
 - `src/features/home/MethodologySection.tsx`, `src/features/home/methodology.css` e `tests/e2e/photo-framing.spec.ts`.
 - DISC-011, DESIGN-011, SPEC-011, TASK-014, REV-013, `PROJECT.md` e `knowledge/stack.md`.
+
+## Encerramento de 2026-12-03
+
+Aceite da seção de Metodologia no recorte local apresentado. [Parecer G5](../reviews/REV-013-metodologia.md#aceite-de-2026-12-03).

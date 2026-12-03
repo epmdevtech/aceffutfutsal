@@ -2,7 +2,7 @@
 
 ```yaml
 id: SPEC-004
-status: implemented
+status: verified
 supersedes: SPEC-003
 owner: EPMDEVTECH
 created: 2026-11-24
@@ -31,3 +31,7 @@ Vínculos, autorizações de publicação e classificações comerciais são dec
 G3 aprovado por Elessandro / EPMDEVTECH em 2026-11-24 para a versão clara do DESIGN-004.
 
 A implementação passou no QA local e recebeu o G5 para a composição demonstrada. A validação óptica com o inventário aprovado permanece pendente. [REV-006](../reviews/REV-006-vitrine-de-apoiadores.md)
+
+## Verificação de 2026-12-03
+
+Aceite adicional da composição pública da vitrine com as três artes autorizadas pela SPEC-017. O inventário elegível da entrega é o apresentado no build público local. [Parecer G5](../reviews/REV-006-vitrine-de-apoiadores.md#aceite-de-2026-12-03).

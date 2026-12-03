@@ -9,10 +9,13 @@ import { sponsors } from '../../src/data/sponsors';
 const { published } = getSponsorWall('production');
 const prototype = process.env.ACEFF_PROTOTYPE === '1';
 const sponsorDemo = process.env.ACEFF_SPONSOR_DEMO === '1' || prototype;
+const sponsorLink = 'Fale sobre patrocínio no Instagram';
+const sponsorInstagram = 'https://www.instagram.com/aceffutfutsal/';
 
 test('renderiza somente apoios autorizados e preserva o CTA institucional', async ({
   page
 }) => {
+  test.skip(sponsorDemo, 'Exclusivo do build público');
   const bundles = readdirSync('dist/assets').filter((file) =>
     file.endsWith('.js')
   );
@@ -74,6 +77,9 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
       .toEqual([logo.width, logo.height]);
   }
   const cta = section.getByRole('link', { name: 'Seja um apoiador' });
+  await expect(section.getByRole('link', { name: sponsorLink })).toHaveCount(0);
+  expect(rawHtml).not.toContain(sponsorLink);
+  expect(publicJavaScript).not.toContain(sponsorLink);
   await expect(cta).toHaveAttribute('href', '/matriculas');
   await expect(cta).toHaveCSS('background-color', 'rgb(112, 12, 18)');
   await expect(cta.locator('svg, img')).toHaveCount(0);
@@ -84,6 +90,68 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/\/matriculas$/);
   expect(failures).toEqual([]);
+});
+
+test('abre o contato de patrocínio por teclado em uma aba protegida @prototype', async ({
+  context,
+  page
+}) => {
+  test.skip(!prototype, 'Exclusivo da prévia combinada');
+  await context.route(sponsorInstagram, (route) =>
+    route.fulfill({ body: 'Perfil do Instagram simulado' })
+  );
+  await page.goto('/apoiadores');
+  const inquiry = page.locator('#patrocinio');
+  await expect(
+    inquiry.getByRole('heading', {
+      name: 'Apoie a formação no futsal',
+      level: 2
+    })
+  ).toBeVisible();
+  await expect(
+    inquiry.getByText('Peça o contato de quem cuida dos apoios.', {
+      exact: false
+    })
+  ).toBeVisible();
+
+  const link = inquiry.getByRole('link', { name: sponsorLink });
+  await expect(link).toHaveAttribute('href', sponsorInstagram);
+  await expect(link).toHaveAttribute('target', '_blank');
+  await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+  await expect(link).toHaveAccessibleDescription('Abre em nova aba');
+  expect((await link.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+
+  for (let tabCount = 0; tabCount < 40; tabCount++) {
+    await page.keyboard.press('Tab');
+    if (await link.evaluate((element) => element === document.activeElement)) {
+      break;
+    }
+  }
+  await expect(link).toBeFocused();
+  await expect(link).toHaveCSS('outline-style', 'solid');
+  const popup = context.waitForEvent('page');
+  await page.keyboard.press('Enter');
+  const instagram = await popup;
+  await expect(instagram).toHaveURL(sponsorInstagram);
+  expect(await instagram.evaluate(() => window.opener)).toBeNull();
+  await expect(page).toHaveURL(/\/apoiadores$/);
+  await instagram.close();
+});
+
+test.describe('Contato de patrocínio sem JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('entrega a orientação e o link no HTML de Apoiadores @prototype', async ({
+    page
+  }) => {
+    test.skip(!prototype, 'Exclusivo da prévia combinada');
+    await page.goto('/apoiadores#patrocinio');
+    const inquiry = page.locator('#patrocinio');
+    await expect(inquiry.getByText('Abre em nova aba')).toBeVisible();
+    await expect(
+      inquiry.getByRole('link', { name: sponsorLink })
+    ).toHaveAttribute('href', sponsorInstagram);
+  });
 });
 
 test('isola a demonstração e carrega as artes locais disponíveis @sponsor-demo', async ({

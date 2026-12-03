@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-021
-status: in-progress
+status: done
 spec: SPEC-018
 owner: EPMDEVTECH
 profile: default
@@ -65,3 +65,7 @@ Registrar o parecer de design e código na REV-019.
 
 - Use `pnpm build` para o pacote público e `pnpm build:prototype` para a prévia. Os dois modos usam a porta estrita 5219, um de cada vez.
 - A implementação chegou ao G5 com os quatro critérios da SPEC-018 verificados localmente.
+
+## Encerramento de 2026-12-03
+
+Aceite da seleção de Equipe nos dois modos. Perfis e retratos demonstrativos ficam na prévia combinada. [Parecer G5](../reviews/REV-019-publicacao-equipe.md#aceite-de-2026-12-03).

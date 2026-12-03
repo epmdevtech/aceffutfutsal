@@ -26,9 +26,11 @@ Substitui o cabeçalho escuro, a navegação de dez itens e o hero centralizado 
 | RNF-02 / CA-06 | Verificar doze viewports com capturas antes e depois, console limpo, integridade das imagens e requisições, e ausência de movimento para `prefers-reduced-motion`. |
 | RNF-03 / CA-07 | Executar lint, tipos, conteúdo, auditoria de design, Vitest, Playwright e build. Preservar rotas, formulário, metadados, demais seções e textos institucionais fora do escopo. |
 
-A fotografia usa `hero-champion.webp`, já usada na home; a autorização para seu destaque nesta composição e os direitos de imagem precisam ser confirmados antes da publicação. A tipografia Barlow Condensed é distribuída sob SIL OFL. A faixa etária de 5 a 17 anos e as seis categorias são apresentadas conforme o briefing e precisam de confirmação institucional antes da publicação definitiva.
+A fotografia usa `hero-champion.webp`, já usada na Home. Seu destaque nesta composição exige autorização de uso público. A tipografia Barlow Condensed é distribuída sob SIL OFL. A faixa etária de 5 a 17 anos e as seis categorias seguem o briefing e estão sujeitas a confirmação institucional antes da publicação definitiva.
 
 G3 registrado a partir do brief de Elessandro / EPMDEVTECH de 2026-11-24 e da solicitação explícita de executá-lo.
 
 Implementação e QA registrados na [auditoria](../docs/audits/HERO_NAVIGATION_REFACTOR.md).
 Aceite G5 da entrega local registrado na [REV-011](../reviews/REV-011-hero-navegacao.md).
+
+A autorização da Aceffut para a fotografia em destaque, a faixa de 5 a 17 anos e as seis categorias do Sub-07 ao Sub-17 foram confirmadas por Elessandro / EPMDEVTECH em 2026-12-03. [Registro das confirmações](../reviews/REV-011-hero-navegacao.md)

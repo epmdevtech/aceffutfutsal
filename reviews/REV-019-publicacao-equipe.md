@@ -3,7 +3,7 @@
 - SPEC: [SPEC-018](../specs/SPEC-018-publicacao-equipe.md)
 - Tarefa: [TASK-021](../tasks/TASK-021-publicacao-equipe.md)
 - Design: [DESIGN-017](../specs/DESIGN-017-publicacao-equipe.md)
-- Revisão de design e código (G5): pendente de aprovação humana.
+- G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-03.
 
 ## Escopo da revisão
 
@@ -28,3 +28,7 @@ Avaliar se o catálogo oficial mantém prioridade, se os textos e arquivos de de
 | CA-EQ-02 | A prévia renderizou o aviso e os dez retratos. O Playwright validou as interações em cinco larguras. A prioridade do catálogo oficial foi verificada com um perfil sintético. |
 | CA-EQ-03 | A suíte pública cobriu galeria, formação, notícias, apoiadores e matrícula. |
 | CA-EQ-04 | A inspeção dos dois builds confirmou a mesma seleção no HTML pré-renderizado, no navegador e nos arquivos de retrato. |
+
+## Aceite de 2026-12-03
+
+Elessandro / EPMDEVTECH aprovou em conversa o escopo apresentado para a revisão do candidato local 1.0.0. Aceite da seleção de Equipe nos dois modos. Perfis e retratos demonstrativos ficam na prévia combinada. [Registro do lote](../.sdd/28-pareceres-candidato-publico.md) · [QA integrado](REV-033-regressao-integrada.md)

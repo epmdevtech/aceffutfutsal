@@ -29,12 +29,20 @@ export const publishedPosts: Post[] = [
   }
 ];
 
-export function getPostBySlug(slug: string): Post | undefined {
-  return publishedPosts.find((p) => p.frontmatter.slug === slug);
+export function getPostBySlug(
+  slug: string,
+  posts: readonly Post[] = publishedPosts
+): Post | undefined {
+  return posts.find((post) => post.frontmatter.slug === slug);
 }
 
-export function getRelatedPosts(currentSlug: string, category: string, limit = 3): Post[] {
-  return publishedPosts
-    .filter((p) => p.frontmatter.slug !== currentSlug && p.frontmatter.category === category)
+export function getRelatedPosts(
+  currentSlug: string,
+  category: string,
+  limit = 3,
+  posts: readonly Post[] = publishedPosts
+): Post[] {
+  return posts
+    .filter((post) => post.frontmatter.slug !== currentSlug && post.frontmatter.category === category)
     .slice(0, limit);
 }

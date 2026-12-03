@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-015
-status: in-progress
+status: done
 spec: SPEC-012
 owner: EPMDEVTECH
 profile: default
@@ -11,7 +11,7 @@ created: 2026-11-25
 
 - [x] G1, G2 e G3 registrados com a referência e o brief aprovados.
 - [x] Implementar e validar a seção em Playwright.
-- [ ] Registrar aceite humano G5.
+- [x] Aceite humano G5 registrado em 2026-12-03.
 
 ## Evidências
 
@@ -48,3 +48,7 @@ Revisar a prévia e registrar o aceite na REV-014.
 
 - `src/features/home/EnrollmentSection.tsx`, `src/features/home/enrollment.css`, `tests/e2e/home.spec.ts` e `tests/e2e/formation.spec.ts`.
 - DISC-012, DESIGN-012, SPEC-012, TASK-015, REV-014, `PROJECT.md` e `knowledge/stack.md`.
+
+## Encerramento de 2026-12-03
+
+Aceite da seção de interesse em matrícula e de seu contato institucional no recorte local apresentado. [Parecer G5](../reviews/REV-014-matricula.md#aceite-de-2026-12-03).

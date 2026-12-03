@@ -2,7 +2,7 @@
 
 ```yaml
 id: SPEC-012
-status: approved
+status: verified
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-25
 discovery: DISC-012
@@ -18,3 +18,7 @@ G3 registrado pela instrução explícita de execução do brief. Para a seção
 | CA-02 | Abrir o Instagram oficial em nova aba com proteção de contexto. Exibir somente este encaminhamento, inclusive quando houver número de WhatsApp configurado. |
 | CA-03 | Copiar a mensagem integral e anunciar o resultado. Em caso de falha, permitir a cópia manual do texto exibido. |
 | CA-04 | Validar capturas isoladas, contraste, responsividade e interações. Restringir mudanças de código à seção e aos testes pertinentes. |
+
+## Verificação de 2026-12-03
+
+Aceite da seção de interesse em matrícula e de seu contato institucional no recorte local apresentado. [Parecer G5](../reviews/REV-014-matricula.md#aceite-de-2026-12-03).

@@ -1,28 +1,59 @@
 import { describe, it, expect } from 'vitest';
 import { publishedPosts, getPostBySlug, getRelatedPosts } from '@/data/posts';
+import { getSitePosts, loadAndValidatePosts } from '../../scripts/post-content';
 
 describe('Gerenciamento e Validação de Conteúdo do Blog', () => {
   it('deve carregar os posts compilados', () => {
     expect(publishedPosts.length).toBeGreaterThan(0);
   });
 
-  it('não deve incluir posts em draft na lista de publishedPosts', () => {
-    const hasDraft = publishedPosts.some(
-      (p) => p.frontmatter.status === 'draft'
-    );
-    expect(hasDraft).toBe(false);
+  it('inclui apenas artigos publicados na lista pública', () => {
+    expect(
+      publishedPosts.every(
+        ({ frontmatter }) => frontmatter.status === 'published'
+      )
+    ).toBe(true);
   });
 
   it('deve ordenar os posts publicados por data decrescente', () => {
-    for (let i = 0; i < publishedPosts.length - 1; i++) {
-      const current = new Date(
-        publishedPosts[i].frontmatter.publishedAt
-      ).getTime();
-      const next = new Date(
-        publishedPosts[i + 1].frontmatter.publishedAt
-      ).getTime();
-      expect(current).toBeGreaterThanOrEqual(next);
-    }
+    const dates = publishedPosts.map(
+      ({ frontmatter }) => frontmatter.publishedAt
+    );
+    expect(dates).toEqual([...dates].sort().reverse());
+  });
+
+  it('inclui as notas em revisão somente na prévia combinada', () => {
+    const posts = loadAndValidatePosts();
+    const notes = posts.filter(
+      ({ frontmatter }) => frontmatter.status === 'review'
+    );
+    expect(notes).toHaveLength(2);
+    expect(getSitePosts('prototype', posts)).toEqual(
+      expect.arrayContaining(notes)
+    );
+    expect(getSitePosts('production', posts)).toEqual(publishedPosts);
+    expect(getSitePosts('gallery-demo', posts)).toEqual(publishedPosts);
+    expect(
+      notes.every(({ frontmatter }) => frontmatter.publishedAt === undefined)
+    ).toBe(true);
+  });
+
+  it('retém uma nota publicada enquanto um dos resultados ainda estiver em revisão', () => {
+    const posts = loadAndValidatePosts();
+    const note = getPostBySlug(
+      'resultados-sub-12-sub-13-estadual-nfp-2025',
+      posts
+    )!;
+    const releasedNote = {
+      ...note,
+      frontmatter: {
+        ...note.frontmatter,
+        status: 'published' as const,
+        publishedAt: '2026-12-03'
+      }
+    };
+    expect(getSitePosts('production', [releasedNote])).toEqual([]);
+    expect(getSitePosts('prototype', [releasedNote])).toEqual([releasedNote]);
   });
 
   it('deve recuperar post individual por slug', () => {

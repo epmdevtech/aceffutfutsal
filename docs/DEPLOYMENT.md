@@ -6,7 +6,7 @@ Use Node.js 22 e pnpm 10.33.0. Execute `pnpm install --frozen-lockfile` e `pnpm 
 
 | Variável | Valor |
 | --- | --- |
-| `VITE_SITE_URL` | Origem pública usada nos metadados e no sitemap. O padrão é `https://aceffutfutsal.com.br` |
+| `VITE_SITE_URL` | Origem pública usada nos metadados e no sitemap. O padrão é `https://aceffut.epmdevtech.com.br` |
 | `VITE_WHATSAPP_NUMBER` | Número oficial internacional com apenas dígitos. Sem ele, a seção apresenta o link institucional do Instagram |
 
 Variáveis `VITE_*` entram no build e são públicas. Defina-as antes do build ou em `.env.local`. Para testes do fluxo de matrícula, use um destino sintético com a interceptação da suíte Playwright.

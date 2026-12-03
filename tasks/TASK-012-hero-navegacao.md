@@ -75,3 +75,7 @@ Obter as confirmações da ACEFF antes da publicação.
 
 - Capturas posteriores: `/tmp/aceff-task012/after/`; baseline: `/tmp/aceff-task012/before/`.
 - Servidor Playwright encerrou após a suíte; a porta de preview estrita registrada para o projeto é 5219.
+
+## Atualização de 2026-12-03
+
+Elessandro / EPMDEVTECH confirmou a autorização da Aceffut para uso público da foto em destaque, a faixa de 5 a 17 anos e as seis categorias do Sub-07 ao Sub-17. [REV-011](../reviews/REV-011-hero-navegacao.md)

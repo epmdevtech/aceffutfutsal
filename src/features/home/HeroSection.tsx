@@ -23,7 +23,7 @@ export const HeroSection: React.FC = () => {
         <div className="hero__media">
           <img
             {...institutionalPhotos.hero}
-            sizes="(min-width: 1024px) 50vw, 100vw"
+            sizes="(min-width: 1280px) 50vw, 100vw"
             alt="Elenco da Aceffut reunido em quadra com o troféu de campeão"
             className="hero__image"
             fetchPriority="high"

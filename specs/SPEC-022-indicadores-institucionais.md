@@ -4,7 +4,7 @@
 id: SPEC-022
 owner: EPMDEVTECH
 created: 2026-12-02
-status: approved
+status: verified
 discovery: DISC-021
 design: DESIGN-021
 adrs: [ADR-0002]
@@ -21,3 +21,7 @@ Aplicar o [DESIGN-021](DESIGN-021-indicadores-institucionais.md) em `/sobre`. A 
 - **CA-IND-04:** os links levam às duas fontes verificadas. A faixa do Hero conserva o escopo da Home compacta aprovada.
 
 Aceite para implementação na prévia local registrado na conversa em 2026-12-02.
+
+## Verificação de 2026-12-03
+
+Aceite da implementação local nos dois modos. Os indicadores em revisão permanecem restritos à prévia. [Parecer G5](../reviews/REV-023-indicadores-institucionais.md#aceite-de-2026-12-03).

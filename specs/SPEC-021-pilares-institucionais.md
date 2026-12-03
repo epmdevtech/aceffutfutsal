@@ -4,7 +4,7 @@
 id: SPEC-021
 owner: EPMDEVTECH
 created: 2026-12-02
-status: approved
+status: verified
 discovery: DISC-020
 design: DESIGN-020
 adrs: [ADR-0002]
@@ -20,3 +20,7 @@ Aplicar o [DESIGN-020](DESIGN-020-pilares-institucionais.md) aos pilares de `/so
 - **CA-PIL-03:** a cronologia, as fontes e o acesso a Formação, Galeria e Notícias seguem funcionando. As descrições dos pilares abordam o propósito institucional.
 
 Aceite de Discovery, Design, SPEC e textos registrado na conversa em 2026-12-02.
+
+## Verificação de 2026-12-03
+
+Aceite da implementação dos pilares no recorte local apresentado. [Parecer G5](../reviews/REV-022-pilares-institucionais.md#aceite-de-2026-12-03).

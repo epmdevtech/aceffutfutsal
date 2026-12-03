@@ -2,7 +2,7 @@
 
 ```yaml
 id: SPEC-013
-status: approved
+status: verified
 approvers: [Elessandro / EPMDEVTECH]
 created: 2026-11-25
 discovery: DISC-013
@@ -19,3 +19,7 @@ G3 registrado pela instrução explícita de execução. Esta SPEC complementa R
 | CA-02 | Exibir cartografia real e ambos os marcadores verificados no enquadramento inicial. Sincronizar seleção nos dois sentidos. Permitir zoom, deslocamento e teclado. |
 | CA-03 | Direcionar a rota ao endereço ativo em nova aba e copiar o endereço integral com confirmação ou orientação em falha. |
 | CA-04 | Validar capturas isoladas, responsividade, acessibilidade, mapa e interações. |
+
+## Verificação de 2026-12-03
+
+Aceite da implementação de polos, mapa e ações de localização no recorte local apresentado. [Parecer G5](../reviews/REV-015-localizacao.md#aceite-de-2026-12-03).

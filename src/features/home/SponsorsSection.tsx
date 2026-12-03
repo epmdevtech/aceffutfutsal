@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { SponsorTile, SponsorWall } from '../../content/schemas/sponsors';
+import type { SponsorInquiry } from '../../data/sponsor-inquiry';
 
 function SponsorLogo({ brand }: { brand: SponsorTile }) {
   const [failedSource, setFailedSource] = useState<string>();
@@ -61,9 +62,11 @@ function SponsorRow({
 
 export function SponsorsSection({
   wall,
+  inquiry,
   pageHeading = false
 }: {
   wall: SponsorWall;
+  inquiry?: SponsorInquiry | null;
   pageHeading?: boolean;
 }) {
   const Heading = pageHeading ? 'h1' : 'h2';
@@ -124,20 +127,31 @@ export function SponsorsSection({
           </div>
         </div>
 
-        <div className="mx-auto mt-16 max-w-xl sm:mt-20">
+        <div
+          id={inquiry ? 'patrocinio' : undefined}
+          className="mx-auto mt-16 max-w-xl scroll-mt-24 sm:mt-20"
+        >
           <SupportingHeading className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
-            Sua marca também pode apoiar o futsal.
+            {inquiry?.heading ?? 'Sua marca também pode apoiar o futsal.'}
           </SupportingHeading>
           <p className="mt-3 leading-relaxed text-muted">
-            Apoie a formação esportiva e aproxime sua empresa da comunidade do
-            futsal de Toledo.
+            {inquiry?.instructions ??
+              'Apoie a formação esportiva e aproxime sua empresa da comunidade do futsal de Toledo.'}
           </p>
           <a
-            href="/matriculas"
+            href={inquiry?.url ?? '/matriculas'}
+            target={inquiry ? '_blank' : undefined}
+            rel={inquiry ? 'noopener noreferrer' : undefined}
+            aria-describedby={inquiry ? 'patrocinio-nova-aba' : undefined}
             className="action-primary mt-6 px-6 py-3 text-sm uppercase"
           >
-            Seja um apoiador
+            {inquiry?.label ?? 'Seja um apoiador'}
           </a>
+          {inquiry && (
+            <p id="patrocinio-nova-aba" className="mt-2 text-sm text-muted">
+              Abre em nova aba
+            </p>
+          )}
         </div>
       </div>
     </section>

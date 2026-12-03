@@ -4,7 +4,7 @@
 id: SPEC-019
 owner: EPMDEVTECH
 created: 2026-12-02
-status: approved
+status: verified
 approved_at: 2026-12-02
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-018
@@ -27,3 +27,7 @@ Manter React, Vite e SSG de acordo com ADR-0002. Esta SPEC atualiza os destinos 
 Mapeamento de compatibilidade de URLs antigas: `/#hero` → `/`, `/#sobre` → `/sobre`, `/#formacao` → `/formacao`, `/#categorias` → `/formacao#categorias`, `/#equipe` → `/equipe` se disponível ou `/sobre`, `/#galeria` → `/galeria` se disponível ou `/`, `/#patrocinadores` → `/apoiadores`, `/#matricula` → `/matriculas`, `/#localizacao` → `/matriculas#localizacao` e `/#faq` → `/matriculas#faq`. O navegador faz o encaminhamento porque fragmentos pertencem à URL do cliente. Links de acessibilidade, como `#main-content`, continuam funcionando dentro de cada página.
 
 G1, G2 e G3 aprovados na conversa pelo responsável em 2026-12-02.
+
+## Verificação de 2026-12-03
+
+Aceite da navegação por páginas no recorte local apresentado. [Parecer G5](../reviews/REV-020-navegacao-por-paginas.md#aceite-de-2026-12-03).

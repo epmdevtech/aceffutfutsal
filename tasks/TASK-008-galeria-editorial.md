@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-008
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-005
 profile: default
@@ -32,3 +32,7 @@ A confirmação institucional das fotos elegíveis é condição para validar a 
 - **Decisões abertas** · Autorizar o acervo e confirmar a disponibilidade da rota pública conforme a seleção aprovada.
 - **Próximo passo** · Acompanhar CI e Quality na `develop` e na `main`. Validar as fotos autorizadas antes da publicação do catálogo.
 - **Arquivos tocados** · Home, galeria, lightbox, rotas e SSG, dados e schema, derivador de imagens, miniaturas WebP, testes Vitest e Playwright, Quality e documentação.
+
+## Encerramento de 2026-12-03
+
+Aceite adicional da composição pública da galeria com as 12 fotos autorizadas pela SPEC-017. A disposição atual segue a navegação por páginas da SPEC-019. [Parecer G5](../reviews/REV-007-galeria-editorial.md#aceite-de-2026-12-03).

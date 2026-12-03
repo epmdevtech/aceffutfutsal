@@ -2,7 +2,7 @@
 
 ```yaml
 id: TASK-010
-status: in-progress
+status: done
 spec: SPEC-007
 owner: EPMDEVTECH
 profile: default
@@ -27,3 +27,7 @@ Recuperar o hero e o arranjo da galeria editorial, integrar fotografias ao layou
 ## Evidências e handoff
 
 A restauração foi implementada localmente. Comparações, resultados técnicos, limitações e handoff constam da [auditoria](../docs/audits/PREMIUM_VISUAL_RESTORATION.md#handoff--2026-11-24--task-010). A análise de design e código aguarda o parecer na [REV-009](../reviews/REV-009-restauracao-visual-aceff.md).
+
+## Encerramento de 2026-12-03
+
+Aceite da restauração visual no recorte local apresentado. A retirada posterior de Competições e a navegação por páginas seguem as SPECs 014 e 019. [Parecer G5](../reviews/REV-009-restauracao-visual-aceff.md#aceite-de-2026-12-03).

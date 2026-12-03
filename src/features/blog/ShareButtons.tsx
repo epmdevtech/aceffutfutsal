@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Share2, Check, Copy, MessageCircle } from 'lucide-react';
+import { buildCanonicalUrl, getRuntimeSiteUrl } from '@/app/site-metadata';
 
 interface ShareButtonsProps {
   title: string;
@@ -11,11 +12,8 @@ export const ShareButtons: React.FC<ShareButtonsProps> = ({ title, slug }) => {
     'idle'
   );
 
-  const siteUrl =
-    typeof window !== 'undefined'
-      ? window.location.origin
-      : 'https://aceffutfutsal.com.br';
-  const postUrl = `${siteUrl}/noticias/${slug}`;
+  const siteUrl = getRuntimeSiteUrl();
+  const postUrl = buildCanonicalUrl(siteUrl, `/noticias/${slug}`);
 
   const shareWhatsApp = () => {
     const text = encodeURIComponent(

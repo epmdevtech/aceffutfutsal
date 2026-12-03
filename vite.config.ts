@@ -17,10 +17,25 @@ import {
 import { getTeamPresentation } from './src/data/team';
 import { getHistoryPresentation } from './src/data/history';
 import { getIndicatorPresentation } from './src/data/indicators';
+import { getAchievementsPresentation } from './src/data/achievements';
+import { getSocialProgram } from './src/data/social-program';
+import { getSponsorInquiry } from './src/data/sponsor-inquiry';
+import { getTrajectoryDemo } from './src/data/trajectory-demo';
+import { getTransparency } from './src/data/transparency';
+import { getSitePosts } from './scripts/post-content';
 
 export default defineConfig(({ mode }) => ({
   define: {
+    __EDITORIAL_POSTS__: JSON.stringify(
+      mode === PROTOTYPE_MODE ? getSitePosts(mode) : null
+    ),
+    __ACHIEVEMENTS_PRESENTATION__: JSON.stringify(
+      getAchievementsPresentation(mode === PROTOTYPE_MODE)
+    ),
     __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)),
+    __SPONSOR_INQUIRY__: JSON.stringify(
+      getSponsorInquiry(mode === PROTOTYPE_MODE)
+    ),
     __GALLERY__: JSON.stringify(getGallery(mode)),
     __FORMATION_MEDIA__: JSON.stringify(getFormationMedia(mode)),
     __HISTORY_PRESENTATION__: JSON.stringify(
@@ -29,9 +44,16 @@ export default defineConfig(({ mode }) => ({
     __INDICATOR_PRESENTATION__: JSON.stringify(
       getIndicatorPresentation(mode === PROTOTYPE_MODE)
     ),
+    __SOCIAL_PROGRAM__: JSON.stringify(
+      getSocialProgram(mode === PROTOTYPE_MODE)
+    ),
     __TEAM_PRESENTATION__: JSON.stringify(
       getTeamPresentation(mode === PROTOTYPE_MODE)
-    )
+    ),
+    __TRAJECTORY_DEMO__: JSON.stringify(
+      getTrajectoryDemo(mode === PROTOTYPE_MODE)
+    ),
+    __TRANSPARENCY__: JSON.stringify(getTransparency(mode === PROTOTYPE_MODE))
   },
   build: { outDir: previewModes.includes(mode) ? `build/${mode}` : 'dist' },
   plugins: [

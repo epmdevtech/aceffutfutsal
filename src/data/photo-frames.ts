@@ -1,10 +1,15 @@
 const teamDimensions = { width: 1170, height: 780 };
 
 export const institutionalPhotos = {
+  crest: {
+    src: '/images/brand/aceff-crest-v2.webp',
+    width: 136,
+    height: 136
+  },
   hero: {
     src: '/images/hero/hero-champion.webp',
     srcSet:
-      '/images/hero/hero-champion-640.webp 640w, /images/hero/hero-champion.webp 1170w',
+      '/images/hero/hero-champion-640.webp 640w, /images/hero/hero-champion-800.webp 800w, /images/hero/hero-champion.webp 1170w',
     ...teamDimensions
   },
   directors: {

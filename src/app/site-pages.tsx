@@ -1,9 +1,18 @@
 import type { Gallery } from '../content/schemas/gallery';
+import type { Post } from '../content/schemas/post';
 import type { SponsorWall } from '../content/schemas/sponsors';
+import type { AchievementsPresentation } from '../data/achievements';
 import { sportCategories, type FormationMedia } from '../data/categories';
 import type { HistoryPresentation } from '../data/history';
 import type { IndicatorPresentation } from '../data/indicators';
+import { institutionalPhotos } from '../data/photo-frames';
+import { publishedPosts } from '../data/posts';
+import type { SocialProgram } from '../data/social-program';
+import type { SponsorInquiry } from '../data/sponsor-inquiry';
 import type { TeamPresentation } from '../data/team';
+import type { TrajectoryDemo } from '../data/trajectory-demo';
+import type { Transparency } from '../data/transparency';
+import { AchievementsArchive } from '../features/achievements/AchievementsArchive';
 import { AboutSection } from '../features/home/AboutSection';
 import { EnrollmentSection } from '../features/home/EnrollmentSection';
 import { FAQSection } from '../features/home/FAQSection';
@@ -14,28 +23,62 @@ import { LocationSection } from '../features/home/LocationSection';
 import { MethodologySection } from '../features/home/MethodologySection';
 import { SponsorsSection } from '../features/home/SponsorsSection';
 import { TeamSection } from '../features/home/TeamSection';
+import { SocialProgramsPage } from '../features/social-programs/SocialProgramsPage';
+import { TrajectoryPreview } from '../features/trajectories/TrajectoryPreview';
+import { TransparencyPage } from '../features/transparency/TransparencyPage';
+import { achievementsPath, getEditorialLinks } from './editorial-links';
 import { enrollmentLink, getSiteNavigation } from './site-navigation';
 
 export type SitePageData = {
+  achievements: AchievementsPresentation;
   gallery: Gallery;
   formation: FormationMedia;
   history: HistoryPresentation;
   indicators: IndicatorPresentation;
+  posts: readonly Post[];
+  socialProgram: SocialProgram | null;
   sponsors: SponsorWall;
+  sponsorInquiry: SponsorInquiry | null;
   team: TeamPresentation;
+  trajectoryDemo: TrajectoryDemo | null;
+  transparency: Transparency | null;
 };
 
 export const browserPageData = () => ({
+  achievements: __ACHIEVEMENTS_PRESENTATION__,
   gallery: __GALLERY__,
   formation: __FORMATION_MEDIA__,
   history: __HISTORY_PRESENTATION__,
   indicators: __INDICATOR_PRESENTATION__,
+  posts: __EDITORIAL_POSTS__ ?? publishedPosts,
+  socialProgram: __SOCIAL_PROGRAM__,
   sponsors: __SPONSOR_WALL__,
-  team: __TEAM_PRESENTATION__
+  sponsorInquiry: __SPONSOR_INQUIRY__,
+  team: __TEAM_PRESENTATION__,
+  trajectoryDemo: __TRAJECTORY_DEMO__,
+  transparency: __TRANSPARENCY__
 });
 
 export function getSitePages(data: SitePageData, search = '') {
-  const { gallery, formation, history, indicators, sponsors, team } = data;
+  const {
+    achievements,
+    gallery,
+    formation,
+    history,
+    indicators,
+    posts,
+    socialProgram,
+    sponsors,
+    sponsorInquiry,
+    team,
+    trajectoryDemo,
+    transparency
+  } = data;
+  const hasAchievements = achievements.seasons.length > 0;
+  const { newsByResult, resultsByNews } = getEditorialLinks(
+    achievements,
+    posts
+  );
   const links = getSiteNavigation({
     hasTeam: team.profiles.length > 0,
     hasGallery: gallery.full.length > 0
@@ -48,7 +91,12 @@ export function getSitePages(data: SitePageData, search = '') {
       title: 'Aceffut | Formação no futsal em Toledo',
       description:
         'Conheça a Aceffut em Toledo, veja fotos e notícias e saiba como consultar as turmas de futsal.',
-      content: <HomePage />
+      content: (
+        <HomePage
+          featuredPost={posts[0]?.frontmatter}
+          hasAchievements={hasAchievements}
+        />
+      )
     },
     '/sobre': {
       title: 'Sobre a Aceffut | Aceffut',
@@ -57,10 +105,26 @@ export function getSitePages(data: SitePageData, search = '') {
       content: (
         <main id="main-content" tabIndex={-1} className="site-content">
           <AboutSection history={history} indicators={indicators} />
-          <div className="site-content__action">
+          <div className="site-content__action flex-wrap gap-3">
             <a className="action-secondary px-5 py-2" href="/formacao">
               Conheça a formação
             </a>
+            {socialProgram && (
+              <a
+                className="action-secondary px-5 py-2"
+                href={socialProgram.path}
+              >
+                {socialProgram.linkLabel}
+              </a>
+            )}
+            {transparency && (
+              <a
+                className="action-secondary px-5 py-2"
+                href={transparency.path}
+              >
+                {transparency.linkLabel}
+              </a>
+            )}
           </div>
         </main>
       )
@@ -76,6 +140,16 @@ export function getSitePages(data: SitePageData, search = '') {
           </div>
           <MethodologySection />
           <FormationSection media={formation} />
+          {trajectoryDemo && (
+            <div className="site-content__action">
+              <a
+                className="action-secondary px-5 py-2"
+                href={trajectoryDemo.path}
+              >
+                {trajectoryDemo.linkLabel}
+              </a>
+            </div>
+          )}
         </main>
       )
     },
@@ -106,7 +180,11 @@ export function getSitePages(data: SitePageData, search = '') {
         'Conheça as marcas que apoiam a formação no futsal em Toledo e saiba como ajudar.',
       content: (
         <main id="main-content" tabIndex={-1} className="site-content">
-          <SponsorsSection wall={sponsors} pageHeading />
+          <SponsorsSection
+            wall={sponsors}
+            inquiry={sponsorInquiry}
+            pageHeading
+          />
         </main>
       )
     },
@@ -121,14 +199,74 @@ export function getSitePages(data: SitePageData, search = '') {
           <FAQSection />
         </main>
       )
+    },
+    [achievementsPath]: {
+      title: 'Conquistas por temporada | Aceffut',
+      description:
+        'Resultados da Aceffut em competições de futsal, organizados por temporada.',
+      content: (
+        <AchievementsArchive {...achievements} newsByResult={newsByResult} />
+      )
     }
   };
 
+  const pageLinks = [...links, enrollmentLink];
+  const sitePages = pageLinks.flatMap(({ path }) => {
+    if (path === '/noticias') return [];
+    return [{ path, ...pages[path] }];
+  });
+
   return {
     links,
-    pages: [...links, enrollmentLink].flatMap(({ path }) => {
-      if (path === '/noticias') return [];
-      return [{ path, ...pages[path] }];
-    })
+    hasAchievements,
+    resultsByNews,
+    pages: [
+      ...sitePages,
+      ...(hasAchievements
+        ? [{ path: achievementsPath, ...pages[achievementsPath] }]
+        : []),
+      ...(socialProgram
+        ? [
+            {
+              path: socialProgram.path,
+              title: `${socialProgram.title} | Aceffut`,
+              description: socialProgram.description,
+              cover: {
+                src: institutionalPhotos.crest.src,
+                alt: 'Brasão da Aceffut'
+              },
+              content: <SocialProgramsPage {...socialProgram} />
+            }
+          ]
+        : []),
+      ...(trajectoryDemo
+        ? [
+            {
+              path: trajectoryDemo.path,
+              title: `${trajectoryDemo.title} | Aceffut`,
+              description: trajectoryDemo.description,
+              cover: {
+                src: institutionalPhotos.crest.src,
+                alt: 'Brasão da Aceffut'
+              },
+              content: <TrajectoryPreview {...trajectoryDemo} />
+            }
+          ]
+        : []),
+      ...(transparency
+        ? [
+            {
+              path: transparency.path,
+              title: `${transparency.title} | Aceffut`,
+              description: transparency.description,
+              cover: {
+                src: institutionalPhotos.crest.src,
+                alt: 'Brasão da Aceffut'
+              },
+              content: <TransparencyPage {...transparency} />
+            }
+          ]
+        : [])
+    ]
   };
 }

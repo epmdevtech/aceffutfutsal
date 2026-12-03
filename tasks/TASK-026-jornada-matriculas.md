@@ -4,7 +4,7 @@
 id: TASK-026
 owner: EPMDEVTECH
 created: 2026-12-02
-status: in-progress
+status: done
 spec: SPEC-023
 profile: default
 ```
@@ -27,3 +27,9 @@ state: parcial
 - **Risco:** a coordenação ainda precisa confirmar as condições de matrícula durante o atendimento.
 - **Próximo passo:** conferir [Matrículas na prévia](http://localhost:5219/matriculas) e registrar o parecer na REV-024. O plano incremental passa então ao acervo esportivo por temporada.
 - **Arquivos tocados:** painel e estilos da matrícula, três arquivos Playwright e artefatos SDD.
+
+Em 2026-12-03, os dois contêineres foram reativados e a revalidação passou com 40 casos Playwright em cada build. O resultado está na REV-024. O parecer G5 segue pendente e a proposta do acervo foi preparada para aprovação de G1–G3.
+
+## Encerramento de 2026-12-03
+
+Aceite da jornada de Matrículas no recorte local apresentado. [Parecer G5](../reviews/REV-024-jornada-matriculas.md#aceite-de-2026-12-03).

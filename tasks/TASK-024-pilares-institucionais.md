@@ -4,7 +4,7 @@
 id: TASK-024
 owner: EPMDEVTECH
 created: 2026-12-02
-status: in-progress
+status: done
 spec: SPEC-021
 profile: default
 ```
@@ -26,3 +26,7 @@ state: parcial
 - **Decisão:** aplicar os três pilares aprovados em Sobre, com três colunas a partir de 768 px e uma em telas menores.
 - **Próximo passo:** conferir a seção no Docker e registrar o parecer na REV-022.
 - **Arquivos tocados:** componente Sobre, CSS, Playwright e artefatos de descoberta, design, especificação e revisão.
+
+## Encerramento de 2026-12-03
+
+Aceite da implementação dos pilares no recorte local apresentado. [Parecer G5](../reviews/REV-022-pilares-institucionais.md#aceite-de-2026-12-03).

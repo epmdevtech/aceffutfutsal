@@ -4,16 +4,34 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadEnv } from 'vite';
 import { formatDate } from '../src/lib/utils';
+import { getAchievementsPresentation } from '../src/data/achievements';
 import { getHistoryPresentation } from '../src/data/history';
 import { getIndicatorPresentation } from '../src/data/indicators';
 import { publishedPosts } from '../src/data/posts';
+import { getSocialProgram } from '../src/data/social-program';
+import { getSponsorInquiry } from '../src/data/sponsor-inquiry';
 import { getTeamPresentation } from '../src/data/team';
+import { getTrajectoryDemo } from '../src/data/trajectory-demo';
+import { getTransparency } from '../src/data/transparency';
 import { getSitePages } from '../src/app/site-pages';
+import {
+  BLOG_LIST_METADATA,
+  NOT_FOUND_TITLE,
+  buildCanonicalUrl,
+  normalizeSiteUrl
+} from '../src/app/site-metadata';
 import { Header } from '../src/components/layout/Header';
 import { Footer } from '../src/components/layout/Footer';
 import { NotFoundPage } from '../src/features/NotFoundPage';
+import { AchievementsLink } from '../src/features/achievements/AchievementsArchive';
+import { BlogCard } from '../src/features/blog/BlogCard';
+import {
+  EditorialResults,
+  EditorialReviewNotice
+} from '../src/features/blog/EditorialLinks';
 import { PostCover } from '../src/features/blog/PostCover';
 import { getFormationMedia, getGallery } from './gallery';
+import { getSitePosts } from './post-content';
 import { copySponsorPreviewAssets, getSponsorWall } from './sponsor-wall';
 import { previewModes, PROTOTYPE_MODE } from './preview-modes';
 
@@ -23,10 +41,9 @@ const mode =
 const demo = mode !== 'production';
 const DIST_DIR = path.resolve(demo ? `build/${mode}` : 'dist');
 const BASE_HTML_PATH = path.join(DIST_DIR, 'index.html');
-const SITE_URL = (
-  loadEnv('production', process.cwd(), 'VITE_').VITE_SITE_URL ||
-  'https://aceffutfutsal.com.br'
-).replace(/\/+$/, '');
+const SITE_URL = normalizeSiteUrl(
+  loadEnv('production', process.cwd(), 'VITE_').VITE_SITE_URL
+);
 
 interface PageMetadata {
   route: string;
@@ -89,13 +106,26 @@ function generateStaticPages(): void {
         '<meta name="robots" content="noindex, nofollow" />\n</head>'
       )
     : accessibleTemplate;
-  const { pages: sitePages, links } = getSitePages({
+  const sitePosts =
+    mode === PROTOTYPE_MODE ? getSitePosts(mode) : publishedPosts;
+  const {
+    pages: sitePages,
+    links,
+    hasAchievements,
+    resultsByNews
+  } = getSitePages({
+    achievements: getAchievementsPresentation(mode === PROTOTYPE_MODE),
     gallery,
     formation: getFormationMedia(mode),
     history: getHistoryPresentation(mode === PROTOTYPE_MODE),
     indicators: getIndicatorPresentation(mode === PROTOTYPE_MODE),
+    posts: sitePosts,
+    socialProgram: getSocialProgram(mode === PROTOTYPE_MODE),
     sponsors: sponsorWall,
-    team
+    sponsorInquiry: getSponsorInquiry(mode === PROTOTYPE_MODE),
+    team,
+    trajectoryDemo: getTrajectoryDemo(mode === PROTOTYPE_MODE),
+    transparency: getTransparency(mode === PROTOTYPE_MODE)
   });
   const withLayout = (pathname: string, content: string) => {
     const navigation = { pathname, links };
@@ -105,7 +135,7 @@ function generateStaticPages(): void {
     route: page.path,
     title: page.title,
     description: page.description,
-    canonical: `${SITE_URL}${page.path}`,
+    canonical: buildCanonicalUrl(SITE_URL, page.path),
     image: `${SITE_URL}${'cover' in page ? (page.cover?.src ?? '/images/hero/hero-champion.webp') : '/images/hero/hero-champion.webp'}`,
     imageAlt:
       'cover' in page
@@ -119,10 +149,9 @@ function generateStaticPages(): void {
   // 2. Notícias Listing
   pages.push({
     route: '/noticias',
-    title: 'Notícias e Atualizações | Aceffut',
-    description:
-      'Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.',
-    canonical: `${SITE_URL}/noticias`,
+    title: BLOG_LIST_METADATA.title,
+    description: BLOG_LIST_METADATA.description,
+    canonical: buildCanonicalUrl(SITE_URL, '/noticias'),
     image: `${SITE_URL}/images/championships/campeao-equipe.webp`,
     imageAlt: 'Notícias e campeonatos da Aceffut',
     type: 'website',
@@ -130,18 +159,26 @@ function generateStaticPages(): void {
       <main id="main-content" tabindex="-1" class="pt-28 pb-20 px-4 max-w-6xl mx-auto w-full flex-1">
         <h1 class="text-3xl md:text-5xl font-black text-accent">Notícias da Aceffut</h1>
         <p class="mt-2 text-muted">Notícias sobre formação, atividades e competições da Aceffut.</p>
+        ${hasAchievements ? renderToStaticMarkup(createElement(AchievementsLink)) : ''}
         <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          ${publishedPosts
-            .map(
-              (p) => `
+          ${sitePosts
+            .map((post) => {
+              const { frontmatter } = post;
+              if (
+                frontmatter.status === 'review' ||
+                frontmatter.achievementIds?.length
+              ) {
+                return renderToStaticMarkup(createElement(BlogCard, { post }));
+              }
+              return `
             <article class="p-6 rounded-panel bg-surface border border-line">
-              <span class="text-xs font-semibold text-accent">${escapeHtml(p.frontmatter.category)}</span>
-              <h2 class="mt-2 text-xl font-bold"><a href="/noticias/${p.frontmatter.slug}">${escapeHtml(p.frontmatter.title)}</a></h2>
-              <p class="mt-2 text-sm text-muted">${escapeHtml(p.frontmatter.description)}</p>
-              <time class="mt-4 block text-xs text-muted">${formatDate(p.frontmatter.publishedAt)}</time>
+              <span class="text-xs font-semibold text-accent">${escapeHtml(frontmatter.category)}</span>
+              <h2 class="mt-2 text-xl font-bold"><a href="/noticias/${frontmatter.slug}">${escapeHtml(frontmatter.title)}</a></h2>
+              <p class="mt-2 text-sm text-muted">${escapeHtml(frontmatter.description)}</p>
+              <time class="mt-4 block text-xs text-muted">${formatDate(frontmatter.publishedAt)}</time>
             </article>
-          `
-            )
+          `;
+            })
             .join('')}
         </div>
       </main>
@@ -149,18 +186,21 @@ function generateStaticPages(): void {
   });
 
   // 3. Cada notícia individual pré-renderizada
-  for (const post of publishedPosts) {
-    const slug = post.frontmatter.slug;
+  for (const post of sitePosts) {
+    const { frontmatter } = post;
+    const { slug } = frontmatter;
+    const review = frontmatter.status === 'review';
+    const publishedAt = review ? undefined : frontmatter.publishedAt;
     pages.push({
       route: `/noticias/${slug}`,
       title: `${post.frontmatter.title} | Aceffut`,
       description: post.frontmatter.description,
-      canonical: `${SITE_URL}/noticias/${slug}`,
+      canonical: buildCanonicalUrl(SITE_URL, `/noticias/${slug}`),
       image: `${SITE_URL}${post.frontmatter.cover}`,
       imageAlt: post.frontmatter.coverAlt,
       type: 'article',
-      publishedAt: post.frontmatter.publishedAt,
-      modifiedAt: post.frontmatter.updatedAt || post.frontmatter.publishedAt,
+      publishedAt,
+      modifiedAt: review ? undefined : frontmatter.updatedAt || publishedAt,
       author: post.frontmatter.author,
       section: post.frontmatter.category,
       tags: post.frontmatter.tags,
@@ -183,7 +223,7 @@ function generateStaticPages(): void {
             <div class="mt-4 flex items-center gap-4 text-xs text-muted border-b border-line pb-4">
               <span>Por <strong>${escapeHtml(post.frontmatter.author)}</strong></span>
               <span>•</span>
-              <time datetime="${post.frontmatter.publishedAt}">Publicado em ${formatDate(post.frontmatter.publishedAt)}</time>
+              ${review ? renderToStaticMarkup(createElement(EditorialReviewNotice)) : `<time datetime="${frontmatter.publishedAt}">Publicado em ${formatDate(frontmatter.publishedAt)}</time>`}
               <span>•</span>
               <span>${post.readingTimeMinutes} min de leitura</span>
             </div>
@@ -192,6 +232,7 @@ function generateStaticPages(): void {
           <div class="article-content">
             ${post.htmlContent}
           </div>
+          ${renderToStaticMarkup(createElement(EditorialResults, { links: resultsByNews.get(slug) }))}
         </article>
         </main>
       `
@@ -266,8 +307,7 @@ function generateStaticPages(): void {
     "headline": "${escapeHtml(page.title)}",
     "description": "${escapeHtml(page.description)}",
     "image": ["${page.image}"],
-    "datePublished": "${page.publishedAt}",
-    "dateModified": "${page.modifiedAt || page.publishedAt}",
+    ${page.publishedAt ? `"datePublished": "${page.publishedAt}", "dateModified": "${page.modifiedAt || page.publishedAt}",` : ''}
     "author": {
       "@type": "Organization",
       "name": "${escapeHtml(page.author || 'Aceffut')}",
@@ -337,7 +377,7 @@ function generateStaticPages(): void {
   const notFoundHtml = baseHtml
     .replace(
       /<title>[\s\S]*?<\/title>/i,
-      '<title>Página não encontrada | Aceffut</title>'
+      `<title>${escapeHtml(NOT_FOUND_TITLE)}</title>`
     )
     .replace(/<meta name="description"[^>]*>/i, '')
     .replace(

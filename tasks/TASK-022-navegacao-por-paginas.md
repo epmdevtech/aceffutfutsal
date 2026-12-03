@@ -4,7 +4,7 @@
 id: TASK-022
 owner: EPMDEVTECH
 created: 2026-12-02
-status: in-progress
+status: done
 spec: SPEC-019
 profile: default
 ```
@@ -37,3 +37,7 @@ state: parcial
 - **Risco:** o encaminhamento de fragmentos da Home exige JavaScript. As novas páginas e seus links essenciais funcionam com HTML pré-renderizado.
 - **Próximo passo:** revisar a REV-020 e aprovar o escopo da próxima tarefa de História institucional no SDD local.
 - **Arquivos tocados:** roteador e catálogo de destinos, cabeçalho e rodapé, páginas e componentes, SSG, artigo com link para Matrículas, suítes de regressão e documentos vinculados.
+
+## Encerramento de 2026-12-03
+
+Aceite da navegação por páginas no recorte local apresentado. [Parecer G5](../reviews/REV-020-navegacao-por-paginas.md#aceite-de-2026-12-03).

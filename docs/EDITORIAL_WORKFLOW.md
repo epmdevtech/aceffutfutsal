@@ -7,3 +7,7 @@
 5. Envie para revisão no fluxo de Git do projeto. A publicação em produção usa o procedimento de [deploy](DEPLOYMENT.md).
 
 Os rascunhos ficam no repositório e são excluídos do JavaScript de produção, do HTML e do sitemap. Para alterar um artigo existente, mantenha o slug e atualize `updatedAt`.
+
+Para revisão na prévia combinada, use `status: review` e execute `pnpm build:prototype`. Preencha `achievementIds` quando a matéria tratar de resultados cadastrados em Conquistas. A validação verifica IDs desconhecidos ou repetidos. A prévia mostra o aviso editorial e os vínculos em ambos os sentidos.
+
+Ao liberar uma nota vinculada, registre a data em `publishedAt` e marque a nota e cada resultado citado como `published`. O build público inclui a nota quando todas essas aprovações estão registradas. [SPEC-025](../specs/SPEC-025-integracao-editorial.md)
