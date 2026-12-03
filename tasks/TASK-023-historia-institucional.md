@@ -31,3 +31,11 @@ state: parcial
 - **Risco:** inclusão editorial futura exige confirmar quais marcos podem ser publicados e a precisão das datas.
 - **Próximo passo:** revisar a cronologia no localhost e registrar o parecer no SDD.
 - **Arquivos tocados:** catálogo, composição de Sobre, estilos, configuração dos dois builds, teste Playwright e artefatos SDD.
+
+## Handoff — 2026-12-02 — aceite editorial
+
+- **Estado:** liberação editorial aplicada ao build público local. G5 aguarda revisão.
+- **Feito:** aceite dos três marcos registrado no catálogo. Teste de cronologia atualizado para conferir ambos os modos.
+- **Decisão:** os três marcos da SPEC-020 foram liberados para o build público. As datas, fontes e redação da cronologia aprovada regem a exibição.
+- **Próximo passo:** revisar a entrega na REV-021 e seguir para Pilares institucionais conforme o plano incremental.
+- **Arquivos tocados:** catálogo de marcos, teste Playwright e documentação SDD.

@@ -18,3 +18,5 @@ No desktop e no tablet largo, as datas ficam em uma coluna à esquerda, alinhada
 O estado sem conjunto elegível exibe a apresentação atual de Sobre. A elegibilidade de ao menos dois marcos é calculada no build. Na primeira entrega, os três candidatos compõem somente a prévia local, depois do aceite do responsável. A exposição no build público depende do aceite editorial de publicação.
 
 Aceite registrado na conversa para a prévia local em 2026-12-02.
+
+Com o aceite editorial dos três marcos para o build público em 2026-12-02, a cronologia passa a aparecer com a mesma composição nos dois modos. O aviso editorial aparece na prévia quando o conjunto inclui um marco que ainda está em revisão.

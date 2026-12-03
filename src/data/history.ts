@@ -23,7 +23,7 @@ const history: HistoryMilestone[] = [
       href: 'https://sapl.toledo.pr.leg.br/media/sapl/public/materialegislativa/2021/14171/pl_112_-_utilidade_publica.pdf#page=2',
       label: 'Justificativa do projeto de lei municipal'
     },
-    publication: 'review'
+    publication: 'published'
   },
   {
     date: '2021-08-31',
@@ -35,7 +35,7 @@ const history: HistoryMilestone[] = [
       href: 'https://storage2.assembleia.pr.leg.br/file/public-media/ordem_dia/c7qStACO7e1ZgESXQjRrUaxZR0EgBJQbxIHSrBr9.pdf#page=37',
       label: 'Lei municipal “R” nº 70/2021'
     },
-    publication: 'review'
+    publication: 'published'
   },
   {
     date: '2022',
@@ -47,7 +47,7 @@ const history: HistoryMilestone[] = [
       href: 'https://storage2.assembleia.pr.leg.br/file/public-media/transparencia/atividades_parlamentares/2022/Sino%CC%81pse%20-%202022.pdf#page=25',
       label: 'Sinopse legislativa da Assembleia do Paraná'
     },
-    publication: 'review'
+    publication: 'published'
   }
 ];
 

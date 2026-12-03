@@ -109,4 +109,4 @@ Para cobrir a equipe nos dois modos, execute `pnpm test:e2e tests/e2e/team-ident
 
 A TASK-022 define menu e condições de publicação em `src/app/site-navigation.ts` e compartilha as páginas temáticas entre React e o SSG em `src/app/site-pages.tsx`. Os fragmentos antigos da Home são encaminhados no navegador. A consulta de vagas usa `/matriculas?categoria=<id>`, com seleção pelo catálogo. [SPEC-019](../specs/SPEC-019-navegacao-por-paginas.md)
 
-Em `/sobre#historia`, a prévia combinada lê os marcos de `src/data/history.ts`. Vite e SSG executam o mesmo seletor. A seção aparece com pelo menos dois registros elegíveis. No build público, a elegibilidade depende do aceite editorial registrado como `published`. [SPEC-020](../specs/SPEC-020-historia-institucional.md)
+Em `/sobre#historia`, Vite e SSG usam o seletor de `src/data/history.ts`. A seção aparece com pelo menos dois registros elegíveis. Os três marcos receberam aceite editorial e estão em `published`, visíveis no build público e na prévia. A prévia indica revisão quando inclui um registro em `review`. [SPEC-020](../specs/SPEC-020-historia-institucional.md)

@@ -295,6 +295,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-02 | Builds público e de prévia validados após restringir os perfis demonstrativos à prévia combinada | [TASK-021](tasks/TASK-021-publicacao-equipe.md) · [REV-019](reviews/REV-019-publicacao-equipe.md) |
 | 2026-12-02 | Home compacta e páginas temáticas implementadas para revisão local | [TASK-022](tasks/TASK-022-navegacao-por-paginas.md) · [REV-020](reviews/REV-020-navegacao-por-paginas.md) |
 | 2026-12-02 | Três marcos com fontes oficiais incluídos na prévia local de Sobre | [TASK-023](tasks/TASK-023-historia-institucional.md) · [REV-021](reviews/REV-021-historia-institucional.md) |
+| 2026-12-02 | Aceite editorial dos três marcos aplicado ao build público de Sobre | [SPEC-020](specs/SPEC-020-historia-institucional.md) · [REV-021](reviews/REV-021-historia-institucional.md) |
 
 ---
 

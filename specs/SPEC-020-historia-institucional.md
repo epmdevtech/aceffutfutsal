@@ -23,3 +23,7 @@ Aplicar o [DESIGN-019](DESIGN-019-historia-institucional.md) a `/sobre`, com Rea
 | CA-HIS-04 | HTML estático, versão com JavaScript, screenshots e verificação de overflow em celular, tablet e desktop confirmam o conteúdo de cada modo. |
 
 Aceite registrado na conversa para a prévia local em 2026-12-02.
+
+## Aceite editorial para o build público
+
+Em 2026-12-02, Elessandro / EPMDEVTECH autorizou incluir os três marcos da TASK-023 no build público. O catálogo marca esses registros como `published`. Em ambos os modos, o HTML e a interface passam a exibir os três marcos com as mesmas fontes e datas. O aviso de CA-HIS-01 aplica-se quando a prévia inclui pelo menos um marco em revisão.

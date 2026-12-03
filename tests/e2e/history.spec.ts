@@ -1,55 +1,25 @@
 import { expect, test } from '@playwright/test';
 
-const preview = process.env.ACEFF_PROTOTYPE === '1';
 const titles = [
   'Constituição da Aceffut',
   'Utilidade pública municipal',
   'Utilidade pública estadual'
 ];
 
-test('mantém a cronologia editorial fora do build público', async ({
-  page,
-  request
-}) => {
-  test.skip(preview, 'Verificação do build público');
-  const response = await page.goto('/sobre');
-  expect(response?.status()).toBe(200);
-  await expect(
-    page.getByRole('heading', { level: 1, name: 'Sobre a Aceffut' })
-  ).toBeVisible();
-  await expect(page.locator('#historia')).toHaveCount(0);
-
-  const html = await response?.text();
-  const scripts = await page
-    .locator('script[type="module"][src]')
-    .evaluateAll((nodes) =>
-      nodes.map((node) => (node as HTMLScriptElement).src)
-    );
-  expect(scripts.length).toBeGreaterThan(0);
-  const modules = await Promise.all(
-    scripts.map(async (script) => {
-      const asset = await request.get(script);
-      expect(asset.ok()).toBe(true);
-      return asset.text();
-    })
-  );
-  for (const title of titles) {
-    expect(html).not.toContain(title);
-    expect(modules.join('\n')).not.toContain(title);
-  }
-});
-
-test('apresenta os marcos em ordem no HTML e na prévia, com fontes acessíveis', async ({
+test('exibe os três marcos publicados, em ordem e com fontes acessíveis', async ({
   page,
   browser,
   baseURL
 }) => {
-  test.skip(!preview, 'Verificação da prévia combinada');
-  await page.goto('/sobre#historia');
+  const response = await page.goto('/sobre#historia');
+  expect(response?.status()).toBe(200);
+  await expect(
+    page.getByRole('heading', { level: 1, name: 'Sobre a Aceffut' })
+  ).toBeVisible();
   const timeline = page.getByRole('region', { name: 'Marcos da Aceffut' });
   await expect(
     timeline.getByText('Cronologia em revisão editorial')
-  ).toBeVisible();
+  ).toHaveCount(0);
   await expect(timeline.getByRole('heading', { level: 3 })).toHaveText(titles);
   expect(
     await timeline
@@ -80,12 +50,16 @@ test('apresenta os marcos em ordem no HTML e na prévia, com fontes acessíveis'
   });
   try {
     const staticPage = await noScript.newPage();
-    await staticPage.goto('/sobre');
+    const staticResponse = await staticPage.goto('/sobre');
+    expect(staticResponse?.status()).toBe(200);
     await expect(
       staticPage
         .getByRole('region', { name: 'Marcos da Aceffut' })
         .getByRole('heading', { level: 3 })
     ).toHaveText(titles);
+    await expect(
+      staticPage.getByText('Cronologia em revisão editorial')
+    ).toHaveCount(0);
   } finally {
     await noScript.close();
   }

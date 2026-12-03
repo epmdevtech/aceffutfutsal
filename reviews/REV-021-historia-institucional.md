@@ -18,3 +18,9 @@ A [cronologia local](http://localhost:5219/sobre#historia) apresenta os três ma
 - O localhost foi conferido em 320, 390, 768, 1440 e 1920 px sem overflow. Capturas de celular e desktop e logs locais ficam em `.sdd/evidencias/historia/`.
 
 O teste com leitor de tela específico fica em revisão humana. A verificação automatizada cobriu a semântica da região, da lista, dos títulos e dos links.
+
+## Liberação editorial dos três marcos
+
+- O aceite de 2026-12-02 foi aplicado ao [build público local](http://127.0.0.2:5219/sobre#historia). O bloco HTML da cronologia é idêntico nos dois modos, com três datas e três links de fonte.
+- Cinco testes Playwright passaram no build público e cinco na prévia. Cada teste cobre acesso direto, ordem, foco, ausência do aviso de revisão e leitura com JavaScript desativado.
+- Os 51 testes Vitest, TypeScript, lint, Prettier e auditoria de design passaram. Evidências locais em `.sdd/evidencias/historia/`.
