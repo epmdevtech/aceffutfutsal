@@ -1,4 +1,5 @@
 import React from 'react';
+import type { HistoryPresentation } from '../../data/history';
 import { institutionalPhotos } from '../../data/photo-frames';
 
 const founders = ['Ironei', 'Joel'];
@@ -38,7 +39,9 @@ const scenes = [
   }
 ];
 
-export const AboutSection: React.FC = () => (
+export const AboutSection: React.FC<{ history: HistoryPresentation }> = ({
+  history
+}) => (
   <section id="sobre" className="aceff-about" aria-labelledby="sobre-title">
     <div className="aceff-about__inner">
       <div className="aceff-about__intro">
@@ -87,6 +90,35 @@ export const AboutSection: React.FC = () => (
           </dl>
         </div>
       </div>
+
+      {history.milestones.length > 0 && (
+        <section
+          id="historia"
+          className="aceff-about__history"
+          aria-labelledby="history-title"
+        >
+          <h2 id="history-title">Marcos da Aceffut</h2>
+          {history.editorialReview && (
+            <p className="aceff-about__history-note">
+              Cronologia em revisão editorial
+            </p>
+          )}
+          <ol role="list" aria-label="Linha do tempo da Aceffut">
+            {history.milestones.map(
+              ({ date, dateLabel, title, description, source }) => (
+                <li key={date + title}>
+                  <time dateTime={date}>{dateLabel}</time>
+                  <div>
+                    <h3>{title}</h3>
+                    <p>{description}</p>
+                    <a href={source.href}>{source.label}</a>
+                  </div>
+                </li>
+              )
+            )}
+          </ol>
+        </section>
+      )}
 
       <ul className="aceff-about__pillars" role="list">
         {pillars.map(({ number, title, description }) => (

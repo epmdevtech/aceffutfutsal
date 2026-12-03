@@ -1,0 +1,20 @@
+# REV-021 — História institucional da Aceffut
+
+- [SPEC-020](../specs/SPEC-020-historia-institucional.md)
+- [TASK-023](../tasks/TASK-023-historia-institucional.md)
+- [DESIGN-019](../specs/DESIGN-019-historia-institucional.md)
+- G5 aguarda revisão humana de design e código.
+
+## Escopo
+
+A [cronologia local](http://localhost:5219/sobre#historia) apresenta os três marcos aprovados para a prévia, com datas, fonte de cada registro e aviso editorial. A liberação pública depende de aceite editorial específico.
+
+## Evidências
+
+- `pnpm build` e `pnpm build:prototype` passaram. A inspeção de dez arquivos HTML e JavaScript públicos confirmou a ausência dos três registros e das respectivas referências.
+- `pnpm typecheck`, `pnpm lint`, `pnpm format:check` e `pnpm audit:design` passaram. Vitest passou com 51 testes.
+- Na prévia, cinco projetos Playwright confirmaram a ordem e a precisão das datas, os títulos e o foco por teclado nos três links. Os mesmos três títulos foram encontrados com JavaScript desativado.
+- No contêiner do build público, a suíte focada passou em 11 casos, incluindo a ausência da cronologia e a regressão do enquadramento das fotos institucionais. Os nove casos restantes ficaram fora da seleção por modo e largura.
+- O localhost foi conferido em 320, 390, 768, 1440 e 1920 px sem overflow. Capturas de celular e desktop e logs locais ficam em `.sdd/evidencias/historia/`.
+
+O teste com leitor de tela específico fica em revisão humana. A verificação automatizada cobriu a semântica da região, da lista, dos títulos e dos links.

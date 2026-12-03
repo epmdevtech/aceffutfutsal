@@ -4,6 +4,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadEnv } from 'vite';
 import { formatDate } from '../src/lib/utils';
+import { getHistoryPresentation } from '../src/data/history';
 import { publishedPosts } from '../src/data/posts';
 import { getTeamPresentation } from '../src/data/team';
 import { getSitePages } from '../src/app/site-pages';
@@ -90,6 +91,7 @@ function generateStaticPages(): void {
   const { pages: sitePages, links } = getSitePages({
     gallery,
     formation: getFormationMedia(mode),
+    history: getHistoryPresentation(mode === PROTOTYPE_MODE),
     sponsors: sponsorWall,
     team
   });

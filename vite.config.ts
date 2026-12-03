@@ -15,12 +15,16 @@ import {
   PROTOTYPE_MODE
 } from './scripts/preview-modes';
 import { getTeamPresentation } from './src/data/team';
+import { getHistoryPresentation } from './src/data/history';
 
 export default defineConfig(({ mode }) => ({
   define: {
     __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)),
     __GALLERY__: JSON.stringify(getGallery(mode)),
     __FORMATION_MEDIA__: JSON.stringify(getFormationMedia(mode)),
+    __HISTORY_PRESENTATION__: JSON.stringify(
+      getHistoryPresentation(mode === PROTOTYPE_MODE)
+    ),
     __TEAM_PRESENTATION__: JSON.stringify(
       getTeamPresentation(mode === PROTOTYPE_MODE)
     )

@@ -117,6 +117,7 @@ A implementação de base está publicada nas branches `develop` e `main` no com
 | [SPEC-017](specs/SPEC-017-publicacao-conteudo.md) | Publicação de conteúdo autorizado | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-018](specs/SPEC-018-publicacao-equipe.md) | Publicação da equipe oficial | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 | [SPEC-019](specs/SPEC-019-navegacao-por-paginas.md) | Navegação por páginas e Home compacta | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
+| [SPEC-020](specs/SPEC-020-historia-institucional.md) | História institucional da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-02 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -146,6 +147,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-020](tasks/TASK-020-publicacao-conteudo.md) | SPEC-017 | Publicar galeria, marcas e Equipe demonstrativa | `in-progress` |
 | [TASK-021](tasks/TASK-021-publicacao-equipe.md) | SPEC-018 | Restringir perfis demonstrativos à prévia | `in-progress` |
 | [TASK-022](tasks/TASK-022-navegacao-por-paginas.md) | SPEC-019 | Navegação por páginas e Home compacta | `in-progress` |
+| [TASK-023](tasks/TASK-023-historia-institucional.md) | SPEC-020 | História institucional em Sobre | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -179,6 +181,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-018](reviews/REV-018-equipe-identidade.md) | TASK-019 / SPEC-016 | design + código | aprovado |
 | [REV-019](reviews/REV-019-publicacao-equipe.md) | TASK-021 / SPEC-018 | design + código | QA validado, G5 pendente |
 | [REV-020](reviews/REV-020-navegacao-por-paginas.md) | TASK-022 / SPEC-019 | design + código | G5 pendente |
+| [REV-021](reviews/REV-021-historia-institucional.md) | TASK-023 / SPEC-020 | design + código | G5 pendente |
 
 ---
 
@@ -291,6 +294,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-11-25 | Padronização do nome Aceffut e seção Equipe demonstrativa na prévia comercial, com G5 aprovado | [TASK-019](tasks/TASK-019-equipe-identidade.md) · [REV-018](reviews/REV-018-equipe-identidade.md) |
 | 2026-12-02 | Builds público e de prévia validados após restringir os perfis demonstrativos à prévia combinada | [TASK-021](tasks/TASK-021-publicacao-equipe.md) · [REV-019](reviews/REV-019-publicacao-equipe.md) |
 | 2026-12-02 | Home compacta e páginas temáticas implementadas para revisão local | [TASK-022](tasks/TASK-022-navegacao-por-paginas.md) · [REV-020](reviews/REV-020-navegacao-por-paginas.md) |
+| 2026-12-02 | Três marcos com fontes oficiais incluídos na prévia local de Sobre | [TASK-023](tasks/TASK-023-historia-institucional.md) · [REV-021](reviews/REV-021-historia-institucional.md) |
 
 ---
 
