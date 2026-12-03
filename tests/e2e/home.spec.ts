@@ -38,32 +38,42 @@ test.describe('Página Inicial (Home)', () => {
     }
 
     await expect(
-      page.getByRole('link', { name: 'Galeria', exact: true }).first()
+      page
+        .getByRole('banner')
+        .getByRole('link', { name: 'Galeria', exact: true })
     ).toBeVisible();
   });
 
-  test('deve exibir seções Sobre, Formação, Categorias e Pilares', async ({
+  test('mantém a Home compacta e as áreas acessíveis por página', async ({
     page
   }) => {
+    await expect(page.locator('main > section')).toHaveCount(1);
+    await expect(page.locator('main .hero-strip')).toBeVisible();
+
+    await page.goto('/sobre');
     await expect(page.locator('#sobre')).toBeVisible();
+    await page.getByRole('link', { name: 'Conheça a formação' }).click();
     await expect(page.locator('#formacao')).toBeVisible();
     await expect(page.locator('#categorias')).toBeVisible();
-    await expect(page.locator('#galeria')).toBeVisible();
+
+    await page.goto('/apoiadores');
     await expect(page.locator('#patrocinadores')).toBeVisible();
     await expect(
-      page
-        .locator('#patrocinadores')
-        .getByRole('link', { name: 'Seja um apoiador' })
+      page.getByRole('link', { name: 'Seja um apoiador' })
     ).toBeVisible();
+
+    await page.goto('/matriculas');
     await expect(page.locator('#matricula')).toBeVisible();
     await expect(page.locator('#faq')).toBeVisible();
     await expect(page.locator('#localizacao')).toBeVisible();
   });
 
-  test('consolida as fotografias em uma seção da home', async ({ page }) => {
+  test('apresenta a galeria em página própria', async ({ page }) => {
+    await expect(page.locator('#galeria')).toHaveCount(0);
+    await page.goto('/galeria');
     await expect(
-      page.getByRole('heading', { name: 'Aceffut em imagens' })
-    ).toHaveCount(1);
+      page.getByRole('heading', { name: 'Aceffut em imagens', level: 1 })
+    ).toBeVisible();
     await expect(
       page.getByRole('heading', { name: 'Atletas da Aceffut' })
     ).toHaveCount(0);
@@ -87,6 +97,7 @@ test.describe('Página Inicial (Home)', () => {
     page,
     context
   }) => {
+    await page.goto('/matriculas');
     const enrollment = page.locator('#matricula');
     const instagram = 'https://www.instagram.com/aceffutfutsal/';
     const link = enrollment.getByRole('link', {
@@ -113,6 +124,7 @@ test.describe('Página Inicial (Home)', () => {
     context
   }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.goto('/matriculas');
     const enrollment = page.locator('#matricula');
     const copy = enrollment.getByRole('button', { name: 'Copiar mensagem' });
     await copy.focus();
@@ -132,6 +144,7 @@ test.describe('Página Inicial (Home)', () => {
   test('mantém a mensagem selecionável quando a cópia falha', async ({
     page
   }) => {
+    await page.goto('/matriculas');
     await page.evaluate(() => {
       Object.defineProperty(navigator, 'clipboard', {
         configurable: true,
@@ -152,6 +165,7 @@ test.describe('Página Inicial (Home)', () => {
   });
 
   test('deve expandir e recolher perguntas no FAQ', async ({ page }) => {
+    await page.goto('/matriculas');
     await page.locator('#faq').scrollIntoViewIfNeeded();
 
     await expect(
@@ -178,6 +192,7 @@ test.describe('Página Inicial (Home)', () => {
         body: '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"/>'
       })
     );
+    await page.goto('/matriculas');
     const location = page.locator('#localizacao');
     const map = location.getByRole('region', {
       name: 'Mapa interativo dos polos da Aceffut'
@@ -244,6 +259,7 @@ test.describe('Página Inicial (Home)', () => {
     context
   }) => {
     await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+    await page.goto('/matriculas');
     const location = page.locator('#localizacao');
     const copy = location.getByRole('button', { name: 'Copiar endereço' });
 

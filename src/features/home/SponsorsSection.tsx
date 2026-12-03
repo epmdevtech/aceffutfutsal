@@ -59,7 +59,15 @@ function SponsorRow({
   );
 }
 
-export function SponsorsSection({ wall }: { wall: SponsorWall }) {
+export function SponsorsSection({
+  wall,
+  pageHeading = false
+}: {
+  wall: SponsorWall;
+  pageHeading?: boolean;
+}) {
+  const Heading = pageHeading ? 'h1' : 'h2';
+  const SupportingHeading = pageHeading ? 'h2' : 'h3';
   const hasPublished = wall.published.length > 0;
   const hasDemonstration = wall.demonstration.length > 0;
 
@@ -71,12 +79,12 @@ export function SponsorsSection({ wall }: { wall: SponsorWall }) {
     >
       <div className="mx-auto max-w-[84rem] px-4 sm:px-8 lg:px-12">
         <div className="relative rounded-2xl border border-line px-3 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16 lg:px-12">
-          <h2
+          <Heading
             id="sponsor-heading"
             className="absolute inset-x-0 top-0 mx-auto w-fit max-w-[calc(100%-1rem)] -translate-y-1/2 bg-surface px-3 text-xl font-extrabold tracking-tight text-primary uppercase sm:px-6 sm:text-3xl lg:text-4xl"
           >
             Apoiadores da Aceffut
-          </h2>
+          </Heading>
 
           {hasPublished && (
             <>
@@ -117,15 +125,15 @@ export function SponsorsSection({ wall }: { wall: SponsorWall }) {
         </div>
 
         <div className="mx-auto mt-16 max-w-xl sm:mt-20">
-          <h3 className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
+          <SupportingHeading className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
             Sua marca também pode apoiar o futsal.
-          </h3>
+          </SupportingHeading>
           <p className="mt-3 leading-relaxed text-muted">
             Apoie a formação esportiva e aproxime sua empresa da comunidade do
             futsal de Toledo.
           </p>
           <a
-            href="#matricula"
+            href="/matriculas"
             className="action-primary mt-6 px-6 py-3 text-sm uppercase"
           >
             Seja um apoiador

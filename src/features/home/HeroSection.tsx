@@ -49,7 +49,7 @@ export const HeroSection: React.FC = () => {
 
           <div className="hero__actions">
             <a
-              href="#matricula"
+              href="/matriculas"
               className="hero__cta action-primary"
               data-action-icon
             >
@@ -58,7 +58,7 @@ export const HeroSection: React.FC = () => {
                 →
               </span>
             </a>
-            <a href="#sobre" className="hero__link">
+            <a href="/sobre" className="hero__link">
               Conheça a Aceffut
             </a>
           </div>

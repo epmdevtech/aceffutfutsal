@@ -10,17 +10,24 @@ const photos = getGallery(
   prototype ? 'prototype' : demo ? 'gallery-demo' : 'production'
 );
 
-test('build público filtra a galeria e mantém a âncora editorial', async ({
+test('build público filtra o acervo da página de galeria', async ({
   page,
   request
 }) => {
   test.skip(demo, 'Contrato do build público');
-  const response = await page.goto('/');
+  const sitemap = await (await request.get('/sitemap.xml')).text();
+  const response = await page.goto('/galeria');
+  if (photos.full.length === 0) {
+    expect(response?.status()).toBe(404);
+    expect(sitemap).not.toContain('/galeria</loc>');
+    return;
+  }
+  expect(sitemap).toContain('/galeria</loc>');
   const section = page.getByRole('region', { name: 'Aceffut em imagens' });
   await expect(section).toHaveAttribute('id', 'galeria');
   await expect(
     section.getByRole('button', { name: /^Ver imagem ampliada:/ })
-  ).toHaveCount(photos.home.length);
+  ).toHaveCount(photos.full.length);
   const html = await response?.text();
   const bundle = readdirSync('dist/assets')
     .filter((file) => file.endsWith('.js'))
@@ -48,18 +55,9 @@ test('build público filtra a galeria e mantém a âncora editorial', async ({
       );
     }
   }
-  const sitemap = await (await request.get('/sitemap.xml')).text();
-  const cta = section.getByRole('link', { name: 'Ver galeria completa' });
-  if (photos.full.length > 0) {
-    await expect(cta).toHaveAttribute('href', '/galeria');
-    expect(sitemap).toContain('/galeria</loc>');
-  } else {
-    await expect(cta).toHaveCount(0);
-    expect(sitemap).not.toContain('/galeria</loc>');
-  }
 });
 
-test('prévia editorial tem fotos únicas, recortes e CTA em nove viewports @gallery-demo', async ({
+test('prévia editorial carrega o acervo e mantém os filtros @gallery-demo', async ({
   page
 }, testInfo) => {
   test.skip(
@@ -68,85 +66,30 @@ test('prévia editorial tem fotos únicas, recortes e CTA em nove viewports @gal
   );
   const failures: string[] = [];
   page.on('pageerror', (error) => failures.push(error.message));
-  page.on('console', (message) => {
-    if (message.type() === 'error') failures.push(message.text());
-  });
   page.on('response', (response) => {
     if (response.url().includes('/images/') && !response.ok())
       failures.push(response.url());
   });
-  await page.route('https://www.google.com/maps/**', (route) =>
-    route.fulfill({ status: 200, contentType: 'text/html', body: '' })
-  );
-  await page.goto('/');
+  await page.goto('/galeria');
   const section = page.getByRole('region', { name: 'Aceffut em imagens' });
-  const grid = section.getByRole('list');
-  const assets = grid.locator('img');
-  await expect(assets).toHaveCount(6);
-  await expect(
-    section.getByRole('link', { name: 'Ver galeria completa' })
-  ).toHaveAttribute('href', '/galeria');
-  await expect(section.locator('svg')).toHaveCount(0);
-  await expect(
-    section.getByText('Prévia editorial para aprovação')
-  ).toHaveCount(0);
-  expect(
-    new Set(
-      await assets.evaluateAll((items) =>
-        items.map((image) => image.getAttribute('src'))
-      )
-    ).size
-  ).toBe(6);
-  for (const [width, height] of [
-    [320, 568],
-    [375, 667],
-    [390, 844],
-    [430, 932],
-    [768, 1024],
-    [1024, 768],
-    [1366, 768],
-    [1440, 900],
-    [1920, 1080]
-  ]) {
-    await page.setViewportSize({ width, height });
-    await expect(grid).toHaveCSS('display', 'grid');
-    await expect(grid).toHaveCSS('background-image', 'none');
-    const layout = await grid.evaluate((element) => ({
-      overflow: document.documentElement.scrollWidth > innerWidth,
-      tiles: [...element.children].map((tile) => {
-        const { x, y, width, height } = tile.getBoundingClientRect();
-        return { x, y, width, height };
+  const assets = section.getByRole('list').locator('img');
+  await expect(assets).toHaveCount(photos.full.length);
+  const sources = await assets.evaluateAll(async (images) =>
+    Promise.all(
+      images.map(async (item) => {
+        const image = item as HTMLImageElement;
+        image.loading = 'eager';
+        await image.decode();
+        return image.src;
       })
-    }));
-    expect(layout.overflow, `viewport ${width}`).toBe(false);
-    const [lead, topLeft, topRight, middle, bottomLeft, bottomRight] =
-      layout.tiles;
-    expect(lead.width, `viewport ${width}`).toBeGreaterThan(topLeft.width);
-    if (width >= 768) {
-      expect(lead.height).toBeGreaterThan(lead.width);
-      expect(topLeft.y).toBe(topRight.y);
-      expect(topLeft.y).toBe(lead.y);
-      expect(middle.x).toBe(topLeft.x);
-      expect(middle.y).toBeGreaterThan(topLeft.y);
-      expect(bottomLeft.x).toBe(lead.x);
-      expect(bottomRight.x).toBe(middle.x);
-      expect(bottomLeft.y).toBe(bottomRight.y);
-    }
-    for (const tile of layout.tiles.slice(1)) {
-      expect(tile.width).toBeGreaterThan(tile.height);
-    }
-  }
-  for (const asset of await assets.all()) {
-    await asset.scrollIntoViewIfNeeded();
-    await expect(asset).toHaveCSS('object-fit', 'cover');
-    await expect(asset).toHaveAttribute('loading', 'lazy');
-    await asset.evaluate((image: HTMLImageElement) => image.decode());
-  }
+    )
+  );
+  expect(new Set(sources).size).toBe(photos.full.length);
   expect(failures).toEqual([]);
   const filters = section.getByRole('group', { name: 'Filtros da Galeria' });
   for (const category of GALLERY_CATEGORIES) {
     await filters.getByRole('button', { name: category, exact: true }).click();
-    const expected = photos.home.filter(
+    const expected = photos.full.filter(
       (photo) => category === 'Todos' || photo.categories.includes(category)
     );
     await expect(assets).toHaveCount(expected.length);
@@ -157,7 +100,7 @@ test('filtra Atletas e amplia com teclado, proporção e retorno de foco @galler
   page
 }) => {
   test.skip(!demo, 'Interações com fotos reais ocorrem na prévia');
-  await page.goto('/#galeria');
+  await page.goto('/galeria');
   const section = page.getByRole('region', { name: 'Aceffut em imagens' });
   const group = section.getByRole('group', { name: 'Filtros da Galeria' });
   const athletes = group.getByRole('button', { name: 'Atletas' });
@@ -168,11 +111,11 @@ test('filtra Atletas e amplia com teclado, proporção e retorno de foco @galler
   await expect(athletes).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
   const action = section.getByRole('button', { name: /^Ver imagem ampliada:/ });
   await expect(action).toHaveCount(
-    photos.home.filter(({ categories }) => categories.includes('Atletas'))
+    photos.full.filter(({ categories }) => categories.includes('Atletas'))
       .length
   );
   const first = action.first();
-  const expected = photos.home.find(({ categories }) =>
+  const expected = photos.full.find(({ categories }) =>
     categories.includes('Atletas')
   )!;
   const requests: string[] = [];
@@ -221,13 +164,18 @@ test('filtra Atletas e amplia com teclado, proporção e retorno de foco @galler
   );
 });
 
-test('galeria completa abre pelo CTA, preserva rotas e entrega HTML estático @gallery-demo', async ({
+test('galeria completa abre pelo menu, preserva rotas e entrega HTML estático @gallery-demo', async ({
   page,
   request
 }) => {
   test.skip(!demo, 'Acervo completo disponível na prévia');
   await page.goto('/');
-  await page.getByRole('link', { name: 'Ver galeria completa' }).click();
+  const trigger = page.getByRole('button', { name: 'Abrir menu de navegação' });
+  if (await trigger.isVisible()) await trigger.click();
+  await page
+    .getByRole('banner')
+    .getByRole('link', { name: 'Galeria', exact: true })
+    .click();
   await expect(page).toHaveURL(/\/galeria$/);
   await expect(
     page.getByRole('heading', { level: 1, name: 'Aceffut em imagens' })
@@ -263,7 +211,7 @@ test('galeria completa abre pelo CTA, preserva rotas e entrega HTML estático @g
   expect(html).toContain('/galeria"');
   expect(html).toContain(photos.full[0].thumbnail);
   await expect(
-    page.locator('header nav a[href="/#galeria"]').first()
+    page.locator('header nav a[href="/galeria"]').first()
   ).toHaveText('Galeria');
 });
 

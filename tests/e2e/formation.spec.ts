@@ -11,7 +11,7 @@ test.beforeEach(async ({ page }) => {
   await page.route('https://www.google.com/maps/**', (route) =>
     route.fulfill({ contentType: 'text/html', body: '' })
   );
-  await page.goto('/#formacao');
+  await page.goto('/formacao#formacao');
 });
 
 test('atualiza painel, fase e CTA para as seis categorias', async ({
@@ -64,7 +64,7 @@ test('atualiza painel, fase e CTA para as seis categorias', async ({
     ).toHaveText(category.highlights);
     await expect(
       panel.getByRole('link', { name: `Consultar vagas para ${name}` })
-    ).toHaveAttribute('href', '#matricula');
+    ).toHaveAttribute('href', `/matriculas?categoria=${category.id}`);
     const image = panel.getByRole('img');
     await image.scrollIntoViewIfNeeded();
     pictures.add(
@@ -119,13 +119,17 @@ test('navega por teclado e leva a seleção até o contato existente', async ({
   await formation
     .getByRole('link', { name: 'Consultar vagas para SUB-17' })
     .click();
-  await expect(page).toHaveURL(/#matricula$/);
+  await expect(page).toHaveURL(/\/matriculas\?categoria=sub-17$/);
 
+  await page.reload();
   const enrollment = page.locator('#matricula');
   const category = sportCategories[sportCategories.length - 1];
   await expect(
     enrollment.getByRole('status').filter({ hasText: 'Categoria de interesse' })
   ).toContainText(categoryOption(category));
+  await expect(enrollment.locator('.aceff-enrollment__message')).toContainText(
+    categoryOption(category)
+  );
   await expect(
     enrollment.getByRole('link', { name: /Instagram/ })
   ).toHaveAttribute('href', 'https://www.instagram.com/aceffutfutsal/');

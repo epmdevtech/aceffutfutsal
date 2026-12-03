@@ -1,109 +1,57 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { ChevronDown, Menu, X } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Menu, X } from 'lucide-react';
+import {
+  enrollmentLink,
+  type NavigationProps
+} from '../../app/site-navigation';
 
-interface HeaderProps {
-  isSubpage?: boolean;
-}
-
-export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
+export function Header({ links, pathname }: NavigationProps) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isMoreOpen, setIsMoreOpen] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
   const mobilePanel = useRef<HTMLDivElement>(null);
-  const moreMenu = useRef<HTMLDivElement>(null);
-
-  const anchor = (id: string) => (isSubpage ? `/#${id}` : `#${id}`);
-
-  const primaryLinks = [
-    { label: 'Início', href: isSubpage ? '/#hero' : '#hero' },
-    { label: 'A Aceffut', href: anchor('sobre') },
-    { label: 'Formação', href: anchor('formacao') },
-    { label: 'Categorias', href: anchor('categorias') },
-    { label: 'Notícias', href: '/noticias' },
-    { label: 'Galeria', href: anchor('galeria') }
-  ];
-
-  const moreLinks = [
-    ...(__TEAM_PRESENTATION__.profiles.length > 0
-      ? [{ label: 'Equipe', href: anchor('equipe') }]
-      : []),
-    { label: 'Apoiadores', href: anchor('patrocinadores') },
-    { label: 'Localização', href: anchor('localizacao') },
-    { label: 'Contato', href: anchor('matricula') },
-    { label: 'Perguntas frequentes', href: anchor('faq') }
-  ];
-
-  const enrollmentHref = anchor('matricula');
-
-  useEffect(() => {
-    if (!isMoreOpen) return;
-
-    const closeOnOutside = (event: PointerEvent) => {
-      if (!moreMenu.current?.contains(event.target as Node)) {
-        setIsMoreOpen(false);
-      }
-    };
-
-    document.addEventListener('pointerdown', closeOnOutside);
-    return () => document.removeEventListener('pointerdown', closeOnOutside);
-  }, [isMoreOpen]);
-
-  useEffect(() => {
-    if (!isMoreOpen && !isMobileMenuOpen) return;
-
-    const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key !== 'Escape') return;
-
-      if (isMoreOpen) {
-        setIsMoreOpen(false);
-        return;
-      }
-
-      setIsMobileMenuOpen(false);
-      menuButton.current?.focus();
-    };
-
-    document.addEventListener('keydown', closeOnEscape);
-    return () => document.removeEventListener('keydown', closeOnEscape);
-  }, [isMoreOpen, isMobileMenuOpen]);
 
   useEffect(() => {
     if (!isMobileMenuOpen) return;
 
-    const focusFirstLink = window.requestAnimationFrame(() => {
+    const focusFirstLink = requestAnimationFrame(() => {
       mobilePanel.current?.querySelector<HTMLAnchorElement>('a')?.focus();
     });
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
+    const desktop = window.matchMedia('(min-width: 1280px)');
+    const closeOnDesktop = (event: MediaQueryListEvent) => {
+      if (event.matches) setIsMobileMenuOpen(false);
+    };
+    desktop.addEventListener('change', closeOnDesktop);
 
     return () => {
-      window.cancelAnimationFrame(focusFirstLink);
+      cancelAnimationFrame(focusFirstLink);
       document.body.style.overflow = previousOverflow;
+      desktop.removeEventListener('change', closeOnDesktop);
     };
   }, [isMobileMenuOpen]);
 
-  useEffect(() => {
-    const closeOnDesktop = () => {
-      if (window.matchMedia('(min-width: 1280px)').matches) {
-        setIsMobileMenuOpen(false);
-      }
-    };
-
-    window.addEventListener('resize', closeOnDesktop);
-    return () => window.removeEventListener('resize', closeOnDesktop);
-  }, []);
-
-  const closeMenus = () => {
-    setIsMobileMenuOpen(false);
-    setIsMoreOpen(false);
-  };
+  const currentPage = (path: string) =>
+    pathname === path ? 'page' : undefined;
+  const isActive = (path: string) =>
+    pathname === path ||
+    (path === '/noticias' && pathname.startsWith('/noticias/'));
 
   return (
-    <header className="site-header">
-      <a className="skip-link" href="#main-content">
-        Ir para o conteúdo
-      </a>
-
+    <header
+      className="site-header"
+      onBlur={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget)) {
+          setIsMobileMenuOpen(false);
+        }
+      }}
+      onKeyDown={(event) => {
+        if (event.key !== 'Escape' || !isMobileMenuOpen) return;
+        event.preventDefault();
+        setIsMobileMenuOpen(false);
+        menuButton.current?.focus();
+      }}
+    >
       <div className="site-header__inner">
         <a className="site-brand" href="/">
           <img
@@ -121,54 +69,33 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
         </a>
 
         <nav className="site-nav" aria-label="Navegação Principal">
-          {primaryLinks.map((link) => (
-            <a key={link.label} className="site-nav__link" href={link.href}>
-              {link.label}
+          {links.map(({ path, label }) => (
+            <a
+              key={path}
+              className="site-nav__link"
+              href={path}
+              aria-current={currentPage(path)}
+              data-active={isActive(path) || undefined}
+            >
+              {label}
             </a>
           ))}
-
-          <div className="site-nav__more" ref={moreMenu}>
-            <button
-              type="button"
-              className="site-nav__link site-nav__more-button"
-              aria-expanded={isMoreOpen}
-              aria-controls={isMoreOpen ? 'menu-mais' : undefined}
-              onClick={() => setIsMoreOpen((open) => !open)}
-            >
-              Mais
-              <ChevronDown
-                className={`site-nav__chevron${isMoreOpen ? ' is-open' : ''}`}
-                aria-hidden="true"
-              />
-            </button>
-
-            {isMoreOpen && (
-              <div id="menu-mais" className="site-nav__panel">
-                {moreLinks.map((link) => (
-                  <a
-                    key={link.label}
-                    className="site-nav__panel-link"
-                    href={link.href}
-                    onClick={() => setIsMoreOpen(false)}
-                  >
-                    {link.label}
-                  </a>
-                ))}
-              </div>
-            )}
-          </div>
         </nav>
 
         <div className="site-header__actions">
-          <a className="site-header__cta" href={enrollmentHref}>
-            Matrículas
+          <a
+            className="site-header__cta"
+            href={enrollmentLink.path}
+            aria-current={currentPage(enrollmentLink.path)}
+          >
+            {enrollmentLink.label}
           </a>
           <button
             ref={menuButton}
             type="button"
             className="site-header__menu-button"
             onClick={() => setIsMobileMenuOpen((open) => !open)}
-            aria-controls={isMobileMenuOpen ? 'mobile-menu' : undefined}
+            aria-controls="mobile-menu"
             aria-expanded={isMobileMenuOpen}
             aria-label={
               isMobileMenuOpen
@@ -185,29 +112,35 @@ export const Header: React.FC<HeaderProps> = ({ isSubpage = false }) => {
         </div>
       </div>
 
-      {isMobileMenuOpen && (
-        <div id="mobile-menu" className="site-mobile" ref={mobilePanel}>
-          <nav className="site-mobile__nav" aria-label="Navegação Mobile">
-            {[...primaryLinks, ...moreLinks].map((link) => (
-              <a
-                key={link.label}
-                className="site-mobile__link"
-                href={link.href}
-                onClick={closeMenus}
-              >
-                {link.label}
-              </a>
-            ))}
+      <div
+        id="mobile-menu"
+        className="site-mobile"
+        ref={mobilePanel}
+        hidden={!isMobileMenuOpen}
+      >
+        <nav className="site-mobile__nav" aria-label="Navegação Mobile">
+          {links.map(({ path, label }) => (
             <a
-              className="site-mobile__cta action-primary"
-              href={enrollmentHref}
-              onClick={closeMenus}
+              key={path}
+              className="site-mobile__link"
+              href={path}
+              aria-current={currentPage(path)}
+              data-active={isActive(path) || undefined}
+              onClick={() => setIsMobileMenuOpen(false)}
             >
-              Informações sobre matrículas
+              {label}
             </a>
-          </nav>
-        </div>
-      )}
+          ))}
+          <a
+            className="site-mobile__cta action-primary"
+            href={enrollmentLink.path}
+            aria-current={currentPage(enrollmentLink.path)}
+            onClick={() => setIsMobileMenuOpen(false)}
+          >
+            {enrollmentLink.label}
+          </a>
+        </nav>
+      </div>
     </header>
   );
-};
+}

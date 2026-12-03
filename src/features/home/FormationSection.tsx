@@ -1,38 +1,21 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { formationPhases, sportCategories } from '@/data/categories';
-import type { FormationMedia, SportCategory } from '@/data/categories';
+import type { FormationMedia } from '@/data/categories';
 
 type FormationSectionProps = {
   media: FormationMedia;
-  onConsult?: (category: SportCategory) => void;
 };
 
 const initialCategory = sportCategories.findIndex(({ id }) => id === 'sub-11');
 const focusDimensions = ['Lúdico', 'Técnico', 'Competitivo'];
 
-export function FormationSection({ media, onConsult }: FormationSectionProps) {
+export function FormationSection({ media }: FormationSectionProps) {
   const [activeIndex, setActiveIndex] = useState(initialCategory);
   const [focusedIndex, setFocusedIndex] = useState(initialCategory);
-  const section = useRef<HTMLElement>(null);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const category = sportCategories[activeIndex];
   const photo = media.photos.find(({ id }) => id === category.photoId);
   const name = category.name.toLocaleUpperCase('pt-BR');
-
-  useEffect(() => {
-    const hash = window.location.hash;
-    if (hash !== '#formacao' && hash !== '#categorias') return;
-
-    // The client replaces the shorter prerendered content above this section.
-    const frame = requestAnimationFrame(() => {
-      const target =
-        hash === '#categorias'
-          ? section.current?.querySelector('#categorias')
-          : section.current;
-      target?.scrollIntoView({ block: 'start', behavior: 'instant' });
-    });
-    return () => cancelAnimationFrame(frame);
-  }, []);
 
   function moveFocus(
     event: React.KeyboardEvent<HTMLButtonElement>,
@@ -53,7 +36,6 @@ export function FormationSection({ media, onConsult }: FormationSectionProps) {
   return (
     <section
       id="formacao"
-      ref={section}
       className="formation-journey"
       aria-labelledby="formation-title"
     >
@@ -181,7 +163,9 @@ export function FormationSection({ media, onConsult }: FormationSectionProps) {
               </div>
             )}
             <div className="formation-contact">
-              <a href="#matricula" onClick={() => onConsult?.(category)}>
+              <a
+                href={`/matriculas?categoria=${encodeURIComponent(category.id)}`}
+              >
                 Consultar vagas para {name}
               </a>
               <p>Consulte a Aceffut para confirmar as turmas disponíveis.</p>

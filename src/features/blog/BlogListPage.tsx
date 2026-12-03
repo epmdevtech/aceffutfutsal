@@ -2,8 +2,6 @@ import React, { useState } from 'react';
 import { publishedPosts } from '@/data/posts';
 import { POST_CATEGORIES, type PostCategory } from '@/content/schemas/post';
 import { BlogCard } from './BlogCard';
-import { Header } from '@/components/layout/Header';
-import { Footer } from '@/components/layout/Footer';
 import { Search, Filter } from 'lucide-react';
 
 export const BlogListPage: React.FC = () => {
@@ -29,9 +27,7 @@ export const BlogListPage: React.FC = () => {
   const remainingPosts = filteredPosts.slice(1);
 
   return (
-    <div className="min-h-screen bg-background text-foreground flex flex-col justify-between">
-      <Header isSubpage />
-
+    <>
       <main
         id="main-content"
         tabIndex={-1}
@@ -154,8 +150,6 @@ export const BlogListPage: React.FC = () => {
           </div>
         )}
       </main>
-
-      <Footer />
-    </div>
+    </>
   );
 };

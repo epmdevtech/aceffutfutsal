@@ -58,7 +58,7 @@
   visibility: visible;
 }
 
-body:has(.site-mobile, dialog[open]) .back-to-top {
+body:has(.site-mobile:not([hidden]), dialog[open]) .back-to-top {
   visibility: hidden;
   transition: none;
 }

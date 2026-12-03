@@ -1,7 +1,11 @@
 import React from 'react';
 import { Instagram, MapPin, Phone } from 'lucide-react';
+import {
+  enrollmentLink,
+  type NavigationProps
+} from '../../app/site-navigation';
 
-export const Footer: React.FC = () => {
+export const Footer: React.FC<NavigationProps> = ({ links, pathname }) => {
   return (
     <footer className="theme-dark bg-background border-t border-line text-muted pt-16 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -39,72 +43,27 @@ export const Footer: React.FC = () => {
             </div>
           </div>
 
-          {/* Quick Links */}
-          <div>
-            <h2 className="text-foreground font-bold text-sm uppercase tracking-wider mb-4">
+          <nav aria-labelledby="footer-navigation">
+            <h2
+              id="footer-navigation"
+              className="text-foreground font-bold text-sm uppercase tracking-wider mb-4"
+            >
               Navegação
             </h2>
             <ul className="space-y-2 text-sm">
-              <li>
-                <a
-                  href="/#hero"
-                  className="hover:text-accent-hover transition-colors"
-                >
-                  Início
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/#sobre"
-                  className="hover:text-accent-hover transition-colors"
-                >
-                  A Aceffut e Fundadores
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/#formacao"
-                  className="hover:text-accent-hover transition-colors"
-                >
-                  Metodologia e Valores
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/#categorias"
-                  className="hover:text-accent-hover transition-colors"
-                >
-                  Categorias de Formação
-                </a>
-              </li>
-              {__TEAM_PRESENTATION__.profiles.length > 0 && (
-                <li>
+              {links.map(({ path, label }) => (
+                <li key={path}>
                   <a
-                    href="/#equipe"
+                    href={path}
                     className="hover:text-accent-hover transition-colors"
+                    aria-current={pathname === path ? 'page' : undefined}
                   >
-                    Equipe
+                    {label}
                   </a>
                 </li>
-              )}
-              <li>
-                <a
-                  href="/noticias"
-                  className="hover:text-accent-hover transition-colors"
-                >
-                  Notícias e Comunicados
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/#galeria"
-                  className="hover:text-accent-hover transition-colors"
-                >
-                  Galeria de Fotos
-                </a>
-              </li>
+              ))}
             </ul>
-          </div>
+          </nav>
 
           {/* Institutional Contacts */}
           <div>
@@ -124,8 +83,14 @@ export const Footer: React.FC = () => {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-accent shrink-0" />
-                <a href="/#matricula" className="hover:text-accent-hover">
-                  Canal de atendimento
+                <a
+                  href={enrollmentLink.path}
+                  className="hover:text-accent-hover"
+                  aria-current={
+                    pathname === enrollmentLink.path ? 'page' : undefined
+                  }
+                >
+                  {enrollmentLink.label}
                 </a>
               </li>
             </ul>

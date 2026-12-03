@@ -61,10 +61,8 @@ test('omite perfis demonstrativos, atalhos e retratos do pacote público', async
     'Verificação do build padrão'
   );
   await page.goto('/');
-  const menu = page.getByRole('button', { name: 'Mais', exact: true });
+  const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
   if (await menu.isVisible()) await menu.click();
-  else
-    await page.getByRole('button', { name: 'Abrir menu de navegação' }).click();
   await expect(
     page.getByRole('link', { name: 'Equipe', exact: true })
   ).toHaveCount(0);
@@ -73,6 +71,7 @@ test('omite perfis demonstrativos, atalhos e retratos do pacote público', async
   const html = await (await request.get('/')).text();
   expect(html).not.toMatch(/id="equipe"|#equipe/);
   expect(html).not.toMatch(demoContent);
+  expect((await request.get('/equipe')).status()).toBe(404);
   const modules = await page
     .locator('script[type="module"][src]')
     .evaluateAll((scripts) =>
@@ -108,7 +107,7 @@ test('exibe perfis demonstrativos no carrossel e permite navegar a partir do men
   page
 }) => {
   test.skip(!prototype, 'Verificação da prévia combinada');
-  const html = await (await request.get('/')).text();
+  const html = await (await request.get('/equipe')).text();
   expect(html).toContain('id="equipe"');
   expect(html).toContain('Os perfis e retratos são fictícios');
   expect(html).toContain('/images/team-demo/01.webp');
@@ -118,26 +117,18 @@ test('exibe perfis demonstrativos no carrossel e permite navegar a partir do men
   const team = page.getByRole('region', {
     name: 'Quem faz a formação acontecer.'
   });
-  const menu = page.getByRole('button', { name: 'Mais', exact: true });
+  const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
   if (await menu.isVisible()) await menu.click();
-  else
-    await page.getByRole('button', { name: 'Abrir menu de navegação' }).click();
   const teamLink = page
     .getByRole('banner')
     .getByRole('link', { name: 'Equipe', exact: true });
-  await expect(teamLink).toHaveAttribute('href', '#equipe');
+  await expect(teamLink).toHaveAttribute('href', '/equipe');
   await teamLink.click();
-  await expect(page).toHaveURL(/#equipe$/);
+  await expect(page).toHaveURL(/\/equipe$/);
   await expect(team).toBeInViewport();
   await expect(
     team.getByText(/Os perfis e retratos são fictícios/)
   ).toBeVisible();
-  const order = await team.evaluate((element) => [
-    element.previousElementSibling?.classList.contains('aceff-methodology'),
-    element.nextElementSibling?.id
-  ]);
-  expect(order).toEqual([true, 'galeria']);
-
   const track = team.getByRole('list', { name: 'Perfis demonstrativos' });
   const portraits = track.locator('img');
   await expect(portraits).toHaveCount(10);
@@ -185,5 +176,5 @@ test('exibe perfis demonstrativos no carrossel e permite navegar a partir do men
     page
       .getByRole('contentinfo')
       .getByRole('link', { name: 'Equipe', exact: true })
-  ).toHaveAttribute('href', '/#equipe');
+  ).toHaveAttribute('href', '/equipe');
 });

@@ -1,7 +1,6 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { institutionalPhotos } from '../../data/photo-frames';
-import './methodology.css';
 
 const trainingTopics = [
   {

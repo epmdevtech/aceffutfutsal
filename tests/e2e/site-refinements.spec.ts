@@ -82,11 +82,14 @@ test('remove Competições e mantém Notícias e os filtros da galeria', async (
     )
   ).toHaveCount(0);
   await expect(
-    page.getByRole('link', { name: 'Notícias', exact: true })
+    page
+      .getByRole('banner')
+      .getByRole('link', { name: 'Notícias', exact: true })
   ).toBeVisible();
   const close = page.getByRole('button', { name: 'Fechar menu de navegação' });
   if (await close.isVisible()) await close.click();
 
+  await page.goto('/galeria');
   const gallery = page.locator('#galeria');
   const category = gallery.getByRole('button', { name: 'Campeonatos' });
   if (await category.count()) {
@@ -111,7 +114,7 @@ test('mostra a assinatura e mantém o link livre do retorno ao topo', async ({
   await context.route(target, (route) =>
     route.fulfill({ body: 'Destino simulado' })
   );
-  await page.goto('/');
+  await page.goto('/sobre');
   const footer = page.getByRole('contentinfo');
   const credit = footer.getByRole('link', { name: /EPM DevTech/ });
   await expect(
@@ -146,7 +149,7 @@ for (const route of ['/', '/noticias', article]) {
     page
   }) => {
     await page.goto(route);
-    if (route !== '/') {
+    {
       const { width } = page.viewportSize()!;
       await page.setViewportSize({ width, height: 500 });
     }
@@ -182,7 +185,7 @@ test('respeita movimento reduzido e fica fora do menu móvel', async ({
   page
 }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('/');
+  await page.goto('/sobre');
   await page.evaluate(() =>
     window.scrollTo({ top: innerHeight + 80, behavior: 'instant' })
   );

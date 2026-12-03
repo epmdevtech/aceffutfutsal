@@ -169,7 +169,7 @@ test('aplica o contraste do hero e o foco visível das ações', async ({
     await page.getByRole('button', { name: 'Abrir menu de navegação' }).click();
     const menu = page.getByRole('navigation', { name: 'Navegação Mobile' });
     await expect(
-      menu.getByRole('link', { name: 'Informações sobre matrículas' })
+      menu.getByRole('link', { name: 'Matrículas', exact: true })
     ).toHaveCSS('background-color', burgundy);
     await page.keyboard.press('Escape');
     await expect(menu).toBeHidden();

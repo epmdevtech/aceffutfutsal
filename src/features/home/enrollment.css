@@ -49,7 +49,7 @@
   color: var(--brand-primary);
 }
 
-.aceff-enrollment__contact h2 {
+.aceff-enrollment__contact h1 {
   margin-top: clamp(1.25rem, 1.95vw, 1.75rem);
   font-family: var(--font-display);
   font-size: clamp(2.75rem, 4.45vw, 4rem);
@@ -58,7 +58,7 @@
   text-transform: uppercase;
 }
 
-.aceff-enrollment__contact h2 span {
+.aceff-enrollment__contact h1 span {
   display: block;
 }
 
@@ -139,7 +139,7 @@
   font-weight: 700;
 }
 
-.aceff-enrollment__steps h4 {
+.aceff-enrollment__steps h3 {
   font-size: 1.0625rem;
   font-weight: 700;
   line-height: 1.3;

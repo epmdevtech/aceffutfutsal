@@ -1,6 +1,5 @@
 import React from 'react';
 import { institutionalPhotos } from '../../data/photo-frames';
-import './about.css';
 
 const founders = ['Ironei', 'Joel'];
 
@@ -45,9 +44,9 @@ export const AboutSection: React.FC = () => (
       <div className="aceff-about__intro">
         <div>
           <p className="aceff-about__eyebrow">Sobre a Aceffut</p>
-          <h2 id="sobre-title" className="aceff-about__title">
+          <h1 id="sobre-title" className="aceff-about__title">
             Sobre a <span>Aceffut</span>
-          </h2>
+          </h1>
         </div>
         <p className="aceff-about__lead">
           A Aceffut atua na formação esportiva de crianças e jovens em Toledo,
@@ -69,9 +68,9 @@ export const AboutSection: React.FC = () => (
 
         <div className="aceff-about__panel">
           <p className="aceff-about__eyebrow">Os idealizadores</p>
-          <h3 className="aceff-about__panel-title">
+          <h2 className="aceff-about__panel-title">
             Quem idealizou a Aceffut e segue à frente dela
-          </h3>
+          </h2>
           <p className="aceff-about__statement">
             Ironei e Joel são os idealizadores da Aceffut, um projeto voltado à
             formação esportiva de crianças e jovens, valorizando o aprendizado,
@@ -95,7 +94,7 @@ export const AboutSection: React.FC = () => (
             <p className="aceff-about__pillar-number" aria-hidden="true">
               {number}
             </p>
-            <h3>{title}</h3>
+            <h2>{title}</h2>
             <p>{description}</p>
           </li>
         ))}

@@ -1,6 +1,14 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { App } from './app/App';
+import './features/home/about.css';
+import './features/home/enrollment.css';
+import './features/home/formation.css';
+import './features/home/gallery-masonry.css';
+import './features/home/hero.css';
+import './features/home/location.css';
+import './features/home/methodology.css';
+import './features/home/team.css';
 import './styles/globals.css';
 
 const rootElement = document.getElementById('root');

@@ -50,3 +50,61 @@ test.describe('Validação de Geração Estática Real (SSG)', () => {
     ).toBe(false);
   });
 });
+
+test('entrega o conteúdo e a navegação de cada área sem JavaScript', async ({
+  browser,
+  baseURL,
+  request
+}) => {
+  const preview = process.env.ACEFF_PROTOTYPE === '1';
+  const context = await browser.newContext({
+    baseURL,
+    javaScriptEnabled: false,
+    viewport: { width: 390, height: 844 }
+  });
+  try {
+    const page = await context.newPage();
+    const routes = [
+      '/',
+      '/sobre',
+      '/formacao',
+      '/matriculas',
+      '/apoiadores',
+      '/galeria',
+      '/noticias'
+    ];
+    if (preview) routes.push('/equipe');
+    for (const path of routes) {
+      const response = await page.goto(path);
+      expect(response?.status()).toBe(200);
+      await expect(
+        page.getByRole('main').getByRole('heading', { level: 1 })
+      ).toHaveCount(1);
+      await expect(
+        page
+          .getByRole('contentinfo')
+          .getByRole('link', { name: 'Formação', exact: true })
+      ).toHaveAttribute('href', '/formacao');
+      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+        'href',
+        new RegExp(path + '$')
+      );
+      if (preview)
+        await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
+          'content',
+          'noindex, nofollow'
+        );
+    }
+    await page.goto('/matriculas');
+    await expect(
+      page.getByRole('link', { name: /Fale com a Aceffut pelo Instagram/ })
+    ).toBeVisible();
+    await expect(
+      page.getByRole('link', { name: /Traçar rota/ }).first()
+    ).toBeVisible();
+    const response = await request.get('/equipe');
+    expect(response.status()).toBe(preview ? 200 : 404);
+  } finally {
+    await context.close();
+  }
+});

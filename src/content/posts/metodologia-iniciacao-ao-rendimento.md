@@ -26,4 +26,4 @@ Brincadeiras com bola ajudam a explorar noções de espaço, equilíbrio e ritmo
 
 Passe, domínio e finalização ganham sentido em situações de jogo. Ao levantar a cabeça antes de receber a bola, por exemplo, o atleta pode encontrar um companheiro livre e decidir com mais calma.
 
-Para saber quais turmas e horários estão disponíveis em Toledo, consulte a seção de [interesse em matrícula](/#matricula).
+Para saber quais turmas e horários estão disponíveis em Toledo, consulte a página de [matrículas](/matriculas).

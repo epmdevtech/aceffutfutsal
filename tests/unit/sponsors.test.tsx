@@ -157,6 +157,6 @@ describe('mural de apoiadores', () => {
     ).not.toBeInTheDocument();
     expect(
       screen.getByRole('link', { name: 'Seja um apoiador' })
-    ).toHaveAttribute('href', '#matricula');
+    ).toHaveAttribute('href', '/matriculas');
   });
 });

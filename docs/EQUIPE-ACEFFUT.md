@@ -2,7 +2,7 @@
 
 Os dez nomes, papéis, textos e retratos da prévia são fictícios. A [SPEC-018](../specs/SPEC-018-publicacao-equipe.md) restringe a demonstração à prévia combinada opt-in. O build padrão exibe a seção e os atalhos quando há um cadastro oficial com retratos autorizados. O catálogo `src/data/team.ts` aceita nome, retrato e respectiva procedência, função, formação, especializações, CREF quando aplicável, experiência, categorias, polo e apresentação. Preencha `officialTeam` com dados confirmados e use caminhos de imagens autorizadas em `public/images/`. O componente aceita o catálogo oficial sem o aviso demonstrativo.
 
-Os arquivos em `src/assets/team-demo/` são copiados somente para `build/prototype`, quando a prévia usa a demonstração. Para conferi-la, execute `pnpm build:prototype` e `pnpm preview:prototype`. Não há requisições a servidores de fotos na renderização.
+Os arquivos em `src/assets/team-demo/` são copiados somente para `build/prototype`, quando a prévia usa a demonstração. Para conferi-la, execute `pnpm build:prototype` e `pnpm preview:prototype` e abra `http://127.0.0.1:5219/equipe`. Não há requisições a servidores de fotos na renderização.
 
 ## Conferência editorial
 

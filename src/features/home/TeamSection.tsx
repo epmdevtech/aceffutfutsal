@@ -5,7 +5,6 @@ import type { TeamPresentation } from '../../data/team';
 type VisibleProfiles = { first: number; last: number };
 
 export function TeamSection({ profiles, demonstration }: TeamPresentation) {
-  const section = useRef<HTMLElement>(null);
   const track = useRef<HTMLUListElement>(null);
   const [visible, setVisible] = useState<VisibleProfiles>({
     first: 0,
@@ -37,18 +36,7 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
     if (!list) return;
     const size = new ResizeObserver(updateVisible);
     size.observe(list);
-    const frame = requestAnimationFrame(() => {
-      if (window.location.hash === '#equipe') {
-        section.current?.scrollIntoView({
-          block: 'start',
-          behavior: 'instant'
-        });
-      }
-    });
-    return () => {
-      size.disconnect();
-      cancelAnimationFrame(frame);
-    };
+    return () => size.disconnect();
   }, []);
 
   function goTo(index: number) {
@@ -85,19 +73,14 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
   }
 
   return (
-    <section
-      id="equipe"
-      ref={section}
-      className="team-section"
-      aria-labelledby="team-title"
-    >
+    <section id="equipe" className="team-section" aria-labelledby="team-title">
       <div className="team-section__inner">
         <header className="team-section__intro">
           <div>
             <p className="team-section__eyebrow">Equipe Aceffut</p>
-            <h2 id="team-title">
+            <h1 id="team-title">
               Quem faz a formação <span>acontecer.</span>
-            </h2>
+            </h1>
           </div>
           <p className="team-section__lead">
             Conheça as pessoas que contribuem para a formação esportiva e o
@@ -160,7 +143,7 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
                 loading="lazy"
                 decoding="async"
               />
-              <h3>{name}</h3>
+              <h2>{name}</h2>
               <p className="team-section__role">{role}</p>
               <p>{bio}</p>
             </li>

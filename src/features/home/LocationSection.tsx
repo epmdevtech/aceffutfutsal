@@ -1,23 +1,13 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { ArrowRight, Copy, Navigation } from 'lucide-react';
 import { directionsUrl, locationPoints } from '@/data/location';
 import { LocationMap } from './LocationMap';
-import './location.css';
 
 export const LocationSection: React.FC = () => {
   const [activeId, setActiveId] = useState(locationPoints[0].id);
   const [copyStatus, setCopyStatus] = useState('');
   const selectionVersion = useRef(0);
   const focusPanel = useRef<string | null>(null);
-  const section = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    if (window.location.hash !== '#localizacao') return;
-    const frame = requestAnimationFrame(() =>
-      section.current?.scrollIntoView({ block: 'start', behavior: 'instant' })
-    );
-    return () => cancelAnimationFrame(frame);
-  }, []);
 
   function select(id: string, focus = false) {
     if (id === activeId) return;
@@ -43,7 +33,6 @@ export const LocationSection: React.FC = () => {
   return (
     <section
       id="localizacao"
-      ref={section}
       className="aceff-location"
       aria-labelledby="location-title"
     >

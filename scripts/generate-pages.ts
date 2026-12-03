@@ -5,12 +5,11 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { loadEnv } from 'vite';
 import { formatDate } from '../src/lib/utils';
 import { publishedPosts } from '../src/data/posts';
-import { HeroSection } from '../src/features/home/HeroSection';
-import { FormationSection } from '../src/features/home/FormationSection';
-import { TeamSection } from '../src/features/home/TeamSection';
 import { getTeamPresentation } from '../src/data/team';
-import { SponsorsSection } from '../src/features/home/SponsorsSection';
-import { GallerySection } from '../src/features/home/GallerySection';
+import { getSitePages } from '../src/app/site-pages';
+import { Header } from '../src/components/layout/Header';
+import { Footer } from '../src/components/layout/Footer';
+import { NotFoundPage } from '../src/features/NotFoundPage';
 import { PostCover } from '../src/features/blog/PostCover';
 import { getFormationMedia, getGallery } from './gallery';
 import { copySponsorPreviewAssets, getSponsorWall } from './sponsor-wall';
@@ -78,57 +77,40 @@ function generateStaticPages(): void {
       );
     }
   }
+  const accessibleTemplate = template.replace(
+    '</head>',
+    '<noscript><style>.site-header__menu-button{display:none}</style></noscript>\n</head>'
+  );
   const baseHtml = demo
-    ? template.replace(
+    ? accessibleTemplate.replace(
         '</head>',
         '<meta name="robots" content="noindex, nofollow" />\n</head>'
       )
-    : template;
-  const pages: PageMetadata[] = [];
-
-  // 1. Home
-  pages.push({
-    route: '/',
-    title: 'Aceffut | Formação no futsal em Toledo',
-    description:
-      'Conheça a Aceffut em Toledo, veja fotos e notícias e saiba como consultar as turmas de futsal.',
-    canonical: `${SITE_URL}/`,
-    image: `${SITE_URL}/images/hero/hero-champion.webp`,
-    imageAlt: 'Equipe da Aceffut comemorando conquista de troféu',
-    type: 'website',
-    prerenderHtml: `
-      <main id="main-content" class="min-h-screen bg-background text-foreground">
-        ${renderToStaticMarkup(createElement(HeroSection))}
-        <section id="sobre" class="mx-auto max-w-3xl px-4 py-12 text-center">
-          <h2 class="text-2xl font-bold">Sobre a Aceffut</h2>
-          <p class="mt-3 text-muted">Formação esportiva pelo futsal em Toledo, Paraná.</p>
-          <nav aria-label="Links da Aceffut" class="mt-6 flex flex-wrap justify-center gap-4">
-            <a class="text-accent underline" href="/noticias">Ver notícias</a>
-            <a id="matricula" class="text-accent underline" href="https://www.instagram.com/aceffutfutsal/">Fale com a Aceffut pelo Instagram</a>
-          </nav>
-        </section>
-        ${renderToStaticMarkup(createElement(FormationSection, { media: getFormationMedia(mode) }))}
-        ${team.profiles.length ? renderToStaticMarkup(createElement(TeamSection, team)) : ''}
-        ${renderToStaticMarkup(createElement(GallerySection, { gallery }))}
-        ${renderToStaticMarkup(createElement(SponsorsSection, { wall: sponsorWall }))}
-      </main>
-    `
+    : accessibleTemplate;
+  const { pages: sitePages, links } = getSitePages({
+    gallery,
+    formation: getFormationMedia(mode),
+    sponsors: sponsorWall,
+    team
   });
-
-  if (gallery.full.length > 0) {
-    const cover = gallery.home[0];
-    pages.push({
-      route: '/galeria',
-      title: 'Aceffut em imagens | Galeria de fotos',
-      description:
-        'Jogos, conquistas e momentos que fazem parte da nossa trajetória.',
-      canonical: `${SITE_URL}/galeria`,
-      image: `${SITE_URL}${cover.src}`,
-      imageAlt: cover.alt,
-      type: 'website',
-      prerenderHtml: `<main id="main-content">${renderToStaticMarkup(createElement(GallerySection, { gallery, complete: true }))}</main>`
-    });
-  }
+  const withLayout = (pathname: string, content: string) => {
+    const navigation = { pathname, links };
+    return `<div class="site-layout">${renderToStaticMarkup(createElement(Header, navigation))}${content}${renderToStaticMarkup(createElement(Footer, navigation))}</div>`;
+  };
+  const pages: PageMetadata[] = sitePages.map((page) => ({
+    route: page.path,
+    title: page.title,
+    description: page.description,
+    canonical: `${SITE_URL}${page.path}`,
+    image: `${SITE_URL}${'cover' in page ? (page.cover?.src ?? '/images/hero/hero-champion.webp') : '/images/hero/hero-champion.webp'}`,
+    imageAlt:
+      'cover' in page
+        ? (page.cover?.alt ??
+          'Equipe da Aceffut comemorando conquista de troféu')
+        : 'Equipe da Aceffut comemorando conquista de troféu',
+    type: 'website',
+    prerenderHtml: renderToStaticMarkup(page.content)
+  }));
 
   // 2. Notícias Listing
   pages.push({
@@ -141,7 +123,7 @@ function generateStaticPages(): void {
     imageAlt: 'Notícias e campeonatos da Aceffut',
     type: 'website',
     prerenderHtml: `
-      <main class="min-h-screen bg-background text-foreground py-16 px-4 max-w-6xl mx-auto">
+      <main id="main-content" tabindex="-1" class="pt-28 pb-20 px-4 max-w-6xl mx-auto w-full flex-1">
         <h1 class="text-3xl md:text-5xl font-black text-accent">Notícias da Aceffut</h1>
         <p class="mt-2 text-muted">Notícias sobre formação, atividades e competições da Aceffut.</p>
         <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -179,11 +161,12 @@ function generateStaticPages(): void {
       section: post.frontmatter.category,
       tags: post.frontmatter.tags,
       prerenderHtml: `
-        <article class="min-h-screen bg-background text-foreground py-16 px-4 max-w-4xl mx-auto">
+        <main id="main-content" tabindex="-1" class="pt-28 pb-20 px-4 max-w-4xl mx-auto w-full flex-1">
+        <article>
           <nav aria-label="Breadcrumb" class="text-xs text-muted mb-6 flex gap-2">
             <a href="/" class="hover:underline">Início</a> &gt;
             <a href="/noticias" class="hover:underline">Notícias</a> &gt;
-            <span class="text-foreground">${escapeHtml(post.frontmatter.category)}</span>
+            <span class="text-foreground" aria-current="page">${escapeHtml(post.frontmatter.title)}</span>
           </nav>
           <header class="mb-8">
             <span class="inline-block px-3 py-1 bg-accent-soft text-accent rounded-panel text-xs font-semibold mb-3">
@@ -206,6 +189,7 @@ function generateStaticPages(): void {
             ${post.htmlContent}
           </div>
         </article>
+        </main>
       `
     });
   }
@@ -329,7 +313,7 @@ function generateStaticPages(): void {
     // Inject prerender HTML inside #root
     html = html.replace(
       '<div id="root"></div>',
-      `<div id="root">${page.prerenderHtml}</div>`
+      () => `<div id="root">${withLayout(page.route, page.prerenderHtml)}</div>`
     );
 
     // Determine target file path
@@ -360,51 +344,25 @@ function generateStaticPages(): void {
     )
     .replace(
       '<div id="root"></div>',
-      `<div id="root"><main class="mx-auto max-w-xl px-4 py-16 text-center">
-        <h1 class="text-3xl font-black">Página não encontrada</h1>
-        <p class="mt-4 text-muted">O endereço pode ter mudado ou o conteúdo ainda não foi publicado.</p>
-        <p class="mt-6"><a class="text-accent underline" href="/">Voltar ao início</a> · <a class="text-accent underline" href="/noticias">Ver notícias</a></p>
-      </main></div>`
+      () =>
+        `<div id="root">${withLayout('/404', renderToStaticMarkup(createElement(NotFoundPage)))}</div>`
     );
   fs.writeFileSync(path.join(DIST_DIR, '404.html'), notFoundHtml, 'utf-8');
 
-  // Generate sitemap.xml
+  const sitemapPages = demo ? [] : pages;
+  const sitemapEntries = sitemapPages.map(
+    ({ canonical, modifiedAt }) =>
+      `  <url><loc>${escapeHtml(canonical)}</loc>${modifiedAt ? `<lastmod>${escapeHtml(modifiedAt)}</lastmod>` : ''}</url>`
+  );
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>${SITE_URL}/</loc>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>${SITE_URL}/noticias</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  ${
-    gallery.full.length > 0 && !demo
-      ? `<url>
-    <loc>${SITE_URL}/galeria</loc>
-  </url>`
-      : ''
-  }
-  ${publishedPosts
-    .map(
-      (p) => `
-  <url>
-    <loc>${SITE_URL}/noticias/${p.frontmatter.slug}</loc>
-    <lastmod>${p.frontmatter.updatedAt || p.frontmatter.publishedAt}</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>`
-    )
-    .join('')}
+${sitemapEntries.join('\n')}
 </urlset>
 `;
 
   fs.writeFileSync(path.join(DIST_DIR, 'sitemap.xml'), sitemapXml, 'utf-8');
   console.log(
-    `✓ Sitemap gerado em ${path.relative(process.cwd(), path.join(DIST_DIR, 'sitemap.xml'))} (${publishedPosts.length + 2 + Number(gallery.full.length > 0 && !demo)} URLs).`
+    `✓ Sitemap gerado em ${path.relative(process.cwd(), path.join(DIST_DIR, 'sitemap.xml'))} (${sitemapPages.length} URLs).`
   );
 
   // Generate robots.txt

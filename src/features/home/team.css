@@ -26,20 +26,20 @@
   text-transform: uppercase;
 }
 
-.team-section h2,
-.team-section h3 {
+.team-section h1,
+.team-section h2 {
   font-family: var(--font-display);
   font-weight: 700;
   text-transform: uppercase;
 }
 
-.team-section h2 {
+.team-section h1 {
   margin-top: 1rem;
   font-size: clamp(2.75rem, 4.8vw, 4.5rem);
   line-height: 0.98;
 }
 
-.team-section h2 span {
+.team-section h1 span {
   display: block;
 }
 
@@ -117,7 +117,7 @@
   aspect-ratio: 3 / 4;
 }
 
-.team-section h3 {
+.team-section h2 {
   margin-top: 0.875rem;
   font-size: clamp(1.625rem, 2.2vw, 2.25rem);
   line-height: 1;

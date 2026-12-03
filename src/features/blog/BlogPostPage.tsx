@@ -3,8 +3,6 @@ import React from 'react';
 import { formatDate } from '@/lib/utils';
 import { useParams } from 'react-router-dom';
 import { getPostBySlug, getRelatedPosts } from '@/data/posts';
-import { Header } from '@/components/layout/Header';
-import { Footer } from '@/components/layout/Footer';
 import { ShareButtons } from './ShareButtons';
 import { BlogCard } from './BlogCard';
 import { NotFoundPage } from '@/features/NotFoundPage';
@@ -23,9 +21,7 @@ export const BlogPostPage: React.FC = () => {
   );
 
   return (
-    <div className="min-h-screen bg-background text-foreground flex flex-col justify-between">
-      <Header isSubpage />
-
+    <>
       <main
         id="main-content"
         tabIndex={-1}
@@ -47,8 +43,8 @@ export const BlogPostPage: React.FC = () => {
             Notícias
           </a>
           <span>/</span>
-          <span className="text-foreground truncate">
-            {frontmatter.category}
+          <span className="text-foreground truncate" aria-current="page">
+            {frontmatter.title}
           </span>
         </nav>
 
@@ -136,8 +132,6 @@ export const BlogPostPage: React.FC = () => {
           </section>
         )}
       </main>
-
-      <Footer />
-    </div>
+    </>
   );
 };

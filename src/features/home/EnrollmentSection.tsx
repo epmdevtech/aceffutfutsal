@@ -1,7 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { Instagram } from 'lucide-react';
 import { categoryOption, type SportCategory } from '@/data/categories';
-import './enrollment.css';
 
 type EnrollmentSectionProps = { consultation?: { category: SportCategory } };
 
@@ -22,7 +21,7 @@ const steps = [
   }
 ];
 
-const message =
+const generalMessage =
   'Olá! Tenho interesse em matricular meu filho(a) na Aceffut. Ele(a) tem [idade] anos. Quais turmas estão disponíveis? Gostaria também de saber sobre a possibilidade de realizar uma aula experimental.';
 
 export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
@@ -30,6 +29,11 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
 }) => {
   const [copyStatus, setCopyStatus] = useState('');
   const messageText = useRef<HTMLParagraphElement>(null);
+  const selectedCategory =
+    consultation && categoryOption(consultation.category);
+  const message = selectedCategory
+    ? `${generalMessage} A categoria de interesse é ${selectedCategory}.`
+    : generalMessage;
 
   async function copyMessage() {
     setCopyStatus('');
@@ -57,9 +61,9 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
       <div className="aceff-enrollment__panel">
         <div className="aceff-enrollment__contact">
           <p className="aceff-enrollment__eyebrow">Matrículas</p>
-          <h2 id="enrollment-title">
+          <h1 id="enrollment-title">
             Interesse em <span>matrícula</span>
-          </h2>
+          </h1>
           <p className="aceff-enrollment__lead">
             O primeiro passo é uma conversa. Entre em contato com a Aceffut pelo
             Instagram, informe a idade do atleta e conheça as categorias, os
@@ -84,13 +88,12 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
             <span className="sr-only">. Abre em uma nova aba.</span>
           </p>
           <p className="aceff-enrollment__category" role="status">
-            {consultation &&
-              `Categoria de interesse: ${categoryOption(consultation.category)}`}
+            {selectedCategory && `Categoria de interesse: ${selectedCategory}`}
           </p>
         </div>
 
         <div className="aceff-enrollment__guide">
-          <h3 className="aceff-enrollment__eyebrow">Como funciona</h3>
+          <h2 className="aceff-enrollment__eyebrow">Como funciona</h2>
           <ol className="aceff-enrollment__steps" role="list">
             {steps.map(({ title, description }, index) => (
               <li key={title}>
@@ -98,7 +101,7 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
                   {String(index + 1).padStart(2, '0')}
                 </span>
                 <div>
-                  <h4>{title}</h4>
+                  <h3>{title}</h3>
                   <p>{description}</p>
                 </div>
               </li>
@@ -106,7 +109,7 @@ export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
           </ol>
 
           <div className="aceff-enrollment__message">
-            <h3 className="aceff-enrollment__eyebrow">Mensagem pronta</h3>
+            <h2 className="aceff-enrollment__eyebrow">Mensagem pronta</h2>
             <p ref={messageText}>{message}</p>
             <div className="aceff-enrollment__copy">
               <button type="button" onClick={copyMessage}>

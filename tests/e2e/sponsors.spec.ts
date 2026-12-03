@@ -30,7 +30,7 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
     }
   });
   await page.route('https://www.google.com/maps/**', (route) => route.abort());
-  const response = await page.goto('/');
+  const response = await page.goto('/apoiadores');
   const rawHtml = await response?.text();
   const section = page.locator('#patrocinadores');
   await expect(section).toBeVisible();
@@ -74,7 +74,7 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
       .toEqual([logo.width, logo.height]);
   }
   const cta = section.getByRole('link', { name: 'Seja um apoiador' });
-  await expect(cta).toHaveAttribute('href', '#matricula');
+  await expect(cta).toHaveAttribute('href', '/matriculas');
   await expect(cta).toHaveCSS('background-color', 'rgb(112, 12, 18)');
   await expect(cta.locator('svg, img')).toHaveCount(0);
   await page.keyboard.press('Tab');
@@ -82,7 +82,7 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
   await expect(cta).toBeFocused();
   await expect(cta).toHaveCSS('outline-style', 'solid');
   await page.keyboard.press('Enter');
-  await expect(page).toHaveURL(/#matricula$/);
+  await expect(page).toHaveURL(/\/matriculas$/);
   expect(failures).toEqual([]);
 });
 
@@ -103,16 +103,13 @@ test('isola a demonstração e carrega as artes locais disponíveis @sponsor-dem
       errors.push(res.url());
   });
   await page.route('https://www.google.com/maps/**', (route) => route.abort());
-  const response = await page.goto('/');
+  const response = await page.goto('/apoiadores');
   const section = page.locator('#patrocinadores');
   const preview = getSponsorWall(
     prototype ? 'prototype' : 'sponsor-demo'
   ).demonstration;
   if (prototype) {
-    await expect(page.locator('#galeria li')).toHaveCount(6);
-    await expect(
-      page.getByRole('link', { name: 'Ver galeria completa' })
-    ).toBeVisible();
+    expect((await page.request.get('/galeria')).ok()).toBe(true);
     expect(preview.map(({ id }) => id)).toEqual(
       getSponsorWall('sponsor-demo').demonstration.map(({ id }) => id)
     );
@@ -152,7 +149,7 @@ test('centraliza as linhas e mantém a superfície única em oito larguras @spon
     'Executado uma vez apenas no build demonstrativo'
   );
   await page.route('https://www.google.com/maps/**', (route) => route.abort());
-  await page.goto('/');
+  await page.goto('/apoiadores');
   const stylesheet = await page
     .locator('link[rel=stylesheet]')
     .first()
@@ -242,7 +239,7 @@ test('carrega SVG sintético com proporção e navegação por teclado', async (
   page
 }) => {
   await page.route('https://www.google.com/maps/**', (route) => route.abort());
-  await page.goto('/');
+  await page.goto('/apoiadores');
   const stylesheet = await page
     .locator('link[rel=stylesheet]')
     .first()
