@@ -5,8 +5,11 @@ id: REV-042
 task: TASK-044
 spec: SPEC-041
 type: [design, code]
-status: pending
+status: approved
 date: 2026-12-04
+reviewer: Elessandro / EPMDEVTECH
+scope: build público local e prévia prototype
+commit: 1578e2a
 ```
 
 [Discovery](../specs/DISC-038-refinamento-visual-responsivo.md) · [Design](../specs/DESIGN-038-refinamento-visual-responsivo.md) · [Critérios de aceite](../specs/SPEC-041-refinamento-visual-responsivo.md)
@@ -32,4 +35,4 @@ date: 2026-12-04
 
 ## Parecer G5
 
-Aguarda revisão humana de design e código.
+Elessandro / EPMDEVTECH aprovou o design e o código da T10 em 2026-12-04 para o commit `1578e2a`. O aceite cobre os builds público local e de prévia da SPEC-041.

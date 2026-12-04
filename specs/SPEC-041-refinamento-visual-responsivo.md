@@ -4,7 +4,7 @@
 id: SPEC-041
 owner: EPMDEVTECH
 created: 2026-12-04
-status: approved
+status: verified
 approved_at: 2026-12-04
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-038
@@ -23,3 +23,5 @@ Aplicar o [DESIGN-038](DESIGN-038-refinamento-visual-responsivo.md) a partir da 
 | CA-04 | Capturas locais antes e depois documentam os três ajustes em ambos os builds quando aplicáveis. A inspeção de regressão cobre 390, 768 e 1440 px e usa 320 px para o empilhamento da notícia. |
 
 As verificações se concentram nos elementos ajustados. A linha de base e as evidências anteriores registram as avaliações de header, footer, fotografias, marcas e retorno ao topo.
+
+O G5 foi aprovado em 2026-12-04 para o commit `1578e2a`. [Evidências e parecer](../reviews/REV-042-refinamento-visual-responsivo.md#parecer-g5)

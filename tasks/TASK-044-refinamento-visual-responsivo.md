@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-044
 title: Refinamento visual e responsividade
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-041
 profile: default
@@ -35,17 +35,14 @@ task: TASK-044
 spec: SPEC-041
 from: engenharia e design
 to: Elessandro / EPMDEVTECH
-state: parcial
+state: concluída
 ```
 
 ### Feito
 
 - Ajustados o destaque esportivo, o destaque com capa da Home e os alvos de Notícias.
 - Builds público e de prévia validados com quatro testes unitários e quatro casos Playwright aprovados no total. Capturas e medições locais anexadas à revisão. [REV-042](../reviews/REV-042-refinamento-visual-responsivo.md)
-
-### Pendente
-
-- Parecer humano G5 de design e código.
+- G5 de design e código aprovado por Elessandro / EPMDEVTECH em 2026-12-04 para `1578e2a`. [Parecer G5](../reviews/REV-042-refinamento-visual-responsivo.md#parecer-g5)
 
 ### Decisões tomadas
 
@@ -57,7 +54,7 @@ state: parcial
 
 ### Próximo passo
 
-Registrar a decisão do revisor na REV-042.
+Aguardar a solicitação da T11.
 
 ### Arquivos tocados
 
