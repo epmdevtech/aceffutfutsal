@@ -5,6 +5,8 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { SponsorsSection } from '../../src/features/home/SponsorsSection';
 import { getSponsorWall } from '../../scripts/sponsor-wall';
 import { sponsors } from '../../src/data/sponsors';
+import { getAchievementsPresentation } from '../../src/data/achievements';
+import { getSocialProgram } from '../../src/data/social-program';
 
 const { published } = getSponsorWall('production');
 const prototype = process.env.ACEFF_PROTOTYPE === '1';
@@ -88,14 +90,37 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
   expect(failures).toEqual([]);
 });
 
-test('abre o contato de patrocínio por teclado em uma aba protegida', async ({
+test('vai da Home ao contato de patrocínio por teclado em uma aba protegida', async ({
   context,
-  page
+  page,
+  request
 }) => {
   await context.route(sponsorInstagram, (route) =>
     route.fulfill({ body: 'Perfil do Instagram simulado' })
   );
-  await page.goto('/apoiadores');
+  await page.goto('/');
+  const homeSponsors = page.getByRole('region', {
+    name: 'Apoiadores da Aceffut'
+  });
+  const entry = homeSponsors.getByRole('link', {
+    name: 'Conheça os apoiadores'
+  });
+  await expect(entry).toHaveAttribute('href', '/apoiadores');
+  await entry.focus();
+  await expect(entry).toHaveCSS('outline-style', 'solid');
+  await entry.press('Enter');
+  await expect(page).toHaveURL(/\/apoiadores$/);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+    'Apoiadores da Aceffut'
+  );
+  const content = page.getByRole('main');
+  await expect(content.locator('a[href^="/matriculas"]')).toHaveCount(0);
+  await expect(
+    content
+      .getByRole('list', { name: 'Marcas apoiadoras da Aceffut' })
+      .getByRole('img')
+  ).toHaveCount(published.length);
+  expect((await request.get('/patrocinadores')).status()).toBe(404);
   const inquiry = page.locator('#patrocinio');
   await expect(
     inquiry.getByRole('heading', {
@@ -104,12 +129,16 @@ test('abre o contato de patrocínio por teclado em uma aba protegida', async ({
     })
   ).toBeVisible();
   await expect(
-    inquiry.getByText('Peça o contato de quem cuida dos apoios.', {
-      exact: false
-    })
+    inquiry.getByText(
+      'Apresente sua empresa e sua ideia de apoio à formação.',
+      {
+        exact: false
+      }
+    )
   ).toBeVisible();
 
   const link = inquiry.getByRole('link', { name: sponsorLink });
+  await expect(content.locator(`a[href="${sponsorInstagram}"]`)).toHaveCount(1);
   await expect(link).toHaveAttribute('href', sponsorInstagram);
   await expect(link).toHaveAttribute('target', '_blank');
   await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
@@ -133,6 +162,82 @@ test('abre o contato de patrocínio por teclado em uma aba protegida', async ({
   await instagram.close();
 });
 
+test('apresenta os recortes autorizados com data e fonte', async ({
+  page,
+  request
+}) => {
+  await page.goto('/apoiadores');
+  const impact = page.getByRole('region', {
+    name: 'Atuação esportiva e social'
+  });
+  await expect(impact.getByRole('article')).toHaveCount(2);
+  const sport = impact
+    .getByRole('article')
+    .filter({ hasText: 'Competições de base' });
+  await expect(sport.locator('time')).toHaveAttribute('datetime', '2025');
+  await expect(sport).toContainText(
+    'título Sub-12 do Estadual Novo Futsal Paraná'
+  );
+  await expect(
+    sport.getByRole('link', { name: 'Balanço da Prefeitura de Toledo' })
+  ).toHaveAttribute(
+    'href',
+    'https://www.toledo.pr.gov.br/noticias/gabinete/accefut-apresenta-trofeus-conquistados-e-avalia-acoes-na-temporada-2025'
+  );
+  const social = impact
+    .getByRole('article')
+    .filter({ hasText: 'Futsal no contraturno escolar' });
+  await expect(social.locator('time')).toHaveAttribute('datetime', '2024-06');
+  await expect(social).toContainText('mais de 150 inscritos');
+  await expect(social).toContainText('Jardim Europa e do Coopagro');
+  await expect(
+    social.getByRole('link', { name: 'Prati-Donaduzzi via Sindusfarma' })
+  ).toHaveAttribute(
+    'href',
+    'https://sindusfarma.org.br/noticias/empresas-foco/exibir/22848-esporte-transforma-a-realidade-de-quase-3-mil-criancas-no-contraturno-escolar'
+  );
+  expect((await request.get('/conquistas')).status()).toBe(
+    getAchievementsPresentation(prototype).seasons.length > 0 ? 200 : 404
+  );
+  expect((await request.get('/projetos-sociais')).status()).toBe(
+    getSocialProgram(prototype) ? 200 : 404
+  );
+});
+
+test('copia a mensagem de patrocínio e permite a seleção manual', async ({
+  page,
+  context
+}) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/apoiadores#patrocinio');
+  const inquiry = page.locator('#patrocinio');
+  const message = inquiry.getByText(/^Olá! Falo pela/);
+  await expect(message).toContainText('[empresa]');
+  await expect(message).toContainText('pessoa responsável pelas parcerias');
+  const copy = inquiry.getByRole('button', { name: 'Copiar mensagem' });
+  await copy.focus();
+  await expect(copy).toHaveCSS('outline-style', 'solid');
+  expect((await copy.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+  await copy.press('Enter');
+  await expect(inquiry.getByRole('status')).toHaveText('Mensagem copiada!');
+  const text = await message.textContent();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(text);
+
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: undefined
+    });
+  });
+  await copy.press('Enter');
+  await expect(inquiry.getByRole('status')).toHaveText(
+    'Copie a mensagem manualmente.'
+  );
+  expect(await page.evaluate(() => window.getSelection()?.toString())).toBe(
+    text
+  );
+});
+
 test.describe('Contato de patrocínio sem JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
@@ -142,6 +247,12 @@ test.describe('Contato de patrocínio sem JavaScript', () => {
     await page.goto('/apoiadores#patrocinio');
     const inquiry = page.locator('#patrocinio');
     await expect(inquiry.getByText('Abre em nova aba')).toBeVisible();
+    await expect(inquiry.getByText(/^Olá! Falo pela/)).toBeVisible();
+    await expect(
+      page
+        .getByRole('region', { name: 'Atuação esportiva e social' })
+        .getByRole('article')
+    ).toHaveCount(2);
     await expect(
       inquiry.getByRole('link', { name: sponsorLink })
     ).toHaveAttribute('href', sponsorInstagram);

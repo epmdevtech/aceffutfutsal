@@ -1,4 +1,4 @@
-import { gazetaDeToledoCoverage } from './press';
+import { gazetaDeToledoCoverage, pratiContraturnoReport } from './press';
 
 export type SocialProgram = {
   path: string;
@@ -41,10 +41,7 @@ const socialProgram: SocialProgram = {
       period: { dateTime: '2024-06', label: 'Junho de 2024' },
       description:
         'A Prati-Donaduzzi informou que o projeto atendia meninos de 7 a 15 anos e registrava mais de 150 inscritos nos ginásios do Jardim Europa e do Jardim Coopagro.',
-      source: {
-        href: 'https://sindusfarma.org.br/noticias/empresas-foco/exibir/22848-esporte-transforma-a-realidade-de-quase-3-mil-criancas-no-contraturno-escolar',
-        label: 'Registro de junho de 2024 da Prati-Donaduzzi'
-      }
+      source: pratiContraturnoReport
     }
   ]
 };

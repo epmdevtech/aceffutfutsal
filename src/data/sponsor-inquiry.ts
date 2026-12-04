@@ -1,7 +1,9 @@
 export const sponsorInquiry = {
   heading: 'Apoie a formação no futsal',
   instructions:
-    'Abra o Instagram da Aceffut, toque em Mensagem e informe o nome da sua empresa. Peça o contato de quem cuida dos apoios.',
+    'Apresente sua empresa e sua ideia de apoio à formação. Abra o perfil da Aceffut e toque em Mensagem.',
+  message:
+    'Olá! Falo pela [empresa] e gostaria de conversar sobre apoio à formação da Aceffut. Podem me encaminhar à pessoa responsável pelas parcerias?',
   label: 'Fale sobre patrocínio no Instagram',
   url: 'https://www.instagram.com/aceffutfutsal/'
 };

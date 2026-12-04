@@ -1,37 +1,20 @@
-import React, { useRef, useState } from 'react';
+import type { FC } from 'react';
 import { Instagram } from 'lucide-react';
 import { categoryOption, type SportCategory } from '@/data/categories';
+import { useCopyableText } from '@/lib/use-copyable-text';
 
 type EnrollmentSectionProps = { consultation?: { category: SportCategory } };
 
-export const EnrollmentSection: React.FC<EnrollmentSectionProps> = ({
+export const EnrollmentSection: FC<EnrollmentSectionProps> = ({
   consultation
 }) => {
-  const [copyStatus, setCopyStatus] = useState('');
-  const messageText = useRef<HTMLParagraphElement>(null);
   const selectedCategory =
     consultation && categoryOption(consultation.category);
   const groups = selectedCategory
     ? `as turmas da categoria ${selectedCategory}`
     : 'as turmas de futsal';
   const message = `Olá! Gostaria de consultar ${groups} para um atleta de [idade] anos. É possível agendar uma aula experimental?`;
-
-  async function copyMessage() {
-    setCopyStatus('');
-    try {
-      await navigator.clipboard.writeText(message);
-      setCopyStatus('Mensagem copiada!');
-    } catch {
-      const selection = window.getSelection();
-      if (selection && messageText.current) {
-        const range = document.createRange();
-        range.selectNodeContents(messageText.current);
-        selection.removeAllRanges();
-        selection.addRange(range);
-      }
-      setCopyStatus('Copie a mensagem manualmente.');
-    }
-  }
+  const { messageText, copyStatus, copyMessage } = useCopyableText(message);
 
   return (
     <section

@@ -1,3 +1,5 @@
+import { toledoSeasonReport } from './press';
+
 type Achievement = {
   id: string;
   season: number;
@@ -16,11 +18,6 @@ type AchievementSeason = {
 export type AchievementsPresentation = {
   seasons: readonly AchievementSeason[];
   editorialReview: boolean;
-};
-
-const toledoSeasonReport = {
-  href: 'https://www.toledo.pr.gov.br/noticias/gabinete/accefut-apresenta-trofeus-conquistados-e-avalia-acoes-na-temporada-2025',
-  label: 'Balanço da temporada de 2025 — Prefeitura de Toledo'
 };
 
 const achievements: readonly Achievement[] = [

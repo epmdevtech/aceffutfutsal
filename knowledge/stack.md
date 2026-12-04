@@ -129,7 +129,7 @@ A integração entre Notícias e Conquistas usa os `achievementIds` opcionais do
 
 `src/data/social-program.ts` seleciona o registro histórico de Projetos sociais para Vite e SSG. `getSitePages` usa a seleção para a rota `/projetos-sociais` e o link em Sobre. Um registro em `review` entra na prévia `prototype` com aviso editorial. A publicação no build padrão é controlada pelo campo `publication`. [SPEC-027](../specs/SPEC-027-projetos-sociais.md)
 
-Em `/apoiadores#patrocinio`, `SponsorsSection` usa `src/data/sponsor-inquiry.ts` no build público e na prévia. O link abre o perfil institucional em nova aba e a orientação pede o contato de quem cuida dos apoios. Matrículas permanece com instruções e mensagem próprias para famílias. [SPEC-034](../specs/SPEC-034-ctas-navegacao.md)
+Em `/apoiadores`, `SponsorImpact` apresenta os dois resumos históricos autorizados para essa rota. As fontes são compartilhadas com o acervo em `src/data/press.ts`. Os seletores de publicação da Home e das páginas temáticas continuam independentes desse recorte. Em `#patrocinio`, `SponsorContact` usa `src/data/sponsor-inquiry.ts` para a mensagem de empresas e abre o perfil oficial em nova aba. A cópia e a seleção manual usam `useCopyableText`, também utilizado pela mensagem de Matrículas. [SPEC-039](../specs/SPEC-039-jornada-patrocinio.md)
 
 `src/data/transparency.ts` seleciona por publicação os registros de `/transparencia` no Vite e no SSG. O catálogo agrupa as referências por tipo e as ordena por ano. O comunicado mantém o ano do ciclo e a data da publicação em campos distintos. `getSitePages` ativa a rota e o acesso em Sobre quando há referências elegíveis. [SPEC-029](../specs/SPEC-029-transparencia.md)
 

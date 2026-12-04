@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import type { SponsorTile, SponsorWall } from '../../content/schemas/sponsors';
-import { sponsorInquiry } from '../../data/sponsor-inquiry';
 import { EditorialLink } from '../blog/EditorialLinks';
+import { SponsorContact } from './SponsorContact';
+import { SponsorImpact } from './SponsorImpact';
 
 function SponsorLogo({
   brand,
@@ -109,7 +110,6 @@ export function SponsorsSection({
   pageHeading?: boolean;
 }) {
   const Heading = pageHeading ? 'h1' : 'h2';
-  const SupportingHeading = pageHeading ? 'h2' : 'h3';
   const hasPublished = wall.published.length > 0;
   const hasDemonstration = wall.demonstration.length > 0;
 
@@ -128,21 +128,22 @@ export function SponsorsSection({
             Apoiadores da Aceffut
           </Heading>
 
+          <p className="mx-auto max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+            A Aceffut forma atletas de 5 a 17 anos em seis categorias de futsal
+            em Toledo. Agradecemos às empresas e instituições que apoiam esse
+            trabalho.
+          </p>
           {hasPublished && (
-            <>
-              <p className="mx-auto mb-8 max-w-2xl text-sm leading-relaxed text-muted sm:mb-10 sm:text-base">
-                Empresas e instituições que incentivam o esporte e contribuem
-                para a formação de atletas.
-              </p>
+            <div className="mt-8 sm:mt-10">
               <SponsorRow
                 brands={wall.published}
                 label="Marcas apoiadoras da Aceffut"
               />
-            </>
+            </div>
           )}
 
           {hasDemonstration && (
-            <div className={hasPublished ? 'mt-10' : undefined}>
+            <div className="mt-8 sm:mt-10">
               <p className="mb-6 text-sm text-muted sm:mb-8">
                 Demonstração para aprovação institucional
               </p>
@@ -166,29 +167,8 @@ export function SponsorsSection({
           </div>
         </div>
 
-        <div
-          id="patrocinio"
-          className="mx-auto mt-16 max-w-xl scroll-mt-24 sm:mt-20"
-        >
-          <SupportingHeading className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
-            {sponsorInquiry.heading}
-          </SupportingHeading>
-          <p className="mt-3 leading-relaxed text-muted">
-            {sponsorInquiry.instructions}
-          </p>
-          <a
-            href={sponsorInquiry.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-describedby="patrocinio-nova-aba"
-            className="action-primary mt-6 px-6 py-3 text-sm uppercase"
-          >
-            {sponsorInquiry.label}
-          </a>
-          <p id="patrocinio-nova-aba" className="mt-2 text-sm text-muted">
-            Abre em nova aba
-          </p>
-        </div>
+        <SponsorImpact pageHeading={pageHeading} />
+        <SponsorContact pageHeading={pageHeading} />
       </div>
     </section>
   );
