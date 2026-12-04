@@ -8,6 +8,7 @@ import { EditorialLink } from '../blog/EditorialLinks';
 import { GallerySection } from './GallerySection';
 import { HeroSection } from './HeroSection';
 import { HomeAchievements } from './HomeAchievements';
+import { HomeLocations } from './HomeLocations';
 import { HomeNews } from './HomeNews';
 import { HomeSponsors } from './SponsorsSection';
 
@@ -136,6 +137,7 @@ export function HomePage({
         <GallerySection gallery={homeGallery} homePreview />
       )}
       <HomeSponsors brands={sponsors} />
+      <HomeLocations />
     </main>
   );
 }

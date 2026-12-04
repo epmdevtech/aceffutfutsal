@@ -41,8 +41,8 @@ export const LocationSection: React.FC = () => {
           <p className="aceff-location__eyebrow">Localização</p>
           <h2 id="location-title">Onde fica a Aceffut</h2>
           <p className="aceff-location__lead">
-            Atendemos em dois polos em Toledo, Paraná: o endereço principal e
-            uma parceria com o Colégio Vicentino Incomar.
+            Confirme o polo e o horário da sua turma pelo Instagram antes de
+            comparecer.
           </p>
 
           <div className="aceff-location__poles">
@@ -72,54 +72,49 @@ export const LocationSection: React.FC = () => {
                     </h3>
                     <address>
                       <span>{point.street}</span>
-                      {selected ? <br /> : ' · '}
+                      <br />
                       <span>{point.locality}</span>
                     </address>
                   </div>
-                  {selected ? (
-                    <div className="aceff-location__details">
-                      <p>Categorias e horários: consulte a coordenação.</p>
-                      <div className="aceff-location__actions">
-                        <a
-                          href={directionsUrl(point)}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          <Navigation size={16} aria-hidden="true" />
-                          Traçar rota
-                          <span className="sr-only"> (abre em nova aba)</span>
-                        </a>
-                        <button
-                          type="button"
-                          onClick={() => void copyAddress(point.fullAddress)}
-                        >
-                          <Copy size={16} aria-hidden="true" />
-                          Copiar endereço
-                        </button>
-                      </div>
-                    </div>
-                  ) : (
-                    <button
-                      className="aceff-location__select"
-                      type="button"
-                      aria-describedby={headingId}
-                      aria-controls="aceff-location-map"
-                      onClick={() => select(point.id, true)}
+                  <div className="aceff-location__actions">
+                    <a
+                      href={directionsUrl(point)}
+                      target="_blank"
+                      rel="noopener noreferrer"
                     >
-                      <ArrowRight size={20} aria-hidden="true" />
-                      Ver no mapa
-                    </button>
-                  )}
+                      <Navigation size={16} aria-hidden="true" />
+                      Traçar rota
+                      <span className="sr-only">
+                        {' '}
+                        para {point.title} (abre em nova aba)
+                      </span>
+                    </a>
+                    {selected ? (
+                      <button
+                        type="button"
+                        onClick={() => void copyAddress(point.fullAddress)}
+                      >
+                        <Copy size={16} aria-hidden="true" />
+                        Copiar endereço
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        aria-describedby={headingId}
+                        aria-controls="aceff-location-map"
+                        onClick={() => select(point.id, true)}
+                      >
+                        <ArrowRight size={16} aria-hidden="true" />
+                        Ver no mapa
+                      </button>
+                    )}
+                  </div>
                 </article>
               );
             })}
           </div>
           <p className="aceff-location__status" role="status">
             {copyStatus}
-          </p>
-          <p className="aceff-location__notice">
-            Antes de comparecer, confirme o local, a turma e o horário com a
-            coordenação.
           </p>
         </div>
         <LocationMap activeId={activeId} onSelect={select} />

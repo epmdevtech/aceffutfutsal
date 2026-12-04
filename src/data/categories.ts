@@ -1,7 +1,7 @@
 import type { GalleryItem } from '../content/schemas/gallery';
 
 // Categorias de formação esportiva da Aceffut.
-// Nota: Dias, horários específicos e vagas devem ser confirmados com a coordenação via WhatsApp.
+// Dias, horários e vagas são confirmados pela coordenação via Instagram.
 
 export interface SportCategory {
   id: string;

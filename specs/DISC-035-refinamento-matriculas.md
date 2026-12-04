@@ -4,7 +4,9 @@
 id: DISC-035
 owner: EPMDEVTECH
 created: 2026-12-04
-status: in-review
+status: approved
+approved_at: 2026-12-04
+approvers: [Elessandro / EPMDEVTECH]
 ```
 
 Os responsáveis chegam pela Home, pelo menu, pela URL direta ou pela consulta de vagas em Formação. A página deve permitir consultar turma e aula experimental em poucos passos, com a categoria já indicada quando veio de Formação.

@@ -139,7 +139,10 @@ test('navega por teclado e leva a seleção até o contato existente', async ({
   await expect(enrollment.getByText('Mensagem copiada!')).toBeVisible();
   const clipboard = await page.evaluate(() => navigator.clipboard.readText());
   expect(clipboard).toContain(
-    `A categoria de interesse é ${categoryOption(category)}.`
+    `as turmas da categoria ${categoryOption(category)}`
+  );
+  expect(clipboard).toBe(
+    await enrollment.locator('.aceff-enrollment__message-text').textContent()
   );
   expect(clipboard).not.toContain('Copie o texto');
 

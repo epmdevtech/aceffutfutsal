@@ -4,10 +4,13 @@
 id: SPEC-038
 owner: EPMDEVTECH
 created: 2026-12-04
-status: in-review
+status: approved
+approved_at: 2026-12-04
+approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-035
 design: DESIGN-035
 adrs: [ADR-0002]
+tasks: [TASK-041]
 ```
 
 Aplicar o [DESIGN-035](DESIGN-035-refinamento-matriculas.md) nos builds público e `prototype`. A especificação atualiza a composição e o texto da [SPEC-023](SPEC-023-jornada-matriculas.md), reutiliza o canal e a cópia da [SPEC-012](SPEC-012-matricula.md) e preserva os polos, a cartografia e a seleção da [SPEC-013](SPEC-013-localizacao.md).

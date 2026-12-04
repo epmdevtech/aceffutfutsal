@@ -1,7 +1,7 @@
 .aceff-location {
   --location-line: #d7cbc3;
   --location-muted: #514744;
-  padding-block: clamp(3.5rem, 7.22vw, 6.5rem) clamp(4rem, 10.9vw, 9.8125rem);
+  padding-block: clamp(2.5rem, 6vw, 5rem);
   background: var(--brand-white);
   color: var(--site-ink);
 }
@@ -55,8 +55,7 @@
 
 .aceff-location__pole {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   padding: clamp(1rem, 2.2vw, 1.9375rem);
   border: 1px solid var(--location-line);
@@ -64,8 +63,6 @@
 }
 
 .aceff-location__pole[data-active='true'] {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1.25rem;
   border-color: var(--hero-wine);
   background: var(--hero-wine);
   color: var(--brand-white);
@@ -100,51 +97,42 @@
   font-size: 1.0625rem;
 }
 
-.aceff-location__details {
-  padding-top: 0.8125rem;
-  border-top: 1px solid color-mix(in srgb, var(--brand-white) 36%, transparent);
-  color: var(--brand-subtle);
-  font-size: 0.875rem;
-}
-
 .aceff-location__actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 0.9375rem;
 }
 
 .aceff-location__actions a,
-.aceff-location__actions button,
-.aceff-location__select {
+.aceff-location__actions button {
   display: inline-flex;
   min-height: 2.75rem;
   align-items: center;
   justify-content: center;
   gap: 0.625rem;
+  padding: 0.5rem clamp(0.75rem, 1.65vw, 1.5rem);
+  border: 1px solid var(--hero-wine);
+  border-radius: var(--radius-control);
+  color: var(--hero-wine);
   font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.055em;
   line-height: 1.2;
-  text-transform: uppercase;
 }
 
-.aceff-location__actions a,
-.aceff-location__actions button {
-  min-height: 3.25rem;
-  padding: 0.5rem clamp(0.75rem, 1.65vw, 1.5rem);
-  border: 2px solid var(--brand-white);
-  border-radius: 2px;
-}
-
-.aceff-location__actions a {
+.aceff-location__pole[data-active='true'] .aceff-location__actions a {
   border-color: var(--hero-cream);
   background: var(--hero-cream);
   color: var(--hero-wine);
 }
 
-.aceff-location__actions button {
+.aceff-location__pole[data-active='true'] .aceff-location__actions button {
+  border-color: var(--brand-white);
   color: var(--brand-white);
+}
+
+.aceff-location__actions :is(a, button):hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .aceff-location__pole[data-active='true'] :focus-visible {
@@ -152,26 +140,11 @@
 }
 
 .aceff-location__actions button,
-.aceff-location__select,
 .aceff-location-map button:not(:disabled) {
   cursor: pointer;
 }
 
-.aceff-location__select {
-  flex-direction: column;
-  gap: 0.4375rem;
-  padding-inline: 0.125rem;
-  color: var(--hero-wine);
-  font-size: 0.75rem;
-}
-
-.aceff-location__select:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
-.aceff-location__status,
-.aceff-location__notice {
+.aceff-location__status {
   color: var(--location-muted);
   font-size: 0.875rem;
   line-height: 1.5;
@@ -179,12 +152,6 @@
 
 .aceff-location__status:not(:empty) {
   margin-top: 0.75rem;
-}
-
-.aceff-location__notice {
-  margin-top: 2rem;
-  padding-top: 1.3125rem;
-  border-top: 1px solid var(--location-line);
 }
 
 .aceff-location-map {
@@ -349,17 +316,5 @@
 
   .aceff-location-map {
     min-height: clamp(25rem, 75vw, 36rem);
-  }
-}
-
-@media (max-width: 29.99rem) {
-  .aceff-location__pole {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0.5rem;
-  }
-
-  .aceff-location__select {
-    width: fit-content;
-    flex-direction: row;
   }
 }

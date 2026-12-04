@@ -55,7 +55,7 @@ test.describe('Página Inicial (Home)', () => {
     const earlierSections =
       Number(getAchievementsPresentation(preview).seasons.length > 0) +
       Number(Boolean(getSocialProgram(preview)));
-    await expect(homeSections).toHaveCount(5 + earlierSections);
+    await expect(homeSections).toHaveCount(6 + earlierSections);
     await expect(homeSections.first()).toHaveAttribute('id', 'hero');
     await expect(homeSections.nth(1)).toHaveAccessibleName(
       'Futsal que aproxima atletas e famílias'
@@ -66,8 +66,11 @@ test.describe('Página Inicial (Home)', () => {
     await expect(homeSections.nth(3 + earlierSections)).toHaveAccessibleName(
       'Aceffut em imagens'
     );
-    await expect(homeSections.last()).toHaveAccessibleName(
+    await expect(homeSections.nth(4 + earlierSections)).toHaveAccessibleName(
       'Apoiadores da Aceffut'
+    );
+    await expect(homeSections.last()).toHaveAccessibleName(
+      'Polos de treinamento em Toledo'
     );
     await expect(page.locator('main .hero-strip')).toBeVisible();
 
@@ -84,9 +87,21 @@ test.describe('Página Inicial (Home)', () => {
     ).toBeVisible();
 
     await page.goto('/');
-    await page
-      .getByRole('link', { name: 'Informações sobre matrículas' })
-      .click();
+    const poles = page.getByRole('region', {
+      name: 'Polos de treinamento em Toledo'
+    });
+    await expect(poles.getByRole('heading', { level: 3 })).toHaveText([
+      'Jardim Panorama',
+      'Colégio Vicentino Incomar'
+    ]);
+    await expect(poles).toContainText('Av. Egydio Gerônymo Munaretto, 4000');
+    await expect(poles).toContainText('R. Rui Barbosa, 1324');
+    await expect(page.locator('#aceff-location-map')).toHaveCount(0);
+    await expect(
+      page.getByRole('link', { name: 'Informações sobre matrículas' })
+    ).toHaveAttribute('href', '/matriculas');
+    await poles.getByRole('link', { name: 'Saiba como se matricular' }).click();
+    await expect(page).toHaveURL(/\/matriculas$/);
     const enrollment = page.locator('#matricula');
     await expect(enrollment).toBeVisible();
     await expect(
@@ -151,20 +166,46 @@ test.describe('Página Inicial (Home)', () => {
     await instagramPage.close();
   });
 
-  test('oferece consulta de categorias quando a categoria é inválida', async ({
+  test('valida a categoria de Matrículas e oferece consulta quando o valor é inválido', async ({
     page
   }) => {
-    await page.goto('/matriculas?categoria=desconhecida');
+    await page.goto('/matriculas?categoria=sub-11&origem=formacao');
     const enrollment = page.locator('#matricula');
-    await expect(enrollment.getByText(/Categoria de interesse/)).toHaveCount(0);
-    await enrollment
-      .getByRole('link', { name: 'Fale com a Aceffut pelo Instagram' })
-      .focus();
-    await page.keyboard.press('Tab');
     const categories = enrollment.getByRole('link', {
       name: 'Consultar categorias'
     });
+    const category = enrollment.getByText(
+      'Categoria de interesse: Sub-11 (10 e 11 anos)'
+    );
+    const message = enrollment.locator('.aceff-enrollment__message-text');
+    const navigate = (search: string) =>
+      page.evaluate((query) => {
+        history.pushState({}, '', `/matriculas${query}`);
+        dispatchEvent(new PopStateEvent('popstate'));
+      }, search);
+
+    await expect(category).toBeVisible();
+    await expect(message).toContainText(
+      'turmas da categoria Sub-11 (10 e 11 anos)'
+    );
+    for (const invalid of [
+      '?categoria=desconhecida',
+      '?categoria=',
+      '?categoria=SUB-11',
+      '?categoria=sub-11&categoria=sub-13',
+      '?categoria=sub-11&categoria=sub-11'
+    ]) {
+      await navigate(invalid);
+      await expect(category).toHaveCount(0);
+      await expect(message).toContainText('turmas de futsal');
+      await expect(categories).toBeVisible();
+      await navigate('?categoria=sub-11');
+      await expect(category).toBeVisible();
+    }
+    await navigate('?categoria=desconhecida');
+    await categories.focus();
     await expect(categories).toBeFocused();
+    await expect(categories).toHaveCSS('outline-style', 'solid');
     expect((await categories.boundingBox())?.height).toBeGreaterThanOrEqual(44);
     await page.keyboard.press('Enter');
     await expect(page).toHaveURL(/\/formacao#categorias$/);
@@ -179,22 +220,19 @@ test.describe('Página Inicial (Home)', () => {
     await page.goto('/matriculas');
     const enrollment = page.locator('#matricula');
     await expect(
+      page.getByRole('heading', { name: 'Matrículas', level: 1 })
+    ).toBeVisible();
+    await expect(
       enrollment.getByRole('heading', {
-        name: 'Envie uma mensagem pelo Instagram'
+        name: 'Mensagem pronta'
       })
     ).toBeVisible();
-    await expect(
-      enrollment.getByText('Abra o perfil da Aceffut e toque em Mensagem.', {
-        exact: false
-      })
-    ).toBeVisible();
-    await expect(
-      enrollment.getByText(
-        'Copie o texto, cole na conversa pelo Instagram e troque [idade] pela idade do atleta.'
-      )
-    ).toBeVisible();
+    await expect(enrollment.getByText(/substitua \[idade\]/)).toBeVisible();
     const copy = enrollment.getByRole('button', { name: 'Copiar mensagem' });
-    await copy.focus();
+    await enrollment
+      .getByRole('link', { name: 'Consultar categorias' })
+      .focus();
+    await page.keyboard.press('Tab');
     await expect(copy).toBeFocused();
     await copy.press('Enter');
 
@@ -204,8 +242,14 @@ test.describe('Página Inicial (Home)', () => {
     );
     const clipboard = await page.evaluate(() => navigator.clipboard.readText());
     expect(clipboard).toBe(
-      'Olá! Tenho interesse em matricular meu filho(a) na Aceffut. Ele(a) tem [idade] anos. Quais turmas estão disponíveis? Gostaria também de saber sobre a possibilidade de realizar uma aula experimental.'
+      'Olá! Gostaria de consultar as turmas de futsal para um atleta de [idade] anos. É possível agendar uma aula experimental?'
     );
+    await page.keyboard.press('Tab');
+    await expect(
+      enrollment.getByRole('link', {
+        name: 'Fale com a Aceffut pelo Instagram'
+      })
+    ).toBeFocused();
   });
 
   test('mantém a mensagem selecionável quando a cópia falha', async ({
@@ -227,37 +271,42 @@ test.describe('Página Inicial (Home)', () => {
       window.getSelection()?.toString()
     );
     expect(selection).toBe(
-      await enrollment.getByText(/^Olá! Tenho interesse/).textContent()
+      await enrollment.locator('.aceff-enrollment__message-text').textContent()
     );
   });
 
   test('deve expandir e recolher perguntas no FAQ', async ({ page }) => {
     await page.goto('/matriculas');
-    await page.locator('#faq').scrollIntoViewIfNeeded();
-
-    await expect(
-      page.getByRole('heading', { name: 'Não encontrou sua dúvida?', level: 3 })
-    ).toBeVisible();
-
-    const firstFaq = page.locator('#faq button').first();
-    await expect(firstFaq).toBeVisible();
-
-    await expect(firstFaq).toHaveAttribute('aria-expanded', 'true');
+    const faq = page.getByRole('region', { name: 'Perguntas Frequentes' });
+    const open = faq.locator('details[open]');
+    const firstFaq = faq.locator('summary').first();
+    await expect(open).toContainText('@aceffutfutsal');
+    await firstFaq.focus();
+    await expect(firstFaq).toHaveCSS('outline-style', 'solid');
     await firstFaq.press('Enter');
-    await expect(firstFaq).toHaveAttribute('aria-expanded', 'false');
+    await expect(open).toHaveCount(0);
     await firstFaq.press('Enter');
-    await expect(firstFaq).toHaveAttribute('aria-expanded', 'true');
+    await expect(open).toContainText('aula experimental');
 
-    await page
-      .locator('#faq')
-      .getByRole('link', { name: 'Ver opções de contato' })
-      .click();
-    await expect(page).toHaveURL(/\/matriculas#matricula$/);
-    await expect(
-      page
-        .locator('#matricula')
-        .getByRole('link', { name: 'Fale com a Aceffut pelo Instagram' })
-    ).toBeVisible();
+    await faq
+      .locator('summary')
+      .filter({ hasText: 'Onde acontecem os treinos?' })
+      .press('Enter');
+    await expect(open).toHaveCount(1);
+    await expect(open).toContainText('Av. Egydio Gerônymo Munaretto, 4000');
+    await expect(open).toContainText('R. Rui Barbosa, 1324');
+    await faq
+      .locator('summary')
+      .filter({ hasText: 'A partir de qual idade é possível matricular?' })
+      .press('Enter');
+    await expect(open).toContainText(
+      '5 a 17 anos, em 6 categorias do Sub-07 ao Sub-17'
+    );
+    await faq
+      .locator('summary')
+      .filter({ hasText: 'Quais são os valores das mensalidades e horários?' })
+      .press('Enter');
+    await expect(open).toContainText('Consulte horários, valores e vagas');
   });
 
   test('sincroniza os polos entre os painéis e os marcadores', async ({
@@ -291,6 +340,15 @@ test.describe('Página Inicial (Home)', () => {
     await expect(panorama.getByText(/CEP 85911-000/)).toBeVisible();
 
     const link = panorama.getByRole('link', { name: /traçar rota/i });
+    const incomarLink = incomar.getByRole('link', { name: /traçar rota/i });
+    await expect(incomarLink).toBeVisible();
+    const incomarRoute = new URL((await incomarLink.getAttribute('href'))!);
+    expect(incomarRoute.searchParams.get('destination')).toBe(
+      'R. Rui Barbosa, 1324 - Centro, Toledo - PR, 85900-040, Brasil'
+    );
+    expect(incomarRoute.searchParams.get('destination_place_id')).toBe(
+      'ChIJVVUFnoCV85QRyTsL0-02DHQ'
+    );
     await expect(link).toHaveAttribute('target', '_blank');
     await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     const route = new URL((await link.getAttribute('href'))!);
@@ -310,11 +368,7 @@ test.describe('Página Inicial (Home)', () => {
     await expect(incomar).toHaveAttribute('data-active', 'true');
     await expect(panorama).toHaveAttribute('data-active', 'false');
     await expect(secondMarker).toHaveAttribute('aria-pressed', 'true');
-    const incomarLink = incomar.getByRole('link', { name: /traçar rota/i });
-    const incomarRoute = new URL((await incomarLink.getAttribute('href'))!);
-    expect(incomarRoute.searchParams.get('destination')).toBe(
-      'R. Rui Barbosa, 1324 - Centro, Toledo - PR, 85900-040, Brasil'
-    );
+    await expect(incomarLink).toHaveAttribute('href', incomarRoute.href);
 
     await context.route('https://www.google.com/maps/dir/**', (route) =>
       route.fulfill({ body: 'Destino simulado' })
@@ -367,6 +421,45 @@ test.describe('Página Inicial (Home)', () => {
     await expect(location.getByText(/copiá-lo manualmente/)).toHaveAttribute(
       'role',
       'status'
+    );
+  });
+});
+
+test.describe('Jornada estática de Matrículas', () => {
+  test.use({ javaScriptEnabled: false });
+
+  test('abre Matrículas pela Home e entrega a mensagem, as rotas e o FAQ no HTML inicial', async ({
+    page
+  }) => {
+    await page.goto('/');
+    const poles = page.getByRole('region', {
+      name: 'Polos de treinamento em Toledo'
+    });
+    const action = poles.getByRole('link', {
+      name: 'Saiba como se matricular'
+    });
+    await action.focus();
+    await expect(action).toHaveCSS('outline-style', 'solid');
+    expect((await action.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    await action.press('Enter');
+
+    await expect(page).toHaveURL(/\/matriculas$/);
+    await expect(
+      page.getByRole('link', { name: 'Consultar categorias' })
+    ).toHaveAttribute('href', '/formacao#categorias');
+    await expect(
+      page.getByRole('link', { name: 'Fale com a Aceffut pelo Instagram' })
+    ).toHaveAttribute('href', 'https://www.instagram.com/aceffutfutsal/');
+    await expect(
+      page.locator('#localizacao').getByRole('link', { name: /Traçar rota/ })
+    ).toHaveCount(2);
+    const faq = page.getByRole('region', { name: 'Perguntas Frequentes' });
+    await faq
+      .locator('summary')
+      .filter({ hasText: 'Onde acontecem os treinos?' })
+      .press('Enter');
+    await expect(faq.locator('details[open]')).toContainText(
+      'Colégio Vicentino Incomar'
     );
   });
 });

@@ -79,8 +79,11 @@ export function getSitePages(data: SitePageData, search = '') {
     hasTeam: team.profiles.length > 0,
     hasGallery: gallery.full.length > 0
   });
-  const categoryId = new URLSearchParams(search).get('categoria');
-  const category = sportCategories.find(({ id }) => id === categoryId);
+  const categoryIds = new URLSearchParams(search).getAll('categoria');
+  const category =
+    categoryIds.length === 1
+      ? sportCategories.find(({ id }) => id === categoryIds[0])
+      : undefined;
   const galleryCover = gallery.home[0] ?? gallery.full[0];
   const pages = {
     '/': {
@@ -192,7 +195,10 @@ export function getSitePages(data: SitePageData, search = '') {
         'Conheça os polos de futsal em Toledo e entre em contato sobre turmas e aulas experimentais.',
       content: (
         <main id="main-content" tabIndex={-1} className="site-content">
-          <EnrollmentSection consultation={category && { category }} />
+          <EnrollmentSection
+            key={category?.id ?? 'matriculas'}
+            consultation={category && { category }}
+          />
           <LocationSection />
           <FAQSection />
         </main>

@@ -1,3 +1,6 @@
+import { sportCategories } from './categories';
+import { locationPoints } from './location';
+
 export interface FAQItem {
   id: string;
   question: string;
@@ -10,21 +13,21 @@ export const faqItems: FAQItem[] = [
     id: 'como-conhecer',
     question: 'Como faço para conhecer a escolinha da Aceffut?',
     answer:
-      'Use o canal indicado na seção de matrícula para conversar com a Aceffut e consultar a disponibilidade de aula experimental.',
+      'Envie uma mensagem direta para @aceffutfutsal no Instagram com a idade do atleta. A Aceffut orienta sobre a turma e informa se há aula experimental disponível.',
     category: 'Matrículas'
   },
   {
     id: 'onde-ocorrem-treinos',
-    question: 'Onde fica a Aceffut?',
-    answer:
-      'O endereço informado é Av. Egydio Gerônymo Munaretto, 4000, Jardim Panorama, Toledo (PR). Confirme com a coordenação o local da sua turma.',
+    question: 'Onde acontecem os treinos?',
+    answer: `A Aceffut tem dois polos em Toledo (PR): ${locationPoints
+      .map(({ title, street }) => `${title} (${street})`)
+      .join(' e ')}. Confirme o local da sua turma pelo Instagram.`,
     category: 'Treinos'
   },
   {
     id: 'faixa-etaria',
     question: 'A partir de qual idade é possível matricular?',
-    answer:
-      'Informe a idade do atleta à coordenação para confirmar quais turmas estão disponíveis.',
+    answer: `A formação atende atletas de 5 a 17 anos, em ${sportCategories.length} categorias do Sub-07 ao Sub-17. A Aceffut orienta sobre a categoria e confirma a disponibilidade de turma pelo Instagram.`,
     category: 'Matrículas'
   },
   {
@@ -45,7 +48,7 @@ export const faqItems: FAQItem[] = [
     id: 'valores-mensalidades',
     question: 'Quais são os valores das mensalidades e horários?',
     answer:
-      'A coordenação informa os horários, valores e vagas de cada turma pelo canal de atendimento.',
+      'Consulte horários, valores e vagas por mensagem direta no Instagram @aceffutfutsal. Informe a idade do atleta ou a categoria de interesse para a Aceffut orientar sobre a turma.',
     category: 'Matrículas'
   }
 ];

@@ -4,7 +4,9 @@
 id: DESIGN-035
 owner: EPMDEVTECH
 created: 2026-12-04
-status: in-review
+status: approved
+approved_at: 2026-12-04
+approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-035
 level: AA
 ```
