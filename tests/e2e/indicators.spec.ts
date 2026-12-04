@@ -3,6 +3,7 @@ import { expect, test } from '@playwright/test';
 const preview = process.env.ACEFF_PROTOTYPE === '1';
 const records = [
   {
+    id: 'criancas-atendidas-2025',
     title: 'Crianças atendidas',
     value: 'Mais de 850',
     period: '2025-12',
@@ -11,6 +12,7 @@ const records = [
       'https://www.toledo.pr.gov.br/noticias/gabinete/accefut-apresenta-trofeus-conquistados-e-avalia-acoes-na-temporada-2025'
   },
   {
+    id: 'inscritos-projeto-social-2024',
     title: 'Inscritos no projeto social de futsal',
     value: 'Mais de 150',
     period: '2024-06',
@@ -41,10 +43,12 @@ test('exibe os dois indicadores contextualizados somente na prévia', async ({
     const asset = await request.get(script!);
     expect(asset.ok()).toBe(true);
     const javascript = await asset.text();
-    for (const { value, source } of records) {
+    for (const { id, title, value, scope, source } of records) {
       expect(staticHtml).not.toContain(value);
       expect(staticHtml).not.toContain(source);
-      expect(javascript).not.toContain(source);
+      expect(javascript).not.toContain(id);
+      expect(javascript).not.toContain(title);
+      expect(javascript).not.toMatch(scope);
     }
     return;
   }

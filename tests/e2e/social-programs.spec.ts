@@ -56,7 +56,13 @@ test('aplica a elegibilidade em Sobre, na rota e no sitemap', async ({
     expect(asset.ok()).toBe(true);
     const javascript = await asset.text();
     const html = await response?.text();
-    for (const text of [route, programTitle, notice, records[0].source]) {
+    const previewOnly = [
+      route,
+      linkLabel,
+      notice,
+      ...records.map(({ sourceLabel }) => sourceLabel)
+    ];
+    for (const text of previewOnly) {
       expect(javascript).not.toContain(text);
       expect(html).not.toContain(text);
     }
