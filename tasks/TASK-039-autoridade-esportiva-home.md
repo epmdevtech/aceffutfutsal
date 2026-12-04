@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-039
 title: Conquistas e impacto social na Home
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-036
 profile: default
@@ -38,14 +38,13 @@ task: TASK-039
 spec: SPEC-036
 from: engenharia e design
 to: Elessandro / EPMDEVTECH
-state: parcial
+state: concluída
 ```
 
 | Item | Registro |
 | --- | --- |
-| Feito | Composição da T05 implementada na Home e validada em mobile e desktop nos dois builds. [Evidências](../reviews/REV-037-autoridade-esportiva-home.md) |
-| Pendente | Parecer G5 de design e código para a prévia. |
+| Feito | Composição da T05 implementada na Home em `66ee24e`, validada em mobile e desktop nos dois builds e aprovada no G5 por Elessandro / EPMDEVTECH. [Evidências e parecer](../reviews/REV-037-autoridade-esportiva-home.md) |
 | Decisões | Título estadual de 2025 no destaque, dois resultados na sequência e fotografia de comemoração identificada como acervo. Resumo social datado com o número de inscritos atribuído à fonte de junho de 2024. |
 | Dependências editoriais | Aceite dos registros para publicação, confirmação de dados atuais do projeto e de perfis reais. |
-| Próximo passo | Registrar o parecer G5 da implementação local. |
+| Próximo passo | Aguardar a solicitação da T06. |
 | Arquivos tocados | Composição da Home, seleção da página inicial, testes direcionados e documentação SDD. |

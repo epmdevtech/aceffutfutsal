@@ -4,7 +4,7 @@
 id: SPEC-036
 owner: EPMDEVTECH
 created: 2026-12-04
-status: approved
+status: verified
 approved_at: 2026-12-04
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-033
@@ -24,3 +24,7 @@ Complementar a Home no escopo da T05 conforme o [DESIGN-033](DESIGN-033-autorida
 | CA-05 | Playwright confere diferenças entre os builds, links, leitura sem JavaScript, foco visível e o layout entre 320 e 1920 px. A foto de acervo usa texto alternativo fiel e indicação de contexto. |
 
 Elessandro / EPMDEVTECH aprovou em 2026-12-04 o discovery, o design e a SPEC para o recorte da prévia. A publicação dos resultados e dos registros sociais depende de aceite editorial. [TASK-039](../tasks/TASK-039-autoridade-esportiva-home.md)
+
+## Verificação de 2026-12-04
+
+Critérios CA-01 a CA-05 verificados em `66ee24e`. Elessandro / EPMDEVTECH aprovou o G5 para a prévia local. [Parecer G5](../reviews/REV-037-autoridade-esportiva-home.md#parecer-g5)

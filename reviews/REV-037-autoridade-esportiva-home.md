@@ -5,8 +5,11 @@ id: REV-037
 task: TASK-039
 spec: SPEC-036
 type: [design, code]
-status: pending
+status: approved
 date: 2026-12-04
+reviewer: Elessandro / EPMDEVTECH
+scope: prévia local
+commit: 66ee24e
 ```
 
 | Critério | Evidência |
@@ -23,4 +26,4 @@ date: 2026-12-04
 
 ## Parecer G5
 
-Pendente de aprovação humana de design e código para a entrega local da prévia.
+Elessandro / EPMDEVTECH aprovou o design e o código da prévia local em 2026-12-04, com base nas evidências da REV-037 para `66ee24e`. O aceite cobre o recorte de prévia definido pela SPEC-036.
