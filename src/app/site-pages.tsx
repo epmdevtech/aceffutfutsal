@@ -89,8 +89,12 @@ export function getSitePages(data: SitePageData, search = '') {
         'Conheça a Aceffut em Toledo, veja fotos e notícias e saiba como consultar as turmas de futsal.',
       content: (
         <HomePage
+          achievements={achievements}
           featuredPost={posts[0]?.frontmatter}
-          hasAchievements={hasAchievements}
+          socialProgram={socialProgram}
+          sportsPhoto={gallery.full.find(
+            ({ id }) => id === 'comemoracao-atleta'
+          )}
         />
       )
     },
