@@ -61,7 +61,7 @@ export const BlogListPage: React.FC<{
                 placeholder="Buscar por título, texto ou assunto"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-4 py-2.5 rounded-panel bg-background border border-field text-foreground placeholder-muted text-sm"
+                className="min-h-11 w-full pl-10 pr-4 py-2.5 rounded-panel bg-background border border-field text-foreground placeholder-muted text-sm"
               />
             </div>
 
@@ -87,7 +87,7 @@ export const BlogListPage: React.FC<{
               type="button"
               aria-pressed={selectedCategory === 'Todas'}
               onClick={() => setSelectedCategory('Todas')}
-              className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
+              className={`min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
                 selectedCategory === 'Todas'
                   ? 'border border-primary bg-primary text-primary-foreground hover:bg-deep'
                   : 'border border-field bg-background text-foreground hover:bg-accent-soft'
@@ -102,7 +102,7 @@ export const BlogListPage: React.FC<{
                 type="button"
                 aria-pressed={selectedCategory === cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
+                className={`min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
                   selectedCategory === cat
                     ? 'border border-primary bg-primary text-primary-foreground hover:bg-deep'
                     : 'border border-field bg-background text-foreground hover:bg-accent-soft'
@@ -128,7 +128,7 @@ export const BlogListPage: React.FC<{
                 setSearchQuery('');
                 setSelectedCategory('Todas');
               }}
-              className="mt-4 px-4 py-2 rounded-lg bg-accent-soft text-accent text-xs font-bold uppercase hover:bg-accent-soft"
+              className="mt-4 min-h-11 px-4 py-2 rounded-lg bg-accent-soft text-accent text-xs font-bold uppercase hover:bg-accent-soft"
             >
               Limpar filtros
             </button>

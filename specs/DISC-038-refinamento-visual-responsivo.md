@@ -4,7 +4,9 @@
 id: DISC-038
 owner: EPMDEVTECH
 created: 2026-12-04
-status: in-review
+status: approved
+approved_at: 2026-12-04
+approvers: [Elessandro / EPMDEVTECH]
 ```
 
 Linha de base `6a1d22d`, nos builds público e `prototype`, a 390, 768 e 1440 px. A inspeção cobriu a Home, Sobre, Formação, Notícias, Galeria, Apoiadores e Matrículas. Conferiu ordem visual, respiros, grades, contraste, títulos, áreas de interação, proporções das imagens e controles globais. [Capturas e medições](../.sdd/ux-refinement-v2/evidencias/t10/antes/)

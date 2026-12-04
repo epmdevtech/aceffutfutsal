@@ -21,7 +21,7 @@ function NewsArticle({
     <article
       className={
         showCover
-          ? 'grid items-center gap-4 sm:grid-cols-[minmax(0,12rem)_1fr] sm:gap-7'
+          ? 'grid items-center gap-4 min-[22.5rem]:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:grid-cols-[minmax(0,12rem)_minmax(0,1fr)] sm:gap-x-7 sm:gap-y-2'
           : undefined
       }
     >
@@ -36,13 +36,17 @@ function NewsArticle({
             coverPhoto &&
             `${coverPhoto.thumbnailSmall} 320w, ${coverPhoto.thumbnail} ${coverPhoto.thumbnailWidth}w, ${coverPhoto.src} ${coverPhoto.width}w`
           }
-          sizes={coverPhoto ? '(min-width: 640px) 12rem, 13rem' : undefined}
+          sizes={
+            coverPhoto
+              ? '(min-width: 640px) 12rem, (min-width: 360px) calc(40vw - 1.6rem), 13rem'
+              : undefined
+          }
           loading="lazy"
           decoding="async"
-          className="block h-auto max-h-64 w-auto max-w-full"
+          className="block h-auto max-h-64 w-auto max-w-full object-contain sm:row-span-2"
         />
       )}
-      <div>
+      <div className={showCover ? 'sm:self-end' : undefined}>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted">
           {date && <time dateTime={date}>{formatDate(date)}</time>}
           {post.status === 'review' && <EditorialReviewNotice />}
@@ -50,7 +54,7 @@ function NewsArticle({
         <h3
           className={
             featured
-              ? 'font-[family-name:var(--font-display)] text-3xl leading-tight font-bold sm:text-4xl'
+              ? `font-[family-name:var(--font-display)] ${showCover ? 'text-2xl' : 'text-3xl'} leading-tight font-bold sm:text-4xl`
               : 'text-lg leading-snug font-bold'
           }
         >
@@ -61,12 +65,14 @@ function NewsArticle({
             {post.title}
           </a>
         </h3>
-        {featured && (
-          <p className="mt-2 max-w-prose leading-relaxed text-foreground">
-            {post.description}
-          </p>
-        )}
       </div>
+      {featured && (
+        <p
+          className={`max-w-prose leading-relaxed text-foreground ${showCover ? 'min-[22.5rem]:col-span-2 sm:col-span-1 sm:self-start' : 'mt-2'}`}
+        >
+          {post.description}
+        </p>
+      )}
     </article>
   );
 }

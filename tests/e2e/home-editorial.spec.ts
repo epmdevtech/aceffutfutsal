@@ -18,6 +18,79 @@ const newsDestinations = [
   pressPath
 ];
 
+test('preserva a proporção e aproxima capa e título da notícia principal', async ({
+  page
+}) => {
+  test.skip(preview, 'Capa do destaque fotográfico do build público');
+  await page.goto('/');
+  const news = page.getByRole('region', { name: 'Notícias da Aceffut' });
+  const story = news.getByRole('article').first();
+  const cover = story.getByRole('img');
+  await cover.scrollIntoViewIfNeeded();
+  await expect
+    .poll(() => cover.evaluate((image: HTMLImageElement) => image.naturalWidth))
+    .toBeGreaterThan(0);
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
+
+  for (const width of [320, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    const frame = await cover.boundingBox();
+    const title = await story.getByRole('heading').boundingBox();
+    const summary = await story.getByText(latest.description).boundingBox();
+    expect(frame).not.toBeNull();
+    expect(title).not.toBeNull();
+    expect(summary).not.toBeNull();
+    if (!frame || !title || !summary) continue;
+
+    const naturalRatio = await cover.evaluate(
+      (image: HTMLImageElement) => image.naturalWidth / image.naturalHeight
+    );
+    expect(Math.abs(frame.width / frame.height - naturalRatio)).toBeLessThan(
+      0.02
+    );
+
+    if (width === 320) {
+      expect(title.y).toBeGreaterThanOrEqual(frame.y + frame.height);
+    } else {
+      expect(title.x).toBeGreaterThanOrEqual(frame.x + frame.width);
+      expect(title.y).toBeLessThan(frame.y + frame.height);
+    }
+    if (width === 390) {
+      expect(summary.y).toBeGreaterThanOrEqual(frame.y + frame.height);
+      expect(summary.x).toBeCloseTo(frame.x);
+    }
+    if (width >= 768) expect(summary.x).toBeCloseTo(title.x);
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth)
+    ).toBe(width);
+  }
+});
+
+test('mantém o identificador esportivo inteiro a 768 px', async ({ page }) => {
+  test.skip(!hasAchievements, 'Destaque de Conquistas no catálogo elegível');
+  await page.setViewportSize({ width: 768, height: 900 });
+  await page.goto('/');
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
+  const sports = page.getByRole('region', { name: 'Conquistas da Aceffut' });
+  const heading = sports.getByRole('heading', { level: 3 });
+  await expect(heading).toHaveText('Campeã Sub-12');
+  await expect
+    .poll(() =>
+      heading.evaluate((title) =>
+        Math.abs(
+          title.getBoundingClientRect().height -
+            parseFloat(getComputedStyle(title).lineHeight)
+        )
+      )
+    )
+    .toBeLessThan(1);
+  await expect(
+    sports.getByRole('img', {
+      name: 'Dois atletas da Aceffut comemoram na quadra'
+    })
+  ).toBeVisible();
+});
+
 test('mostra o mesmo destaque e os mesmos destinos na Home ao navegar pelo React', async ({
   page,
   request

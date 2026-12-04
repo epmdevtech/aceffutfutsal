@@ -4,10 +4,13 @@
 id: SPEC-041
 owner: EPMDEVTECH
 created: 2026-12-04
-status: in-review
+status: approved
+approved_at: 2026-12-04
+approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-038
 design: DESIGN-038
 adrs: [ADR-0002]
+tasks: [TASK-044]
 ```
 
 Aplicar o [DESIGN-038](DESIGN-038-refinamento-visual-responsivo.md) a partir da linha de base `6a1d22d`. As correções derivam dos três achados documentados no [DISC-038](DISC-038-refinamento-visual-responsivo.md). A T10 usa o design system atual, o acervo autorizado e as condições vigentes de publicação.

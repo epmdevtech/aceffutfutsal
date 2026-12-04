@@ -1,6 +1,33 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Blog e Notícias Estáticas', () => {
+  test('mantém busca, categorias e limpeza com alvos de 44 px', async ({
+    page
+  }) => {
+    await page.goto('/noticias');
+    const main = page.getByRole('main');
+    const search = main.getByRole('searchbox', { name: 'Pesquisar notícias' });
+    const categories = main.locator('button[aria-pressed]');
+    await expect(categories.first()).toBeVisible();
+    const targets = [search, ...(await categories.all())];
+
+    for (const width of [390, 768, 1440]) {
+      await page.setViewportSize({ width, height: 900 });
+      for (const target of targets) {
+        expect((await target.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+      }
+    }
+
+    await search.focus();
+    await page.keyboard.press('Tab');
+    await expect(categories.first()).toBeFocused();
+    await expect(categories.first()).toHaveCSS('outline-style', 'solid');
+    await search.fill('consulta visual sem publicações');
+    const clear = main.getByRole('button', { name: 'Limpar filtros' });
+    await expect(clear).toBeVisible();
+    expect((await clear.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+  });
+
   test('abre a matéria pelo título e retorna pela trilha sem duplicar ações', async ({
     page
   }) => {

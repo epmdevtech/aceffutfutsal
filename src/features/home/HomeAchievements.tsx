@@ -36,10 +36,9 @@ export function HomeAchievements({
             </div>
           )}
           <div className="mt-5 border-l-4 border-[var(--hero-gold)] pl-4">
-            <h3 className="font-[family-name:var(--font-display)] text-4xl leading-none font-bold text-primary sm:text-6xl">
-              {featured.place === 1
-                ? `Campeã Sub-${featured.category}`
-                : `${featured.place}º lugar · Sub-${featured.category}`}
+            <h3 className="font-[family-name:var(--font-display)] text-4xl leading-none font-bold text-primary sm:text-5xl lg:text-6xl">
+              {featured.place === 1 ? 'Campeã ' : `${featured.place}º lugar · `}
+              <span className="whitespace-nowrap">Sub-{featured.category}</span>
             </h3>
             <p className="mt-2 font-semibold text-foreground">
               {featured.competition} · {featured.season}
