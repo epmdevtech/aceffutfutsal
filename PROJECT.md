@@ -131,6 +131,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-031](specs/SPEC-031-destinos-editoriais-da-home.md) | Destinos editoriais da Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
 | [SPEC-032](specs/SPEC-032-regressao-integrada.md) | Regressão integrada dos builds locais | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
 | [SPEC-033](specs/SPEC-033-preparacao-candidato-release.md) | Preparação do candidato público a release | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
+| [SPEC-034](specs/SPEC-034-ctas-navegacao.md) | CTAs e navegação | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -174,6 +175,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-034](tasks/TASK-034-destinos-editoriais-da-home.md) | SPEC-031 | Destinos editoriais da Home | `done` |
 | [TASK-035](tasks/TASK-035-regressao-integrada.md) | SPEC-032 | Regressão integrada dos builds locais | `done` |
 | [TASK-036](tasks/TASK-036-preparacao-candidato-release.md) | SPEC-033 | Preparação do candidato público a release | `done` |
+| [TASK-037](tasks/TASK-037-ctas-navegacao.md) | SPEC-034 | CTAs e navegação | `in-progress`, revisão G5 pendente |
 
 ### 5.3 ADRs
 
@@ -221,6 +223,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-032](reviews/REV-032-destinos-editoriais-da-home.md) | TASK-034 / SPEC-031 | design + código | aprovado para o recorte local |
 | [REV-033](reviews/REV-033-regressao-integrada.md) | TASK-035 / SPEC-032 | código + QA | aprovado para a entrega local |
 | [REV-034](reviews/REV-034-preparacao-candidato-release.md) | TASK-036 / SPEC-033 | documentação + QA | aprovado para a preparação documental |
+| [REV-035](reviews/REV-035-ctas-navegacao.md) | TASK-037 / SPEC-034 | design + código | aguarda parecer G5 |
 
 ---
 
@@ -279,7 +282,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 11 | Autorização da fotografia e confirmação da faixa etária e das categorias de formação do Hero | Médio | Elessandro confirmou em 2026-12-03 a autorização da Aceffut para a fotografia e a publicação dos dados de 5 a 17 anos e das seis categorias do Sub-07 ao Sub-17. [REV-011](reviews/REV-011-hero-navegacao.md) | Aceffut / EPMDEVTECH | resolvido |
 | 12 | Direitos de uso das três fotos na página Sobre | Médio | Elessandro confirmou a autorização da Aceffut para a composição pública em 2026-12-03. [REV-012](reviews/REV-012-sobre-aceff.md) | Aceffut / EPMDEVTECH | resolvido |
 | 13 | A seção pública de equipe depende de perfis e retratos oficiais autorizados | Médio | Validar o catálogo com a diretoria. A demonstração está restrita à prévia combinada. | Aceffut / EPMDEVTECH | aberto |
-| 14 | A Aceffut precisa confirmar o canal público de patrocínio | Médio | Revisar o fluxo no Instagram na prévia e confirmar quem recebe propostas de apoio. [SPEC-028](specs/SPEC-028-contato-de-patrocinio.md) | Aceffut / EPMDEVTECH | aberto |
+| 14 | Canal público de primeiro contato para patrocínio | Médio | Instagram institucional aprovado para encaminhar interessados ao responsável pelos apoios. [SPEC-034](specs/SPEC-034-ctas-navegacao.md) | Aceffut / EPMDEVTECH | resolvido |
 | 15 | O acervo de Transparência depende do aceite público e dos documentos institucionais autorizados | Médio | Validar as três referências da prévia e indicar as versões de estatuto, instrumentos, relatórios e prestações aptas à publicação. [SPEC-029](specs/SPEC-029-transparencia.md) | Aceffut / EPMDEVTECH | aberto |
 | 16 | A versão servida pela Vercel no domínio canônico expõe os perfis demonstrativos da equipe | Alto | Preparar a publicação do candidato já validado em `develop` e repetir a verificação no Worker. [TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) | EPMDEVTECH | aberto |
 
@@ -365,6 +368,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-03 | TASK-020 conferida no domínio público e no Worker local. O candidato passou no emulador e a verificação após publicação permanece pendente | [TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
 
 ---
+| 2026-12-04 | CTA comercial de Apoiadores, links de Notícias e atalho do FAQ atualizados e validados localmente. G5 em aberto | [REV-035](reviews/REV-035-ctas-navegacao.md) |
 
 ## Como atualizar este arquivo
 

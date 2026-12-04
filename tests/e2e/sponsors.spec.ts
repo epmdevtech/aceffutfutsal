@@ -76,27 +76,22 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
       )
       .toEqual([logo.width, logo.height]);
   }
-  const cta = section.getByRole('link', { name: 'Seja um apoiador' });
-  await expect(section.getByRole('link', { name: sponsorLink })).toHaveCount(0);
-  expect(rawHtml).not.toContain(sponsorLink);
-  expect(publicJavaScript).not.toContain(sponsorLink);
-  await expect(cta).toHaveAttribute('href', '/matriculas');
+  const cta = section.getByRole('link', { name: sponsorLink });
+  await expect(cta).toHaveAttribute('href', sponsorInstagram);
+  await expect(section.locator('a[href="/matriculas"]')).toHaveCount(0);
   await expect(cta).toHaveCSS('background-color', 'rgb(112, 12, 18)');
   await expect(cta.locator('svg, img')).toHaveCount(0);
   await page.keyboard.press('Tab');
   await cta.focus();
   await expect(cta).toBeFocused();
   await expect(cta).toHaveCSS('outline-style', 'solid');
-  await page.keyboard.press('Enter');
-  await expect(page).toHaveURL(/\/matriculas$/);
   expect(failures).toEqual([]);
 });
 
-test('abre o contato de patrocínio por teclado em uma aba protegida @prototype', async ({
+test('abre o contato de patrocínio por teclado em uma aba protegida', async ({
   context,
   page
 }) => {
-  test.skip(!prototype, 'Exclusivo da prévia combinada');
   await context.route(sponsorInstagram, (route) =>
     route.fulfill({ body: 'Perfil do Instagram simulado' })
   );
@@ -141,10 +136,9 @@ test('abre o contato de patrocínio por teclado em uma aba protegida @prototype'
 test.describe('Contato de patrocínio sem JavaScript', () => {
   test.use({ javaScriptEnabled: false });
 
-  test('entrega a orientação e o link no HTML de Apoiadores @prototype', async ({
+  test('entrega a orientação e o link no HTML de Apoiadores', async ({
     page
   }) => {
-    test.skip(!prototype, 'Exclusivo da prévia combinada');
     await page.goto('/apoiadores#patrocinio');
     const inquiry = page.locator('#patrocinio');
     await expect(inquiry.getByText('Abre em nova aba')).toBeVisible();

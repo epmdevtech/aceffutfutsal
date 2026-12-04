@@ -53,7 +53,12 @@ export const BlogCard: React.FC<BlogCardProps> = ({
           <Heading
             className={`font-black text-foreground group-hover:text-accent-hover transition-colors leading-snug ${featured ? 'text-2xl sm:text-3xl' : 'text-lg'}`}
           >
-            <a href={`/noticias/${frontmatter.slug}`}>{frontmatter.title}</a>
+            <a
+              href={`/noticias/${frontmatter.slug}`}
+              className="underline underline-offset-4"
+            >
+              {frontmatter.title}
+            </a>
           </Heading>
 
           <p className="mt-3 text-xs sm:text-sm text-muted leading-relaxed line-clamp-3">
@@ -61,14 +66,8 @@ export const BlogCard: React.FC<BlogCardProps> = ({
           </p>
         </div>
 
-        <div className="mt-6 pt-4 border-t border-line flex items-center justify-between">
-          <span className="text-xs text-muted">Por {frontmatter.author}</span>
-          <a
-            href={`/noticias/${frontmatter.slug}`}
-            className="text-sm font-semibold text-accent underline underline-offset-4"
-          >
-            <span>Ler notícia</span>
-          </a>
+        <div className="mt-6 border-t border-line pt-4 text-xs text-muted">
+          Por {frontmatter.author}
         </div>
       </div>
     </article>

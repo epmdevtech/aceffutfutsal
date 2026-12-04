@@ -19,7 +19,6 @@ import { getHistoryPresentation } from './src/data/history';
 import { getIndicatorPresentation } from './src/data/indicators';
 import { getAchievementsPresentation } from './src/data/achievements';
 import { getSocialProgram } from './src/data/social-program';
-import { getSponsorInquiry } from './src/data/sponsor-inquiry';
 import { getTrajectoryDemo } from './src/data/trajectory-demo';
 import { getTransparency } from './src/data/transparency';
 import { getSitePosts } from './scripts/post-content';
@@ -33,9 +32,6 @@ export default defineConfig(({ mode }) => ({
       getAchievementsPresentation(mode === PROTOTYPE_MODE)
     ),
     __SPONSOR_WALL__: JSON.stringify(getSponsorWall(mode)),
-    __SPONSOR_INQUIRY__: JSON.stringify(
-      getSponsorInquiry(mode === PROTOTYPE_MODE)
-    ),
     __GALLERY__: JSON.stringify(getGallery(mode)),
     __FORMATION_MEDIA__: JSON.stringify(getFormationMedia(mode)),
     __HISTORY_PRESENTATION__: JSON.stringify(

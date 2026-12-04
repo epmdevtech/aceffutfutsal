@@ -64,12 +64,7 @@ test.describe('Página Inicial (Home)', () => {
     await page.goto('/apoiadores');
     await expect(page.locator('#patrocinadores')).toBeVisible();
     await expect(
-      page.getByRole('link', {
-        name:
-          process.env.ACEFF_PROTOTYPE === '1'
-            ? 'Fale sobre patrocínio no Instagram'
-            : 'Seja um apoiador'
-      })
+      page.getByRole('link', { name: 'Fale sobre patrocínio no Instagram' })
     ).toBeVisible();
 
     await page.goto('/');
@@ -232,6 +227,17 @@ test.describe('Página Inicial (Home)', () => {
     await expect(firstFaq).toHaveAttribute('aria-expanded', 'false');
     await firstFaq.press('Enter');
     await expect(firstFaq).toHaveAttribute('aria-expanded', 'true');
+
+    await page
+      .locator('#faq')
+      .getByRole('link', { name: 'Ver opções de contato' })
+      .click();
+    await expect(page).toHaveURL(/\/matriculas#matricula$/);
+    await expect(
+      page
+        .locator('#matricula')
+        .getByRole('link', { name: 'Fale com a Aceffut pelo Instagram' })
+    ).toBeVisible();
   });
 
   test('sincroniza os polos entre os painéis e os marcadores', async ({

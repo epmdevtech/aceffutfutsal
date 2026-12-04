@@ -1,6 +1,34 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Blog e Notícias Estáticas', () => {
+  test('abre a matéria pelo título e retorna pela trilha sem duplicar ações', async ({
+    page
+  }) => {
+    const post = '/noticias/metodologia-iniciacao-ao-rendimento';
+    await page.goto('/noticias');
+    await expect(page.getByRole('searchbox')).toBeVisible();
+
+    const articleLinks = page.locator(`main article a[href="${post}"]`);
+    await expect(articleLinks).toHaveCount(1);
+    await page
+      .getByRole('link', {
+        name: 'Da iniciação ao rendimento no futsal de base'
+      })
+      .click();
+    await expect(page).toHaveURL(new RegExp(`${post}$`));
+    await expect(
+      page.getByRole('button', { name: 'Copiar link da notícia' })
+    ).toBeVisible();
+
+    const main = page.getByRole('main');
+    await expect(main.locator('a[href="/noticias"]')).toHaveCount(1);
+    await main
+      .getByRole('navigation', { name: 'Breadcrumb' })
+      .getByRole('link', { name: 'Notícias' })
+      .click();
+    await expect(page).toHaveURL(/\/noticias$/);
+  });
+
   test('deve listar notícias e permitir filtro de pesquisa', async ({
     page
   }) => {

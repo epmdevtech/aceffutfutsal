@@ -9,7 +9,6 @@ import { getHistoryPresentation } from '../src/data/history';
 import { getIndicatorPresentation } from '../src/data/indicators';
 import { publishedPosts } from '../src/data/posts';
 import { getSocialProgram } from '../src/data/social-program';
-import { getSponsorInquiry } from '../src/data/sponsor-inquiry';
 import { getTeamPresentation } from '../src/data/team';
 import { getTrajectoryDemo } from '../src/data/trajectory-demo';
 import { getTransparency } from '../src/data/transparency';
@@ -122,7 +121,6 @@ function generateStaticPages(): void {
     posts: sitePosts,
     socialProgram: getSocialProgram(mode === PROTOTYPE_MODE),
     sponsors: sponsorWall,
-    sponsorInquiry: getSponsorInquiry(mode === PROTOTYPE_MODE),
     team,
     trajectoryDemo: getTrajectoryDemo(mode === PROTOTYPE_MODE),
     transparency: getTransparency(mode === PROTOTYPE_MODE)
@@ -173,7 +171,7 @@ function generateStaticPages(): void {
               return `
             <article class="p-6 rounded-panel bg-surface border border-line">
               <span class="text-xs font-semibold text-accent">${escapeHtml(frontmatter.category)}</span>
-              <h2 class="mt-2 text-xl font-bold"><a href="/noticias/${frontmatter.slug}">${escapeHtml(frontmatter.title)}</a></h2>
+              <h2 class="mt-2 text-xl font-bold"><a class="underline underline-offset-4" href="/noticias/${frontmatter.slug}">${escapeHtml(frontmatter.title)}</a></h2>
               <p class="mt-2 text-sm text-muted">${escapeHtml(frontmatter.description)}</p>
               <time class="mt-4 block text-xs text-muted">${formatDate(frontmatter.publishedAt)}</time>
             </article>

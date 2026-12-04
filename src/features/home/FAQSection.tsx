@@ -74,7 +74,7 @@ export const FAQSection: React.FC = () => {
             href="#matricula"
             className="action-secondary shrink-0 px-5 py-2 text-sm"
           >
-            <span>Fale com a Aceffut</span>
+            <span>Ver opções de contato</span>
           </a>
         </div>
       </div>

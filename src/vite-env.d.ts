@@ -10,8 +10,6 @@ interface ImportMeta {
 }
 
 declare const __SPONSOR_WALL__: import('./content/schemas/sponsors').SponsorWall;
-declare const __SPONSOR_INQUIRY__:
-  import('./data/sponsor-inquiry').SponsorInquiry | null;
 declare const __ACHIEVEMENTS_PRESENTATION__: import('./data/achievements').AchievementsPresentation;
 declare const __EDITORIAL_POSTS__:
   import('./content/schemas/post').Post[] | null;

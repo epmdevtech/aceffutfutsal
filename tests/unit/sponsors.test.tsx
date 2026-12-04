@@ -156,7 +156,7 @@ describe('mural de apoiadores', () => {
       screen.queryByText(/empresas e instituições que incentivam/i)
     ).not.toBeInTheDocument();
     expect(
-      screen.getByRole('link', { name: 'Seja um apoiador' })
-    ).toHaveAttribute('href', '/matriculas');
+      screen.getByRole('link', { name: 'Fale sobre patrocínio no Instagram' })
+    ).toHaveAttribute('href', 'https://www.instagram.com/aceffutfutsal/');
   });
 });

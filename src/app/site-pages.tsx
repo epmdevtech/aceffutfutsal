@@ -8,7 +8,6 @@ import type { IndicatorPresentation } from '../data/indicators';
 import { institutionalPhotos } from '../data/photo-frames';
 import { publishedPosts } from '../data/posts';
 import type { SocialProgram } from '../data/social-program';
-import type { SponsorInquiry } from '../data/sponsor-inquiry';
 import type { TeamPresentation } from '../data/team';
 import type { TrajectoryDemo } from '../data/trajectory-demo';
 import type { Transparency } from '../data/transparency';
@@ -38,7 +37,6 @@ export type SitePageData = {
   posts: readonly Post[];
   socialProgram: SocialProgram | null;
   sponsors: SponsorWall;
-  sponsorInquiry: SponsorInquiry | null;
   team: TeamPresentation;
   trajectoryDemo: TrajectoryDemo | null;
   transparency: Transparency | null;
@@ -53,7 +51,6 @@ export const browserPageData = () => ({
   posts: __EDITORIAL_POSTS__ ?? publishedPosts,
   socialProgram: __SOCIAL_PROGRAM__,
   sponsors: __SPONSOR_WALL__,
-  sponsorInquiry: __SPONSOR_INQUIRY__,
   team: __TEAM_PRESENTATION__,
   trajectoryDemo: __TRAJECTORY_DEMO__,
   transparency: __TRANSPARENCY__
@@ -69,7 +66,6 @@ export function getSitePages(data: SitePageData, search = '') {
     posts,
     socialProgram,
     sponsors,
-    sponsorInquiry,
     team,
     trajectoryDemo,
     transparency
@@ -180,11 +176,7 @@ export function getSitePages(data: SitePageData, search = '') {
         'Conheça as marcas que apoiam a formação no futsal em Toledo e saiba como ajudar.',
       content: (
         <main id="main-content" tabIndex={-1} className="site-content">
-          <SponsorsSection
-            wall={sponsors}
-            inquiry={sponsorInquiry}
-            pageHeading
-          />
+          <SponsorsSection wall={sponsors} pageHeading />
         </main>
       )
     },

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { SponsorTile, SponsorWall } from '../../content/schemas/sponsors';
-import type { SponsorInquiry } from '../../data/sponsor-inquiry';
+import { sponsorInquiry } from '../../data/sponsor-inquiry';
 
 function SponsorLogo({ brand }: { brand: SponsorTile }) {
   const [failedSource, setFailedSource] = useState<string>();
@@ -62,11 +62,9 @@ function SponsorRow({
 
 export function SponsorsSection({
   wall,
-  inquiry,
   pageHeading = false
 }: {
   wall: SponsorWall;
-  inquiry?: SponsorInquiry | null;
   pageHeading?: boolean;
 }) {
   const Heading = pageHeading ? 'h1' : 'h2';
@@ -128,30 +126,27 @@ export function SponsorsSection({
         </div>
 
         <div
-          id={inquiry ? 'patrocinio' : undefined}
+          id="patrocinio"
           className="mx-auto mt-16 max-w-xl scroll-mt-24 sm:mt-20"
         >
           <SupportingHeading className="text-xl font-bold tracking-tight text-foreground sm:text-2xl">
-            {inquiry?.heading ?? 'Sua marca também pode apoiar o futsal.'}
+            {sponsorInquiry.heading}
           </SupportingHeading>
           <p className="mt-3 leading-relaxed text-muted">
-            {inquiry?.instructions ??
-              'Apoie a formação esportiva e aproxime sua empresa da comunidade do futsal de Toledo.'}
+            {sponsorInquiry.instructions}
           </p>
           <a
-            href={inquiry?.url ?? '/matriculas'}
-            target={inquiry ? '_blank' : undefined}
-            rel={inquiry ? 'noopener noreferrer' : undefined}
-            aria-describedby={inquiry ? 'patrocinio-nova-aba' : undefined}
+            href={sponsorInquiry.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-describedby="patrocinio-nova-aba"
             className="action-primary mt-6 px-6 py-3 text-sm uppercase"
           >
-            {inquiry?.label ?? 'Seja um apoiador'}
+            {sponsorInquiry.label}
           </a>
-          {inquiry && (
-            <p id="patrocinio-nova-aba" className="mt-2 text-sm text-muted">
-              Abre em nova aba
-            </p>
-          )}
+          <p id="patrocinio-nova-aba" className="mt-2 text-sm text-muted">
+            Abre em nova aba
+          </p>
         </div>
       </div>
     </section>
