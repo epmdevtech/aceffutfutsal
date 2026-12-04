@@ -70,10 +70,14 @@ test('mantém o bloco e as chamadas do Hero legíveis nas larguras extremas', as
 }) => {
   await page.goto('/');
   const section = page.getByRole('region', { name: 'Notícias da Aceffut' });
+  const institutional = page.getByRole('region', {
+    name: 'Futsal que aproxima atletas e famílias'
+  });
   for (const width of [320, 1920]) {
     await page.setViewportSize({ width, height: 900 });
     await expect(section).toBeVisible();
-    await expect(page.locator('#hero').getByRole('link')).toHaveCount(2);
+    await expect(institutional).toBeVisible();
+    await expect(page.locator('#hero').getByRole('link')).toHaveCount(1);
     const documentWidth = await page.evaluate(
       () => document.documentElement.scrollWidth
     );
@@ -84,15 +88,59 @@ test('mantém o bloco e as chamadas do Hero legíveis nas larguras extremas', as
 test.describe('destinos com JavaScript desativado', () => {
   test.use({ javaScriptEnabled: false });
 
+  test('apresenta indicadores confirmados e uma introdução própria à Aceffut', async ({
+    page
+  }) => {
+    await page.goto('/');
+    const highlights = page.locator('.hero-strip');
+    await expect(highlights.locator('dt')).toHaveText(['5–17', '6']);
+    await expect(highlights.locator('dd')).toHaveText(
+      ['anos de idade atendidos', 'categorias por idade, do Sub-07 ao Sub-17'],
+      { useInnerText: true }
+    );
+    await expect(page.locator('#hero .hero__lead')).toContainText('Toledo');
+
+    const summary = page.getByRole('region', {
+      name: 'Futsal que aproxima atletas e famílias'
+    });
+    await expect(summary).toContainText(
+      'fases de iniciação, desenvolvimento e rendimento'
+    );
+    const image = summary.getByRole('img', { name: /Atletas e famílias/ });
+    await expect(image).toHaveAttribute(
+      'src',
+      '/images/institutional/familia-aceffut.webp'
+    );
+    const aboutLink = summary.getByRole('link', { name: 'Conheça a Aceffut' });
+    await expect(
+      page.getByRole('main').locator('a[href="/sobre"]')
+    ).toHaveCount(1);
+    const summaryText = await summary.locator('p').allTextContents();
+
+    await aboutLink.press('Enter');
+    await expect(page).toHaveURL(/\/sobre$/);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(
+      /Sobre a Aceffut/
+    );
+    const aboutText = await page
+      .getByRole('main')
+      .locator('p')
+      .allTextContents();
+    const normalize = (value: string) => value.trim().replace(/\s+/g, ' ');
+    for (const paragraph of summaryText) {
+      expect(aboutText.map(normalize)).not.toContain(normalize(paragraph));
+    }
+  });
+
   test('permite alcançar os links do bloco com Tab e abrir cada destino', async ({
     page
   }) => {
     await page.goto('/');
-    const heroLink = page.getByRole('link', { name: 'Conheça a Aceffut' });
+    const aboutLink = page.getByRole('link', { name: 'Conheça a Aceffut' });
     const section = page.getByRole('region', { name: 'Notícias da Aceffut' });
     const links = section.getByRole('link');
     await expect(links).toHaveCount(destinations.length);
-    await heroLink.focus();
+    await aboutLink.focus();
 
     for (const [index, path] of destinations.entries()) {
       const link = links.nth(index);

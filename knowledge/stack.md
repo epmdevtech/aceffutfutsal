@@ -80,7 +80,7 @@ A seção `#formacao` usa as seis fotos da jornada autorizadas em `src/data/cate
 
 As dimensões e variantes das fotos institucionais ficam em `src/data/photo-frames.ts`. O hero usa variantes responsivas da equipe premiada, e a capa integral da notícia é renderizada pelo mesmo componente em React e SSG. [TASK-010](../tasks/TASK-010-restauracao-visual-aceff.md)
 
-O cabeçalho reutiliza os destinos da home e os organiza em navegação principal, menu Mais e painel móvel. A faixa do Hero recebe três valores editoriais. A fotografia de destaque usa variantes WebP locais e a família Barlow Condensed, servida localmente sob licença OFL, é restrita aos elementos de exibição. [TASK-012](../tasks/TASK-012-hero-navegacao.md)
+O cabeçalho reúne os destinos da navegação principal no painel móvel. A faixa do Hero mostra a faixa etária de 5 a 17 anos e seis categorias por idade. A fotografia de destaque usa variantes WebP locais, e Barlow Condensed é servida localmente sob licença OFL. A apresentação institucional da Home usa a foto da comunidade do catálogo existente, em carregamento tardio, e oferece o link contextual para Sobre. [TASK-038](../tasks/TASK-038-apresentacao-institucional-home.md)
 
 | Ambiente | Como sobe | URL | Observações |
 | --- | --- | --- | --- |

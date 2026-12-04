@@ -150,14 +150,19 @@ test('aplica o contraste do hero e o foco visível das ações', async ({
 }) => {
   await page.goto('/');
   const heroAction = page.locator('#hero .action-primary');
-  const heroLink = page.locator('#hero .hero__link');
+  const institutionalLink = page.getByRole('link', {
+    name: 'Conheça a Aceffut'
+  });
   await expect(heroAction).toHaveCSS('background-color', heroCream);
   await expect(heroAction).toHaveCSS('color', heroWine);
-  await expect(heroLink).toHaveCSS('color', heroCream);
+  await expect(institutionalLink).toHaveCSS('color', burgundy);
   await page.keyboard.press('Tab');
   await heroAction.focus();
   await expect(heroAction).toHaveCSS('outline-color', white);
   await expect(heroAction).toHaveCSS('outline-style', 'solid');
+  await page.keyboard.press('Tab');
+  await expect(institutionalLink).toBeFocused();
+  await expect(institutionalLink).toHaveCSS('outline-style', 'solid');
 
   if ((page.viewportSize()?.width ?? 0) >= 1280) {
     await heroAction.hover();

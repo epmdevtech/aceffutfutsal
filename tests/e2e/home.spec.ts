@@ -48,8 +48,11 @@ test.describe('Página Inicial (Home)', () => {
     page
   }) => {
     const homeSections = page.locator('main > section');
-    await expect(homeSections).toHaveCount(2);
+    await expect(homeSections).toHaveCount(3);
     await expect(homeSections.first()).toHaveAttribute('id', 'hero');
+    await expect(homeSections.nth(1)).toHaveAccessibleName(
+      'Futsal que aproxima atletas e famílias'
+    );
     await expect(homeSections.last()).toHaveAccessibleName(
       'Notícias da Aceffut'
     );

@@ -106,25 +106,6 @@
   line-height: 1;
 }
 
-.hero__link {
-  color: var(--hero-cream);
-  font-size: 0.95rem;
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: var(--hero-gold);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.35em;
-  transition:
-    color 150ms,
-    text-decoration-color 150ms;
-}
-
-.hero__link:hover,
-.hero__link:focus-visible {
-  color: var(--brand-white);
-  text-decoration-color: var(--brand-white);
-}
-
 .hero-strip {
   background: var(--hero-cream);
   color: var(--site-ink);
@@ -170,7 +151,7 @@
 @media (min-width: 768px) {
   .hero-strip__inner {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .hero-strip__cell {
@@ -267,9 +248,4 @@
 .hero .hero__cta.action-primary:focus-visible {
   outline: 3px solid var(--brand-white);
   outline-offset: 3px;
-}
-
-.hero__link:focus-visible {
-  outline: 2px solid var(--brand-white);
-  outline-offset: 4px;
 }

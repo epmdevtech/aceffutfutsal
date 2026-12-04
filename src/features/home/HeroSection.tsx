@@ -7,12 +7,8 @@ const highlights = [
     label: ['anos de idade', 'atendidos']
   },
   {
-    value: '06',
-    label: ['etapas de formação,', 'do SUB-07 ao SUB-17']
-  },
-  {
-    value: 'PR',
-    label: ['Toledo,', 'Jardim Panorama']
+    value: '6',
+    label: ['categorias por idade,', 'do Sub-07 ao Sub-17']
   }
 ];
 
@@ -57,9 +53,6 @@ export const HeroSection: React.FC = () => {
               <span className="hero__arrow" aria-hidden="true">
                 →
               </span>
-            </a>
-            <a href="/sobre" className="hero__link">
-              Conheça a Aceffut
             </a>
           </div>
         </div>
