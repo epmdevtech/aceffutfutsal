@@ -5,8 +5,11 @@ id: REV-038
 task: TASK-040
 spec: SPEC-037
 type: [design, code]
-status: pending
+status: approved
 date: 2026-12-04
+reviewer: Elessandro / EPMDEVTECH
+scope: build público local e prévia prototype
+commit: 710cb6f
 ```
 
 [Design](../specs/DESIGN-034-noticias-galeria-apoiadores-home.md) · [Critérios de aceite](../specs/SPEC-037-noticias-galeria-apoiadores-home.md)
@@ -25,4 +28,4 @@ date: 2026-12-04
 
 ## Parecer G5
 
-Aguarda revisão humana de design e código.
+Elessandro / EPMDEVTECH aprovou o design e o código da T06 em 2026-12-04 para o commit `710cb6f`. O aceite cobre os builds público local e de prévia da SPEC-037.

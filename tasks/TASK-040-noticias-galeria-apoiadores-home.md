@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-040
 title: Notícias, galeria e apoiadores na Home
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-037
 profile: default
@@ -36,14 +36,13 @@ task: TASK-040
 spec: SPEC-037
 from: engenharia e design
 to: Elessandro / EPMDEVTECH
-state: parcial
+state: concluída
 ```
 
 | Item | Registro |
 | --- | --- |
-| Feito | Notícias, galeria e apoiadores implementados na Home. A referência de imprensa integra `/noticias`. QA registrado na [REV-038](../reviews/REV-038-noticias-galeria-apoiadores-home.md). |
+| Feito | Notícias, galeria e apoiadores implementados na Home em `710cb6f`. A referência de imprensa integra `/noticias`. QA e aceite G5 registrados na [REV-038](../reviews/REV-038-noticias-galeria-apoiadores-home.md). |
 | Decisões | Com uma notícia, o destaque usa a largura disponível. Na galeria, fotos elegíveis do acervo completo substituem as que já aparecem na Home. A ampliação usa o arquivo original. |
-| Pendente | Parecer G5 de design e código. |
 | Risco e decisões abertas | As duas notícias em revisão seguem o fluxo editorial de publicação. |
-| Próximo passo | Registrar o parecer G5 da T06. |
+| Próximo passo | Aguardar a solicitação da T07. |
 | Arquivos tocados | Home, News, Galeria e Apoiadores, listagem editorial e SSG, inventário e fonte de imprensa, testes direcionados e documentação da entrega. |

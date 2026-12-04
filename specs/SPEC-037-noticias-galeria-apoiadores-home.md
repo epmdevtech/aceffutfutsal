@@ -4,7 +4,7 @@
 id: SPEC-037
 owner: EPMDEVTECH
 created: 2026-12-04
-status: approved
+status: verified
 approved_at: 2026-12-04
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-034
@@ -23,3 +23,5 @@ Aplicar o [DESIGN-034](DESIGN-034-noticias-galeria-apoiadores-home.md) ao build 
 | CA-05 | Validar desktop e mobile entre 320 e 1920 px, imagens, foco, teclado, contraste, links e paridade entre React e SSG. Navegação temática, Hero, apresentação institucional e blocos da T05 mantêm comportamento. |
 
 Elessandro / EPMDEVTECH aprovou o discovery, o design e a SPEC em 2026-12-04. A implementação está vinculada à [TASK-040](../tasks/TASK-040-noticias-galeria-apoiadores-home.md).
+
+O G5 foi aprovado em 2026-12-04 para o commit `710cb6f`. [Evidências e parecer](../reviews/REV-038-noticias-galeria-apoiadores-home.md#parecer-g5)

@@ -134,7 +134,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-034](specs/SPEC-034-ctas-navegacao.md) | CTAs e navegação | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-035](specs/SPEC-035-apresentacao-institucional-home.md) | Indicadores e apresentação institucional da Home | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-036](specs/SPEC-036-autoridade-esportiva-home.md) | Conquistas e impacto social na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
-| [SPEC-037](specs/SPEC-037-noticias-galeria-apoiadores-home.md) | Notícias, galeria e apoiadores na Home | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
+| [SPEC-037](specs/SPEC-037-noticias-galeria-apoiadores-home.md) | Notícias, galeria e apoiadores na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -181,7 +181,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-037](tasks/TASK-037-ctas-navegacao.md) | SPEC-034 | CTAs e navegação | `done` |
 | [TASK-038](tasks/TASK-038-apresentacao-institucional-home.md) | SPEC-035 | Indicadores e apresentação institucional da Home | `in-progress`, revisão G5 pendente |
 | [TASK-039](tasks/TASK-039-autoridade-esportiva-home.md) | SPEC-036 | Conquistas e impacto social na Home | `done` |
-| [TASK-040](tasks/TASK-040-noticias-galeria-apoiadores-home.md) | SPEC-037 | Notícias, galeria e apoiadores na Home | `in-progress`, revisão G5 pendente |
+| [TASK-040](tasks/TASK-040-noticias-galeria-apoiadores-home.md) | SPEC-037 | Notícias, galeria e apoiadores na Home | `done` |
 
 ### 5.3 ADRs
 
@@ -232,7 +232,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-035](reviews/REV-035-ctas-navegacao.md) | TASK-037 / SPEC-034 | design + código | G5 aprovado para `b0d4195` |
 | [REV-036](reviews/REV-036-apresentacao-institucional-home.md) | TASK-038 / SPEC-035 | design + código | aguarda parecer G5 |
 | [REV-037](reviews/REV-037-autoridade-esportiva-home.md) | TASK-039 / SPEC-036 | design + código | G5 aprovado para `66ee24e` |
-| [REV-038](reviews/REV-038-noticias-galeria-apoiadores-home.md) | TASK-040 / SPEC-037 | design + código | aguarda parecer G5 |
+| [REV-038](reviews/REV-038-noticias-galeria-apoiadores-home.md) | TASK-040 / SPEC-037 | design + código | G5 aprovado para `710cb6f` |
 
 ---
 
@@ -381,6 +381,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-04 | Conquistas e registro social histórico incluídos na prévia da Home e validados nos dois builds. G5 em aberto | [REV-037](reviews/REV-037-autoridade-esportiva-home.md) |
 | 2026-12-04 | G5 aprovado para a prévia da Home em `66ee24e` e TASK-039 concluída | [Parecer G5](reviews/REV-037-autoridade-esportiva-home.md#parecer-g5) |
 | 2026-12-04 | Notícias, galeria e apoiadores integrados à Home. A referência de imprensa está na listagem de Notícias | [TASK-040](tasks/TASK-040-noticias-galeria-apoiadores-home.md) · [REV-038](reviews/REV-038-noticias-galeria-apoiadores-home.md) |
+| 2026-12-04 | G5 aprovado para `710cb6f` e TASK-040 concluída | [Parecer G5](reviews/REV-038-noticias-galeria-apoiadores-home.md#parecer-g5) |
 
 ---
 
