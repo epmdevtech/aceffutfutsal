@@ -5,8 +5,11 @@ id: REV-040
 task: TASK-042
 spec: SPEC-039
 type: [design, code]
-status: pending
+status: approved
 date: 2026-12-04
+reviewer: Elessandro / EPMDEVTECH
+scope: build público local e prévia prototype
+commit: 5a3e6b1
 ```
 
 [Design](../specs/DESIGN-036-jornada-patrocinio.md) · [Critérios e aceite editorial](../specs/SPEC-039-jornada-patrocinio.md)
@@ -25,4 +28,4 @@ date: 2026-12-04
 
 ## Parecer G5
 
-Aguarda revisão humana de design e código.
+Elessandro / EPMDEVTECH aprovou o design e o código da T08 em 2026-12-04 para o commit `5a3e6b1`. O aceite cobre os builds público local e de prévia da SPEC-039.

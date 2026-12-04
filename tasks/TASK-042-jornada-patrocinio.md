@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-042
 title: Refinamento da jornada de patrocínio
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-039
 profile: default
@@ -36,14 +36,13 @@ task: TASK-042
 spec: SPEC-039
 from: engenharia e design
 to: Elessandro / EPMDEVTECH
-state: parcial
+state: concluída
 ```
 
 | Item | Registro |
 | --- | --- |
-| Feito | Apoiadores reúne vitrine, dois registros datados e contato pelo Instagram com mensagem para empresas. QA na [REV-040](../reviews/REV-040-jornada-patrocinio.md). |
+| Feito | Apoiadores reúne vitrine, dois registros datados e contato pelo Instagram com mensagem para empresas em `5a3e6b1`. QA e aceite G5 na [REV-040](../reviews/REV-040-jornada-patrocinio.md). |
 | Decisões | O aceite dos dois resumos vale para esta página. O texto copiável é apresentado junto à ação de contato institucional. |
-| Pendente | Parecer G5 de design e código. |
 | Riscos e decisões abertas | Modalidades de apoio, valores e contrapartidas dependem de autorização institucional. |
-| Próximo passo | Registrar o parecer G5 da T08. |
+| Próximo passo | Aguardar a solicitação da T09. |
 | Arquivos tocados | Página Apoiadores, fontes dos registros, cópia compartilhada de mensagem, testes direcionados e registros SDD. |

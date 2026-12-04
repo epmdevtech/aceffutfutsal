@@ -4,7 +4,7 @@
 id: SPEC-039
 owner: EPMDEVTECH
 created: 2026-12-04
-status: approved
+status: verified
 approved_at: 2026-12-04
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-036
@@ -33,3 +33,5 @@ Elessandro / EPMDEVTECH aprovou os dois resumos datados para uso público em Apo
 | CA-03 | Existe uma ação principal de contato institucional em `/apoiadores#patrocinio`. Ela usa o perfil oficial do Instagram, em nova aba protegida. A jornada da Home até o contato funciona sem passagem por Matrículas. |
 | CA-04 | O painel oferece uma mensagem própria para empresas. O botão copia exatamente o texto exibido, anuncia o resultado e permite seleção manual em caso de falha. Com JavaScript desativado, as informações e o link do perfil permanecem acessíveis. |
 | CA-05 | A página funciona entre 320 e 1920 px, com foco visível, contraste AA e alvos de 44 px. Testar a jornada nos dois builds e a preservação da rota única, da vitrine e das regras de demonstração. |
+
+O G5 foi aprovado em 2026-12-04 para o commit `5a3e6b1`. [Evidências e parecer](../reviews/REV-040-jornada-patrocinio.md#parecer-g5)
