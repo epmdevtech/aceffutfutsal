@@ -4,7 +4,7 @@
 id: SPEC-038
 owner: EPMDEVTECH
 created: 2026-12-04
-status: approved
+status: verified
 approved_at: 2026-12-04
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-035
@@ -27,3 +27,5 @@ No FAQ de Matrículas, a orientação sobre como usar o Instagram e a ação pri
 | CA-06 | Os testes relacionados conferem os dois modos, foco, cópia, links, FAQ, polos, 320 a 1920 px e a chegada sem JavaScript. |
 
 O catálogo atual, a porta estrita 5219 e os recursos do build são suficientes. Horários, mensalidades, vagas e agenda de aulas experimentais dependem da coordenação. O fluxo permanece estático, com um modelo copiável e sem coleta pelo site.
+
+O G5 foi aprovado em 2026-12-04 para o commit `7f19ad2`. [Evidências e parecer](../reviews/REV-039-refinamento-matriculas.md#parecer-g5)

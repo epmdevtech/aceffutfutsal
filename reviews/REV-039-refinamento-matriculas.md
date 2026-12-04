@@ -5,8 +5,11 @@ id: REV-039
 task: TASK-041
 spec: SPEC-038
 type: [design, code]
-status: pending
+status: approved
 date: 2026-12-04
+reviewer: Elessandro / EPMDEVTECH
+scope: build público local e prévia prototype
+commit: 7f19ad2
 ```
 
 [Design](../specs/DESIGN-035-refinamento-matriculas.md) · [Critérios de aceite](../specs/SPEC-038-refinamento-matriculas.md)
@@ -26,4 +29,4 @@ date: 2026-12-04
 
 ## Parecer G5
 
-Aguarda revisão humana de design e código.
+Elessandro / EPMDEVTECH aprovou o design e o código da T07 em 2026-12-04 para o commit `7f19ad2`. O aceite cobre os builds público local e de prévia da SPEC-038.

@@ -3,7 +3,7 @@
 ```yaml
 id: TASK-041
 title: Refinamento da jornada de Matrículas
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-038
 profile: default
@@ -37,14 +37,13 @@ task: TASK-041
 spec: SPEC-038
 from: engenharia e design
 to: Elessandro / EPMDEVTECH
-state: parcial
+state: concluída
 ```
 
 | Item | Registro |
 | --- | --- |
-| Feito | Painel de Matrículas consolidado, duas rotas de polos acessíveis, FAQ atualizado e resumo da Home com CTA. QA na [REV-039](../reviews/REV-039-refinamento-matriculas.md). |
+| Feito | Painel de Matrículas consolidado, duas rotas de polos acessíveis, FAQ atualizado e resumo da Home com CTA em `7f19ad2`. QA e aceite G5 na [REV-039](../reviews/REV-039-refinamento-matriculas.md). |
 | Decisões | A categoria exige um único ID válido. A mensagem inicial usa a idade. A Home e o FAQ leem os dados do mesmo catálogo de polos. |
-| Pendente | Parecer G5 de design e código. |
 | Risco e decisões abertas | Horários, valores, vagas e aulas experimentais continuam sujeitos à confirmação pelo atendimento. |
-| Próximo passo | Registrar o parecer G5 da T07. |
+| Próximo passo | Aguardar a solicitação da T08. |
 | Arquivos tocados | Seleção da categoria, Matrículas, polos, FAQ, fechamento da Home, testes e registros SDD. |

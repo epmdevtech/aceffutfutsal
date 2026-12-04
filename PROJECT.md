@@ -135,7 +135,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-035](specs/SPEC-035-apresentacao-institucional-home.md) | Indicadores e apresentação institucional da Home | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-036](specs/SPEC-036-autoridade-esportiva-home.md) | Conquistas e impacto social na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-037](specs/SPEC-037-noticias-galeria-apoiadores-home.md) | Notícias, galeria e apoiadores na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
-| [SPEC-038](specs/SPEC-038-refinamento-matriculas.md) | Refinamento da jornada de Matrículas | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
+| [SPEC-038](specs/SPEC-038-refinamento-matriculas.md) | Refinamento da jornada de Matrículas | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -183,7 +183,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-038](tasks/TASK-038-apresentacao-institucional-home.md) | SPEC-035 | Indicadores e apresentação institucional da Home | `in-progress`, revisão G5 pendente |
 | [TASK-039](tasks/TASK-039-autoridade-esportiva-home.md) | SPEC-036 | Conquistas e impacto social na Home | `done` |
 | [TASK-040](tasks/TASK-040-noticias-galeria-apoiadores-home.md) | SPEC-037 | Notícias, galeria e apoiadores na Home | `done` |
-| [TASK-041](tasks/TASK-041-refinamento-matriculas.md) | SPEC-038 | Refinamento da jornada de Matrículas | `in-progress`, revisão G5 pendente |
+| [TASK-041](tasks/TASK-041-refinamento-matriculas.md) | SPEC-038 | Refinamento da jornada de Matrículas | `done` |
 
 ### 5.3 ADRs
 
@@ -235,7 +235,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-036](reviews/REV-036-apresentacao-institucional-home.md) | TASK-038 / SPEC-035 | design + código | aguarda parecer G5 |
 | [REV-037](reviews/REV-037-autoridade-esportiva-home.md) | TASK-039 / SPEC-036 | design + código | G5 aprovado para `66ee24e` |
 | [REV-038](reviews/REV-038-noticias-galeria-apoiadores-home.md) | TASK-040 / SPEC-037 | design + código | G5 aprovado para `710cb6f` |
-| [REV-039](reviews/REV-039-refinamento-matriculas.md) | TASK-041 / SPEC-038 | design + código | aguarda parecer G5 |
+| [REV-039](reviews/REV-039-refinamento-matriculas.md) | TASK-041 / SPEC-038 | design + código | G5 aprovado para `7f19ad2` |
 
 ---
 
@@ -386,6 +386,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-04 | Notícias, galeria e apoiadores integrados à Home. A referência de imprensa está na listagem de Notícias | [TASK-040](tasks/TASK-040-noticias-galeria-apoiadores-home.md) · [REV-038](reviews/REV-038-noticias-galeria-apoiadores-home.md) |
 | 2026-12-04 | G5 aprovado para `710cb6f` e TASK-040 concluída | [Parecer G5](reviews/REV-038-noticias-galeria-apoiadores-home.md#parecer-g5) |
 | 2026-12-04 | Consulta de matrícula consolidada, com rotas diretas, FAQ atualizado e resumo dos polos na Home | [TASK-041](tasks/TASK-041-refinamento-matriculas.md) · [REV-039](reviews/REV-039-refinamento-matriculas.md) |
+| 2026-12-04 | G5 aprovado para `7f19ad2` e TASK-041 concluída | [Parecer G5](reviews/REV-039-refinamento-matriculas.md#parecer-g5) |
 
 ---
 
