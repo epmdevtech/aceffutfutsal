@@ -25,6 +25,7 @@ import { getSitePosts } from './scripts/post-content';
 
 export default defineConfig(({ mode }) => ({
   define: {
+    __SITE_PREVIEW__: JSON.stringify(previewModes.includes(mode)),
     __EDITORIAL_POSTS__: JSON.stringify(
       mode === PROTOTYPE_MODE ? getSitePosts(mode) : null
     ),

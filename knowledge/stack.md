@@ -111,7 +111,7 @@ A seção Equipe lê `src/data/team.ts`. A SPEC-018 limita o catálogo fictício
 
 Para cobrir a equipe nos dois modos, execute `pnpm test:e2e tests/e2e/team-identity.spec.ts --grep-invert @prototype` após o build padrão e `ACEFF_PROTOTYPE=1 pnpm test:e2e tests/e2e/team-identity.spec.ts --grep @prototype` após o build da prévia. Rode os comandos em sequência para liberar a porta 5219 entre as execuções. [Evidências da TASK-021](../reviews/REV-019-publicacao-equipe.md)
 
-A TASK-022 define menu e condições de publicação em `src/app/site-navigation.ts` e compartilha as páginas temáticas entre React e o SSG em `src/app/site-pages.tsx`. Os fragmentos antigos da Home são encaminhados no navegador. A consulta de vagas usa `/matriculas?categoria=<id>`, com seleção pelo catálogo. [SPEC-019](../specs/SPEC-019-navegacao-por-paginas.md)
+O menu e os destinos elegíveis vêm de `src/app/site-navigation.ts` e `src/app/site-pages.tsx`. Conquistas entra na mesma lista que registra sua rota. Notícias tem `aria-current="location"` dentro das matérias. Header e footer renderizam a seleção no React e no HTML inicial. No footer, Transparência depende da rota e o aviso de demonstração depende do modo de build. Os fragmentos antigos da Home continuam encaminhados no navegador. [SPEC-019](../specs/SPEC-019-navegacao-por-paginas.md) · [SPEC-040](../specs/SPEC-040-navegacao-consistencia-editorial.md)
 
 Em `/sobre#historia`, Vite e SSG usam o seletor de `src/data/history.ts`. A seção aparece com pelo menos dois registros elegíveis. Os três marcos receberam aceite editorial e estão em `published`, visíveis no build público e na prévia. A prévia indica revisão quando inclui um registro em `review`. [SPEC-020](../specs/SPEC-020-historia-institucional.md)
 

@@ -317,16 +317,11 @@
   outline-offset: 4px;
 }
 
-.formation-contact p,
 .formation-contact small,
 .formation-focus small {
   color: var(--brand-subtle);
   font-size: 0.75rem;
   line-height: 1.4;
-}
-
-.formation-contact p {
-  margin-block-start: 0.625rem;
 }
 
 @media (min-width: 36rem) {

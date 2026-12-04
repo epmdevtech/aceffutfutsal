@@ -25,8 +25,12 @@ import { TeamSection } from '../features/home/TeamSection';
 import { SocialProgramsPage } from '../features/social-programs/SocialProgramsPage';
 import { TrajectoryPreview } from '../features/trajectories/TrajectoryPreview';
 import { TransparencyPage } from '../features/transparency/TransparencyPage';
-import { achievementsPath, getEditorialLinks } from './editorial-links';
-import { enrollmentLink, getSiteNavigation } from './site-navigation';
+import { getEditorialLinks } from './editorial-links';
+import {
+  achievementsPath,
+  enrollmentLink,
+  getSiteNavigation
+} from './site-navigation';
 
 export type SitePageData = {
   achievements: AchievementsPresentation;
@@ -77,7 +81,8 @@ export function getSitePages(data: SitePageData, search = '') {
   );
   const links = getSiteNavigation({
     hasTeam: team.profiles.length > 0,
-    hasGallery: gallery.full.length > 0
+    hasGallery: gallery.full.length > 0,
+    hasAchievements
   });
   const categoryIds = new URLSearchParams(search).getAll('categoria');
   const category =
@@ -140,9 +145,6 @@ export function getSitePages(data: SitePageData, search = '') {
         'Conheça a metodologia, as etapas e as categorias da formação esportiva no futsal.',
       content: (
         <main id="main-content" tabIndex={-1} className="site-content">
-          <div className="site-content__title">
-            <h1>Formação no futsal</h1>
-          </div>
           <MethodologySection />
           <FormationSection media={formation} />
           {trajectoryDemo && (
@@ -223,12 +225,12 @@ export function getSitePages(data: SitePageData, search = '') {
   return {
     links,
     hasAchievements,
+    transparencyLink: transparency
+      ? { path: transparency.path, label: transparency.title }
+      : undefined,
     resultsByNews,
     pages: [
       ...sitePages,
-      ...(hasAchievements
-        ? [{ path: achievementsPath, ...pages[achievementsPath] }]
-        : []),
       ...(socialProgram
         ? [
             {

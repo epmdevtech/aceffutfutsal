@@ -112,7 +112,8 @@ function generateStaticPages(): void {
     pages: sitePages,
     links,
     hasAchievements,
-    resultsByNews
+    resultsByNews,
+    transparencyLink
   } = getSitePages({
     achievements: getAchievementsPresentation(mode === PROTOTYPE_MODE),
     gallery,
@@ -128,7 +129,8 @@ function generateStaticPages(): void {
   });
   const withLayout = (pathname: string, content: string) => {
     const navigation = { pathname, links };
-    return `<div class="site-layout">${renderToStaticMarkup(createElement(Header, navigation))}${content}${renderToStaticMarkup(createElement(Footer, navigation))}</div>`;
+    const footer = { ...navigation, transparencyLink, preview: demo };
+    return `<div class="site-layout">${renderToStaticMarkup(createElement(Header, navigation))}${content}${renderToStaticMarkup(createElement(Footer, footer))}</div>`;
   };
   const pages: PageMetadata[] = sitePages.map((page) => ({
     route: page.path,

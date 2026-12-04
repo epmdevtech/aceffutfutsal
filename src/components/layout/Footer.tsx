@@ -1,129 +1,131 @@
-import React from 'react';
-import { Instagram, MapPin, Phone } from 'lucide-react';
+import { Instagram } from 'lucide-react';
 import {
   enrollmentLink,
+  getNavigationCurrent,
+  polesLink,
+  type NavigationLink,
   type NavigationProps
 } from '../../app/site-navigation';
+import { locationPoints } from '../../data/location';
 
-export const Footer: React.FC<NavigationProps> = ({ links, pathname }) => {
+type FooterProps = NavigationProps & {
+  transparencyLink?: NavigationLink;
+  preview: boolean;
+};
+
+const headingClass = 'mb-2 text-sm font-bold text-foreground';
+const footerLinkClass =
+  'inline-flex min-h-11 items-center underline-offset-4 hover:text-accent-hover hover:underline';
+
+export function Footer({
+  links,
+  pathname,
+  transparencyLink,
+  preview
+}: FooterProps) {
+  const mainLocation = locationPoints[0];
   return (
-    <footer className="theme-dark bg-background border-t border-line text-muted pt-16 pb-12">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-line">
-          {/* Brand Info */}
-          <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <img
-                src="/images/brand/logo.webp"
-                alt="Escudo Oficial Aceffut"
-                className="w-12 h-12 object-contain rounded-panel border border-line"
-              />
-              <div>
-                <span className="font-black text-xl tracking-wider text-foreground uppercase">
-                  Aceffut
-                </span>
-                <p className="text-xs text-muted font-medium tracking-wider uppercase">
-                  Toledo • Paraná
-                </p>
-              </div>
-            </div>
-            <p className="text-sm text-muted leading-relaxed">
-              Formação esportiva pelo futsal em Toledo, Paraná.
-            </p>
-            <div className="flex items-center gap-3 pt-2">
-              <a
-                href="https://www.instagram.com/aceffutfutsal/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2.5 rounded-lg bg-surface border border-line text-accent hover:text-accent-hover hover:bg-accent-soft transition-colors"
-                aria-label="Perfil Oficial no Instagram @aceffutfutsal"
-              >
-                <Instagram className="w-5 h-5" />
-              </a>
+    <footer className="theme-dark border-t border-line bg-background pt-12 pb-10 text-muted">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 gap-8 border-b border-line pb-8 md:grid-cols-2 lg:grid-cols-4">
+          <div className="flex items-start gap-3">
+            <img
+              src="/images/brand/logo.webp"
+              alt=""
+              width="150"
+              height="150"
+              loading="lazy"
+              className="size-12 rounded-panel border border-line object-contain"
+            />
+            <div>
+              <p className="text-xl leading-tight font-bold text-foreground">
+                Aceffut
+              </p>
+              <p className="mt-1 text-sm text-muted">Toledo · Paraná</p>
             </div>
           </div>
 
           <nav aria-labelledby="footer-navigation">
-            <h2
-              id="footer-navigation"
-              className="text-foreground font-bold text-sm uppercase tracking-wider mb-4"
-            >
+            <h2 id="footer-navigation" className={headingClass}>
               Navegação
             </h2>
-            <ul className="space-y-2 text-sm">
-              {links.map(({ path, label }) => (
-                <li key={path}>
-                  <a
-                    href={path}
-                    className="hover:text-accent-hover transition-colors"
-                    aria-current={pathname === path ? 'page' : undefined}
-                  >
-                    {label}
-                  </a>
-                </li>
-              ))}
+            <ul role="list" className="grid grid-cols-2 gap-x-3 text-sm">
+              {[...links, enrollmentLink].map(({ path, label }) => {
+                const current = getNavigationCurrent(pathname, path);
+                return (
+                  <li key={path}>
+                    <a
+                      href={path}
+                      className={`${footerLinkClass}${current ? ' font-semibold text-accent underline' : ''}`}
+                      aria-current={current}
+                    >
+                      {label}
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </nav>
 
-          {/* Institutional Contacts */}
           <div>
-            <h2 className="text-foreground font-bold text-sm uppercase tracking-wider mb-4">
-              Localização e Contato
-            </h2>
-            <ul className="space-y-3 text-sm">
-              <li className="flex items-start gap-3">
-                <MapPin className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                <span>
-                  Av. Egydio Gerônymo Munaretto, 4000
-                  <br />
-                  Jardim Panorama, Toledo – PR
-                  <br />
-                  CEP 85911-000, Brasil
-                </span>
-              </li>
-              <li className="flex items-center gap-3">
-                <Phone className="w-4 h-4 text-accent shrink-0" />
-                <a
-                  href={enrollmentLink.path}
-                  className="hover:text-accent-hover"
-                  aria-current={
-                    pathname === enrollmentLink.path ? 'page' : undefined
-                  }
-                >
-                  {enrollmentLink.label}
-                </a>
-              </li>
-            </ul>
+            <h2 className={headingClass}>Contato</h2>
+            <a
+              href="https://www.instagram.com/aceffutfutsal/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${footerLinkClass} gap-2 text-sm text-accent`}
+            >
+              <Instagram aria-hidden="true" className="size-4" />
+              <span className="sr-only">Instagram </span>
+              @aceffutfutsal
+              <span className="sr-only"> (abre em nova aba)</span>
+            </a>
+            <address className="mt-1 text-sm leading-relaxed not-italic">
+              {mainLocation.street}
+              <br />
+              {mainLocation.title}
+            </address>
+            <a className={`${footerLinkClass} text-sm`} href={polesLink.path}>
+              {polesLink.label}
+            </a>
+            <p className="max-w-prose text-sm leading-relaxed">
+              Confirme horários e vagas com a Aceffut.
+            </p>
           </div>
 
-          {/* Disclaimer & Transparency */}
           <div>
-            <h2 className="text-foreground font-bold text-sm uppercase tracking-wider mb-4">
-              Transparência
-            </h2>
-            <p className="text-xs text-muted leading-relaxed">
-              Este site institucional é uma proposta comercial e de presença
-              digital desenvolvida para a <strong>Aceffut</strong>. Horários,
-              vagas e dados específicos estão sujeitos a confirmação direta com
-              a diretoria esportiva.
-            </p>
-            <div className="mt-4 p-3 rounded bg-surface border border-line text-xs text-muted">
-              <span className="font-semibold text-accent">
-                Atendimento a Pais e Atletas:
-              </span>
-              <p className="mt-1">
-                Agende uma aula experimental e conheça a nossa estrutura
-                esportiva.
-              </p>
-            </div>
+            <h2 className={headingClass}>Institucional</h2>
+            <ul role="list" className="text-sm">
+              <li>
+                <a className={footerLinkClass} href="/sobre#pilares">
+                  Pilares da Aceffut
+                </a>
+              </li>
+              {transparencyLink && (
+                <li>
+                  <a
+                    className={footerLinkClass}
+                    href={transparencyLink.path}
+                    aria-current={getNavigationCurrent(
+                      pathname,
+                      transparencyLink.path
+                    )}
+                  >
+                    {transparencyLink.label}
+                  </a>
+                </li>
+              )}
+            </ul>
           </div>
         </div>
 
-        {/* Bottom Credits */}
-        <div className="site-footer-credits pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-4">
+        {preview && (
+          <p className="mt-5 text-xs text-muted">Prévia de demonstração.</p>
+        )}
+
+        <div className="site-footer-credits flex flex-col items-center justify-between gap-3 pt-5 text-xs text-muted sm:flex-row">
           <p>
             © {new Date().getFullYear()} Aceffut. Todos os direitos reservados.
-            Toledo – PR.
           </p>
           <p>
             Desenvolvido por{' '}
@@ -131,7 +133,7 @@ export const Footer: React.FC<NavigationProps> = ({ links, pathname }) => {
               href="https://epmdevtech.com.br/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-accent font-semibold underline-offset-4 hover:text-accent-hover hover:underline transition-colors whitespace-nowrap"
+              className={`${footerLinkClass} font-semibold whitespace-nowrap text-accent`}
             >
               EPM DevTech
               <span className="sr-only"> (abre em nova aba)</span>
@@ -141,4 +143,4 @@ export const Footer: React.FC<NavigationProps> = ({ links, pathname }) => {
       </div>
     </footer>
   );
-};
+}

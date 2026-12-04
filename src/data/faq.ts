@@ -1,10 +1,12 @@
 import { sportCategories } from './categories';
 import { locationPoints } from './location';
+import { polesLink, type NavigationLink } from '../app/site-navigation';
 
 export interface FAQItem {
   id: string;
   question: string;
   answer: string;
+  link?: NavigationLink;
   category: 'Matrículas' | 'Treinos' | 'Competições' | 'Institucional';
 }
 
@@ -20,8 +22,9 @@ export const faqItems: FAQItem[] = [
     id: 'onde-ocorrem-treinos',
     question: 'Onde acontecem os treinos?',
     answer: `A Aceffut tem dois polos em Toledo (PR): ${locationPoints
-      .map(({ title, street }) => `${title} (${street})`)
+      .map(({ title }) => title)
       .join(' e ')}. Confirme o local da sua turma pelo Instagram.`,
+    link: polesLink,
     category: 'Treinos'
   },
   {

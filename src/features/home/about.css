@@ -19,15 +19,6 @@
   margin-bottom: var(--about-spacing);
 }
 
-.aceff-about__eyebrow {
-  color: var(--hero-wine);
-  font-size: 0.875rem;
-  font-weight: 500;
-  line-height: 1.4;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-}
-
 .aceff-about__title,
 .aceff-about__panel-title,
 .aceff-about__founder-list dt,
@@ -38,7 +29,6 @@
 }
 
 .aceff-about__title {
-  margin-top: 1rem;
   font-size: clamp(3rem, 5vw, 4.5rem);
   line-height: 0.97;
 }
@@ -80,12 +70,7 @@
   color: var(--brand-white);
 }
 
-.aceff-about__panel .aceff-about__eyebrow {
-  color: var(--hero-gold);
-}
-
 .aceff-about__panel-title {
-  margin-top: clamp(1.25rem, 1.67vw, 1.5rem);
   font-size: clamp(2rem, 3.34vw, 3rem);
   line-height: 1;
 }

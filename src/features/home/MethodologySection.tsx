@@ -31,10 +31,8 @@ export const MethodologySection: React.FC = () => (
     <div className="aceff-methodology__inner">
       <header className="aceff-methodology__intro">
         <div>
-          <p className="aceff-methodology__eyebrow">Metodologia</p>
-          <h2 id="methodology-title">
-            Como se aprende <span>futsal</span>
-          </h2>
+          <h1>Formação no futsal</h1>
+          <h2 id="methodology-title">Como se aprende futsal</h2>
         </div>
         <p className="aceff-methodology__lead">
           A formação pelo futsal reúne prática com a bola, leitura de jogo e

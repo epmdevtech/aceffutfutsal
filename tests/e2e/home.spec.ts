@@ -293,8 +293,11 @@ test.describe('Página Inicial (Home)', () => {
       .filter({ hasText: 'Onde acontecem os treinos?' })
       .press('Enter');
     await expect(open).toHaveCount(1);
-    await expect(open).toContainText('Av. Egydio Gerônymo Munaretto, 4000');
-    await expect(open).toContainText('R. Rui Barbosa, 1324');
+    await expect(open).toContainText('Jardim Panorama');
+    await expect(open).toContainText('Colégio Vicentino Incomar');
+    await expect(
+      open.getByRole('link', { name: 'Ver polos e rotas' })
+    ).toHaveAttribute('href', '/matriculas#localizacao');
     await faq
       .locator('summary')
       .filter({ hasText: 'A partir de qual idade é possível matricular?' })
@@ -461,5 +464,8 @@ test.describe('Jornada estática de Matrículas', () => {
     await expect(faq.locator('details[open]')).toContainText(
       'Colégio Vicentino Incomar'
     );
+    await faq.getByRole('link', { name: 'Ver polos e rotas' }).press('Enter');
+    await expect(page).toHaveURL(/\/matriculas#localizacao$/);
+    await expect(page.locator('#localizacao')).toBeInViewport();
   });
 });

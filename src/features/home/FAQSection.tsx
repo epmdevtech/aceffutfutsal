@@ -1,5 +1,6 @@
 import { ChevronDown } from 'lucide-react';
 import { faqItems } from '@/data/faq';
+import { EditorialLink } from '../blog/EditorialLinks';
 
 export function FAQSection() {
   return (
@@ -16,7 +17,7 @@ export function FAQSection() {
           Perguntas Frequentes
         </h2>
         <div className="mt-5 max-w-4xl border-y border-line">
-          {faqItems.map(({ id, question, answer }, index) => (
+          {faqItems.map(({ id, question, answer, link }, index) => (
             <details
               key={id}
               name="matriculas-faq"
@@ -30,9 +31,10 @@ export function FAQSection() {
                   className="size-4 shrink-0 text-primary group-open:rotate-180"
                 />
               </summary>
-              <p className="max-w-prose pb-4 text-sm leading-relaxed text-muted">
-                {answer}
-              </p>
+              <div className="max-w-prose pb-4 text-sm leading-relaxed text-muted">
+                <p>{answer}</p>
+                {link && <EditorialLink {...link} />}
+              </div>
             </details>
           ))}
         </div>

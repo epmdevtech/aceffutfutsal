@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import {
   enrollmentLink,
+  getNavigationCurrent,
   type NavigationProps
 } from '../../app/site-navigation';
 
@@ -31,11 +32,7 @@ export function Header({ links, pathname }: NavigationProps) {
     };
   }, [isMobileMenuOpen]);
 
-  const currentPage = (path: string) =>
-    pathname === path ? 'page' : undefined;
-  const isActive = (path: string) =>
-    pathname === path ||
-    (path === '/noticias' && pathname.startsWith('/noticias/'));
+  const currentPage = (path: string) => getNavigationCurrent(pathname, path);
 
   return (
     <header
@@ -75,7 +72,6 @@ export function Header({ links, pathname }: NavigationProps) {
               className="site-nav__link"
               href={path}
               aria-current={currentPage(path)}
-              data-active={isActive(path) || undefined}
             >
               {label}
             </a>
@@ -125,7 +121,6 @@ export function Header({ links, pathname }: NavigationProps) {
               className="site-mobile__link"
               href={path}
               aria-current={currentPage(path)}
-              data-active={isActive(path) || undefined}
               onClick={() => setIsMobileMenuOpen(false)}
             >
               {label}

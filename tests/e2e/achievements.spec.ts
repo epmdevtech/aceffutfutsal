@@ -1,12 +1,14 @@
 import { expect, test } from '@playwright/test';
+import { toledoSeasonReport } from '../../src/data/press';
 
 const preview = process.env.ACEFF_PROTOTYPE === '1';
-const archiveLink = 'Conquistas por temporada';
+const archiveLink = 'Ver conquistas por temporada';
 const seasons = [
   {
     year: '2026',
     results: [
       {
+        id: 'copa-nfp-escolinhas-2026-sub-10',
         title: '3ª Copa NFP de Futsal Escolinhas · Sub-10',
         place: '3º lugar',
         sourceLabel: 'Resultados da Copa NFP de 2026',
@@ -19,6 +21,7 @@ const seasons = [
     year: '2025',
     results: [
       {
+        id: 'estadual-nfp-2025-sub-12',
         title: 'Estadual Novo Futsal Paraná · Sub-12',
         place: '1º lugar',
         sourceLabel: 'Balanço da temporada de 2025 — Prefeitura de Toledo',
@@ -26,6 +29,7 @@ const seasons = [
           'https://www.toledo.pr.gov.br/noticias/gabinete/accefut-apresenta-trofeus-conquistados-e-avalia-acoes-na-temporada-2025'
       },
       {
+        id: 'estadual-nfp-2025-sub-13',
         title: 'Estadual Novo Futsal Paraná · Sub-13',
         place: '2º lugar',
         sourceLabel: 'Balanço da temporada de 2025 — Prefeitura de Toledo',
@@ -64,7 +68,10 @@ test('aplica a elegibilidade ao link em Notícias, à rota e ao sitemap', async 
     const javascript = await asset.text();
     for (const result of seasons.flatMap(({ results }) => results)) {
       expect(html).not.toContain(result.title);
-      expect(javascript).not.toContain(result.source);
+      expect(javascript).not.toContain(result.id);
+      if (result.source !== toledoSeasonReport.href) {
+        expect(javascript).not.toContain(result.source);
+      }
     }
     return;
   }

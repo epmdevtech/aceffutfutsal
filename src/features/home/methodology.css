@@ -29,14 +29,7 @@
   margin-bottom: clamp(2rem, 4.24vw, 3.8125rem);
 }
 
-.aceff-methodology__eyebrow {
-  color: var(--methodology-gold);
-  font-size: 0.875rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-}
-
+.aceff-methodology h1,
 .aceff-methodology h2,
 .aceff-methodology h3,
 .aceff-methodology__number {
@@ -45,14 +38,16 @@
   text-transform: uppercase;
 }
 
-.aceff-methodology h2 {
-  margin-top: 1rem;
+.aceff-methodology h1 {
   font-size: clamp(2.25rem, 5vw, 4.5rem);
   line-height: 0.98;
 }
 
-.aceff-methodology h2 span {
-  display: block;
+.aceff-methodology h2 {
+  margin-top: 0.75rem;
+  color: var(--methodology-gold);
+  font-size: clamp(1.375rem, 2.4vw, 2rem);
+  line-height: 1.1;
 }
 
 .aceff-methodology__lead {
@@ -121,7 +116,7 @@
 
 .aceff-methodology__training a {
   display: inline-flex;
-  min-height: 1.75rem;
+  min-height: 2.75rem;
   align-items: center;
   gap: 0.625rem;
   margin-top: 1rem;

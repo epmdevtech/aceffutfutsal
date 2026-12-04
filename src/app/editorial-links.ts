@@ -1,8 +1,11 @@
 import type { Post } from '../content/schemas/post';
 import type { AchievementsPresentation } from '../data/achievements';
-import type { NavigationLink } from './site-navigation';
+import { achievementsPath, type NavigationLink } from './site-navigation';
 
-export const achievementsPath = '/conquistas';
+export const achievementsArchiveLink = {
+  path: achievementsPath,
+  label: 'Ver conquistas por temporada'
+} as const;
 
 export function getEditorialLinks(
   achievements: AchievementsPresentation,

@@ -17,10 +17,8 @@ export function AppRoutes() {
   const { pathname: rawPathname, search, hash } = useLocation();
   const pathname = rawPathname.replace(/\/+$/, '') || '/';
   const data = browserPageData();
-  const { links, pages, hasAchievements, resultsByNews } = getSitePages(
-    data,
-    search
-  );
+  const { links, pages, hasAchievements, resultsByNews, transparencyLink } =
+    getSitePages(data, search);
   const preserveNoIndexRef = useRef<boolean | null>(null);
 
   useEffect(() => {
@@ -86,7 +84,12 @@ export function AppRoutes() {
         />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
-      <Footer links={links} pathname={pathname} />
+      <Footer
+        links={links}
+        pathname={pathname}
+        transparencyLink={transparencyLink}
+        preview={__SITE_PREVIEW__}
+      />
     </div>
   );
 }

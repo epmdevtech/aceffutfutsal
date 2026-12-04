@@ -1,12 +1,15 @@
 import type { AchievementsPresentation } from '../../data/achievements';
-import { achievementsPath } from '../../app/editorial-links';
+import { achievementsArchiveLink } from '../../app/editorial-links';
 import type { NavigationLink } from '../../app/site-navigation';
 import { EditorialLink } from '../blog/EditorialLinks';
 
 export function AchievementsLink() {
   return (
-    <a className="action-secondary mt-4 px-4 py-2" href={achievementsPath}>
-      Conquistas por temporada
+    <a
+      className="action-secondary mt-4 px-4 py-2"
+      href={achievementsArchiveLink.path}
+    >
+      {achievementsArchiveLink.label}
     </a>
   );
 }

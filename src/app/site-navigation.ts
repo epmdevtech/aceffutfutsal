@@ -1,8 +1,11 @@
+export const achievementsPath = '/conquistas';
+
 export const siteNavigation = [
   { path: '/', label: 'Início' },
-  { path: '/sobre', label: 'A Aceffut' },
+  { path: '/sobre', label: 'Sobre' },
   { path: '/formacao', label: 'Formação' },
   { path: '/equipe', label: 'Equipe' },
+  { path: achievementsPath, label: 'Conquistas' },
   { path: '/noticias', label: 'Notícias' },
   { path: '/galeria', label: 'Galeria' },
   { path: '/apoiadores', label: 'Apoiadores' }
@@ -11,6 +14,11 @@ export const siteNavigation = [
 export const enrollmentLink = {
   path: '/matriculas',
   label: 'Matrículas'
+} as const;
+
+export const polesLink = {
+  path: '/matriculas#localizacao',
+  label: 'Ver polos e rotas'
 } as const;
 
 export type NavigationLink = { path: string; label: string };
@@ -22,16 +30,26 @@ export type NavigationProps = {
 
 export function getSiteNavigation({
   hasTeam,
-  hasGallery
+  hasGallery,
+  hasAchievements
 }: {
   hasTeam: boolean;
   hasGallery: boolean;
+  hasAchievements: boolean;
 }) {
   return siteNavigation.filter(({ path }) => {
     if (path === '/equipe') return hasTeam;
     if (path === '/galeria') return hasGallery;
+    if (path === achievementsPath) return hasAchievements;
     return true;
   });
+}
+
+export function getNavigationCurrent(pathname: string, path: string) {
+  if (pathname === path) return 'page';
+  if (path === '/noticias' && pathname.startsWith('/noticias/')) {
+    return 'location';
+  }
 }
 
 export function getLegacyDestination(
@@ -53,7 +71,7 @@ export function getLegacyDestination(
     ],
     ['#patrocinadores', '/apoiadores'],
     ['#matricula', '/matriculas'],
-    ['#localizacao', '/matriculas#localizacao'],
+    ['#localizacao', polesLink.path],
     ['#faq', '/matriculas#faq']
   ]);
   return destinations.get(hash);

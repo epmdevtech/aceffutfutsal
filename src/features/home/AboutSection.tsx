@@ -45,16 +45,12 @@ export const AboutSection: React.FC<{
   <section id="sobre" className="aceff-about" aria-labelledby="sobre-title">
     <div className="aceff-about__inner">
       <div className="aceff-about__intro">
-        <div>
-          <p className="aceff-about__eyebrow">Sobre a Aceffut</p>
-          <h1 id="sobre-title" className="aceff-about__title">
-            Sobre a <span>Aceffut</span>
-          </h1>
-        </div>
+        <h1 id="sobre-title" className="aceff-about__title">
+          Sobre a <span>Aceffut</span>
+        </h1>
         <p className="aceff-about__lead">
-          A Aceffut atua na formação esportiva de crianças e jovens em Toledo,
-          Paraná, com fundamentos do futsal, respeito às regras e convivência em
-          equipe.
+          A Aceffut atua na formação esportiva de crianças e jovens pelo futsal
+          em Toledo, no Paraná.
         </p>
       </div>
 
@@ -70,14 +66,9 @@ export const AboutSection: React.FC<{
         </div>
 
         <div className="aceff-about__panel">
-          <p className="aceff-about__eyebrow">Os idealizadores</p>
-          <h2 className="aceff-about__panel-title">
-            Quem idealizou a Aceffut e segue à frente dela
-          </h2>
+          <h2 className="aceff-about__panel-title">Idealizadores da Aceffut</h2>
           <p className="aceff-about__statement">
-            Ironei e Joel são os idealizadores da Aceffut, um projeto voltado à
-            formação esportiva de crianças e jovens, valorizando o aprendizado,
-            o respeito e a convivência em equipe.
+            Ironei e Joel seguem à frente da associação.
           </p>
 
           <dl className="aceff-about__founder-list">

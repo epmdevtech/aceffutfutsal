@@ -1,4 +1,4 @@
-import { achievementsPath } from '../../app/editorial-links';
+import { achievementsArchiveLink } from '../../app/editorial-links';
 import type { GalleryPhoto } from '../../content/schemas/gallery';
 import type { AchievementsPresentation } from '../../data/achievements';
 import { EditorialLink, EditorialReviewNotice } from '../blog/EditorialLinks';
@@ -64,10 +64,7 @@ export function HomeAchievements({
             </ul>
           )}
           <div className="mt-2">
-            <EditorialLink
-              path={achievementsPath}
-              label="Ver conquistas por temporada"
-            />
+            <EditorialLink {...achievementsArchiveLink} />
           </div>
         </div>
         {photo && (

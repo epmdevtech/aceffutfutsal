@@ -168,7 +168,6 @@ export function FormationSection({ media }: FormationSectionProps) {
               >
                 Consultar vagas para {name}
               </a>
-              <p>Consulte a Aceffut para confirmar as turmas disponíveis.</p>
               <small>Faixas etárias e atividades de referência.</small>
             </div>
           </div>
