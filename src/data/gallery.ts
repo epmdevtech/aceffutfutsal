@@ -26,7 +26,8 @@ export const galleryItems: GalleryItem[] = [
     width: 1920,
     height: 1920,
     thumbnailWidth: 600,
-    publicationApproved: true
+    publicationApproved: true,
+    focalPoint: [50, 35]
   },
   {
     id: 'atleta-destaque-2',
@@ -38,7 +39,8 @@ export const galleryItems: GalleryItem[] = [
     width: 960,
     height: 960,
     thumbnailWidth: 600,
-    publicationApproved: true
+    publicationApproved: true,
+    focalPoint: [50, 25]
   },
   {
     id: 'campeao-acefut',

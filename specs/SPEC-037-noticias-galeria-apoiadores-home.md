@@ -4,7 +4,9 @@
 id: SPEC-037
 owner: EPMDEVTECH
 created: 2026-12-04
-status: in-review
+status: approved
+approved_at: 2026-12-04
+approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-034
 design: DESIGN-034
 adrs: [ADR-0002]
@@ -20,4 +22,4 @@ Aplicar o [DESIGN-034](DESIGN-034-noticias-galeria-apoiadores-home.md) ao build 
 | CA-04 | Os dois builds mostram na Home somente as marcas confirmadas, com arte existente e aprovada, sem deformação. Com o catálogo atual são Vertys, Primato e Omegasat. O link contextual abre `/apoiadores`. Com zero marcas elegíveis, o bloco é omitido. |
 | CA-05 | Validar desktop e mobile entre 320 e 1920 px, imagens, foco, teclado, contraste, links e paridade entre React e SSG. Navegação temática, Hero, apresentação institucional e blocos da T05 mantêm comportamento. |
 
-Discovery e design receberam o aceite de Elessandro / EPMDEVTECH em 2026-12-04. A SPEC segue em revisão para o G3. A TASK SDD será criada após o aceite da SPEC.
+Elessandro / EPMDEVTECH aprovou o discovery, o design e a SPEC em 2026-12-04. A implementação está vinculada à [TASK-040](../tasks/TASK-040-noticias-galeria-apoiadores-home.md).

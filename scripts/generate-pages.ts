@@ -24,6 +24,7 @@ import { Footer } from '../src/components/layout/Footer';
 import { NotFoundPage } from '../src/features/NotFoundPage';
 import { AchievementsLink } from '../src/features/achievements/AchievementsArchive';
 import { BlogCard } from '../src/features/blog/BlogCard';
+import { PressCoverage } from '../src/features/blog/PressCoverage';
 import {
   EditorialResults,
   EditorialReviewNotice
@@ -179,6 +180,7 @@ function generateStaticPages(): void {
             })
             .join('')}
         </div>
+        ${renderToStaticMarkup(createElement(PressCoverage))}
       </main>
     `
   });

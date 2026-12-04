@@ -5,6 +5,7 @@ import {
   type PostCategory
 } from '@/content/schemas/post';
 import { BlogCard } from './BlogCard';
+import { PressCoverage } from './PressCoverage';
 import { Search, Filter } from 'lucide-react';
 import { AchievementsLink } from '../achievements/AchievementsArchive';
 
@@ -157,6 +158,7 @@ export const BlogListPage: React.FC<{
             </div>
           </div>
         )}
+        <PressCoverage />
       </main>
     </>
   );

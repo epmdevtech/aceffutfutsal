@@ -7,14 +7,15 @@ import {
 } from '../../content/schemas/gallery';
 import { LightboxModal } from './LightboxModal';
 import { GalleryMasonry } from './GalleryMasonry';
+import { EditorialLink } from '../blog/EditorialLinks';
 
 const editorialFrames = [
-  'col-span-2 aspect-[3/2] md:row-span-2 md:aspect-auto',
-  'aspect-[7/6]',
-  'aspect-[7/6]',
-  'col-span-2 aspect-[4/3] md:aspect-[3/2]',
-  'aspect-[3/2] md:col-span-2',
-  'aspect-[3/2] md:col-span-2'
+  'col-span-2 aspect-[3/2] md:col-span-10 md:row-span-2 md:aspect-auto',
+  'aspect-[7/6] md:col-span-3',
+  'aspect-[7/6] md:col-span-3',
+  'col-span-2 aspect-[4/3] md:col-span-6 md:aspect-[3/2]',
+  'aspect-[3/2] md:col-span-8',
+  'aspect-[3/2] md:col-span-8'
 ];
 
 const halfRow = 'w-[calc((100%_-_0.75rem)/2)]';
@@ -25,13 +26,15 @@ const halfWidth = '(min-width: 1280px) 602px, 46vw';
 const thirdWidth = '(min-width: 1280px) 397px, (min-width: 768px) 31vw, 46vw';
 const editorialWide =
   '(min-width: 1280px) 602px, (min-width: 768px) 46vw, 94vw';
+const editorialLead =
+  '(min-width: 1288px) 771px, (min-width: 768px) 61vw, calc(100vw - 3rem)';
 const editorialNarrow =
-  '(min-width: 1280px) 295px, (min-width: 768px) 23vw, 46vw';
+  '(min-width: 1288px) 223px, (min-width: 768px) 18vw, 46vw';
 const editorialSizes = [
-  editorialWide,
+  editorialLead,
   editorialNarrow,
   editorialNarrow,
-  editorialWide,
+  '(min-width: 1288px) 458px, (min-width: 768px) 37vw, calc(100vw - 3rem)',
   halfWidth,
   halfWidth
 ];
@@ -59,10 +62,12 @@ const subtitle =
 
 export function GallerySection({
   gallery,
-  complete = false
+  complete = false,
+  homePreview = false
 }: {
   gallery: Gallery;
   complete?: boolean;
+  homePreview?: boolean;
 }) {
   const [category, setCategory] = useState<GalleryCategory>('Todos');
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
@@ -86,6 +91,7 @@ export function GallerySection({
 
   function renderPhoto(photo: GalleryPhoto, index: number, sizes: string) {
     const [x, y] = photo.focalPoint ?? [50, 50];
+    const thumbnails = `${photo.thumbnailSmall} 320w, ${photo.thumbnail} ${photo.thumbnailWidth}w`;
     return (
       <button
         type="button"
@@ -100,7 +106,11 @@ export function GallerySection({
       >
         <img
           src={photo.thumbnail}
-          srcSet={`${photo.thumbnailSmall} 320w, ${photo.thumbnail} ${photo.thumbnailWidth}w`}
+          srcSet={
+            homePreview && editorial && index === 0
+              ? `${thumbnails}, ${photo.src} ${photo.width}w`
+              : thumbnails
+          }
           sizes={sizes}
           width={photo.width}
           height={photo.height}
@@ -125,22 +135,42 @@ export function GallerySection({
     <section
       id="galeria"
       aria-labelledby="galeria-title"
-      className="border-t border-line bg-background py-16 md:py-20"
+      className={
+        homePreview
+          ? 'border-t border-line bg-background py-10 sm:py-12'
+          : 'border-t border-line bg-background py-16 md:py-20'
+      }
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto mb-7 max-w-3xl text-center">
+      <div
+        className={
+          homePreview
+            ? 'mx-auto w-[calc(100%-3rem)] max-w-[77.5rem]'
+            : 'mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'
+        }
+      >
+        <div
+          className={
+            homePreview ? 'mb-5' : 'mx-auto mb-7 max-w-3xl text-center'
+          }
+        >
           <Heading
             id="galeria-title"
-            className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl"
+            className={
+              homePreview
+                ? 'font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl'
+                : 'text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl'
+            }
           >
             Aceffut em imagens
           </Heading>
-          <p className="mt-3 text-base leading-relaxed text-muted">
-            {subtitle}
-          </p>
+          {!homePreview && (
+            <p className="mt-3 text-base leading-relaxed text-muted">
+              {subtitle}
+            </p>
+          )}
         </div>
 
-        {photos.length > 0 && (
+        {!homePreview && photos.length > 0 && (
           <div
             role="group"
             aria-label="Filtros da Galeria"
@@ -179,7 +209,7 @@ export function GallerySection({
               role="list"
               className={
                 editorial
-                  ? 'grid grid-cols-2 gap-2 sm:gap-3 md:grid-cols-4'
+                  ? 'grid grid-cols-2 gap-2 sm:gap-3 md:grid-cols-[repeat(16,minmax(0,1fr))]'
                   : 'flex flex-wrap items-start justify-center gap-3'
               }
             >
@@ -206,13 +236,17 @@ export function GallerySection({
           ))}
 
         {!complete && gallery.full.length > 0 && (
-          <div className="mt-8 text-center">
-            <a
-              href="/galeria"
-              className="action-primary px-6 py-3 text-sm uppercase"
-            >
-              Ver galeria completa
-            </a>
+          <div className={homePreview ? 'mt-3' : 'mt-8 text-center'}>
+            {homePreview ? (
+              <EditorialLink path="/galeria" label="Ver galeria completa" />
+            ) : (
+              <a
+                href="/galeria"
+                className="action-primary px-6 py-3 text-sm uppercase"
+              >
+                Ver galeria completa
+              </a>
+            )}
           </div>
         )}
       </div>

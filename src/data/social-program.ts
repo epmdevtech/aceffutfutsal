@@ -1,3 +1,5 @@
+import { gazetaDeToledoCoverage } from './press';
+
 export type SocialProgram = {
   path: string;
   title: string;
@@ -31,7 +33,7 @@ const socialProgram: SocialProgram = {
       description:
         'A Prati-Donaduzzi divulgou o lançamento do projeto de futsal no contraturno escolar em agosto. Em outubro, a Aceffut relatou à Gazeta de Toledo que oferecia atividades gratuitas no Jardim Europa e no Jardim Coopagro.',
       source: {
-        href: 'https://gazetadetoledo.com.br/aceffut-aer-sadia-helte-participa-de-competicao-em-curitiba/',
+        href: gazetaDeToledoCoverage.href,
         label: 'Relato da Aceffut à Gazeta de Toledo'
       }
     },

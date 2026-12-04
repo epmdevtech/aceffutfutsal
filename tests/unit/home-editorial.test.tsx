@@ -67,12 +67,42 @@ describe('Destinos editoriais da Home', () => {
       status: 'review'
     });
     render(
-      <HomePage featuredPost={featuredPost} achievements={emptyAchievements} />
+      <HomePage posts={[featuredPost]} achievements={emptyAchievements} />
     );
 
     const section = screen.getByRole('region', { name: 'Notícias da Aceffut' });
     expect(within(section).getByText('Em revisão editorial')).toBeVisible();
     expect(section.querySelector('time')).toBeNull();
-    expect(within(section).getAllByRole('link')).toHaveLength(2);
+    expect(within(section).getAllByRole('link')).toHaveLength(3);
+    expect(within(section).queryByRole('img')).toBeNull();
+    expect(within(section).queryByRole('list')).toBeNull();
+    expect(section).toHaveTextContent(featuredPost.description);
+  });
+
+  it('limita a composição às três primeiras notícias e mostra só a capa do destaque', () => {
+    const posts = Array.from({ length: 4 }, (_, index) =>
+      PostFrontmatterSchema.parse({
+        title: `Notícia de exemplo ${index + 1}`,
+        slug: `noticia-de-exemplo-${index + 1}`,
+        description: 'Descrição de exemplo para o catálogo.',
+        category: 'Conquistas',
+        cover: '/images/championships/conquista-trofeu.webp',
+        coverAlt: 'Equipe com troféu',
+        tags: ['conquistas'],
+        status: 'review'
+      })
+    );
+    render(<HomePage posts={posts} achievements={emptyAchievements} />);
+
+    const news = within(
+      screen.getByRole('region', { name: 'Notícias da Aceffut' })
+    );
+    expect(
+      news
+        .getAllByRole('heading', { level: 3 })
+        .map(({ textContent }) => textContent)
+    ).toEqual(posts.slice(0, 3).map(({ title }) => title));
+    expect(news.getAllByRole('img')).toHaveLength(1);
+    expect(news.getAllByText(posts[0].description)).toHaveLength(1);
   });
 });

@@ -1,8 +1,15 @@
 import { useState } from 'react';
 import type { SponsorTile, SponsorWall } from '../../content/schemas/sponsors';
 import { sponsorInquiry } from '../../data/sponsor-inquiry';
+import { EditorialLink } from '../blog/EditorialLinks';
 
-function SponsorLogo({ brand }: { brand: SponsorTile }) {
+function SponsorLogo({
+  brand,
+  homePreview
+}: {
+  brand: SponsorTile;
+  homePreview: boolean;
+}) {
   const [failedSource, setFailedSource] = useState<string>();
   const { src, width, height, visualWidth } = brand.logo;
   if (failedSource === src) return null;
@@ -26,7 +33,9 @@ function SponsorLogo({ brand }: { brand: SponsorTile }) {
     'flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20';
 
   return (
-    <li className="flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 lg:w-1/4 xl:w-1/5 xl:px-5">
+    <li
+      className={`flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 ${homePreview ? '' : 'lg:w-1/4 xl:w-1/5'}`}
+    >
       {brand.url ? (
         <a
           href={brand.url}
@@ -43,10 +52,12 @@ function SponsorLogo({ brand }: { brand: SponsorTile }) {
 
 function SponsorRow({
   brands,
-  label
+  label,
+  homePreview = false
 }: {
   brands: SponsorTile[];
   label: string;
+  homePreview?: boolean;
 }) {
   return (
     <ul
@@ -54,9 +65,39 @@ function SponsorRow({
       className="mx-auto flex w-full max-w-6xl flex-wrap justify-center gap-y-6 md:gap-y-9 xl:gap-y-11"
     >
       {brands.map((brand) => (
-        <SponsorLogo key={brand.id} brand={brand} />
+        <SponsorLogo key={brand.id} brand={brand} homePreview={homePreview} />
       ))}
     </ul>
+  );
+}
+
+export function HomeSponsors({ brands }: { brands: SponsorTile[] }) {
+  if (brands.length === 0) return null;
+
+  return (
+    <section
+      aria-labelledby="home-sponsors-title"
+      className="border-t border-line bg-surface py-10 sm:py-12"
+    >
+      <div className="mx-auto w-[calc(100%-3rem)] max-w-[77.5rem]">
+        <h2
+          id="home-sponsors-title"
+          className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
+        >
+          Apoiadores da Aceffut
+        </h2>
+        <div className="mt-4 border-y border-line py-6">
+          <SponsorRow
+            brands={brands}
+            label="Marcas apoiadoras da Aceffut"
+            homePreview
+          />
+        </div>
+        <div className="mt-2">
+          <EditorialLink path="/apoiadores" label="Conheça os apoiadores" />
+        </div>
+      </div>
+    </section>
   );
 }
 

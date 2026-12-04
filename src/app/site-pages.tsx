@@ -90,7 +90,9 @@ export function getSitePages(data: SitePageData, search = '') {
       content: (
         <HomePage
           achievements={achievements}
-          featuredPost={posts[0]?.frontmatter}
+          posts={posts.map(({ frontmatter }) => frontmatter)}
+          gallery={gallery}
+          sponsors={sponsors.published}
           socialProgram={socialProgram}
           sportsPhoto={gallery.full.find(
             ({ id }) => id === 'comemoracao-atleta'

@@ -1,26 +1,61 @@
-import type { GalleryPhoto } from '../../content/schemas/gallery';
+import type { Gallery, GalleryPhoto } from '../../content/schemas/gallery';
 import type { PostFrontmatter } from '../../content/schemas/post';
+import type { SponsorTile } from '../../content/schemas/sponsors';
 import type { AchievementsPresentation } from '../../data/achievements';
 import { institutionalPhotos } from '../../data/photo-frames';
 import type { SocialProgram } from '../../data/social-program';
-import { formatDate } from '../../lib/utils';
-import { EditorialLink, EditorialReviewNotice } from '../blog/EditorialLinks';
+import { EditorialLink } from '../blog/EditorialLinks';
+import { GallerySection } from './GallerySection';
 import { HeroSection } from './HeroSection';
 import { HomeAchievements } from './HomeAchievements';
+import { HomeNews } from './HomeNews';
+import { HomeSponsors } from './SponsorsSection';
+
+function selectHomeGallery(gallery: Gallery, usedSources: Set<string>) {
+  const unique = new Map(
+    [...gallery.home, ...gallery.full].map((photo) => [photo.src, photo])
+  );
+  const alternatives = [...unique.values()].filter(
+    ({ src }) => !usedSources.has(src)
+  );
+  return {
+    ...gallery,
+    home: alternatives.length > 0 ? alternatives.slice(0, 6) : gallery.home
+  };
+}
 
 export function HomePage({
   achievements,
-  featuredPost,
+  posts = [],
   socialProgram,
-  sportsPhoto
+  sportsPhoto,
+  gallery,
+  sponsors = []
 }: {
   achievements: AchievementsPresentation;
-  featuredPost?: PostFrontmatter;
+  posts?: readonly PostFrontmatter[];
   socialProgram?: SocialProgram | null;
   sportsPhoto?: GalleryPhoto;
+  gallery?: Gallery;
+  sponsors?: SponsorTile[];
 }) {
-  const date = featuredPost?.publishedAt ?? featuredPost?.updatedAt;
   const socialRecord = socialProgram?.records.at(-1);
+  const leadCover = posts[0]?.cover;
+  const coverPhoto =
+    gallery &&
+    (gallery.home.find(({ src }) => src === leadCover) ??
+      gallery.full.find(({ src }) => src === leadCover));
+  const homeGallery =
+    gallery &&
+    selectHomeGallery(
+      gallery,
+      new Set([
+        institutionalPhotos.hero.src,
+        institutionalPhotos.community.src,
+        achievements.seasons.length ? (sportsPhoto?.src ?? '') : '',
+        leadCover ?? ''
+      ])
+    );
 
   return (
     <main id="main-content" tabIndex={-1} className="flex-1">
@@ -96,36 +131,11 @@ export function HomePage({
           </div>
         </section>
       )}
-      {featuredPost && (
-        <section
-          aria-labelledby="home-editorial-title"
-          className="mx-auto w-full max-w-[79.5rem] px-4 pt-8 pb-10 sm:pt-10 sm:pb-12"
-        >
-          <h2
-            id="home-editorial-title"
-            className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
-          >
-            Notícias da Aceffut
-          </h2>
-          <article className="mt-4 max-w-3xl border-b border-line pb-4">
-            <h3 className="text-xl leading-snug font-bold">
-              <a
-                className="inline-flex min-h-11 items-center text-accent underline underline-offset-4 hover:text-accent-hover"
-                href={`/noticias/${featuredPost.slug}`}
-              >
-                {featuredPost.title}
-              </a>
-            </h3>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted">
-              {date && <time dateTime={date}>{formatDate(date)}</time>}
-              {featuredPost.status === 'review' && <EditorialReviewNotice />}
-            </div>
-          </article>
-          <div className="mt-2">
-            <EditorialLink path="/noticias" label="Ver todas as notícias" />
-          </div>
-        </section>
+      <HomeNews posts={posts} coverPhoto={coverPhoto} />
+      {homeGallery && homeGallery.home.length > 0 && (
+        <GallerySection gallery={homeGallery} homePreview />
       )}
+      <HomeSponsors brands={sponsors} />
     </main>
   );
 }

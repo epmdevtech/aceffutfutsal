@@ -1,0 +1,118 @@
+import type { GalleryPhoto } from '../../content/schemas/gallery';
+import type { PostFrontmatter } from '../../content/schemas/post';
+import { photoDimensions } from '../../data/photo-frames';
+import { formatDate } from '../../lib/utils';
+import { EditorialLink, EditorialReviewNotice } from '../blog/EditorialLinks';
+import { pressNavigation } from '../blog/PressCoverage';
+
+function NewsArticle({
+  post,
+  featured = false,
+  coverPhoto
+}: {
+  post: PostFrontmatter;
+  featured?: boolean;
+  coverPhoto?: GalleryPhoto;
+}) {
+  const date = post.publishedAt ?? post.updatedAt;
+  const showCover = featured && !post.cover.startsWith('/images/brand/');
+
+  return (
+    <article
+      className={
+        showCover
+          ? 'grid items-center gap-4 sm:grid-cols-[minmax(0,12rem)_1fr] sm:gap-7'
+          : undefined
+      }
+    >
+      {showCover && (
+        <img
+          src={post.cover}
+          alt={post.coverAlt}
+          {...(coverPhoto
+            ? { width: coverPhoto.width, height: coverPhoto.height }
+            : photoDimensions(post.cover))}
+          srcSet={
+            coverPhoto &&
+            `${coverPhoto.thumbnailSmall} 320w, ${coverPhoto.thumbnail} ${coverPhoto.thumbnailWidth}w, ${coverPhoto.src} ${coverPhoto.width}w`
+          }
+          sizes={coverPhoto ? '(min-width: 640px) 12rem, 13rem' : undefined}
+          loading="lazy"
+          decoding="async"
+          className="block h-auto max-h-64 w-auto max-w-full"
+        />
+      )}
+      <div>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted">
+          {date && <time dateTime={date}>{formatDate(date)}</time>}
+          {post.status === 'review' && <EditorialReviewNotice />}
+        </div>
+        <h3
+          className={
+            featured
+              ? 'font-[family-name:var(--font-display)] text-3xl leading-tight font-bold sm:text-4xl'
+              : 'text-lg leading-snug font-bold'
+          }
+        >
+          <a
+            className="inline-flex min-h-11 items-center text-primary underline decoration-line underline-offset-4 hover:text-accent-hover hover:decoration-current"
+            href={`/noticias/${post.slug}`}
+          >
+            {post.title}
+          </a>
+        </h3>
+        {featured && (
+          <p className="mt-2 max-w-prose leading-relaxed text-foreground">
+            {post.description}
+          </p>
+        )}
+      </div>
+    </article>
+  );
+}
+
+export function HomeNews({
+  posts,
+  coverPhoto
+}: {
+  posts: readonly PostFrontmatter[];
+  coverPhoto?: GalleryPhoto;
+}) {
+  const [featured, ...recent] = posts.slice(0, 3);
+  if (!featured) return null;
+
+  return (
+    <section
+      aria-labelledby="home-editorial-title"
+      className="mx-auto w-[calc(100%-3rem)] max-w-[77.5rem] pt-8 pb-10 sm:pt-10 sm:pb-12"
+    >
+      <h2
+        id="home-editorial-title"
+        className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
+      >
+        Notícias da Aceffut
+      </h2>
+      <div
+        className={`mt-4 border-y border-line py-5 sm:py-6 ${recent.length ? 'grid items-start gap-5 lg:grid-cols-[3fr_2fr] lg:gap-8' : ''}`}
+      >
+        <NewsArticle post={featured} coverPhoto={coverPhoto} featured />
+        {recent.length > 0 && (
+          <ul
+            role="list"
+            className="divide-y divide-line border-t border-line lg:border-t-0 lg:border-l lg:pl-8"
+          >
+            {recent.map((post) => (
+              <li key={post.slug} className="py-4 last:pb-0 lg:first:pt-0">
+                <NewsArticle post={post} />
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <div className="mt-2 flex flex-wrap gap-x-6">
+        <EditorialLink path="/noticias" label="Ver todas as notícias" />
+        <EditorialLink {...pressNavigation} />
+      </div>
+    </section>
+  );
+}

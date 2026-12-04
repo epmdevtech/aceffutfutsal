@@ -1,16 +1,22 @@
 import { expect, test } from '@playwright/test';
 import { getSitePosts } from '../../scripts/post-content';
 import { getAchievementsPresentation } from '../../src/data/achievements';
+import { gazetaDeToledoCoverage } from '../../src/data/press';
 import { getSocialProgram } from '../../src/data/social-program';
 
 const preview = process.env.ACEFF_PROTOTYPE === '1';
-const { frontmatter: latest } = getSitePosts(
-  preview ? 'prototype' : 'production'
-)[0];
+const articles = getSitePosts(preview ? 'prototype' : 'production')
+  .slice(0, 3)
+  .map(({ frontmatter }) => frontmatter);
+const [latest] = articles;
 const hasAchievements = getAchievementsPresentation(preview).seasons.length > 0;
 const socialProgram = getSocialProgram(preview);
-const articlePath = `/noticias/${latest.slug}`;
-const newsDestinations = [articlePath, '/noticias'];
+const pressPath = '/noticias#aceffut-na-midia';
+const newsDestinations = [
+  ...articles.map(({ slug }) => `/noticias/${slug}`),
+  '/noticias',
+  pressPath
+];
 
 test('mostra o mesmo destaque e os mesmos destinos na Home ao navegar pelo React', async ({
   page,
@@ -36,17 +42,26 @@ test('mostra o mesmo destaque e os mesmos destinos na Home ao navegar pelo React
   await page.goBack();
 
   await expect(section.getByRole('heading', { level: 3 })).toHaveText(
-    latest.title
+    articles.map(({ title }) => title)
   );
   expect(await getPaths()).toEqual(newsDestinations);
-  const date = latest.publishedAt ?? latest.updatedAt;
-  if (date) {
-    await expect(section.locator('time')).toHaveAttribute('datetime', date);
-  } else {
-    await expect(section.locator('time')).toHaveCount(0);
+  const stories = section.getByRole('article');
+  for (const [index, article] of articles.entries()) {
+    const story = stories.nth(index);
+    const date = article.publishedAt ?? article.updatedAt;
+    if (date) {
+      await expect(story.locator('time')).toHaveAttribute('datetime', date);
+    } else {
+      await expect(story.locator('time')).toHaveCount(0);
+    }
+    await expect(story.getByText('Em revisão editorial')).toHaveCount(
+      article.status === 'review' ? 1 : 0
+    );
   }
-  await expect(section.getByText('Em revisão editorial')).toHaveCount(
-    latest.status === 'review' ? 1 : 0
+  await expect(stories.first()).toContainText(latest.description);
+  const editorialCover = section.getByRole('img');
+  await expect(editorialCover).toHaveCount(
+    latest.cover.startsWith('/images/brand/') ? 0 : 1
   );
 
   await expect(
@@ -104,6 +119,74 @@ test('mantém o bloco e as chamadas do Hero legíveis nas larguras extremas', as
       () => document.documentElement.scrollWidth
     );
     expect(documentWidth).toBeLessThanOrEqual(width);
+  }
+});
+
+test('carrega as fotos responsivas, amplia com teclado e mostra as marcas confirmadas', async ({
+  page
+}) => {
+  await page.goto('/');
+  const gallery = page.getByRole('region', { name: 'Aceffut em imagens' });
+  const photos = gallery.locator('img');
+  await expect(photos).toHaveCount(6);
+  const earlierSources = [
+    await page.locator('#hero img').first().getAttribute('src'),
+    '/images/institutional/familia-aceffut.webp',
+    latest.cover,
+    ...(hasAchievements ? ['/images/celebrations/comemoracao-gol.webp'] : [])
+  ];
+  for (const photo of await photos.all()) {
+    await photo.scrollIntoViewIfNeeded();
+    const source = await photo.getAttribute('srcset');
+    expect(source).toMatch(/-320\.webp 320w/);
+    for (const earlier of earlierSources) {
+      if (earlier)
+        expect(source).not.toContain(
+          earlier.split('/').at(-1)?.replace('.webp', '-thumb.webp')
+        );
+    }
+    await expect
+      .poll(() =>
+        photo.evaluate((image: HTMLImageElement) => image.naturalWidth)
+      )
+      .toBeGreaterThan(0);
+  }
+  const firstPhoto = gallery
+    .getByRole('button', { name: /^Ver imagem ampliada/ })
+    .first();
+  await firstPhoto.focus();
+  await expect(firstPhoto).toHaveCSS('outline-style', 'solid');
+  await page.keyboard.press('Enter');
+  const lightbox = page.getByRole('dialog');
+  await expect(lightbox).toBeVisible();
+  await expect(lightbox.getByRole('img')).toHaveCSS('object-fit', 'contain');
+  await expect(lightbox.getByRole('status')).toContainText('1 de 6');
+  await page.keyboard.press('ArrowRight');
+  await expect(lightbox.getByRole('status')).toContainText('2 de 6');
+  await page.keyboard.press('Escape');
+  await expect(firstPhoto).toBeFocused();
+
+  const sponsors = page.getByRole('region', { name: 'Apoiadores da Aceffut' });
+  const logos = sponsors.getByRole('img');
+  await expect(logos).toHaveCount(3);
+  for (const [index, name] of [
+    'Vertys Solar Group',
+    'Primato Cooperativa Agroindustrial',
+    'Omegasat Tecnologia e Segurança'
+  ].entries()) {
+    const logo = logos.nth(index);
+    await logo.scrollIntoViewIfNeeded();
+    await expect(logo).toHaveAttribute('alt', name);
+    await expect
+      .poll(() =>
+        logo.evaluate((image: HTMLImageElement) =>
+          Math.abs(
+            image.clientWidth -
+              (image.clientHeight * image.naturalWidth) / image.naturalHeight
+          )
+        )
+      )
+      .toBeLessThan(4);
   }
 });
 
@@ -241,11 +324,47 @@ test.describe('destinos com JavaScript desativado', () => {
     for (const [index, path] of destinations.entries()) {
       const link = links.nth(index);
       await link.press('Enter');
-      await expect(page).toHaveURL((url) => url.pathname === path);
+      await expect(page).toHaveURL((url) => url.pathname + url.hash === path);
       await expect(
         page.getByRole('main').getByRole('heading', { level: 1 })
       ).toBeVisible();
       await page.goBack();
+    }
+  });
+
+  test('abre a reportagem e os destinos institucionais do HTML inicial', async ({
+    page
+  }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: 'Aceffut na mídia' }).click();
+    await expect(page).toHaveURL(
+      (url) => url.pathname + url.hash === pressPath
+    );
+    const press = page.getByRole('region', { name: 'Aceffut na mídia' });
+    await expect(press).toContainText('Gazeta de Toledo');
+    await expect(press.locator('time')).toHaveAttribute(
+      'datetime',
+      '2023-10-13'
+    );
+    await expect(press.getByRole('link')).toHaveAttribute(
+      'href',
+      gazetaDeToledoCoverage.href
+    );
+
+    for (const [name, path] of [
+      ['Ver galeria completa', '/galeria'],
+      ['Conheça os apoiadores', '/apoiadores']
+    ]) {
+      await page.goto('/');
+      const link = page.getByRole('link', { name });
+      await link.focus();
+      await expect(link).toHaveCSS('outline-style', 'solid');
+      expect((await link.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+      await link.press('Enter');
+      await expect(page).toHaveURL((url) => url.pathname === path);
+      await expect(
+        page.getByRole('main').getByRole('heading', { level: 1 })
+      ).toBeVisible();
     }
   });
 });

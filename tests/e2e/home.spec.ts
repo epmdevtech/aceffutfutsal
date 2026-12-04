@@ -1,4 +1,8 @@
 import { test, expect } from '@playwright/test';
+import { getAchievementsPresentation } from '../../src/data/achievements';
+import { getSocialProgram } from '../../src/data/social-program';
+
+const preview = process.env.ACEFF_PROTOTYPE === '1';
 
 test.describe('Página Inicial (Home)', () => {
   test.beforeEach(async ({ page }) => {
@@ -48,13 +52,22 @@ test.describe('Página Inicial (Home)', () => {
     page
   }) => {
     const homeSections = page.locator('main > section');
-    await expect(homeSections).toHaveCount(3);
+    const earlierSections =
+      Number(getAchievementsPresentation(preview).seasons.length > 0) +
+      Number(Boolean(getSocialProgram(preview)));
+    await expect(homeSections).toHaveCount(5 + earlierSections);
     await expect(homeSections.first()).toHaveAttribute('id', 'hero');
     await expect(homeSections.nth(1)).toHaveAccessibleName(
       'Futsal que aproxima atletas e famílias'
     );
-    await expect(homeSections.last()).toHaveAccessibleName(
+    await expect(homeSections.nth(2 + earlierSections)).toHaveAccessibleName(
       'Notícias da Aceffut'
+    );
+    await expect(homeSections.nth(3 + earlierSections)).toHaveAccessibleName(
+      'Aceffut em imagens'
+    );
+    await expect(homeSections.last()).toHaveAccessibleName(
+      'Apoiadores da Aceffut'
     );
     await expect(page.locator('main .hero-strip')).toBeVisible();
 
@@ -84,8 +97,12 @@ test.describe('Página Inicial (Home)', () => {
   });
 
   test('apresenta a galeria em página própria', async ({ page }) => {
-    await expect(page.locator('#galeria')).toHaveCount(0);
-    await page.goto('/galeria');
+    const gallery = page.getByRole('region', { name: 'Aceffut em imagens' });
+    await expect(
+      gallery.getByRole('button', { name: /^Ver imagem ampliada/ })
+    ).toHaveCount(6);
+    await gallery.getByRole('link', { name: 'Ver galeria completa' }).click();
+    await expect(page).toHaveURL(/\/galeria$/);
     await expect(
       page.getByRole('heading', { name: 'Aceffut em imagens', level: 1 })
     ).toBeVisible();
