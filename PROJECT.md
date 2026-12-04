@@ -131,7 +131,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-031](specs/SPEC-031-destinos-editoriais-da-home.md) | Destinos editoriais da Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
 | [SPEC-032](specs/SPEC-032-regressao-integrada.md) | Regressão integrada dos builds locais | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
 | [SPEC-033](specs/SPEC-033-preparacao-candidato-release.md) | Preparação do candidato público a release | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
-| [SPEC-034](specs/SPEC-034-ctas-navegacao.md) | CTAs e navegação | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
+| [SPEC-034](specs/SPEC-034-ctas-navegacao.md) | CTAs e navegação | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -175,7 +175,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-034](tasks/TASK-034-destinos-editoriais-da-home.md) | SPEC-031 | Destinos editoriais da Home | `done` |
 | [TASK-035](tasks/TASK-035-regressao-integrada.md) | SPEC-032 | Regressão integrada dos builds locais | `done` |
 | [TASK-036](tasks/TASK-036-preparacao-candidato-release.md) | SPEC-033 | Preparação do candidato público a release | `done` |
-| [TASK-037](tasks/TASK-037-ctas-navegacao.md) | SPEC-034 | CTAs e navegação | `in-progress`, revisão G5 pendente |
+| [TASK-037](tasks/TASK-037-ctas-navegacao.md) | SPEC-034 | CTAs e navegação | `done` |
 
 ### 5.3 ADRs
 
@@ -223,7 +223,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-032](reviews/REV-032-destinos-editoriais-da-home.md) | TASK-034 / SPEC-031 | design + código | aprovado para o recorte local |
 | [REV-033](reviews/REV-033-regressao-integrada.md) | TASK-035 / SPEC-032 | código + QA | aprovado para a entrega local |
 | [REV-034](reviews/REV-034-preparacao-candidato-release.md) | TASK-036 / SPEC-033 | documentação + QA | aprovado para a preparação documental |
-| [REV-035](reviews/REV-035-ctas-navegacao.md) | TASK-037 / SPEC-034 | design + código | aguarda parecer G5 |
+| [REV-035](reviews/REV-035-ctas-navegacao.md) | TASK-037 / SPEC-034 | design + código | G5 aprovado para `b0d4195` |
 
 ---
 
@@ -368,6 +368,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-03 | TASK-020 conferida no domínio público e no Worker local. O candidato passou no emulador e a verificação após publicação permanece pendente | [TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
 
 ---
+| 2026-12-04 | CTA comercial de Apoiadores, links de Notícias e atalho do FAQ atualizados e validados localmente. G5 em aberto | [REV-035](reviews/REV-035-ctas-navegacao.md) |
+| 2026-12-04 | G5 aprovado para a navegação e os CTAs em `b0d4195`. TASK-037 concluída | [Parecer G5](reviews/REV-035-ctas-navegacao.md#parecer-g5) |
 | 2026-12-04 | CTA comercial de Apoiadores, links de Notícias e atalho do FAQ atualizados e validados localmente. G5 em aberto | [REV-035](reviews/REV-035-ctas-navegacao.md) |
 
 ## Como atualizar este arquivo

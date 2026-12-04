@@ -4,7 +4,7 @@
 id: SPEC-034
 owner: EPMDEVTECH
 created: 2026-12-04
-status: approved
+status: verified
 approved_at: 2026-12-04
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-031
@@ -20,3 +20,7 @@ Aplicar o design aprovado na T02. A aprovação em conversa de 04/12 cobre o Ins
 | CA-CTA-02 | O título do card abre o artigo e “Notícias” na trilha retorna à listagem. Cada parte entrega um link para seu destino correspondente. |
 | CA-CTA-03 | “Ver opções de contato” no FAQ de Matrículas leva à seção `#matricula`. A consulta por categoria e o retorno a Formação mantêm a intenção e o destino. |
 | CA-CTA-04 | Os links internos verificados chegam a páginas e âncoras existentes. Hero, Home, header, footer e o retorno de categorias seguem o desenho vigente. |
+
+## Verificação de 2026-12-04
+
+Aceite G5 registrado para design e código. [Parecer](../reviews/REV-035-ctas-navegacao.md#parecer-g5)

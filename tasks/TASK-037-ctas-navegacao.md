@@ -4,7 +4,7 @@
 id: TASK-037
 owner: EPMDEVTECH
 created: 2026-12-04
-status: in-progress
+status: done
 spec: SPEC-034
 profile: default
 ```
@@ -15,10 +15,11 @@ Verificar os critérios CA-CTA-01 a CA-CTA-04 com testes de Apoiadores, Notícia
 
 ## Handoff — 2026-12-04 — TASK-037
 
-Estado: parcial, com implementação e G4 concluídos. Aguarda revisão independente G5.
+Estado: concluída, com implementação, QA e revisão G5 aprovados.
 
 - **Feito.** Contato comercial aprovado nos dois builds, CTAs equivalentes removidos em Notícias e rótulo do FAQ alinhado ao destino.
 - **Evidência.** Testes direcionados, verificação dos destinos internos, inspeção do HTML e capturas na [REV-035](../reviews/REV-035-ctas-navegacao.md).
 - **Decisão.** Preservar as rotas, âncoras e retornos que passaram na verificação. Reutilizar o contato previamente validado na prévia. [SPEC-034](../specs/SPEC-034-ctas-navegacao.md)
-- **Próximo passo.** Revisão independente de design e código.
+- **Aceite.** Revisão de design e código aprovada em 2026-12-04. [Parecer G5](../reviews/REV-035-ctas-navegacao.md#parecer-g5)
+- **Próximo passo.** Aguardar a solicitação da T03.
 - **Arquivos tocados.** Composição de páginas, dado e componente de Apoiadores, Notícias, FAQ, build estático, testes direcionados e documentação SDD.

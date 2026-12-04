@@ -5,11 +5,11 @@ id: REV-035
 task: TASK-037
 spec: SPEC-034
 type: [design, code]
-status: pending
+status: approved
 date: 2026-12-04
 ```
 
-Implementação pronta para revisão independente G5. [Design](../specs/DESIGN-031-ctas-navegacao.md) · [Critérios](../specs/SPEC-034-ctas-navegacao.md)
+Implementação revisada no commit `b0d41954889bf47646919ff7d0ba1fd156731445`. [Design](../specs/DESIGN-031-ctas-navegacao.md) · [Critérios](../specs/SPEC-034-ctas-navegacao.md)
 
 ## Evidências de QA
 
@@ -26,4 +26,4 @@ Implementação pronta para revisão independente G5. [Design](../specs/DESIGN-0
 
 ## Parecer G5
 
-Pendente de aprovação independente de design e código.
+Elessandro / EPMDEVTECH aprovou a revisão de design e código em 2026-12-04, em resposta à solicitação de aceite da entrega da T02 no commit `b0d4195`.
