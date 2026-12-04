@@ -4,7 +4,9 @@
 id: DESIGN-034
 owner: EPMDEVTECH
 created: 2026-12-04
-status: draft
+status: approved
+approved_at: 2026-12-04
+approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-034
 level: AA
 ```

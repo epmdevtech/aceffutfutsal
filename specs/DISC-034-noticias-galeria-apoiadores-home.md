@@ -4,7 +4,9 @@
 id: DISC-034
 owner: EPMDEVTECH
 created: 2026-12-04
-status: draft
+status: approved
+approved_at: 2026-12-04
+approvers: [Elessandro / EPMDEVTECH]
 ```
 
 Famílias e comunidade esportiva precisam encontrar publicações e fotografias com pouco esforço. A presença de marcas confirmadas permite conhecer quem apoia a Aceffut e seguir para a página institucional.
