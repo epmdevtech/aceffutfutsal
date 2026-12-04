@@ -366,11 +366,10 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-03 | CA-07 da TASK-005 validado com cinco medições móveis diretas no Chromium, com mediana de 1,556 s no build ajustado | [Comparação](reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03) |
 | 2026-12-03 | TASK-005 concluída e SPEC-002 verificada após CI e Quality passarem em `1d8b6be` na `develop` | [REV-004](reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop) |
 | 2026-12-03 | TASK-020 conferida no domínio público e no Worker local. O candidato passou no emulador e a verificação após publicação permanece pendente | [TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
-
----
 | 2026-12-04 | CTA comercial de Apoiadores, links de Notícias e atalho do FAQ atualizados e validados localmente. G5 em aberto | [REV-035](reviews/REV-035-ctas-navegacao.md) |
 | 2026-12-04 | G5 aprovado para a navegação e os CTAs em `b0d4195`. TASK-037 concluída | [Parecer G5](reviews/REV-035-ctas-navegacao.md#parecer-g5) |
-| 2026-12-04 | CTA comercial de Apoiadores, links de Notícias e atalho do FAQ atualizados e validados localmente. G5 em aberto | [REV-035](reviews/REV-035-ctas-navegacao.md) |
+
+---
 
 ## Como atualizar este arquivo
 
