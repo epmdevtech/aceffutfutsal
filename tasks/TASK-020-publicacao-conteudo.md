@@ -1,13 +1,13 @@
 # TASK-020 — Publicação de conteúdo autorizado
 
-SPEC: [SPEC-017](../specs/SPEC-017-publicacao-conteudo.md) · Perfil default · 2026-11-25
+SPEC: [SPEC-017](../specs/SPEC-017-publicacao-conteudo.md) · Perfil default · 2026-11-25 · Estado: concluída em 2026-12-03
 
 ## Registro inicial de 2026-11-25
 
 A confirmação do responsável cobre as 12 fotos do catálogo, o mural de apoiadores e a publicação dos perfis fictícios com o aviso atual. A composição visual usa os designs existentes. O mural publica as três artes oficiais disponíveis, com procedência registrada no catálogo.
 
 - [x] Os builds público e de prévia geraram 6 fotos na Home, 12 na galeria, 3 marcas e 10 retratos carregados de arquivos locais.
-- [ ] Verificar a versão publicada no Worker.
+- [x] Verificar a versão publicada no Worker. [Evidência da publicação](#publicação-e-verificação-final-em-2026-12-03)
 
 ## Escopo vigente
 
@@ -42,3 +42,25 @@ state: bloqueada
 - **Pendências.** A `main` está em `8a54f5f`. O GitHub não lista o ambiente `production` nem os secrets de Cloudflare no repositório. Falta aprovar e preparar a release, publicar o candidato no Worker e repetir o QA de leitura no endereço público confirmado.
 - **Risco.** A versão atualmente no domínio canônico expõe o catálogo demonstrativo reservado à prévia. O CNAME e o deployment atuais foram registrados para o plano de rollback. [Checklist do candidato](../docs/RELEASE-1.0.0-CANDIDATO.md#6-rollback-e-aceite)
 - **Arquivos.** TASK-020, `PROJECT.md`, checklist do candidato e evidências locais em `.sdd/evidencias/task-020-worker/`.
+
+## Publicação e verificação final em 2026-12-03
+
+Elessandro / EPMDEVTECH autorizou a integração e a publicação pelo Wrangler. O SHA `a27de4d4e2ae969870348eadb3933d12400f4e59` passou em CI e Quality na `develop`, seguiu por avanço rápido para a `main` e passou novamente nos dois workflows. [CI em `develop`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211126875) · [Quality em `develop`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211126898) · [CI em `main`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211986730) · [Quality em `main`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211986624)
+
+O build de release foi associado à versão `d8f6cbfd-bb2e-48f5-aa84-bb57ffcd9b6e`. Após a verificação da prévia, o Wrangler promoveu a versão para 100% do tráfego do Worker `aceffutfutsal` às 22:04 UTC, no deployment `77b2eb61-0f70-406d-8754-f295e9e363ee`. Os oito HTMLs e o JavaScript do Worker coincidiram byte a byte com o build. A galeria exibiu as 12 fotos, `/apoiadores` exibiu as três marcas autorizadas, e `/equipe` e os dez retratos demonstrativos retornaram 404. [Worker público](https://aceffutfutsal.elessandrodev.workers.dev/) · [Evidências da release](../.sdd/evidencias/task-020-release/)
+
+O domínio canônico, servido pela Vercel, também passou nos critérios de conteúdo da TASK-020 após a integração na `main`. Em ambos os endereços, a Home e o JavaScript públicos omitem os retratos demonstrativos. O redirecionamento de `/sobre` para `/about` na Vercel foi registrado como pendência da release. A rota `/sobre` do Worker responde HTTP 200. [Galeria pública](https://aceffut.epmdevtech.com.br/galeria) · [Apoiadores públicos](https://aceffut.epmdevtech.com.br/apoiadores) · [Evidências da verificação](../.sdd/evidencias/task-020-release/)
+
+## Handoff de encerramento — 2026-12-03 — TASK-020
+
+```yaml
+task: TASK-020
+spec: SPEC-017
+from: Codex
+to: EPMDEVTECH
+state: concluída
+```
+
+- **Feito.** Integração, publicação e verificação de conteúdo em `a27de4d`. A versão anterior `4e416d94-a2ed-4635-836c-774298af014d` foi registrada como referência de rollback do Worker.
+- **Pendências da release.** Revisar o redirecionamento da Vercel, confirmar o destino do domínio canônico e registrar o aceite humano G6. [Checklist](../docs/RELEASE-1.0.0-CANDIDATO.md)
+- **Arquivos.** Estado da TASK-020, SPEC-017, `PROJECT.md` e checklist da release. [Evidências locais](../.sdd/evidencias/task-020-release/)

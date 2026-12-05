@@ -114,7 +114,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-014](specs/SPEC-014-acabamentos.md) | Brasão, navegação, créditos e retorno ao topo | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-015](specs/SPEC-015-galeria-completa.md) | Masonry da galeria completa | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-016](specs/SPEC-016-equipe-identidade.md) | Equipe Aceffut e padronização institucional | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
-| [SPEC-017](specs/SPEC-017-publicacao-conteudo.md) | Publicação de conteúdo autorizado | `approved` | Elessandro / EPMDEVTECH | 2026-11-25 |
+| [SPEC-017](specs/SPEC-017-publicacao-conteudo.md) | Publicação de conteúdo autorizado | `verified` | Elessandro / EPMDEVTECH | 2026-11-25 |
 | [SPEC-018](specs/SPEC-018-publicacao-equipe.md) | Publicação da equipe oficial | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
 | [SPEC-019](specs/SPEC-019-navegacao-por-paginas.md) | Navegação por páginas e Home compacta | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
 | [SPEC-020](specs/SPEC-020-historia-institucional.md) | História institucional da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-02 |
@@ -166,7 +166,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-017](tasks/TASK-017-acabamentos.md) | SPEC-014 | Quatro ajustes pontuais na Aceffut | `done` |
 | [TASK-018](tasks/TASK-018-galeria-completa.md) | SPEC-015 | Galeria completa | `done` |
 | [TASK-019](tasks/TASK-019-equipe-identidade.md) | SPEC-016 | Equipe Aceffut e nome institucional | `done` |
-| [TASK-020](tasks/TASK-020-publicacao-conteudo.md) | SPEC-017 | Publicação de conteúdo autorizado | `in-progress`, verificação no Worker pendente |
+| [TASK-020](tasks/TASK-020-publicacao-conteudo.md) | SPEC-017 | Publicação de conteúdo autorizado | `done` |
 | [TASK-021](tasks/TASK-021-publicacao-equipe.md) | SPEC-018 | Restringir perfis demonstrativos à prévia | `done` |
 | [TASK-022](tasks/TASK-022-navegacao-por-paginas.md) | SPEC-019 | Navegação por páginas e Home compacta | `done` |
 | [TASK-023](tasks/TASK-023-historia-institucional.md) | SPEC-020 | História institucional em Sobre | `done` |
@@ -285,7 +285,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Prévia de revisão | `http://127.0.0.1:5219` | Build combinado em loopback. [Como executar](docs/DEPLOYMENT.md#prévia-combinada) |
 | Staging | a definir | — |
 | Domínio canônico observado | `https://aceffut.epmdevtech.com.br` | Servido pela Vercel em 2026-12-03. [Evidência da TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
-| Produção | a definir | — |
+| Worker público | `https://aceffutfutsal.elessandrodev.workers.dev` | Versão `d8f6cbfd` de `a27de4d`, servida a 100% do tráfego. [Publicação](tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) |
 
 ---
 
@@ -308,7 +308,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 13 | A seção pública de equipe depende de perfis e retratos oficiais autorizados | Médio | Validar o catálogo com a diretoria. A demonstração está restrita à prévia combinada. | Aceffut / EPMDEVTECH | aberto |
 | 14 | Canal público de primeiro contato para patrocínio | Médio | Instagram institucional aprovado para encaminhar interessados ao responsável pelos apoios. [SPEC-034](specs/SPEC-034-ctas-navegacao.md) | Aceffut / EPMDEVTECH | resolvido |
 | 15 | O acervo de Transparência depende do aceite público e dos documentos institucionais autorizados | Médio | Validar as três referências da prévia e indicar as versões de estatuto, instrumentos, relatórios e prestações aptas à publicação. [SPEC-029](specs/SPEC-029-transparencia.md) | Aceffut / EPMDEVTECH | aberto |
-| 16 | A versão servida pela Vercel no domínio canônico expõe os perfis demonstrativos da equipe | Alto | Preparar a publicação do candidato já validado em `develop` e repetir a verificação no Worker. [TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) | EPMDEVTECH | aberto |
+| 16 | A versão servida pela Vercel no domínio canônico expunha os perfis demonstrativos da equipe | Alto | O domínio público e o Worker omitem a equipe demonstrativa e retornam 404 para os dez retratos. [TASK-020](tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) | EPMDEVTECH | resolvido |
+| 17 | `/sobre` no domínio canônico da Vercel redireciona para `/about`, que retorna 404 | Alto | Revisar a configuração de redirecionamento da Vercel ou o destino do domínio. No Worker, a rota `/sobre` responde HTTP 200. [Evidência da release](.sdd/evidencias/task-020-release/canonico-redirect-sobre.txt) | EPMDEVTECH | aberto |
 
 ---
 
@@ -389,6 +390,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-03 | Elessandro / EPMDEVTECH aprovou o G5 do ajuste local da fotografia do Hero da TASK-005 | [Parecer do ajuste](reviews/REV-004-identidade-visual-aceff.md#aceite-g5-do-ajuste-da-fotografia-em-2026-12-03) |
 | 2026-12-03 | CA-07 da TASK-005 validado com cinco medições móveis diretas no Chromium, com mediana de 1,556 s no build ajustado | [Comparação](reviews/REV-004-identidade-visual-aceff.md#verificação-direta-do-ca-07-em-2026-12-03) |
 | 2026-12-03 | TASK-005 concluída e SPEC-002 verificada após CI e Quality passarem em `1d8b6be` na `develop` | [REV-004](reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop) |
+| 2026-12-03 | Publicado `a27de4d` no Worker pelo Wrangler após CI e Quality verdes em `develop` e `main`. TASK-020 concluída e conteúdo público verificado | [TASK-020](tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) |
 | 2026-12-03 | TASK-020 conferida no domínio público e no Worker local. O candidato passou no emulador e a verificação após publicação permanece pendente | [TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
 | 2026-12-04 | CTA comercial de Apoiadores, links de Notícias e atalho do FAQ atualizados e validados localmente. G5 em aberto | [REV-035](reviews/REV-035-ctas-navegacao.md) |
 | 2026-12-04 | G5 aprovado para a navegação e os CTAs em `b0d4195`. TASK-037 concluída | [Parecer G5](reviews/REV-035-ctas-navegacao.md#parecer-g5) |

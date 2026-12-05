@@ -5,9 +5,9 @@ version_reference: 1.0.0
 prepared: 2026-12-03
 environment: production
 local_base: e825920
-candidate_sha: 1d8b6be0c1b4d098ba18812f823fd93c79004ea0
+candidate_sha: a27de4d4e2ae969870348eadb3933d12400f4e59
 release_approver: Elessandro / EPMDEVTECH
-status: preparation
+status: post_deploy_review
 ```
 
 Este checklist trata do build público avaliado na TASK-035 e do trabalho necessário para identificar o candidato de release. O [checklist histórico](RELEASE-1.0.0.md) registra a preparação anterior para `6cf6cbe`. A versão de referência vem do `package.json`. [SPEC-033](../specs/SPEC-033-preparacao-candidato-release.md) · [TASK-036](../tasks/TASK-036-preparacao-candidato-release.md)
@@ -20,7 +20,8 @@ Este checklist trata do build público avaliado na TASK-035 e do trabalho necess
 | Referências remotas na inspeção inicial | `origin/main` em `8a54f5f` e `origin/develop` em `2e04c9b`. O `HEAD` local tinha 7 e 9 commits adicionais, respectivamente. |
 | Artefato público inspecionado | `dist/`, com 8 páginas e 8 URLs no sitemap, 12 fotos na galeria e três marcas de apoiadores. O resumo SHA-256 do manifesto de arquivos coincidiu com o da regressão integrada. |
 | QA aplicável | 62 casos Vitest e 280 casos Playwright públicos aprovados. A matriz da prévia teve 293 casos aprovados e um timeout da galeria, que passou em reteste isolado. A REV-033 recebeu G5 para a regressão local. |
-| Candidato validado em `develop` | `1d8b6be0c1b4d098ba18812f823fd93c79004ea0` passou em [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47205883482) e [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47205883378). O SHA a publicar na `main` e a tag seguem pendentes. |
+| Candidato aprovado nos workflows | `a27de4d` passou nas duas branches. [CI em `develop`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211126875) · [Quality em `develop`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211126898) · [CI em `main`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211986730) · [Quality em `main`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211986624) |
+| Artefato publicado no Worker | SHA `a27de4d`, resumo do `dist` `fbe7729f24d5587c46b04721190c436313ff7c484fc2fa73822366461b7d3812`, versão `d8f6cbfd-bb2e-48f5-aa84-bb57ffcd9b6e` com 100% do tráfego. [Validação](../tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) |
 
 Evidências e método de verificação. [Inventário de `dist`](../.sdd/evidencias/preparacao-release/dist-inventario.json) · [Registro de ambiente](../.sdd/evidencias/regressao-final/ambiente.log) · [REV-033](../reviews/REV-033-regressao-integrada.md)
 
@@ -33,7 +34,7 @@ A coluna de parecer identifica o aceite registrado para cada entrega. Elessandro
 | `/` e navegação global | Hero, faixa institucional, acesso a Matrículas e Sobre e bloco com a notícia publicada | G5 registrado para Hero (SPEC-009 / TASK-012 / REV-011), navegação por páginas (SPEC-019 / TASK-022 / REV-020) e destinos editoriais (SPEC-031 / TASK-034 / REV-032). A Aceffut confirmou para publicação a foto em destaque, a faixa de 5 a 17 anos e as seis categorias do Sub-07 ao Sub-17. |
 | `/sobre` | Idealizadores, fotos institucionais, três marcos históricos e pilares | G5 registrado para Sobre (SPEC-010 / TASK-013 / REV-012), história (SPEC-020 / TASK-023 / REV-021) e pilares (SPEC-021 / TASK-024 / REV-022). As três fotos e os três marcos têm autorização pública registrada. |
 | `/formacao` | Metodologia, jornada de formação esportiva e consulta de categoria | G5 registrado para Formação (SPEC-008 / TASK-011 / REV-010) e Metodologia (SPEC-011 / TASK-014 / REV-013). As seis fotos de Formação têm autorização de uso registrada. |
-| `/galeria` | Acervo público de 12 fotos, filtros e ampliação | G5 registrado para a composição pública (SPEC-005 / TASK-008 / REV-007) e galeria responsiva (SPEC-015 / TASK-018 / REV-017). SPEC-017 / TASK-020 registra a autorização das 12 fotos. A verificação do conteúdo servido pelo Worker consta como pendente na TASK-020. |
+| `/galeria` | Acervo público de 12 fotos, filtros e ampliação | G5 registrado para a composição pública (SPEC-005 / TASK-008 / REV-007) e galeria responsiva (SPEC-015 / TASK-018 / REV-017). A TASK-020 confirmou as 12 fotos autorizadas na versão publicada no Worker. |
 | `/noticias` e `/noticias/metodologia-iniciacao-ao-rendimento` | Listagem e uma matéria de formação esportiva | SPEC-001 / TASK-001 / REV-001 e REV-003 registram a entrega de base. G5 registrado para a regra editorial (SPEC-025 / TASK-028 / REV-026) e para a origem canônica (SPEC-030 / TASK-033 / REV-031). |
 | `/apoiadores` | Vertys Solar Group, Primato Cooperativa Agroindustrial e Omegasat Tecnologia e Segurança, com acesso a Matrículas | G5 registrado para a composição pública (SPEC-004 / TASK-007 / REV-006). SPEC-017 / TASK-020 registra autorização para as três artes. As confirmações institucionais de vínculo e variante seguem registradas no projeto. |
 | `/matriculas` | Jornada por categoria, mensagem copiável, Instagram, polos e FAQ | G5 registrado para a jornada (SPEC-023 / TASK-026 / REV-024), a seção de interesse (SPEC-012 / TASK-015 / REV-014) e os polos (SPEC-013 / TASK-016 / REV-015). O canal entregue aponta ao Instagram da instituição. Confirmar a atualidade dos dados de atendimento incluídos. |
@@ -59,18 +60,18 @@ As verificações de ausência conferem o pacote público. As regras de disponib
 - [x] Revisar e aprovar a preparação documental do candidato. [REV-034](../reviews/REV-034-preparacao-candidato-release.md#parecer-g5)
 - [x] Registrar os 20 pareceres G5 do lote e os aceites das composições públicas de Galeria e Apoiadores. [Pareceres registrados](../.sdd/28-pareceres-candidato-publico.md)
 - [x] Registrar o CA-08 da TASK-005 com CI e Quality aprovados para o candidato em `develop`. [REV-004](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop)
-- [ ] Fechar o recorte da versão e resolver os critérios remanescentes das tarefas abertas, incluindo a verificação em Worker da TASK-020. [Fluxo de release](../workflows/release.md)
+- [x] Verificar a galeria, as marcas e a ausência dos retratos demonstrativos na versão publicada no Worker. [TASK-020](../tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03)
 - [x] Registrar a autorização da Aceffut para uso público da foto da Home e das três fotos de Sobre. [REV-011](../reviews/REV-011-hero-navegacao.md) · [REV-012](../reviews/REV-012-sobre-aceff.md)
 - [x] Confirmar o atendimento de 5 a 17 anos e as seis categorias de formação exibidas na Home. [REV-011](../reviews/REV-011-hero-navegacao.md)
 - [x] Registrar a licença MIT definida por Elessandro / EPMDEVTECH em 2026-12-03 para o código-fonte e a documentação de autoria da EPMDEVTECH. [LICENSE](../LICENSE) · [Escopo da licença](../README.md#licença)
 - [ ] Confirmar as demais pendências institucionais do recorte público. [PROJECT.md](../PROJECT.md#9-riscos-e-pendências)
-- [ ] Registrar a decisão sobre o timeout da prévia e validar o desempenho no artefato do SHA de release. O build de `1d8b6be` atingiu a meta de 2 s em cinco amostras com limitação móvel aplicada pelo Chromium. O Lighthouse simulado no build isolado anterior permaneceu acima da meta. [REV-033](../reviews/REV-033-regressao-integrada.md#desempenho-móvel) · [REV-004](../reviews/REV-004-identidade-visual-aceff.md#verificação-do-sha-enviado-para-develop)
-- [ ] Identificar o SHA que entrará na `main`. Confirmar build público, CI e Quality verdes para esse SHA e registrar os links das execuções. [CI](../.github/workflows/ci.yml) · [Quality](../.github/workflows/quality.yml)
+- [ ] Registrar a decisão sobre o timeout da prévia. O build publicado de `a27de4d` teve LCP móvel mediano de 1,520 s e 5 de 5 amostras abaixo de 2 s com limitação aplicada pelo Chromium. [REV-033](../reviews/REV-033-regressao-integrada.md#desempenho-móvel) · [Dados da release](../.sdd/evidencias/task-020-release/cdp.jsonl)
+- [x] Identificar o SHA em `main` e confirmar build público, CI e Quality verdes para esse SHA. [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211986730) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211986624)
 - [ ] Conferir no candidato final o conteúdo autorizado, os arquivos que entram no artefato, o recorte editorial e a ausência de segredos e dados reais de teste. [Modelo de checklist](../templates/release-check.md)
 - [ ] Confirmar a versão de referência `1.0.0`, atualizar o `CHANGELOG.md` com o recorte aprovado e registrar a tag que corresponde ao SHA de release. [CHANGELOG](../CHANGELOG.md)
-- [ ] Configurar o ambiente GitHub `production` e o revisor. O ambiente e os dois secrets de Cloudflare não constavam no repositório em 2026-12-03. Confirmar o domínio e o valor público de `VITE_SITE_URL`. [Workflow de deploy](../.github/workflows/deploy.yml) · [Operação](DEPLOYMENT.md)
-- [ ] Registrar o responsável operacional, o deployment anterior ou o destino DNS vigente e o tempo alvo de rollback. [Fluxo de release](../workflows/release.md#4-plano-de-rollback)
-- [ ] Obter o aceite de release, registrar a janela autorizada e completar o G6 com a verificação pós-publicação. [Quality gates](../standards/quality-gates.md#8-g6--release)
+- [ ] Configurar o ambiente GitHub `production`, o revisor e os secrets de Cloudflare para o workflow de deploy. A publicação de `a27de4d` foi autorizada pelo Wrangler. O domínio canônico ainda aponta para a Vercel. [Workflow de deploy](../.github/workflows/deploy.yml) · [Verificação pública](../tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03)
+- [x] Registrar a referência anterior e o plano de rollback do Worker. [Plano operacional](../.sdd/evidencias/task-020-release/plano-de-rollback.md)
+- [ ] Registrar o aceite humano G6 e resolver o redirecionamento de `/sobre` no domínio canônico. [Quality gates](../standards/quality-gates.md#8-g6--release)
 
 O guia de operação ainda apresenta `VITE_WHATSAPP_NUMBER` como opção da jornada de Matrículas. A configuração é legada na base de conhecimento e a jornada inspecionada em `dist` usa o Instagram. A conciliação é uma pendência documental. [Guia atual](DEPLOYMENT.md#ambiente-local) · [Stack](../knowledge/stack.md) · [SPEC-023](../specs/SPEC-023-jornada-matriculas.md)
 
@@ -103,7 +104,7 @@ Se uma rota essencial falhar, Matrículas perder o canal de contato, material re
 | Campo | Estado |
 | --- | --- |
 | Aprovador de release | Elessandro / EPMDEVTECH, conforme `PROJECT.md` |
-| Responsável pela execução e pelo rollback | A confirmar antes da publicação |
-| Deployment anterior, configuração anterior do domínio e tempo alvo de restauração | Deployment `fac601b9-85f2-4b63-ad01-79e11b190553` e CNAME `4e76427ea895ee7d.vercel-dns-017.com.` observados em 2026-12-03. Confirmar o tempo alvo de restauração antes da publicação. [Evidência](../tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
-| SHA, tag e URL final | Pendentes |
-| Autorização de release e evidência pós-publicação | Pendentes |
+| Responsável pela execução e pelo rollback | Operador do Wrangler sob autorização de Elessandro / EPMDEVTECH. [Plano operacional](../.sdd/evidencias/task-020-release/plano-de-rollback.md) |
+| Deployment anterior, configuração anterior do domínio e tempo alvo de restauração | Deployment anterior `102ab8f2-471e-41ef-abce-a298eda86ea8`, versão `4e416d94-a2ed-4635-836c-774298af014d`. O CNAME aponta para `4e76427ea895ee7d.vercel-dns-017.com.`. Objetivo operacional de restaurar o Worker em até 15 minutos após confirmar a regressão. [Plano operacional](../.sdd/evidencias/task-020-release/plano-de-rollback.md) |
+| SHA, tag e URL | SHA `a27de4d`, tag de release pendente e [Worker público ativo](https://aceffutfutsal.elessandrodev.workers.dev/) |
+| Autorização e verificação pós-publicação | Elessandro / EPMDEVTECH autorizou a publicação pelo Wrangler. Verificação da TASK-020 concluída. Aceite humano G6 pendente. [Evidências](../tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) |
