@@ -5,7 +5,7 @@ id: REV-041
 task: TASK-043
 spec: SPEC-040
 type: [design, code]
-status: pending
+status: approved
 date: 2026-12-04
 ```
 
@@ -24,4 +24,4 @@ date: 2026-12-04
 
 ## Parecer G5
 
-Aguarda revisão humana de design e código.
+Elessandro / EPMDEVTECH aprovou o G5 de design e código em 2026-12-05 para a entrega em `6a1d22d`.

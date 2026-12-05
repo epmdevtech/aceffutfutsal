@@ -3,12 +3,12 @@
 ```yaml
 id: TASK-043
 title: Navegação global e consistência editorial
-status: in-progress
+status: done
 owner: EPMDEVTECH
 spec: SPEC-040
 profile: default
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-05
 ```
 
 Ajustar os destinos do cabeçalho e do rodapé e editar as redundâncias identificadas nas superfícies de navegação. [SPEC-040](../specs/SPEC-040-navegacao-consistencia-editorial.md)
@@ -38,14 +38,13 @@ task: TASK-043
 spec: SPEC-040
 from: engenharia e design
 to: Elessandro / EPMDEVTECH
-state: parcial
+state: concluída
 ```
 
 | Item | Registro |
 | --- | --- |
 | Feito | Header com rotas elegíveis, rodapé reorganizado e repetições revisadas em Sobre, Formação, FAQ e links de Conquistas. [QA](../reviews/REV-041-navegacao-consistencia-editorial.md) |
 | Decisões | “Ver polos e rotas” abre o mapa e os endereços em Matrículas. Transparência e Conquistas seguem a publicação de seus catálogos. |
-| Pendente | Parecer G5 de design e código. |
+| Aceite | Elessandro / EPMDEVTECH aprovou o G5 em 2026-12-05 para `6a1d22d`. [Parecer](../reviews/REV-041-navegacao-consistencia-editorial.md#parecer-g5) |
 | Riscos e decisões abertas | O acesso público a Conquistas e Transparência depende do aceite dos respectivos registros. |
-| Próximo passo | Registrar o parecer G5 da T09. |
 | Arquivos tocados | Navegação e composição compartilhadas, header, footer, textos auditados, estilos relacionados, testes e registros SDD. |

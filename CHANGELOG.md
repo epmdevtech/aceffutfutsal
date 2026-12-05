@@ -16,6 +16,12 @@ que, antes de `1.0.0`, a API documental pode mudar.
 - Build pré-renderizado, ambiente Docker e workflows para validação e publicação.
 - Verificações de identidade, conteúdo e regressão visual nas rotas públicas.
 
+### Alterado
+
+- Home com síntese institucional, indicadores confirmados, notícias, fotografias, apoiadores e polos.
+- Matrículas com consulta por categoria, mensagem copiável, Instagram e rotas para os dois polos. Apoiadores com orientação de patrocínio e mensagem própria.
+- Cabeçalho e rodapé com destinos definidos pelo catálogo de cada build e navegação por teclado revisada.
+
 ### Corrigido
 
 - Contraste, nomes acessíveis e hierarquia de títulos da home.
@@ -23,6 +29,7 @@ que, antes de `1.0.0`, a API documental pode mudar.
 - Seleção de imagens responsivas na seção Sobre.
 - Identidade bordô e vinho, CTAs tipográficos e acabamento editorial no protótipo comercial.
 - Resposta HTTP 404 para rotas e artigos ausentes no build estático.
+- Meta description duplicada no HTML inicial das rotas válidas e descrição genérica residual na página 404.
 
 ### Planejado
 

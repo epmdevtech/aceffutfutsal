@@ -5,7 +5,7 @@ id: REV-036
 task: TASK-038
 spec: SPEC-035
 type: [design, code]
-status: pending
+status: approved
 date: 2026-12-04
 ```
 
@@ -24,4 +24,4 @@ Implementação e QA concluídos. [Design](../specs/DESIGN-032-apresentacao-inst
 
 ## Parecer G5
 
-Pendente de aprovação independente de design e código.
+Elessandro / EPMDEVTECH aprovou o G5 de design e código em 2026-12-05 para a entrega em `c7f1ef7`.

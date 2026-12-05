@@ -4,7 +4,7 @@
 id: SPEC-040
 owner: EPMDEVTECH
 created: 2026-12-04
-status: approved
+status: verified
 approved_at: 2026-12-04
 approvers: [Elessandro / EPMDEVTECH]
 discovery: DISC-037

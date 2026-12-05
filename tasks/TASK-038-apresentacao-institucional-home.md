@@ -4,7 +4,7 @@
 id: TASK-038
 owner: EPMDEVTECH
 created: 2026-12-04
-status: in-progress
+status: done
 spec: SPEC-035
 profile: default
 ```
@@ -15,10 +15,10 @@ Verificar os dados no catálogo e nos registros de autorização, comparar o con
 
 ## Handoff — 2026-12-04 — TASK-038
 
-Estado: parcial, com implementação e G4 concluídos. Aguarda revisão independente G5.
+Estado: concluída, com G5 aprovado em 2026-12-05.
 
 - **Feito.** Faixa revisada e apresentação institucional com fotografia autorizada e acesso contextual a Sobre.
 - **Evidência.** Testes direcionados, comparação de HTML e capturas de desktop e mobile na [REV-036](../reviews/REV-036-apresentacao-institucional-home.md).
 - **Decisão.** Os dois números históricos mantêm a visibilidade aprovada. [SPEC-022](../specs/SPEC-022-indicadores-institucionais.md)
-- **Próximo passo.** Revisão independente de design e código.
+- **Aceite.** Elessandro / EPMDEVTECH aprovou o G5 para `c7f1ef7`. [Parecer](../reviews/REV-036-apresentacao-institucional-home.md#parecer-g5)
 - **Arquivos tocados.** Home, Hero, CSS da faixa, testes direcionados e documentação SDD.

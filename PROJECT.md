@@ -132,12 +132,12 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-032](specs/SPEC-032-regressao-integrada.md) | Regressão integrada dos builds locais | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
 | [SPEC-033](specs/SPEC-033-preparacao-candidato-release.md) | Preparação do candidato público a release | `verified` | Elessandro / EPMDEVTECH | 2026-12-03 |
 | [SPEC-034](specs/SPEC-034-ctas-navegacao.md) | CTAs e navegação | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
-| [SPEC-035](specs/SPEC-035-apresentacao-institucional-home.md) | Indicadores e apresentação institucional da Home | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
+| [SPEC-035](specs/SPEC-035-apresentacao-institucional-home.md) | Indicadores e apresentação institucional da Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-036](specs/SPEC-036-autoridade-esportiva-home.md) | Conquistas e impacto social na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-037](specs/SPEC-037-noticias-galeria-apoiadores-home.md) | Notícias, galeria e apoiadores na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-038](specs/SPEC-038-refinamento-matriculas.md) | Refinamento da jornada de Matrículas | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-039](specs/SPEC-039-jornada-patrocinio.md) | Refinamento da jornada de patrocínio | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
-| [SPEC-040](specs/SPEC-040-navegacao-consistencia-editorial.md) | Navegação global e consistência editorial | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
+| [SPEC-040](specs/SPEC-040-navegacao-consistencia-editorial.md) | Navegação global e consistência editorial | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-041](specs/SPEC-041-refinamento-visual-responsivo.md) | Refinamento visual e responsividade | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-042](specs/SPEC-042-regressao-tecnica-refinamento.md) | Regressão técnica do refinamento | `verified` | Elessandro / EPMDEVTECH | 2026-12-05 |
 
@@ -184,12 +184,12 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-035](tasks/TASK-035-regressao-integrada.md) | SPEC-032 | Regressão integrada dos builds locais | `done` |
 | [TASK-036](tasks/TASK-036-preparacao-candidato-release.md) | SPEC-033 | Preparação do candidato público a release | `done` |
 | [TASK-037](tasks/TASK-037-ctas-navegacao.md) | SPEC-034 | CTAs e navegação | `done` |
-| [TASK-038](tasks/TASK-038-apresentacao-institucional-home.md) | SPEC-035 | Indicadores e apresentação institucional da Home | `in-progress`, revisão G5 pendente |
+| [TASK-038](tasks/TASK-038-apresentacao-institucional-home.md) | SPEC-035 | Indicadores e apresentação institucional da Home | `done` |
 | [TASK-039](tasks/TASK-039-autoridade-esportiva-home.md) | SPEC-036 | Conquistas e impacto social na Home | `done` |
 | [TASK-040](tasks/TASK-040-noticias-galeria-apoiadores-home.md) | SPEC-037 | Notícias, galeria e apoiadores na Home | `done` |
 | [TASK-041](tasks/TASK-041-refinamento-matriculas.md) | SPEC-038 | Refinamento da jornada de Matrículas | `done` |
 | [TASK-042](tasks/TASK-042-jornada-patrocinio.md) | SPEC-039 | Refinamento da jornada de patrocínio | `done` |
-| [TASK-043](tasks/TASK-043-navegacao-consistencia-editorial.md) | SPEC-040 | Navegação global e consistência editorial | `in-progress`, revisão G5 pendente |
+| [TASK-043](tasks/TASK-043-navegacao-consistencia-editorial.md) | SPEC-040 | Navegação global e consistência editorial | `done` |
 | [TASK-044](tasks/TASK-044-refinamento-visual-responsivo.md) | SPEC-041 | Refinamento visual e responsividade | `done` |
 | [TASK-045](tasks/TASK-045-regressao-tecnica-refinamento.md) | SPEC-042 | SEO, acessibilidade e performance | `done` |
 
@@ -240,12 +240,12 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-033](reviews/REV-033-regressao-integrada.md) | TASK-035 / SPEC-032 | código + QA | aprovado para a entrega local |
 | [REV-034](reviews/REV-034-preparacao-candidato-release.md) | TASK-036 / SPEC-033 | documentação + QA | aprovado para a preparação documental |
 | [REV-035](reviews/REV-035-ctas-navegacao.md) | TASK-037 / SPEC-034 | design + código | G5 aprovado para `b0d4195` |
-| [REV-036](reviews/REV-036-apresentacao-institucional-home.md) | TASK-038 / SPEC-035 | design + código | aguarda parecer G5 |
+| [REV-036](reviews/REV-036-apresentacao-institucional-home.md) | TASK-038 / SPEC-035 | design + código | G5 aprovado para `c7f1ef7` |
 | [REV-037](reviews/REV-037-autoridade-esportiva-home.md) | TASK-039 / SPEC-036 | design + código | G5 aprovado para `66ee24e` |
 | [REV-038](reviews/REV-038-noticias-galeria-apoiadores-home.md) | TASK-040 / SPEC-037 | design + código | G5 aprovado para `710cb6f` |
 | [REV-039](reviews/REV-039-refinamento-matriculas.md) | TASK-041 / SPEC-038 | design + código | G5 aprovado para `7f19ad2` |
 | [REV-040](reviews/REV-040-jornada-patrocinio.md) | TASK-042 / SPEC-039 | design + código | G5 aprovado para `5a3e6b1` |
-| [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md) | TASK-043 / SPEC-040 | design + código | aguarda parecer G5 |
+| [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md) | TASK-043 / SPEC-040 | design + código | G5 aprovado para `6a1d22d` |
 | [REV-042](reviews/REV-042-refinamento-visual-responsivo.md) | TASK-044 / SPEC-041 | design + código | G5 aprovado |
 | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) | TASK-045 / SPEC-042 | código + QA | G5 aprovado para `d426a3f` |
 
@@ -408,6 +408,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-04 | G5 aprovado para `1578e2a` e TASK-044 concluída | [Parecer G5](reviews/REV-042-refinamento-visual-responsivo.md#parecer-g5) |
 | 2026-12-05 | Corrigida a duplicação de meta description no HTML estático e verificados os builds público e de prévia. G5 em aberto | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) |
 | 2026-12-05 | G5 aprovado para `d426a3f` e TASK-045 concluída | [Parecer G5](reviews/REV-043-regressao-tecnica-refinamento.md#parecer-g5) |
+| 2026-12-05 | G5 aprovado para a apresentação institucional e a navegação global. TASK-038 e TASK-043 concluídas | [REV-036](reviews/REV-036-apresentacao-institucional-home.md#parecer-g5) · [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md#parecer-g5) |
 
 ---
 
