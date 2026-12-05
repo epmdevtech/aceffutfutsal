@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-12-04` |
+| Última atualização | `2026-12-05` |
 
 ---
 
@@ -139,6 +139,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-039](specs/SPEC-039-jornada-patrocinio.md) | Refinamento da jornada de patrocínio | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-040](specs/SPEC-040-navegacao-consistencia-editorial.md) | Navegação global e consistência editorial | `approved` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-041](specs/SPEC-041-refinamento-visual-responsivo.md) | Refinamento visual e responsividade | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
+| [SPEC-042](specs/SPEC-042-regressao-tecnica-refinamento.md) | Regressão técnica do refinamento | `approved` | Elessandro / EPMDEVTECH | 2026-12-05 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -190,6 +191,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-042](tasks/TASK-042-jornada-patrocinio.md) | SPEC-039 | Refinamento da jornada de patrocínio | `done` |
 | [TASK-043](tasks/TASK-043-navegacao-consistencia-editorial.md) | SPEC-040 | Navegação global e consistência editorial | `in-progress`, revisão G5 pendente |
 | [TASK-044](tasks/TASK-044-refinamento-visual-responsivo.md) | SPEC-041 | Refinamento visual e responsividade | `done` |
+| [TASK-045](tasks/TASK-045-regressao-tecnica-refinamento.md) | SPEC-042 | SEO, acessibilidade e performance | `in-progress`, revisão G5 pendente |
 
 ### 5.3 ADRs
 
@@ -245,6 +247,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-040](reviews/REV-040-jornada-patrocinio.md) | TASK-042 / SPEC-039 | design + código | G5 aprovado para `5a3e6b1` |
 | [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md) | TASK-043 / SPEC-040 | design + código | aguarda parecer G5 |
 | [REV-042](reviews/REV-042-refinamento-visual-responsivo.md) | TASK-044 / SPEC-041 | design + código | G5 aprovado |
+| [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) | TASK-045 / SPEC-042 | código + QA | aguarda parecer G5 |
 
 ---
 
@@ -401,6 +404,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-04 | Navegação global acompanha a disponibilidade de Conquistas. O rodapé separa referências e aviso de prévia. Ajustes editoriais em Sobre, Formação e links contextuais | [TASK-043](tasks/TASK-043-navegacao-consistencia-editorial.md) · [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md) |
 | 2026-12-04 | A capa da notícia na Home se aproxima do título no mobile, o destaque esportivo cabe em uma linha a 768 px e os filtros de Notícias medem 44 px | [TASK-044](tasks/TASK-044-refinamento-visual-responsivo.md) · [REV-042](reviews/REV-042-refinamento-visual-responsivo.md) |
 | 2026-12-04 | G5 aprovado para `1578e2a` e TASK-044 concluída | [Parecer G5](reviews/REV-042-refinamento-visual-responsivo.md#parecer-g5) |
+| 2026-12-05 | Corrigida a duplicação de meta description no HTML estático e verificados os builds público e de prévia. G5 em aberto | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) |
 
 ---
 
