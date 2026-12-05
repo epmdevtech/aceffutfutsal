@@ -77,7 +77,9 @@ function generateStaticPages(): void {
     );
   }
 
-  const template = fs.readFileSync(BASE_HTML_PATH, 'utf-8');
+  const template = fs
+    .readFileSync(BASE_HTML_PATH, 'utf-8')
+    .replace(/<meta\b[^>]*\sname="description"[^>]*>/i, '');
   const sponsorWall = getSponsorWall(mode);
   const gallery = getGallery(mode);
   copySponsorPreviewAssets(sponsorWall, DIST_DIR);
@@ -251,18 +253,11 @@ function generateStaticPages(): void {
       `<title>${escapeHtml(page.title)}</title>`
     );
 
-    // Replace or insert meta description
-    if (html.includes('<meta name="description"')) {
-      html = html.replace(
-        /<meta name="description" content=".*?"\s*\/?>/i,
-        `<meta name="description" content="${escapeHtml(page.description)}" />`
-      );
-    } else {
-      html = html.replace(
-        '</head>',
+    html = html.replace(
+      '</head>',
+      () =>
         `  <meta name="description" content="${escapeHtml(page.description)}" />\n</head>`
-      );
-    }
+    );
 
     // Replace or insert Canonical
     if (html.includes('<link rel="canonical"')) {
@@ -381,7 +376,6 @@ function generateStaticPages(): void {
       /<title>[\s\S]*?<\/title>/i,
       `<title>${escapeHtml(NOT_FOUND_TITLE)}</title>`
     )
-    .replace(/<meta name="description"[^>]*>/i, '')
     .replace(
       '</head>',
       demo

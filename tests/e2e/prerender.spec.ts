@@ -161,6 +161,7 @@ test('entrega o conteúdo e a navegação de cada área sem JavaScript', async (
       '/noticias'
     ];
     if (preview) routes.push('/equipe');
+    const description = page.locator('head meta[name="description"]');
     for (const path of routes) {
       const response = await page.goto(path);
       expect(response?.status()).toBe(200);
@@ -176,12 +177,29 @@ test('entrega o conteúdo e a navegação de cada área sem JavaScript', async (
         'href',
         new RegExp(path + '$')
       );
+      await expect(description, `meta description de ${path}`).toHaveCount(1);
+      if (path === '/sobre')
+        await expect(description).toHaveAttribute(
+          'content',
+          'Conheça a Aceffut, seus idealizadores e a formação esportiva pelo futsal em Toledo.'
+        );
       if (preview)
         await expect(page.locator('meta[name="robots"]')).toHaveAttribute(
           'content',
           'noindex, nofollow'
         );
     }
+    await page.goto('/noticias/metodologia-iniciacao-ao-rendimento');
+    await expect(description).toHaveCount(1);
+    await expect(description).toHaveAttribute(
+      'content',
+      /Conheça como brincadeiras/
+    );
+
+    const missing = await page.goto('/rota-inexistente');
+    expect(missing?.status()).toBe(404);
+    await expect(description).toHaveCount(0);
+
     await page.goto('/matriculas');
     await expect(
       page.getByRole('link', { name: /Fale com a Aceffut pelo Instagram/ })
