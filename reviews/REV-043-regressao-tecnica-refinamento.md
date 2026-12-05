@@ -43,4 +43,4 @@ O Hero usa imagens WebP com `srcSet`, `sizes`, dimensões e prioridade alta. Cap
 
 ## Parecer G5
 
-Pendente de revisão humana.
+Elessandro / EPMDEVTECH aprovou o G5 em 2026-12-05 para a correção em `d426a3f` e as evidências de validação registradas em `f392526`. A aprovação considera o aumento medido no LCP móvel público e o máximo de 1,748 s observado em laboratório, abaixo da referência de 2,5 s.

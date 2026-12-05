@@ -4,7 +4,7 @@
 id: SPEC-042
 owner: EPMDEVTECH
 created: 2026-12-05
-status: approved
+status: verified
 approved_at: 2026-12-05
 approvers: [Elessandro / EPMDEVTECH]
 adrs: [ADR-0002]
@@ -13,7 +13,7 @@ tasks: [TASK-045]
 
 A T11 verifica SEO, acessibilidade e desempenho dos builds público e `prototype` após o refinamento. A [SPEC-030](SPEC-030-host-canonico-metadados.md) estabelece uma meta description por página e paridade entre o HTML estático e o React. A inspeção reproduziu duas descriptions nas rotas válidas, incluindo a descrição genérica do template. A falha também ocorre no build anterior ao refinamento. A página 404 estática retém a descrição genérica apesar da tentativa de removê-la.
 
-## Escopo proposto
+## Escopo aprovado
 
 Corrigir a substituição e a remoção da meta description no gerador estático. A correção cobre o HTML público e todas as prévias que compartilham o gerador. Preservar os textos editoriais existentes, a política de rastreamento e os metadados das rotas. A proposta envolve somente o `<head>` do HTML e a verificação automatizada. O trabalho usa o gerador, a stack e a porta já adotados pelo projeto.
 
@@ -28,4 +28,4 @@ Corrigir a substituição e a remoção da meta description no gerador estático
 
 ## Aprovação
 
-Elessandro / EPMDEVTECH aprovou o G3 em 2026-12-05 para corrigir a meta description do SSG e validar os dois builds. O G5 depende de revisão humana da correção e das evidências.
+Elessandro / EPMDEVTECH aprovou o G3 em 2026-12-05 para corrigir a meta description do SSG e validar os dois builds. Na mesma data, aprovou o G5 para `d426a3f` e as evidências da [REV-043](../reviews/REV-043-regressao-tecnica-refinamento.md#parecer-g5).

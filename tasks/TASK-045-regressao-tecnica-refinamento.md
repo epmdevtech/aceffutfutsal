@@ -4,7 +4,7 @@
 id: TASK-045
 owner: EPMDEVTECH
 created: 2026-12-05
-status: in-progress
+status: done
 spec: SPEC-042
 profile: default
 ```
@@ -33,12 +33,12 @@ task: TASK-045
 spec: SPEC-042
 from: engenharia e QA
 to: Elessandro / EPMDEVTECH
-state: parcial
+state: concluída
 ```
 
 - Feito. Auditoria direcionada, reprodução no build anterior ao refinamento e correção da meta description no HTML estático. O novo teste falhou antes da correção e passou nos dois builds após o ajuste em `d426a3f`. [REV-043](../reviews/REV-043-regressao-tecnica-refinamento.md)
-- Pendente. Parecer G5.
+- Aceite. Elessandro / EPMDEVTECH aprovou o G5 em 2026-12-05 para `d426a3f` e as evidências da [REV-043](../reviews/REV-043-regressao-tecnica-refinamento.md#parecer-g5).
 - Decisão. Comparar o checkout com `a27de4d` para datar o defeito e medir a Home antes do refinamento.
 - Riscos. O React pode mascarar a duplicação de metadados em testes que começam após a inicialização do cliente. O LCP móvel público aumentou na comparação local, com todas as amostras abaixo de 2,5 s. [Medições](../reviews/REV-043-regressao-tecnica-refinamento.md#desempenho-em-laboratório)
-- Próximo passo. Registrar o parecer G5 da correção e das evidências.
+- Próximo passo. Aguardar a solicitação da T12.
 - Arquivos tocados. Gerador, testes de prerender, SPEC-042, TASK-045, REV-043, `PROJECT.md`, `knowledge/stack.md` e `PROGRESSO.md` local.
