@@ -23,11 +23,11 @@ Se a troca de branch remover e recriar `src/`, `scripts/` ou `public/`, execute 
 
 ## Cloudflare
 
-Os workflows CI e Quality validam código, build e navegador. Após G5 e aceite de release, o responsável dispara **Deploy Cloudflare** na branch `main`. O workflow repete as verificações antes de executar Wrangler.
+Os workflows CI e Quality validam código, build e navegador. Todo push em `main` dispara o **Deploy Cloudflare**: o workflow reexecuta CI e Quality e, somente se ambos passarem, publica no Worker com Wrangler. O `workflow_dispatch` continua disponível para republicar um commit já aprovado. Não há aprovação manual entre o CI e o deploy; para pausar a publicação, remova o secret `CLOUDFLARE_API_TOKEN` ou desative o workflow.
 
 No Workers Builds conectado diretamente ao repositório, selecione a branch `main` e use `pnpm build` no comando de build e `pnpm exec wrangler deploy` no comando de deploy. O campo `packageManager` fixa pnpm 10.33.0 antes da instalação congelada. A versão padrão 9.10.0 não lê o `pnpm-workspace.yaml` atual, que usa `allowBuilds`. [Imagem de build do Cloudflare Workers](https://developers.cloudflare.com/workers/ci-cd/builds/build-image/#pnpm-version-selection)
 
-Configure o ambiente GitHub `production` com revisor responsável, variáveis públicas de build e secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`. Cadastre o domínio canônico no Worker. Após a publicação, verifique as rotas listadas no sitemap, as tags Open Graph de uma notícia e as páginas condicionais de Equipe e Galeria. Em caso de regressão, selecione o deployment anterior já validado no painel Cloudflare.
+Configure no repositório o secret `CLOUDFLARE_API_TOKEN` (token de API com permissão para publicar Workers) e a variável `CLOUDFLARE_ACCOUNT_ID`. Opcionalmente defina as variáveis públicas de build `VITE_SITE_URL` e `VITE_WHATSAPP_NUMBER`. O ambiente `production` não precisa de revisor quando a publicação deve ser totalmente automática; adicione a proteção apenas se quiser aprovação manual antes do deploy. Cadastre o domínio canônico no Worker. Após a publicação, verifique as rotas listadas no sitemap, as tags Open Graph de uma notícia e as páginas condicionais de Equipe e Galeria. Em caso de regressão, selecione o deployment anterior já validado no painel Cloudflare.
 
 As URLs canônicas não têm barra final nas páginas internas. A configuração `drop-trailing-slash` serve o `index.html` da pasta correspondente. [Documentação de roteamento do Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/#drop-trailing-slashes)
 

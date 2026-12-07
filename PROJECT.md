@@ -60,7 +60,7 @@
 | Testes | Vitest + React Testing Library + Playwright E2E | [`standards/testing.md`](standards/testing.md) |
 | Infraestrutura / deploy | Cloudflare Workers + Static Assets + Wrangler | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
 | Containerização | Docker + Docker Compose (web, e2e, preview) | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
-| Automação CI/CD | GitHub Actions (`ci.yml`, `quality.yml`, `deploy.yml`) | [`.github/workflows/`](.github/workflows/) |
+| Automação CI/CD | GitHub Actions (`ci.yml`, `quality.yml`, `deploy.yml`), com deploy automático em `main` após CI + Quality | [`.github/workflows/`](.github/workflows/) |
 | Porta Local | `5219` estrita | `PORTS.md` |
 
 ---
@@ -410,6 +410,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-05 | G5 aprovado para `d426a3f` e TASK-045 concluída | [Parecer G5](reviews/REV-043-regressao-tecnica-refinamento.md#parecer-g5) |
 | 2026-12-05 | G5 aprovado para a apresentação institucional e a navegação global. TASK-038 e TASK-043 concluídas | [REV-036](reviews/REV-036-apresentacao-institucional-home.md#parecer-g5) · [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md#parecer-g5) |
 | 2026-12-07 | `develop` promovida a `main` por fast-forward de `a27de4d` para `fc380ad` (25 commits, TASK-037 a TASK-045), com tag `v1.0.0`. Produção no Worker ainda em `a27de4d` até deploy | [Checklist do candidato](docs/RELEASE-1.0.0-CANDIDATO.md) |
+| 2026-12-07 | CD automatizado: todo push em `main` executa CI + Quality e publica no Worker somente se ambos passarem. Requer o secret `CLOUDFLARE_API_TOKEN` e a variável `CLOUDFLARE_ACCOUNT_ID` | [DEPLOYMENT](docs/DEPLOYMENT.md#cloudflare) · [deploy.yml](.github/workflows/deploy.yml) |
 
 ---
 
