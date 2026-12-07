@@ -8,7 +8,7 @@ que, antes de `1.0.0`, a API documental pode mudar.
 
 ---
 
-## [Unreleased]
+## [1.0.0] — 2026-12-07
 
 ### Adicionado
 

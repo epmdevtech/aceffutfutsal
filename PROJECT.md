@@ -88,7 +88,7 @@
 └── workflows/
 ```
 
-A implementação de base foi validada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main` para esse commit. O [checklist histórico](docs/RELEASE-1.0.0.md) registra o candidato `6cf6cbe` com as correções das TASK-002, TASK-003 e TASK-004. O [checklist do candidato atual](docs/RELEASE-1.0.0-CANDIDATO.md) reúne o recorte público validado localmente, os G5 aplicáveis e as pendências para identificar e aprovar o SHA de release.
+A implementação de base foi validada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main` para esse commit. O [checklist histórico](docs/RELEASE-1.0.0.md) registra o candidato `6cf6cbe` com as correções das TASK-002, TASK-003 e TASK-004. O [checklist do candidato atual](docs/RELEASE-1.0.0-CANDIDATO.md) reúne o recorte público validado localmente, os G5 aplicáveis e as pendências para identificar e aprovar o SHA de release. Em 2026-12-07, `develop` foi promovida a `main` por fast-forward de `a27de4d` para `fc380ad`; a produção no Worker permanece em `a27de4d` até um novo deploy.
 
 ---
 
@@ -409,6 +409,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-05 | Corrigida a duplicação de meta description no HTML estático e verificados os builds público e de prévia. G5 em aberto | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) |
 | 2026-12-05 | G5 aprovado para `d426a3f` e TASK-045 concluída | [Parecer G5](reviews/REV-043-regressao-tecnica-refinamento.md#parecer-g5) |
 | 2026-12-05 | G5 aprovado para a apresentação institucional e a navegação global. TASK-038 e TASK-043 concluídas | [REV-036](reviews/REV-036-apresentacao-institucional-home.md#parecer-g5) · [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md#parecer-g5) |
+| 2026-12-07 | `develop` promovida a `main` por fast-forward de `a27de4d` para `fc380ad` (25 commits, TASK-037 a TASK-045), com tag `v1.0.0`. Produção no Worker ainda em `a27de4d` até deploy | [Checklist do candidato](docs/RELEASE-1.0.0-CANDIDATO.md) |
 
 ---
 

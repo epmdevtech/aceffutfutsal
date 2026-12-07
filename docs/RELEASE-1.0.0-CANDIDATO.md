@@ -2,15 +2,18 @@
 
 ```yaml
 version_reference: 1.0.0
-prepared: 2026-12-03
+prepared: 2026-12-07
 environment: production
-local_base: e825920
-candidate_sha: a27de4d4e2ae969870348eadb3933d12400f4e59
+local_base: a27de4d
+candidate_sha: fc380ad9693825a204d3b7593caca3c9541a16c0
+promoted_to_main: 2026-12-07
 release_approver: Elessandro / EPMDEVTECH
-status: post_deploy_review
+status: promoted_pending_deploy
 ```
 
 Este checklist trata do build público avaliado na TASK-035 e do trabalho necessário para identificar o candidato de release. O [checklist histórico](RELEASE-1.0.0.md) registra a preparação anterior para `6cf6cbe`. A versão de referência vem do `package.json`. [SPEC-033](../specs/SPEC-033-preparacao-candidato-release.md) · [TASK-036](../tasks/TASK-036-preparacao-candidato-release.md)
+
+> **Promoção de 2026-12-07:** `develop` foi promovida a `main` por fast-forward de `a27de4d` para `fc380ad` (25 commits, TASK-037 a TASK-045). A produção no Worker permanece em `a27de4d` até a execução do deploy, que não faz parte desta promoção.
 
 ## 1. Referência técnica e evidências
 
@@ -21,6 +24,7 @@ Este checklist trata do build público avaliado na TASK-035 e do trabalho necess
 | Artefato público inspecionado | `dist/`, com 8 páginas e 8 URLs no sitemap, 12 fotos na galeria e três marcas de apoiadores. O resumo SHA-256 do manifesto de arquivos coincidiu com o da regressão integrada. |
 | QA aplicável | 62 casos Vitest e 280 casos Playwright públicos aprovados. A matriz da prévia teve 293 casos aprovados e um timeout da galeria, que passou em reteste isolado. A REV-033 recebeu G5 para a regressão local. |
 | Candidato aprovado nos workflows | `a27de4d` passou nas duas branches. [CI em `develop`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211126875) · [Quality em `develop`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211126898) · [CI em `main`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211986730) · [Quality em `main`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47211986624) |
+| Candidato promovido | `fc380ad` validado em `develop` com CI e Quality verdes. [CI em `develop`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47538025278) · [Quality em `develop`](https://github.com/epmdevtech/aceffutfutsal/actions/runs/47538025294) · Promovido a `main` por fast-forward em 2026-12-07; os workflows da `main` registram o mesmo SHA. |
 | Artefato publicado no Worker | SHA `a27de4d`, resumo do `dist` `fbe7729f24d5587c46b04721190c436313ff7c484fc2fa73822366461b7d3812`, versão `d8f6cbfd-bb2e-48f5-aa84-bb57ffcd9b6e` com 100% do tráfego. [Validação](../tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) |
 
 Evidências e método de verificação. [Inventário de `dist`](../.sdd/evidencias/preparacao-release/dist-inventario.json) · [Registro de ambiente](../.sdd/evidencias/regressao-final/ambiente.log) · [REV-033](../reviews/REV-033-regressao-integrada.md)
@@ -106,5 +110,5 @@ Se uma rota essencial falhar, Matrículas perder o canal de contato, material re
 | Aprovador de release | Elessandro / EPMDEVTECH, conforme `PROJECT.md` |
 | Responsável pela execução e pelo rollback | Operador do Wrangler sob autorização de Elessandro / EPMDEVTECH. [Plano operacional](../.sdd/evidencias/task-020-release/plano-de-rollback.md) |
 | Deployment anterior, configuração anterior do domínio e tempo alvo de restauração | Deployment anterior `102ab8f2-471e-41ef-abce-a298eda86ea8`, versão `4e416d94-a2ed-4635-836c-774298af014d`. O CNAME aponta para `4e76427ea895ee7d.vercel-dns-017.com.`. Objetivo operacional de restaurar o Worker em até 15 minutos após confirmar a regressão. [Plano operacional](../.sdd/evidencias/task-020-release/plano-de-rollback.md) |
-| SHA, tag e URL | SHA `a27de4d`, tag de release pendente e [Worker público ativo](https://aceffutfutsal.elessandrodev.workers.dev/) |
+| SHA, tag e URL | SHA de código `fc380ad` em `main`, tag `v1.0.0` e [Worker público ativo](https://aceffutfutsal.elessandrodev.workers.dev/) ainda servindo `a27de4d` até o deploy. |
 | Autorização e verificação pós-publicação | Elessandro / EPMDEVTECH autorizou a publicação pelo Wrangler. Verificação da TASK-020 concluída. Aceite humano G6 pendente. [Evidências](../tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) |
