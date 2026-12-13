@@ -9,6 +9,9 @@ const burgundy = 'rgb(112, 12, 18)';
 const wine = 'rgb(66, 6, 9)';
 const white = 'rgb(255, 255, 255)';
 const heroWine = 'rgb(121, 14, 32)';
+const heroGold = 'rgb(208, 174, 95)';
+const heroGoldPressed = 'rgb(198, 160, 74)';
+const graphite = 'rgb(37, 33, 34)';
 const heroCream = 'rgb(242, 239, 236)';
 
 async function checkPage(page: Page, route: string) {
@@ -153,8 +156,19 @@ test('aplica o contraste do hero e o foco visível das ações', async ({
   const institutionalLink = page.getByRole('link', {
     name: 'Conheça a Aceffut'
   });
-  await expect(heroAction).toHaveCSS('background-color', heroCream);
-  await expect(heroAction).toHaveCSS('color', heroWine);
+  await expect(page.locator('.hero__panel')).toHaveCSS(
+    'background-color',
+    heroWine
+  );
+  await expect(heroAction).toHaveCSS('background-color', heroGold);
+  await expect(heroAction).toHaveCSS('color', graphite);
+  await expect(heroAction).toHaveAttribute('href', '/matriculas');
+
+  if (page.viewportSize()?.width === 768) {
+    const box = await heroAction.boundingBox();
+    expect(box).not.toBeNull();
+    expect(box!.y + box!.height).toBeLessThanOrEqual(1000);
+  }
   await expect(institutionalLink).toHaveCSS('color', burgundy);
   await page.keyboard.press('Tab');
   await heroAction.focus();
@@ -166,10 +180,10 @@ test('aplica o contraste do hero e o foco visível das ações', async ({
 
   if ((page.viewportSize()?.width ?? 0) >= 1280) {
     await heroAction.hover();
-    await expect(heroAction).toHaveCSS('background-color', white);
+    await expect(heroAction).toHaveCSS('background-color', heroCream);
     await page.mouse.down();
     try {
-      await expect(heroAction).toHaveCSS('background-color', heroCream);
+      await expect(heroAction).toHaveCSS('background-color', heroGoldPressed);
     } finally {
       await page.mouse.move(0, 0);
       await page.mouse.up();
@@ -183,6 +197,21 @@ test('aplica o contraste do hero e o foco visível das ações', async ({
     await page.keyboard.press('Escape');
     await expect(menu).toBeHidden();
   }
+});
+
+test('distingue a abertura, a metodologia e a categoria ativa', async ({
+  page
+}) => {
+  await page.goto('/formacao');
+  const methodology = page.locator('.aceff-methodology');
+  await expect(methodology).toHaveCSS('background-color', white);
+  await expect(methodology.locator('header')).toHaveCSS(
+    'background-color',
+    heroWine
+  );
+  await expect(methodology.locator('h2')).toHaveCSS('color', heroGold);
+  await expect(methodology.locator('ol > li')).toHaveCount(5);
+  await expect(page.getByRole('tabpanel')).toHaveCSS('background-color', wine);
 });
 
 test('entrega HTTP 404 e conteúdo legível para rota e notícia ausentes', async ({

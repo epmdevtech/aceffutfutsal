@@ -1,6 +1,5 @@
 .aceff-location {
   --location-line: #d7cbc3;
-  --location-muted: #514744;
   padding-block: clamp(2.5rem, 6vw, 5rem);
   background: var(--brand-white);
   color: var(--site-ink);
@@ -42,7 +41,7 @@
 
 .aceff-location__lead {
   margin-top: 1.1875rem;
-  color: var(--location-muted);
+  color: var(--text-secondary-editorial);
   font-size: clamp(1rem, 1.39vw, 1.25rem);
   line-height: 1.55;
 }
@@ -85,7 +84,7 @@
 
 .aceff-location__pole address {
   margin-top: 0.5rem;
-  color: var(--location-muted);
+  color: var(--text-secondary-editorial);
   font-size: 1rem;
   font-style: normal;
   line-height: 1.6;
@@ -145,7 +144,7 @@
 }
 
 .aceff-location__status {
-  color: var(--location-muted);
+  color: var(--text-secondary-editorial);
   font-size: 0.875rem;
   line-height: 1.5;
 }

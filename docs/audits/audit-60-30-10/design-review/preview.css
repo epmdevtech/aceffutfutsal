@@ -1,0 +1,74 @@
+/* Simulação descartável do DESIGN-039, aplicada à cópia local da build. */
+.aceff-methodology {
+  padding-block-start: 0;
+  background: var(--background);
+  color: var(--foreground);
+  --methodology-divider: var(--border);
+}
+
+.aceff-methodology__inner {
+  width: 100%;
+}
+
+.aceff-methodology__intro {
+  padding-block: clamp(2rem, 4.5vw, 4.5rem);
+  padding-inline: max(1.5rem, calc((100% - 77.5rem) / 2));
+  background: var(--hero-wine);
+  color: var(--brand-white);
+}
+
+.aceff-methodology h2 {
+  color: var(--hero-gold);
+}
+
+.aceff-methodology__lead {
+  color: var(--brand-subtle);
+}
+
+.aceff-methodology__content {
+  width: min(calc(100% - 3rem), 77.5rem);
+  margin-inline: auto;
+}
+
+.aceff-methodology__number,
+.aceff-methodology__training a {
+  color: var(--brand-primary);
+}
+
+.aceff-methodology__pillar p,
+.aceff-methodology__training p {
+  color: #514744;
+}
+
+.aceff-methodology__training a {
+  border-color: currentColor;
+}
+
+.aceff-methodology__training a:focus-visible {
+  outline-color: var(--brand-primary);
+}
+
+.formation-panel__number {
+  display: none;
+}
+
+.hero .hero__cta.action-primary {
+  background: var(--hero-gold);
+  color: var(--foreground);
+}
+
+.hero .hero__cta.action-primary:hover {
+  background: var(--hero-cream);
+  color: var(--foreground);
+}
+
+.hero .hero__cta.action-primary:active {
+  background: #c6a04a;
+  color: var(--foreground);
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero__media {
+    height: clamp(26rem, 62.5vw, 36rem);
+  }
+}

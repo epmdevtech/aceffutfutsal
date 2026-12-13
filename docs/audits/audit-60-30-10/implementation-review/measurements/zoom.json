@@ -1,0 +1,58 @@
+[
+  {
+    "route": "/",
+    "factor": 2,
+    "zoom": 2,
+    "innerWidth": 640,
+    "innerHeight": 468,
+    "scrollWidth": 640,
+    "focusVisible": true,
+    "control": {
+      "top": 248.2578125,
+      "bottom": 304.2578125
+    },
+    "headerBottom": 72
+  },
+  {
+    "route": "/",
+    "factor": 4,
+    "zoom": 3.9999999999999996,
+    "innerWidth": 320,
+    "innerHeight": 234,
+    "scrollWidth": 320,
+    "focusVisible": true,
+    "control": {
+      "top": 83.90625,
+      "bottom": 151.1015625
+    },
+    "headerBottom": 72
+  },
+  {
+    "route": "/formacao",
+    "factor": 2,
+    "zoom": 2,
+    "innerWidth": 640,
+    "innerHeight": 468,
+    "scrollWidth": 640,
+    "focusVisible": true,
+    "control": {
+      "top": 254.0625,
+      "bottom": 298.0625
+    },
+    "headerBottom": 72
+  },
+  {
+    "route": "/formacao",
+    "factor": 4,
+    "zoom": 3.9999999999999996,
+    "innerWidth": 320,
+    "innerHeight": 234,
+    "scrollWidth": 320,
+    "focusVisible": true,
+    "control": {
+      "top": 137.2109375,
+      "bottom": 181.2109375
+    },
+    "headerBottom": 72
+  }
+]

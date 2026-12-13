@@ -28,48 +28,46 @@ const trainingTopics = [
 
 export const MethodologySection: React.FC = () => (
   <section className="aceff-methodology" aria-labelledby="methodology-title">
-    <div className="aceff-methodology__inner">
-      <header className="aceff-methodology__intro">
-        <div>
-          <h1>Formação no futsal</h1>
-          <h2 id="methodology-title">Como se aprende futsal</h2>
-        </div>
-        <p className="aceff-methodology__lead">
-          A formação pelo futsal reúne prática com a bola, leitura de jogo e
-          convivência em equipe.
+    <header className="aceff-methodology__intro">
+      <div>
+        <h1>Formação no futsal</h1>
+        <h2 id="methodology-title">Como se aprende futsal</h2>
+      </div>
+      <p className="aceff-methodology__lead">
+        A formação pelo futsal reúne prática com a bola, leitura de jogo e
+        convivência em equipe.
+      </p>
+    </header>
+
+    <div className="aceff-methodology__content">
+      <ol className="aceff-methodology__pillars" role="list">
+        {trainingTopics.map(({ title, description }, index) => (
+          <li key={title} className="aceff-methodology__pillar">
+            <span className="aceff-methodology__number" aria-hidden="true">
+              {String(index + 1).padStart(2, '0')}
+            </span>
+            <h3>{title}</h3>
+            <p>{description}</p>
+          </li>
+        ))}
+      </ol>
+
+      <div className="aceff-methodology__training">
+        <img
+          {...institutionalPhotos.groupTraining}
+          className="aceff-methodology__photo"
+          sizes="(min-width: 1288px) 440px, (min-width: 768px) 36vw, (min-width: 488px) 440px, calc(100vw - 48px)"
+          alt="Treinador da Aceffut orienta os atletas reunidos junto à quadra"
+          loading="lazy"
+        />
+        <h3>Treinos em Toledo</h3>
+        <p>
+          Consulte a Aceffut para saber como são as atividades e quais turmas
+          estão disponíveis.
         </p>
-      </header>
-
-      <div className="aceff-methodology__content">
-        <ol className="aceff-methodology__pillars" role="list">
-          {trainingTopics.map(({ title, description }, index) => (
-            <li key={title} className="aceff-methodology__pillar">
-              <span className="aceff-methodology__number" aria-hidden="true">
-                {String(index + 1).padStart(2, '0')}
-              </span>
-              <h3>{title}</h3>
-              <p>{description}</p>
-            </li>
-          ))}
-        </ol>
-
-        <div className="aceff-methodology__training">
-          <img
-            {...institutionalPhotos.groupTraining}
-            className="aceff-methodology__photo"
-            sizes="(min-width: 1288px) 440px, (min-width: 768px) 36vw, (min-width: 488px) 440px, calc(100vw - 48px)"
-            alt="Treinador da Aceffut orienta os atletas reunidos junto à quadra"
-            loading="lazy"
-          />
-          <h3>Treinos em Toledo</h3>
-          <p>
-            Consulte a Aceffut para saber como são as atividades e quais turmas
-            estão disponíveis.
-          </p>
-          <a href="#formacao">
-            Ver etapas por idade <ArrowRight size={16} aria-hidden="true" />
-          </a>
-        </div>
+        <a href="#formacao">
+          Ver etapas por idade <ArrowRight size={16} aria-hidden="true" />
+        </a>
       </div>
     </div>
   </section>

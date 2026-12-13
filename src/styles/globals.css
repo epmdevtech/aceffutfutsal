@@ -65,6 +65,7 @@
     --surface-accent: var(--brand-subtle);
     --foreground: #252122;
     --muted-foreground: #71686a;
+    --text-secondary-editorial: #514744;
     --border: #e4dcdd;
     --input: var(--muted-foreground);
     --accent: var(--brand-primary);

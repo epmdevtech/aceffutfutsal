@@ -8,6 +8,13 @@ que, antes de `1.0.0`, a API documental pode mudar.
 
 ---
 
+## [Não publicado]
+
+### Alterado
+
+- Formação ganhou abertura bordô, metodologia em fundo branco e categorias com nome e idade em texto sólido.
+- A Home passou a destacar o CTA de Matrículas em dourado e ajustou a altura da foto do Hero em tablets para exibir a ação na primeira dobra.
+
 ## [1.0.0] — 2026-12-07
 
 ### Adicionado

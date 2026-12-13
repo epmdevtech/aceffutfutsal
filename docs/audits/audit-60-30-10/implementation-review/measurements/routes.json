@@ -1,0 +1,415 @@
+[
+  {
+    "route": "/",
+    "width": 360,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/sobre",
+    "width": 360,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/formacao",
+    "width": 360,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/galeria",
+    "width": 360,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/apoiadores",
+    "width": 360,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/matriculas",
+    "width": 360,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias",
+    "width": 360,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+    "width": 360,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/pagina-inexistente",
+    "width": 360,
+    "height": 800,
+    "status": 404,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias/artigo-inexistente",
+    "width": 360,
+    "height": 800,
+    "status": 404,
+    "overflow": 0
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "height": 844,
+    "status": 200,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              ".hero__arrow"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "route": "/sobre",
+    "width": 390,
+    "height": 844,
+    "status": 200,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/formacao",
+    "width": 390,
+    "height": 844,
+    "status": 200,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/galeria",
+    "width": 390,
+    "height": 844,
+    "status": 200,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/apoiadores",
+    "width": 390,
+    "height": 844,
+    "status": 200,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/matriculas",
+    "width": 390,
+    "height": 844,
+    "status": 200,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/noticias",
+    "width": 390,
+    "height": 844,
+    "status": 200,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+    "width": 390,
+    "height": 844,
+    "status": 200,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/pagina-inexistente",
+    "width": 390,
+    "height": 844,
+    "status": 404,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/noticias/artigo-inexistente",
+    "width": 390,
+    "height": 844,
+    "status": 404,
+    "overflow": 0,
+    "axe": {
+      "violations": [],
+      "incomplete": []
+    }
+  },
+  {
+    "route": "/",
+    "width": 768,
+    "height": 1024,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/sobre",
+    "width": 768,
+    "height": 1024,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/formacao",
+    "width": 768,
+    "height": 1024,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/galeria",
+    "width": 768,
+    "height": 1024,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/apoiadores",
+    "width": 768,
+    "height": 1024,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/matriculas",
+    "width": 768,
+    "height": 1024,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias",
+    "width": 768,
+    "height": 1024,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+    "width": 768,
+    "height": 1024,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/pagina-inexistente",
+    "width": 768,
+    "height": 1024,
+    "status": 404,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias/artigo-inexistente",
+    "width": 768,
+    "height": 1024,
+    "status": 404,
+    "overflow": 0
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "height": 900,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/sobre",
+    "width": 1440,
+    "height": 900,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/formacao",
+    "width": 1440,
+    "height": 900,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/galeria",
+    "width": 1440,
+    "height": 900,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/apoiadores",
+    "width": 1440,
+    "height": 900,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/matriculas",
+    "width": 1440,
+    "height": 900,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias",
+    "width": 1440,
+    "height": 900,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+    "width": 1440,
+    "height": 900,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/pagina-inexistente",
+    "width": 1440,
+    "height": 900,
+    "status": 404,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias/artigo-inexistente",
+    "width": 1440,
+    "height": 900,
+    "status": 404,
+    "overflow": 0
+  },
+  {
+    "route": "/",
+    "width": 1920,
+    "height": 1080,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/sobre",
+    "width": 1920,
+    "height": 1080,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/formacao",
+    "width": 1920,
+    "height": 1080,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/galeria",
+    "width": 1920,
+    "height": 1080,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/apoiadores",
+    "width": 1920,
+    "height": 1080,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/matriculas",
+    "width": 1920,
+    "height": 1080,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias",
+    "width": 1920,
+    "height": 1080,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+    "width": 1920,
+    "height": 1080,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/pagina-inexistente",
+    "width": 1920,
+    "height": 1080,
+    "status": 404,
+    "overflow": 0
+  },
+  {
+    "route": "/noticias/artigo-inexistente",
+    "width": 1920,
+    "height": 1080,
+    "status": 404,
+    "overflow": 0
+  },
+  {
+    "route": "/",
+    "width": 320,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  },
+  {
+    "route": "/formacao",
+    "width": 320,
+    "height": 800,
+    "status": 200,
+    "overflow": 0
+  }
+]

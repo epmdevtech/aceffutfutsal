@@ -1,6 +1,5 @@
 .team-section {
   --team-line: #d2c8c2;
-  --team-text: #514744;
   padding-block: clamp(3.5rem, 6vw, 5.5rem);
   background: var(--hero-cream);
   color: var(--site-ink);
@@ -44,7 +43,7 @@
 }
 
 .team-section__lead {
-  color: var(--team-text);
+  color: var(--text-secondary-editorial);
   font-size: clamp(1rem, 1.45vw, 1.25rem);
   line-height: 1.6;
 }
@@ -61,7 +60,7 @@
 
 .team-section__notice {
   max-width: 63ch;
-  color: var(--team-text);
+  color: var(--text-secondary-editorial);
   font-size: 0.875rem;
   line-height: 1.5;
 }
@@ -125,7 +124,7 @@
 
 .team-section__profile p {
   margin-top: 0.5rem;
-  color: var(--team-text);
+  color: var(--text-secondary-editorial);
   line-height: 1.55;
 }
 

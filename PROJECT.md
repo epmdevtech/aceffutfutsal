@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-12-05` |
+| Última atualização | `2026-12-13` |
 
 ---
 
@@ -140,6 +140,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-040](specs/SPEC-040-navegacao-consistencia-editorial.md) | Navegação global e consistência editorial | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-041](specs/SPEC-041-refinamento-visual-responsivo.md) | Refinamento visual e responsividade | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-042](specs/SPEC-042-regressao-tecnica-refinamento.md) | Regressão técnica do refinamento | `verified` | Elessandro / EPMDEVTECH | 2026-12-05 |
+| [SPEC-043](specs/SPEC-043-evolucao-cromatica-aceffut.md) | Evolução cromática incremental da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-13 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -192,6 +193,8 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-043](tasks/TASK-043-navegacao-consistencia-editorial.md) | SPEC-040 | Navegação global e consistência editorial | `done` |
 | [TASK-044](tasks/TASK-044-refinamento-visual-responsivo.md) | SPEC-041 | Refinamento visual e responsividade | `done` |
 | [TASK-045](tasks/TASK-045-regressao-tecnica-refinamento.md) | SPEC-042 | SEO, acessibilidade e performance | `done` |
+| [TASK-046](tasks/TASK-046-evolucao-cromatica-aceffut.md) | SPEC-043 | Fundação cromática, Formação e Hero | `done` |
+| [TASK-047](tasks/TASK-047-validacao-evolucao-cromatica.md) | SPEC-043 | Validação integrada da evolução cromática | `done` |
 
 ### 5.3 ADRs
 
@@ -248,6 +251,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md) | TASK-043 / SPEC-040 | design + código | G5 aprovado para `6a1d22d` |
 | [REV-042](reviews/REV-042-refinamento-visual-responsivo.md) | TASK-044 / SPEC-041 | design + código | G5 aprovado |
 | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) | TASK-045 / SPEC-042 | código + QA | G5 aprovado para `d426a3f` |
+| [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md) | TASK-046, TASK-047 / SPEC-043 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
 
 ---
 
@@ -309,7 +313,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 14 | Canal público de primeiro contato para patrocínio | Médio | Instagram institucional aprovado para encaminhar interessados ao responsável pelos apoios. [SPEC-034](specs/SPEC-034-ctas-navegacao.md) | Aceffut / EPMDEVTECH | resolvido |
 | 15 | O acervo de Transparência depende do aceite público e dos documentos institucionais autorizados | Médio | Validar as três referências da prévia e indicar as versões de estatuto, instrumentos, relatórios e prestações aptas à publicação. [SPEC-029](specs/SPEC-029-transparencia.md) | Aceffut / EPMDEVTECH | aberto |
 | 16 | A versão servida pela Vercel no domínio canônico expunha os perfis demonstrativos da equipe | Alto | O domínio público e o Worker omitem a equipe demonstrativa e retornam 404 para os dez retratos. [TASK-020](tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) | EPMDEVTECH | resolvido |
-| 17 | `/sobre` no domínio canônico da Vercel redireciona para `/about`, que retorna 404 | Alto | Revisar a configuração de redirecionamento da Vercel ou o destino do domínio. No Worker, a rota `/sobre` responde HTTP 200. [Evidência da release](.sdd/evidencias/task-020-release/canonico-redirect-sobre.txt) | EPMDEVTECH | aberto |
+| 17 | `/sobre` no domínio canônico redirecionava para `/about`, que retornava 404 | Alto | Reteste de 2026-12-13 confirmou HTTP 200 sem redirecionamento, conteúdo de Sobre e canonical correto no domínio público e no Worker. [Ocorrência original](.sdd/evidencias/task-020-release/canonico-redirect-sobre.txt) · [Reteste](docs/RELEASE-SPEC-043-CANDIDATO.md#artefato-público-verificado-em-13122026) | EPMDEVTECH | resolvido |
 
 ---
 
@@ -411,6 +415,11 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-05 | G5 aprovado para a apresentação institucional e a navegação global. TASK-038 e TASK-043 concluídas | [REV-036](reviews/REV-036-apresentacao-institucional-home.md#parecer-g5) · [REV-041](reviews/REV-041-navegacao-consistencia-editorial.md#parecer-g5) |
 | 2026-12-07 | `develop` promovida a `main` por fast-forward de `a27de4d` para `fc380ad` (25 commits, TASK-037 a TASK-045), com tag `v1.0.0`. Produção no Worker ainda em `a27de4d` até deploy | [Checklist do candidato](docs/RELEASE-1.0.0-CANDIDATO.md) |
 | 2026-12-07 | CD automatizado: todo push em `main` executa CI + Quality e publica no Worker somente se ambos passarem. Requer o secret `CLOUDFLARE_API_TOKEN` e a variável `CLOUDFLARE_ACCOUNT_ID` | [DEPLOYMENT](docs/DEPLOYMENT.md#cloudflare) · [deploy.yml](.github/workflows/deploy.yml) |
+
+| 2026-12-13 | SPEC-043 aprovada e candidato local de Formação e Hero encaminhado a G5. | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md) |
+| 2026-12-13 | Aceite visual da SPEC-043 registrado após conferência do container. Orca validou os anúncios da Home e de Formação. Parecer independente de código pendente. | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md#parecer-g5) |
+| 2026-12-13 | Parecer independente da SPEC-043 favorável. Build público e dry-run verificados para a preparação da release. | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md#parecer-g5) · [Checklist da release](docs/RELEASE-SPEC-043-CANDIDATO.md) |
+| 2026-12-13 | G5 aprovado para o candidato local da SPEC-043. TASK-046 e TASK-047 concluídas. Release em preparação. | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md#parecer-g5) · [Checklist da release](docs/RELEASE-SPEC-043-CANDIDATO.md) |
 
 ---
 

@@ -1,0 +1,24 @@
+13/12/2026 · Orca 46.1, AT-SPI 2.52 e Chromium com Playwright 1.65.1
+Build público servido pelo container em http://127.0.0.3:5219.
+Viewport de 390 × 844 px em sessão X11 isolada com Xvfb e barramento D-Bus próprio.
+Orca registrou as frases geradas para fala com a síntese de áudio desativada.
+
+Home
+14:32:25.414733 - SPEECH OUTPUT: 'INFORMAÇÕES SOBRE MATRÍCULAS'
+O Playwright confirmou o foco no link por Tab e o destino /matriculas.
+
+Formação
+14:32:30.847621 - SPEECH OUTPUT: 'SUB-11 selecionada, 10 e 11 anos.'
+14:32:31.429906 - SPEECH OUTPUT: 'FORMAÇÃO NO FUTSAL'
+14:32:31.541147 - SPEECH OUTPUT: 'COMO SE APRENDE FUTSAL'
+14:32:31.851826 - SPEECH OUTPUT: 'FUNDAMENTOS COM A BOLA'
+14:32:33.812078 - SPEECH OUTPUT: 'VER ETAPAS POR IDADE'
+14:32:39.498719 - SPEECH OUTPUT: 'SUB-13 12 e 13 anos page tab.'
+14:32:40.297594 - SPEECH OUTPUT: 'SUB-13 selecionada, 12 e 13 anos.'
+14:32:42.502538 - SPEECH OUTPUT: 'Consultar vagas para SUB-13 link.'
+O Playwright confirmou que a seta move o foco para SUB-13 com SUB-11 ainda
+selecionada. Enter confirma SUB-13. Tab chega ao link /matriculas?categoria=sub-13.
+
+O primeiro ensaio, em Wayland, ficou inconclusivo porque Orca iniciou, mas
+não recebeu eventos do Chromium. O reteste em X11 registrou os eventos de foco
+no AT-SPI e os anúncios acima. A árvore acessível está em detail.json.

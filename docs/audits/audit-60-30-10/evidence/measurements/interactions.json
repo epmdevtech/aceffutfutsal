@@ -1,0 +1,144 @@
+[
+  {
+    "event": "axe",
+    "route": "/",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "targets": [
+          [
+            ".hero__arrow"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "event": "axe",
+    "route": "/sobre",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "event": "axe",
+    "route": "/formacao",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "targets": [
+          [
+            ".formation-panel__number"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "event": "axe",
+    "route": "/galeria",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "event": "axe",
+    "route": "/apoiadores",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "event": "axe",
+    "route": "/matriculas",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "event": "axe",
+    "route": "/noticias",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "event": "axe",
+    "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "event": "axe",
+    "route": "/pagina-inexistente",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "event": "axe",
+    "route": "/noticias/artigo-inexistente",
+    "version": "4.12.1",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "event": "menu-Escape",
+    "closed": true,
+    "focus": true
+  },
+  {
+    "event": "lightbox",
+    "closed": true,
+    "focus": true
+  },
+  {
+    "event": "categoria",
+    "selected": "SUB-11\n10 e 11\nanos"
+  },
+  {
+    "event": "busca",
+    "text": "Notícias da Aceffut\n\nNotícias sobre formação, atividades e competições da Aceffut.\n\n0 publicações encontradas\nCATEGORIAS:\nTodas\nCampeonatos\nJogos e resultados\nConquistas\nAtletas em destaque\nEventos\nFormação esportiva\nNotícias institucionais\n\nNenhuma notícia encontrada.\n\nTente ajustar o termo de pesquisa ou selecionar outra categoria.\n\nLIMPAR FILTROS\nAceffut na mídia\nAceffut/AER Sadia/Helte participa de competição em Curitiba\n\nGazeta de Toledo · 13/10/2023"
+  },
+  {
+    "event": "copia",
+    "feedback": [
+      "Copie a mensagem manualmente.",
+      "",
+      ""
+    ]
+  },
+  {
+    "event": "voltar",
+    "scrollY": 0
+  },
+  {
+    "event": "hero-normal",
+    "bg": "rgb(242, 239, 236)",
+    "color": "rgb(121, 14, 32)",
+    "outline": "3px none rgb(121, 14, 32)"
+  },
+  {
+    "event": "hero-hover",
+    "bg": "rgb(242, 239, 236)",
+    "color": "rgb(121, 14, 32)",
+    "outline": "3px none rgb(121, 14, 32)"
+  },
+  {
+    "event": "hero-active",
+    "bg": "rgb(255, 255, 255)",
+    "color": "rgb(121, 14, 32)",
+    "outline": "3px none rgb(121, 14, 32)"
+  },
+  {
+    "event": "hero-focus",
+    "bg": "rgb(242, 239, 236)",
+    "color": "rgb(121, 14, 32)",
+    "outline": "3px solid rgb(255, 255, 255)"
+  }
+]

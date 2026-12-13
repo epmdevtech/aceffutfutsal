@@ -1,0 +1,58 @@
+{
+  "heroEnd": 957.734375,
+  "states": {
+    "normal": {
+      "background": "rgb(208, 174, 95)",
+      "text": "rgb(37, 33, 34)",
+      "outline": "3px none rgb(37, 33, 34)"
+    },
+    "hover": {
+      "background": "rgb(242, 239, 236)",
+      "text": "rgb(37, 33, 34)",
+      "outline": "3px none rgb(37, 33, 34)"
+    },
+    "active": {
+      "background": "rgb(198, 160, 74)",
+      "text": "rgb(37, 33, 34)",
+      "outline": "3px none rgb(37, 33, 34)"
+    },
+    "focus": {
+      "background": "rgb(208, 174, 95)",
+      "text": "rgb(37, 33, 34)",
+      "outline": "3px solid rgb(255, 255, 255)"
+    }
+  },
+  "categories": [
+    {
+      "tab": "SUB-07\n5 a 7 anos",
+      "title": "SUB-07",
+      "href": "/matriculas?categoria=sub-07"
+    },
+    {
+      "tab": "SUB-09\n8 e 9 anos",
+      "title": "SUB-09",
+      "href": "/matriculas?categoria=sub-09"
+    },
+    {
+      "tab": "SUB-11\n10 e 11 anos",
+      "title": "SUB-11",
+      "href": "/matriculas?categoria=sub-11"
+    },
+    {
+      "tab": "SUB-13\n12 e 13 anos",
+      "title": "SUB-13",
+      "href": "/matriculas?categoria=sub-13"
+    },
+    {
+      "tab": "SUB-15\n14 e 15 anos",
+      "title": "SUB-15",
+      "href": "/matriculas?categoria=sub-15"
+    },
+    {
+      "tab": "SUB-17\n16 e 17 anos",
+      "title": "SUB-17",
+      "href": "/matriculas?categoria=sub-17"
+    }
+  ],
+  "previous": "SUB-15\n14 e 15 anos"
+}

@@ -132,9 +132,6 @@ export function FormationSection({ media }: FormationSectionProps) {
                 decoding="async"
               />
             )}
-            <span className="formation-panel__number" aria-hidden="true">
-              {category.id.slice(-2)}
-            </span>
           </div>
           <div className="formation-panel__content">
             <p className="formation-panel__age">{category.range}</p>

@@ -1,0 +1,23 @@
+uso,primeiro_plano,fundo,razao,minimo,resultado
+CTA primário,#FFFFFF,#700C12,12.00,4.5,Passa
+CTA primário hover,#FFFFFF,#59090E,14.28,4.5,Passa
+CTA primário active / rodapé / painel ativo,#FFFFFF,#420609,16.64,4.5,Passa
+Hero / abertura Formação,#FFFFFF,#790E20,11.07,4.5,Passa
+CTA estratégico,#252122,#D0AE5F,7.51,4.5,Passa
+CTA estratégico hover,#252122,#F2EFEC,13.90,4.5,Passa
+CTA estratégico active,#252122,#C6A04A,6.46,4.5,Passa
+Foco inverso contra abertura,#FFFFFF,#790E20,11.07,3,Passa
+Foco inverso contra rodapé,#F3E7E8,#420609,13.80,3,Passa
+Limite CTA estratégico normal,#D0AE5F,#790E20,5.22,3,Passa
+Limite CTA estratégico hover,#F2EFEC,#790E20,9.67,3,Passa
+Limite CTA estratégico active,#C6A04A,#790E20,4.50,3,Passa
+"Link, texto bordô",#700C12,#FFFFFF,12.00,4.5,Passa
+"Foco claro, anel bordô",#700C12,#FFFFFF,12.00,3,Passa
+Texto principal,#252122,#FFFFFF,15.92,4.5,Passa
+Texto secundário editorial,#514744,#FFFFFF,8.99,4.5,Passa
+Texto secundário editorial off-white,#514744,#F7F5F5,8.28,4.5,Passa
+Dourado sobre branco,#D0AE5F,#FFFFFF,2.12,3,Falha
+Dourado escuro sobre branco,#C6A04A,#FFFFFF,2.46,3,Falha
+Subtítulo sobre bordô,#D0AE5F,#790E20,5.22,4.5,Passa
+Marcador inativo,#987C79,#F7F3EF,3.46,3,Passa
+Borda campo,#71686A,#FFFFFF,5.40,3,Passa

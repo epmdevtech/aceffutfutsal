@@ -1,0 +1,18 @@
+[
+  {
+    "base": "http://localhost:5219",
+    "corpo": "rgb(255, 255, 255)",
+    "abertura": "rgb(121, 14, 32)",
+    "abas": 6,
+    "cta": "rgb(208, 174, 95)",
+    "mode": "prototype"
+  },
+  {
+    "base": "http://aceffutfutsal.localhost:5219",
+    "corpo": "rgb(255, 255, 255)",
+    "abertura": "rgb(121, 14, 32)",
+    "abas": 6,
+    "cta": "rgb(208, 174, 95)",
+    "mode": "prototype"
+  }
+]

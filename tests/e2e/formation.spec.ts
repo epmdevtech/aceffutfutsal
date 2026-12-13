@@ -54,9 +54,7 @@ test('atualiza painel, fase e CTA para as seis categorias', async ({
     await expect(panel.locator('.formation-panel__age')).toHaveText(
       category.range
     );
-    await expect(panel.locator('.formation-panel__number')).toHaveText(
-      category.id.slice(-2)
-    );
+    await expect(panel.locator('.formation-panel__number')).toHaveCount(0);
     await expect(
       panel
         .getByRole('list', { name: 'Competências de referência' })

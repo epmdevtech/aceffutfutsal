@@ -1,4 +1,5 @@
 .hero {
+  --hero-cta-active: #c6a04a;
   position: relative;
   margin-top: var(--header-height);
   background: var(--hero-dark);
@@ -78,8 +79,8 @@
   padding: 0.9rem 1.5rem;
   border: 0;
   border-radius: 0;
-  background: var(--hero-cream);
-  color: var(--hero-wine);
+  background: var(--hero-gold);
+  color: var(--foreground);
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -91,13 +92,11 @@
 }
 
 .hero .hero__cta.action-primary:hover {
-  background: var(--brand-white);
-  color: var(--hero-wine);
+  background: var(--hero-cream);
 }
 
 .hero .hero__cta.action-primary:active {
-  background: var(--hero-cream);
-  color: var(--hero-wine);
+  background: var(--hero-cta-active);
 }
 
 .hero__arrow {
@@ -173,6 +172,12 @@
 
   .hero-strip__label {
     font-size: 0.9rem;
+  }
+}
+
+@media (768px <= width < 1024px) {
+  .hero__media {
+    height: clamp(26rem, 62.5vw, 36rem);
   }
 }
 

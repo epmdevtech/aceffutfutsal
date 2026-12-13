@@ -1,6 +1,6 @@
 # Design system da Aceffut
 
-**Estado** · Aplicado na TASK-005 após G2. Revisão final G5 pendente. [DESIGN-002](../specs/DESIGN-002-refinamento-identidade-aceff.md) · [DESIGN-001](../specs/DESIGN-001-site-institucional.md)
+**Estado** · Base da TASK-005 e candidato da SPEC-043 em revisão local. [DESIGN-002](../specs/DESIGN-002-refinamento-identidade-aceff.md) · [DESIGN-001](../specs/DESIGN-001-site-institucional.md)
 
 ## Referência de marca
 
@@ -23,6 +23,12 @@ O escudo de `icon-acefut.jpg` tem áreas em vinho, vermelho profundo e branco. O
 | `--primary-hover` | `#59090E` | CTA principal em hover |
 
 Os papéis semânticos ficam em `src/styles/globals.css`, com aliases Tailwind 4 em `@theme inline`. `--primary` aponta para o bordô, `--primary-active` para o vinho e `--primary-foreground` para o branco. Erro e sucesso usam `--danger`, `--success` e `--success-surface`. O token `--info` fica reservado a mensagens informativas. O tema do documento coincide com o bordô. `pnpm audit:design` e Playwright verificam essa relação.
+
+## Composição de Formação e Hero
+
+Na SPEC-043, Formação tem abertura #790E20, subtítulo #D0AE5F, corpo branco e painel da categoria ativa #420609. O texto editorial #514744 usa `--text-secondary-editorial` em Formação, Sobre, Localização e Equipe. A trilha conserva forma, texto e semântica de seleção.
+
+O CTA contextual do Hero usa #252122 sobre #D0AE5F em repouso (7,51:1), #F2EFEC em hover (13,90:1) e #C6A04A enquanto pressionado (6,46:1). O foco branco tem 3 px com afastamento de 3 px. Entre 768 e 1023 px, a imagem tem altura limitada para manter a ação na primeira dobra. [Design aprovado](../specs/DESIGN-039-evolucao-cromatica-aceffut.md) · [Validação do candidato](../reviews/REV-044-evolucao-cromatica-aceffut.md)
 
 ## Contrastes calculados para as combinações sólidas
 
