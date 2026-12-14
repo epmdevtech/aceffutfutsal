@@ -17,6 +17,7 @@ function SponsorLogo({
 
   const picture = (
     <img
+      data-reveal="fade-in"
       src={src}
       alt={brand.name}
       width={width}
@@ -83,6 +84,7 @@ export function HomeSponsors({ brands }: { brands: SponsorTile[] }) {
       <div className="mx-auto w-[calc(100%-3rem)] max-w-[77.5rem]">
         <h2
           id="home-sponsors-title"
+          data-reveal="fade-up"
           className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
         >
           Apoiadores da Aceffut

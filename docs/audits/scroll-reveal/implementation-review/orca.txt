@@ -1,0 +1,15 @@
+14/12/2026 · Orca, Chromium 159 e AT-SPI em sessão X11 isolada a 390 × 844.
+O registro captura as frases entregues pelo Orca à síntese, com a emissão de áudio desativada.
+
+Tab até o CTA da Hero
+INFORMAÇÕES SOBRE MATRÍCULAS link.
+
+Foco programático no H2 da apresentação
+região Futsal que aproxima atletas e famílias
+Futsal que aproxima atletas e famílias heading nível 2 clicável.
+
+Tab até o link editorial e até o CTA dos polos
+Conheça a Aceffut link.
+Saiba como se matricular link.
+
+O Playwright confirmou o foco nos alvos e opacidade 1 no bloco editorial ao receber o foco.

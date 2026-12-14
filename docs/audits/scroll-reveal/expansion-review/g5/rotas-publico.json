@@ -1,0 +1,1071 @@
+{
+  "mode": "publico",
+  "origin": "http://127.0.0.6:5219",
+  "browser": "159.0.8154.6",
+  "results": [
+    {
+      "route": "/",
+      "width": 320,
+      "height": 568,
+      "after": {
+        "width": 320,
+        "height": 568,
+        "documentWidth": 320,
+        "h1": "Do primeirodrible à altacompetição.",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": {
+          "src": "/images/hero/hero-champion.webp",
+          "fetch": "high",
+          "opacity": "1"
+        },
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "width": 320,
+      "height": 568,
+      "after": {
+        "width": 320,
+        "height": 568,
+        "documentWidth": 320,
+        "h1": "Sobre a Aceffut",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "width": 320,
+      "height": 568,
+      "after": {
+        "width": 320,
+        "height": 568,
+        "documentWidth": 320,
+        "h1": "Formação no futsal",
+        "firstFoldElements": 1,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "width": 320,
+      "height": 568,
+      "after": {
+        "width": 320,
+        "height": 568,
+        "documentWidth": 320,
+        "h1": "Aceffut em imagens",
+        "firstFoldElements": 9,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "width": 320,
+      "height": 568,
+      "after": {
+        "width": 320,
+        "height": 568,
+        "documentWidth": 320,
+        "h1": "Notícias da Aceffut",
+        "firstFoldElements": 7,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "width": 320,
+      "height": 568,
+      "after": {
+        "width": 320,
+        "height": 568,
+        "documentWidth": 320,
+        "h1": "Da iniciação ao rendimento no futsal de base",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "width": 320,
+      "height": 568,
+      "after": {
+        "width": 320,
+        "height": 568,
+        "documentWidth": 320,
+        "h1": "Apoiadores da Aceffut",
+        "firstFoldElements": 5,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "width": 320,
+      "height": 568,
+      "after": {
+        "width": 320,
+        "height": 568,
+        "documentWidth": 320,
+        "h1": "Matrículas",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Do primeirodrible à altacompetição.",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": {
+          "src": "/images/hero/hero-champion.webp",
+          "fetch": "high",
+          "opacity": "1"
+        },
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 3,
+        "name": "aceff-reveal-up",
+        "id": "home-editorial-title",
+        "text": "Notícias da Aceffut",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Sobre a Aceffut",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 10,
+        "name": "aceff-reveal-up",
+        "id": "history-title",
+        "text": "Marcos da Aceffut",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Formação no futsal",
+        "firstFoldElements": 1,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 2,
+        "name": "aceff-reveal-up",
+        "id": "",
+        "text": "Consulte a Aceffut para saber como são as atividades e quais turmas estão disponíveis.",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Aceffut em imagens",
+        "firstFoldElements": 21,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 5,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "",
+        "image": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Notícias da Aceffut",
+        "firstFoldElements": 11,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "press-title",
+        "text": "Aceffut na mídia",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Da iniciação ao rendimento no futsal de base",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "Tags:#formacao#metodologia#escolinha#iniciacao",
+        "image": null,
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Apoiadores da Aceffut",
+        "firstFoldElements": 6,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "",
+        "image": null,
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Matrículas",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "faq-title",
+        "text": "Perguntas Frequentes",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "height": 1024,
+      "after": {
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "h1": "Do primeirodrible à altacompetição.",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": {
+          "src": "/images/hero/hero-champion.webp",
+          "fetch": "high",
+          "opacity": "1"
+        },
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "width": 768,
+      "height": 1024,
+      "after": {
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "h1": "Sobre a Aceffut",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "width": 768,
+      "height": 1024,
+      "after": {
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "h1": "Formação no futsal",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "width": 768,
+      "height": 1024,
+      "after": {
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "h1": "Aceffut em imagens",
+        "firstFoldElements": 17,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "width": 768,
+      "height": 1024,
+      "after": {
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "h1": "Notícias da Aceffut",
+        "firstFoldElements": 12,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "width": 768,
+      "height": 1024,
+      "after": {
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "h1": "Da iniciação ao rendimento no futsal de base",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "width": 768,
+      "height": 1024,
+      "after": {
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "h1": "Apoiadores da Aceffut",
+        "firstFoldElements": 7,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "width": 768,
+      "height": 1024,
+      "after": {
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "h1": "Matrículas",
+        "firstFoldElements": 6,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "height": 768,
+      "after": {
+        "width": 1024,
+        "height": 768,
+        "documentWidth": 1024,
+        "h1": "Do primeirodrible à altacompetição.",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": {
+          "src": "/images/hero/hero-champion.webp",
+          "fetch": "high",
+          "opacity": "1"
+        },
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "width": 1024,
+      "height": 768,
+      "after": {
+        "width": 1024,
+        "height": 768,
+        "documentWidth": 1024,
+        "h1": "Sobre a Aceffut",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "width": 1024,
+      "height": 768,
+      "after": {
+        "width": 1024,
+        "height": 768,
+        "documentWidth": 1024,
+        "h1": "Formação no futsal",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "width": 1024,
+      "height": 768,
+      "after": {
+        "width": 1024,
+        "height": 768,
+        "documentWidth": 1024,
+        "h1": "Aceffut em imagens",
+        "firstFoldElements": 19,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "width": 1024,
+      "height": 768,
+      "after": {
+        "width": 1024,
+        "height": 768,
+        "documentWidth": 1024,
+        "h1": "Notícias da Aceffut",
+        "firstFoldElements": 12,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "width": 1024,
+      "height": 768,
+      "after": {
+        "width": 1024,
+        "height": 768,
+        "documentWidth": 1024,
+        "h1": "Da iniciação ao rendimento no futsal de base",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "width": 1024,
+      "height": 768,
+      "after": {
+        "width": 1024,
+        "height": 768,
+        "documentWidth": 1024,
+        "h1": "Apoiadores da Aceffut",
+        "firstFoldElements": 6,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "width": 1024,
+      "height": 768,
+      "after": {
+        "width": 1024,
+        "height": 768,
+        "documentWidth": 1024,
+        "h1": "Matrículas",
+        "firstFoldElements": 13,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Do primeirodrible à altacompetição.",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": {
+          "src": "/images/hero/hero-champion.webp",
+          "fetch": "high",
+          "opacity": "1"
+        },
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 3,
+        "name": "aceff-reveal-up",
+        "id": "home-editorial-title",
+        "text": "Notícias da Aceffut",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Sobre a Aceffut",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 10,
+        "name": "aceff-reveal-up",
+        "id": "history-title",
+        "text": "Marcos da Aceffut",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Formação no futsal",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 3,
+        "name": "aceff-reveal-up",
+        "id": "",
+        "text": "05CompetiçãoAprender com erros e lidar com vitórias e derrotas.",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Aceffut em imagens",
+        "firstFoldElements": 27,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 2,
+        "name": "aceff-reveal-scale",
+        "id": "",
+        "text": "",
+        "image": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "opacity": "0.745577",
+        "transform": "matrix(0.992367, 0, 0, 0.992367, 0, 0)",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Notícias da Aceffut",
+        "firstFoldElements": 12,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "press-title",
+        "text": "Aceffut na mídia",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Da iniciação ao rendimento no futsal de base",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "Tags:#formacao#metodologia#escolinha#iniciacao",
+        "image": null,
+        "opacity": "0.745577",
+        "transform": "none",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Apoiadores da Aceffut",
+        "firstFoldElements": 7,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "",
+        "image": null,
+        "opacity": "0.745577",
+        "transform": "none",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Matrículas",
+        "firstFoldElements": 15,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "faq-title",
+        "text": "Perguntas Frequentes",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "height": 1080,
+      "after": {
+        "width": 1920,
+        "height": 1080,
+        "documentWidth": 1920,
+        "h1": "Do primeirodrible à altacompetição.",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": {
+          "src": "/images/hero/hero-champion.webp",
+          "fetch": "high",
+          "opacity": "1"
+        },
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "width": 1920,
+      "height": 1080,
+      "after": {
+        "width": 1920,
+        "height": 1080,
+        "documentWidth": 1920,
+        "h1": "Sobre a Aceffut",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "width": 1920,
+      "height": 1080,
+      "after": {
+        "width": 1920,
+        "height": 1080,
+        "documentWidth": 1920,
+        "h1": "Formação no futsal",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "width": 1920,
+      "height": 1080,
+      "after": {
+        "width": 1920,
+        "height": 1080,
+        "documentWidth": 1920,
+        "h1": "Aceffut em imagens",
+        "firstFoldElements": 31,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "width": 1920,
+      "height": 1080,
+      "after": {
+        "width": 1920,
+        "height": 1080,
+        "documentWidth": 1920,
+        "h1": "Notícias da Aceffut",
+        "firstFoldElements": 13,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "width": 1920,
+      "height": 1080,
+      "after": {
+        "width": 1920,
+        "height": 1080,
+        "documentWidth": 1920,
+        "h1": "Da iniciação ao rendimento no futsal de base",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "width": 1920,
+      "height": 1080,
+      "after": {
+        "width": 1920,
+        "height": 1080,
+        "documentWidth": 1920,
+        "h1": "Apoiadores da Aceffut",
+        "firstFoldElements": 9,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "width": 1920,
+      "height": 1080,
+      "after": {
+        "width": 1920,
+        "height": 1080,
+        "documentWidth": 1920,
+        "h1": "Matrículas",
+        "firstFoldElements": 17,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "preparedInside": []
+      },
+      "motion": false,
+      "errors": []
+    }
+  ],
+  "noJs": [
+    {
+      "route": "/",
+      "targets": 17
+    },
+    {
+      "route": "/sobre",
+      "targets": 10
+    },
+    {
+      "route": "/formacao",
+      "targets": 7
+    },
+    {
+      "route": "/galeria",
+      "targets": 11
+    },
+    {
+      "route": "/noticias",
+      "targets": 2
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "targets": 1
+    },
+    {
+      "route": "/apoiadores",
+      "targets": 6
+    },
+    {
+      "route": "/matriculas",
+      "targets": 3
+    }
+  ],
+  "immediate": {
+    "noScroll": "/apoiadores 1440×2200",
+    "reduced": [
+      "/",
+      "/sobre",
+      "/formacao",
+      "/galeria",
+      "/noticias",
+      "/noticias/metodologia-iniciacao-ao-rendimento",
+      "/apoiadores",
+      "/matriculas"
+    ],
+    "delayedScript": "/noticias/metodologia-iniciacao-ao-rendimento"
+  }
+}

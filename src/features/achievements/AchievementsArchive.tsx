@@ -41,11 +41,16 @@ export function AchievementsArchive({
           <section key={year} aria-labelledby={`temporada-${year}`}>
             <h2
               id={`temporada-${year}`}
+              data-reveal="fade-up"
               className="border-b border-line pb-3 text-3xl font-bold text-primary"
             >
               {year}
             </h2>
-            <ul role="list" className="mt-4 grid gap-4 md:grid-cols-2">
+            <ul
+              role="list"
+              className="mt-4 grid gap-4 md:grid-cols-2"
+              data-reveal-group="stagger"
+            >
               {results.map(({ id, competition, category, place, source }) => (
                 <li
                   key={id}
@@ -56,7 +61,10 @@ export function AchievementsArchive({
                     {competition}{' '}
                     <span className="whitespace-nowrap">· Sub-{category}</span>
                   </h3>
-                  <p className="mt-2 font-semibold text-primary">
+                  <p
+                    className="mt-2 font-semibold text-primary"
+                    data-reveal-item=""
+                  >
                     {place}º lugar
                   </p>
                   <a

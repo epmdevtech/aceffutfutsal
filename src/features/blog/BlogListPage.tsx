@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import {
   POST_CATEGORIES,
   type Post,
@@ -8,6 +8,7 @@ import { BlogCard } from './BlogCard';
 import { PressCoverage } from './PressCoverage';
 import { Search, Filter } from 'lucide-react';
 import { AchievementsLink } from '../achievements/AchievementsArchive';
+import { settleScrollReveal } from '../../lib/scroll-reveal';
 
 export const BlogListPage: React.FC<{
   hasAchievements: boolean;
@@ -15,8 +16,10 @@ export const BlogListPage: React.FC<{
 }> = ({ hasAchievements, posts }) => {
   const [selectedCategory, setSelectedCategory] = useState<string>('Todas');
   const [searchQuery, setSearchQuery] = useState<string>('');
+  const results = useRef<HTMLDivElement>(null);
 
   const normalizedQuery = searchQuery.trim().toLowerCase();
+  const unfiltered = normalizedQuery === '' && selectedCategory === 'Todas';
   const filteredPosts = posts.filter((post) => {
     const matchesCategory =
       selectedCategory === 'Todas' ||
@@ -33,6 +36,11 @@ export const BlogListPage: React.FC<{
 
   const featuredPost = filteredPosts[0];
   const remainingPosts = filteredPosts.slice(1);
+
+  function changeCategory(category: string) {
+    if (category !== selectedCategory) settleScrollReveal(results.current);
+    setSelectedCategory(category);
+  }
 
   return (
     <>
@@ -60,7 +68,10 @@ export const BlogListPage: React.FC<{
                 aria-label="Pesquisar notícias"
                 placeholder="Buscar por título, texto ou assunto"
                 value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
+                onChange={(event) => {
+                  settleScrollReveal(results.current);
+                  setSearchQuery(event.target.value);
+                }}
                 className="min-h-11 w-full pl-10 pr-4 py-2.5 rounded-panel bg-background border border-field text-foreground placeholder-muted text-sm"
               />
             </div>
@@ -86,7 +97,7 @@ export const BlogListPage: React.FC<{
             <button
               type="button"
               aria-pressed={selectedCategory === 'Todas'}
-              onClick={() => setSelectedCategory('Todas')}
+              onClick={() => changeCategory('Todas')}
               className={`min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
                 selectedCategory === 'Todas'
                   ? 'border border-primary bg-primary text-primary-foreground hover:bg-deep'
@@ -101,7 +112,7 @@ export const BlogListPage: React.FC<{
                 key={cat}
                 type="button"
                 aria-pressed={selectedCategory === cat}
-                onClick={() => setSelectedCategory(cat)}
+                onClick={() => changeCategory(cat)}
                 className={`min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
                   selectedCategory === cat
                     ? 'border border-primary bg-primary text-primary-foreground hover:bg-deep'
@@ -136,24 +147,27 @@ export const BlogListPage: React.FC<{
         ) : (
           <div className="space-y-8">
             {/* Featured Post (if no search query applied) */}
-            {normalizedQuery === '' &&
-              selectedCategory === 'Todas' &&
-              featuredPost && (
-                <div className="mb-8">
-                  <span className="text-xs font-bold text-accent uppercase tracking-widest block mb-3">
-                    Em destaque
-                  </span>
-                  <BlogCard post={featuredPost} featured />
-                </div>
-              )}
+            {unfiltered && featuredPost && (
+              <div className="mb-8">
+                <span className="text-xs font-bold text-accent uppercase tracking-widest block mb-3">
+                  Em destaque
+                </span>
+                <BlogCard post={featuredPost} featured />
+              </div>
+            )}
 
             {/* Grid of Other Posts */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {(normalizedQuery === '' && selectedCategory === 'Todas'
-                ? remainingPosts
-                : filteredPosts
-              ).map((post) => (
-                <BlogCard key={post.frontmatter.slug} post={post} />
+            <div
+              ref={results}
+              data-reveal-group="stagger"
+              className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+            >
+              {(unfiltered ? remainingPosts : filteredPosts).map((post) => (
+                <BlogCard
+                  key={post.frontmatter.slug}
+                  post={post}
+                  revealSummary={unfiltered}
+                />
               ))}
             </div>
           </div>

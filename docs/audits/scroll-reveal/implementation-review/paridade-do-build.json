@@ -1,0 +1,40 @@
+{
+  "baselineCommit": "ddb4d659a90c9ddd55a5230eaed687bc715072ad",
+  "base": {
+    "files": 66,
+    "sha256": "bf117f259bb93e70875111504bf903c383aaa039823840fc17af70f0bc55934c"
+  },
+  "candidate": {
+    "files": 66,
+    "sha256": "67b2d04ca4722dc4832a3f918eb1cd43570276a85db25abb072e58e5b0c47c4d"
+  },
+  "prototype": {
+    "files": 83,
+    "sha256": "fb63c2577179f24b3a232f19b9edb2413f9af18de8898411b22fff33141b876b"
+  },
+  "imageAttributesAndBytesMatch": true,
+  "images": {
+    "hero": {
+      "src": "/images/hero/hero-champion.webp",
+      "srcset": "/images/hero/hero-champion-640.webp 640w, /images/hero/hero-champion-800.webp 800w, /images/hero/hero-champion.webp 1170w",
+      "width": "1170",
+      "height": "780",
+      "sizes": "(min-width: 1920px) 1120px, (min-width: 1024px) 58vw, (min-width: 768px) min(54rem, calc(100vw - 48px)), 100vw",
+      "alt": "Elenco da Aceffut reunido em quadra com o troféu de campeão",
+      "class": "hero__image",
+      "fetchpriority": "high",
+      "decoding": "async"
+    },
+    "community": {
+      "src": "/images/institutional/familia-aceffut.webp",
+      "srcset": "/images/thumbnails/familia-aceffut-thumb.webp 600w, /images/institutional/familia-aceffut.webp 1170w",
+      "width": "1170",
+      "height": "780",
+      "sizes": "(min-width: 1288px) 600px, (min-width: 768px) 50vw, calc(100vw - 3rem)",
+      "alt": "Atletas e famílias da Aceffut reunidos em frente ao gol do ginásio",
+      "loading": "lazy",
+      "decoding": "async",
+      "class": "block h-auto w-full md:order-first"
+    }
+  }
+}

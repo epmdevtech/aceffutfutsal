@@ -1,0 +1,770 @@
+{
+  "browser": "159.0.8154.6",
+  "base": "http://127.0.0.6:5219",
+  "candidate": "http://127.0.0.7:5219",
+  "load": {
+    "/": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 1592,
+              "url": "http://127.0.0.6:5219/images/hero/hero-champion-800.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0023282951780599893,
+            "requests": 8,
+            "bytes": 509924,
+            "javascript": 127212,
+            "longTasks": [
+              257,
+              241,
+              198
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1716,
+              "url": "http://127.0.0.6:5219/images/hero/hero-champion-800.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0023282951780599893,
+            "requests": 8,
+            "bytes": 509924,
+            "javascript": 127212,
+            "longTasks": [
+              190,
+              238,
+              203
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1704,
+              "url": "http://127.0.0.6:5219/images/hero/hero-champion-800.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0023282951780599893,
+            "requests": 8,
+            "bytes": 509924,
+            "javascript": 127212,
+            "longTasks": [
+              182,
+              258,
+              202
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 1748,
+              "url": "http://127.0.0.7:5219/images/hero/hero-champion-800.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0023282951780599893,
+            "requests": 8,
+            "bytes": 511670,
+            "javascript": 128461,
+            "longTasks": [
+              181,
+              233,
+              183
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1744,
+              "url": "http://127.0.0.7:5219/images/hero/hero-champion-800.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0023282951780599893,
+            "requests": 8,
+            "bytes": 511670,
+            "javascript": 128461,
+            "longTasks": [
+              190,
+              241,
+              180
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1708,
+              "url": "http://127.0.0.7:5219/images/hero/hero-champion-800.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0023282951780599893,
+            "requests": 8,
+            "bytes": 511670,
+            "javascript": 128461,
+            "longTasks": [
+              158,
+              229,
+              192
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 420,
+              "url": "http://127.0.0.6:5219/images/hero/hero-champion.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.011551535992825145,
+            "requests": 18,
+            "bytes": 793392,
+            "javascript": 127212,
+            "longTasks": [
+              66,
+              90
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 440,
+              "url": "http://127.0.0.6:5219/images/hero/hero-champion.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.011551535992825145,
+            "requests": 18,
+            "bytes": 793392,
+            "javascript": 127212,
+            "longTasks": [
+              69,
+              102,
+              63
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 448,
+              "url": "http://127.0.0.6:5219/images/hero/hero-champion.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.011551535992825145,
+            "requests": 18,
+            "bytes": 793392,
+            "javascript": 127212,
+            "longTasks": [
+              79,
+              93,
+              78
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 484,
+              "url": "http://127.0.0.7:5219/images/hero/hero-champion.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.011551535992825145,
+            "requests": 18,
+            "bytes": 795138,
+            "javascript": 128461,
+            "longTasks": [
+              75,
+              120,
+              77
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 420,
+              "url": "http://127.0.0.7:5219/images/hero/hero-champion.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.011551535992825145,
+            "requests": 18,
+            "bytes": 795138,
+            "javascript": 128461,
+            "longTasks": [
+              69,
+              97
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 400,
+              "url": "http://127.0.0.7:5219/images/hero/hero-champion.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.011551535992825145,
+            "requests": 18,
+            "bytes": 795138,
+            "javascript": 128461,
+            "longTasks": [
+              63,
+              76,
+              50
+            ]
+          }
+        ]
+      }
+    },
+    "/matriculas": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 816,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 190559,
+            "javascript": 127212,
+            "longTasks": [
+              174,
+              283,
+              193
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 840,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 190559,
+            "javascript": 127212,
+            "longTasks": [
+              177,
+              289,
+              180
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 860,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 190559,
+            "javascript": 127212,
+            "longTasks": [
+              171,
+              242,
+              155
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 844,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 192243,
+            "javascript": 128461,
+            "longTasks": [
+              164,
+              251,
+              167
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 800,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 192243,
+            "javascript": 128461,
+            "longTasks": [
+              143,
+              255,
+              161
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 844,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 192243,
+            "javascript": 128461,
+            "longTasks": [
+              154,
+              240,
+              164
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 340,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 195863,
+            "javascript": 127212,
+            "longTasks": [
+              70,
+              62,
+              59
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 292,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 195863,
+            "javascript": 127212,
+            "longTasks": [
+              65,
+              68
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 380,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 195863,
+            "javascript": 127212,
+            "longTasks": [
+              81,
+              67,
+              50
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 340,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 197547,
+            "javascript": 128461,
+            "longTasks": [
+              65,
+              74
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 344,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 197547,
+            "javascript": 128461,
+            "longTasks": [
+              73,
+              72,
+              52
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 304,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 197547,
+            "javascript": 128461,
+            "longTasks": [
+              61,
+              53
+            ]
+          }
+        ]
+      }
+    },
+    "/noticias": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 2700,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 306421,
+            "javascript": 127212,
+            "longTasks": [
+              124,
+              294,
+              161
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2740,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 306421,
+            "javascript": 127212,
+            "longTasks": [
+              118,
+              268,
+              187
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2592,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 306421,
+            "javascript": 127212,
+            "longTasks": [
+              124,
+              232,
+              132
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 1880,
+              "url": null,
+              "target": "H2",
+              "text": "Da iniciação ao rendimento no futsal de base"
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 308105,
+            "javascript": 128461,
+            "longTasks": [
+              113,
+              252,
+              154
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1880,
+              "url": null,
+              "target": "H2",
+              "text": "Da iniciação ao rendimento no futsal de base"
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 308105,
+            "javascript": 128461,
+            "longTasks": [
+              151,
+              245,
+              155
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1896,
+              "url": null,
+              "target": "H2",
+              "text": "Da iniciação ao rendimento no futsal de base"
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 308105,
+            "javascript": 128461,
+            "longTasks": [
+              106,
+              237,
+              142
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 388,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 306421,
+            "javascript": 127212,
+            "longTasks": [
+              65
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 364,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 306421,
+            "javascript": 127212,
+            "longTasks": [
+              60,
+              67
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 368,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 306421,
+            "javascript": 127212,
+            "longTasks": [
+              54,
+              78
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 360,
+              "url": "http://127.0.0.7:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 308105,
+            "javascript": 128461,
+            "longTasks": [
+              61,
+              71
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 340,
+              "url": "http://127.0.0.7:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 308105,
+            "javascript": 128461,
+            "longTasks": [
+              54,
+              70
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 372,
+              "url": "http://127.0.0.7:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 308105,
+            "javascript": 128461,
+            "longTasks": [
+              54,
+              53,
+              50
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "interaction": {
+    "base": {
+      "scroll": {
+        "frames": 90,
+        "medianMs": 16.699999999999818,
+        "p95Ms": 16.799999999999955,
+        "over50Ms": 0,
+        "longTasks": []
+      },
+      "samples": [
+        {
+          "cycle": 1,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 2906280,
+          "prepared": 0
+        },
+        {
+          "cycle": 2,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3164640,
+          "prepared": 0
+        },
+        {
+          "cycle": 3,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3339392,
+          "prepared": 0
+        },
+        {
+          "cycle": 4,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3383384,
+          "prepared": 0
+        },
+        {
+          "cycle": 5,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3531924,
+          "prepared": 0
+        },
+        {
+          "cycle": 6,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3560236,
+          "prepared": 0
+        }
+      ]
+    },
+    "candidate": {
+      "scroll": {
+        "frames": 90,
+        "medianMs": 16.699999999999818,
+        "p95Ms": 16.700000000000273,
+        "over50Ms": 0,
+        "longTasks": []
+      },
+      "samples": [
+        {
+          "cycle": 1,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 2927208,
+          "prepared": 0
+        },
+        {
+          "cycle": 2,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3188172,
+          "prepared": 0
+        },
+        {
+          "cycle": 3,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3360500,
+          "prepared": 0
+        },
+        {
+          "cycle": 4,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3420588,
+          "prepared": 0
+        },
+        {
+          "cycle": 5,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3568436,
+          "prepared": 0
+        },
+        {
+          "cycle": 6,
+          "documents": 1,
+          "nodes": 299,
+          "jsEventListeners": 178,
+          "heapBytes": 3597168,
+          "prepared": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "origin": "http://localhost:5219",
+  "container": "aceffutfutsal-acervo-previa",
+  "backup": "aceffutfutsal-acervo-previa-antes-spec-045",
+  "mode": "prototype",
+  "asset": "index-ByEh_qD_.js",
+  "assetSha256": "9dec803819eff86eb0760a964a8132f1972ca6701a84a11e6c061538dec77355",
+  "browser": "159.0.8154.6",
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "animations": [
+        "aceff-reveal-line",
+        "aceff-reveal-up",
+        "aceff-reveal-mask"
+      ],
+      "reducedMotion": "static",
+      "enrollment": "/matriculas",
+      "prototypeTeam": 200
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "animations": [
+        "aceff-reveal-up",
+        "aceff-reveal-in"
+      ],
+      "reducedMotion": "static",
+      "enrollment": "/matriculas",
+      "prototypeTeam": 200
+    }
+  ]
+}

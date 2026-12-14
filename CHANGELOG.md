@@ -10,10 +10,20 @@ que, antes de `1.0.0`, a API documental pode mudar.
 
 ## [Não publicado]
 
+### Adicionado
+
+- Entrada de conteúdo por rolagem nas oito rotas públicas e no conteúdo elegível da prévia, com suporte a movimento reduzido e preservação do foco.
+
 ### Alterado
 
 - Formação ganhou abertura bordô, metodologia em fundo branco e categorias com nome e idade em texto sólido.
 - A Home passou a destacar o CTA de Matrículas em dourado e ajustou a altura da foto do Hero em tablets para exibir a ação na primeira dobra.
+- A Hero ganhou composição angular com elementos gráficos decorativos e enquadramento adaptado por tamanho de tela.
+
+### Corrigido
+
+- A Galeria, a Equipe e a localização preservam seu conteúdo quando os observadores do navegador falham.
+- A capa de Notícias reserva o espaço que ocupa antes de carregar, mantendo o conteúdo de Imprensa na posição prevista.
 
 ## [1.0.0] — 2026-12-07
 

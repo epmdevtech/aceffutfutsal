@@ -15,9 +15,13 @@ export function HomeLocations() {
           Polos de treinamento em Toledo
         </h2>
         <div className="mt-4 border-y border-line py-5 lg:flex lg:items-center lg:justify-between lg:gap-8">
-          <ul role="list" className="grid gap-4 sm:grid-cols-2 sm:gap-8">
+          <ul
+            role="list"
+            data-reveal-group="stagger"
+            className="grid gap-4 sm:grid-cols-2 sm:gap-8"
+          >
             {locationPoints.map(({ id, title, street }) => (
-              <li key={id}>
+              <li key={id} data-reveal-item="">
                 <h3 className="font-bold text-foreground">{title}</h3>
                 <p className="mt-1 text-sm text-muted">{street}</p>
               </li>

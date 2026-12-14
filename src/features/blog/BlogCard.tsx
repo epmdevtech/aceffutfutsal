@@ -8,15 +8,24 @@ interface BlogCardProps {
   post: Post;
   featured?: boolean;
   headingLevel?: 'h2' | 'h3';
+  revealSummary?: boolean;
 }
 
 export const BlogCard: React.FC<BlogCardProps> = ({
   post,
   featured = false,
-  headingLevel: Heading = 'h2'
+  headingLevel: Heading = 'h2',
+  revealSummary = false
 }) => {
   const { frontmatter, readingTimeMinutes } = post;
   const { status, publishedAt } = frontmatter;
+  const cover = photoDimensions(frontmatter.cover);
+  const coverSize = featured &&
+    cover.width &&
+    cover.height && {
+      width: `min(${cover.width}px, ${(25 * cover.width) / cover.height}rem)`,
+      aspectRatio: `${cover.width} / ${cover.height}`
+    };
 
   return (
     <article
@@ -29,7 +38,8 @@ export const BlogCard: React.FC<BlogCardProps> = ({
       <img
         src={frontmatter.cover}
         alt={frontmatter.coverAlt}
-        {...photoDimensions(frontmatter.cover)}
+        {...cover}
+        style={coverSize || undefined}
         className={`block h-auto w-auto max-w-full self-start ${featured ? 'max-h-[25rem]' : 'max-h-64'}`}
         loading="lazy"
       />
@@ -61,7 +71,10 @@ export const BlogCard: React.FC<BlogCardProps> = ({
             </a>
           </Heading>
 
-          <p className="mt-3 text-xs sm:text-sm text-muted leading-relaxed line-clamp-3">
+          <p
+            className="mt-3 text-xs sm:text-sm text-muted leading-relaxed line-clamp-3"
+            data-reveal-item={revealSummary ? '' : undefined}
+          >
             {frontmatter.description}
           </p>
         </div>

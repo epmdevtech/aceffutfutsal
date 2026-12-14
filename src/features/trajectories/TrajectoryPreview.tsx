@@ -21,11 +21,15 @@ export function TrajectoryPreview({
       >
         <h2
           id="trajetoria-exemplo"
+          data-reveal="fade-up"
           className="border-b border-line pb-4 text-2xl font-bold text-foreground md:text-3xl"
         >
           {exampleTitle}
         </h2>
-        <ol className="mt-5 grid list-inside list-decimal gap-4 md:grid-cols-2">
+        <ol
+          className="mt-5 grid list-inside list-decimal gap-4 md:grid-cols-2"
+          data-reveal-group="stagger"
+        >
           {stages.map(({ title, description }) => (
             <li
               key={title}
@@ -34,7 +38,9 @@ export function TrajectoryPreview({
               <h3 className="inline text-lg font-bold text-foreground">
                 {title}
               </h3>
-              <p className="mt-2 text-muted">{description}</p>
+              <p className="mt-2 text-muted" data-reveal-item="">
+                {description}
+              </p>
             </li>
           ))}
         </ol>

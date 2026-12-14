@@ -1,0 +1,83 @@
+{
+  "navigation": {
+    "pathname": "/sobre",
+    "sameDocument": false,
+    "type": "navigate"
+  },
+  "history": {
+    "pathname": "/",
+    "type": "back_forward",
+    "restoration": "auto"
+  },
+  "fallbacks": [
+    {
+      "route": "/pagina-inexistente",
+      "status": 404
+    },
+    {
+      "route": "/noticias/artigo-inexistente",
+      "status": 404
+    }
+  ],
+  "conditional": [
+    {
+      "route": "/equipe",
+      "public": 404,
+      "prototype": 200,
+      "noindex": true
+    },
+    {
+      "route": "/conquistas",
+      "public": 404,
+      "prototype": 200,
+      "noindex": true
+    },
+    {
+      "route": "/atletas-revelados",
+      "public": 404,
+      "prototype": 200,
+      "noindex": true
+    },
+    {
+      "route": "/projetos-sociais",
+      "public": 404,
+      "prototype": 200,
+      "noindex": true
+    },
+    {
+      "route": "/transparencia",
+      "public": 404,
+      "prototype": 200,
+      "noindex": true
+    },
+    {
+      "route": "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025",
+      "public": 404,
+      "prototype": 200,
+      "noindex": true
+    },
+    {
+      "route": "/noticias/sub-10-terceiro-lugar-copa-nfp-2026",
+      "public": 404,
+      "prototype": 200,
+      "noindex": true
+    }
+  ],
+  "absentObserver": [
+    {
+      "route": "/",
+      "main": 0,
+      "errors": [
+        "IntersectionObserver is not a constructor"
+      ]
+    },
+    {
+      "route": "/matriculas",
+      "main": 0,
+      "errors": [
+        "IntersectionObserver is not a constructor",
+        "IntersectionObserver is not a constructor"
+      ]
+    }
+  ]
+}

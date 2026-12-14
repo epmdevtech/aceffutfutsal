@@ -1,0 +1,8 @@
+SPEECH OUTPUT: Visualização de imagem: Atletas da Aceffut se reúnem ao redor do treinador dialog
+SPEECH OUTPUT: Fechar visualização ampliada push button.
+SPEECH OUTPUT: Ver imagem ampliada: Atletas da Aceffut se reúnem ao redor do treinador push button.
+SPEECH OUTPUT: região Aceffut na mídia
+SPEECH OUTPUT: Aceffut/AER Sadia/Helte participa de competição em Curitiba link.
+SPEECH OUTPUT: região Perguntas Frequentes
+SPEECH OUTPUT: Onde acontecem os treinos? toggle button recolhido.
+SPEECH OUTPUT: expandido

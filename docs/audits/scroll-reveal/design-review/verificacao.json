@@ -1,0 +1,113 @@
+{
+  "browser": "159.0.8154.6",
+  "viewports": {
+    "desktop": {
+      "hero": {
+        "y": 0,
+        "height": 883,
+        "poses": {
+          "sectionTop": 88,
+          "sectionHeight": 795,
+          "contentWidth": 1440,
+          "scrollY": 0
+        },
+        "count": 1,
+        "duration": 420,
+        "reducedSamePixelsAsBase": true,
+        "finalSamePixelsAsBase": true,
+        "finalDifferenceBounds": null
+      },
+      "editorial": {
+        "y": 91,
+        "height": 527,
+        "poses": {
+          "sectionTop": 92,
+          "sectionHeight": 525,
+          "contentWidth": 596,
+          "scrollY": 791
+        },
+        "count": 4,
+        "duration": 600,
+        "reducedSamePixelsAsBase": true,
+        "finalSamePixelsAsBase": true,
+        "finalDifferenceBounds": null
+      },
+      "polos": {
+        "y": 262,
+        "height": 249,
+        "poses": {
+          "sectionTop": 262,
+          "sectionHeight": 248,
+          "contentWidth": 1240,
+          "scrollY": 3124
+        },
+        "count": 2,
+        "duration": 600,
+        "reducedSamePixelsAsBase": true,
+        "finalSamePixelsAsBase": true,
+        "finalDifferenceBounds": null
+      },
+      "controls": {
+        "heroCta": "/matriculas",
+        "aboutCta": "/sobre",
+        "enrollmentCta": "/matriculas",
+        "width": 1440,
+        "documentWidth": 1440
+      }
+    },
+    "mobile": {
+      "hero": {
+        "y": 0,
+        "height": 844,
+        "poses": {
+          "sectionTop": 72,
+          "sectionHeight": 788,
+          "contentWidth": 390,
+          "scrollY": 0
+        },
+        "count": 0,
+        "duration": 420,
+        "reducedSamePixelsAsBase": true,
+        "finalSamePixelsAsBase": true,
+        "finalDifferenceBounds": null
+      },
+      "editorial": {
+        "y": 76,
+        "height": 712,
+        "poses": {
+          "sectionTop": 76,
+          "sectionHeight": 711,
+          "contentWidth": 342,
+          "scrollY": 784
+        },
+        "count": 4,
+        "duration": 600,
+        "reducedSamePixelsAsBase": true,
+        "finalSamePixelsAsBase": true,
+        "finalDifferenceBounds": null
+      },
+      "polos": {
+        "y": 75,
+        "height": 391,
+        "poses": {
+          "sectionTop": 76,
+          "sectionHeight": 390,
+          "contentWidth": 342,
+          "scrollY": 3318
+        },
+        "count": 2,
+        "duration": 600,
+        "reducedSamePixelsAsBase": true,
+        "finalSamePixelsAsBase": true,
+        "finalDifferenceBounds": null
+      },
+      "controls": {
+        "heroCta": "/matriculas",
+        "aboutCta": "/sobre",
+        "enrollmentCta": "/matriculas",
+        "width": 390,
+        "documentWidth": 390
+      }
+    }
+  }
+}

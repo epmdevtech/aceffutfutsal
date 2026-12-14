@@ -11,8 +11,13 @@ export function SponsorContact({ pageHeading }: { pageHeading: boolean }) {
     <section
       id="patrocinio"
       aria-labelledby="sponsor-contact-title"
-      className="mx-auto mt-10 grid max-w-6xl scroll-mt-24 gap-5 border border-line bg-background p-4 text-left sm:p-6 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:gap-8 lg:mt-14 lg:p-8"
+      className="relative mx-auto mt-10 grid max-w-6xl scroll-mt-24 gap-5 border border-transparent bg-background p-4 text-left sm:p-6 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:gap-8 lg:mt-14 lg:p-8"
     >
+      <span
+        aria-hidden="true"
+        data-reveal="fade-in"
+        className="pointer-events-none absolute -inset-px border border-line"
+      />
       <div>
         <Heading
           id="sponsor-contact-title"

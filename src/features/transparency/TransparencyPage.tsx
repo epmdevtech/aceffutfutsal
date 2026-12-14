@@ -25,12 +25,14 @@ export function TransparencyPage({
           <section key={id} aria-labelledby={id}>
             <h2
               id={id}
+              data-reveal="fade-up"
               className="text-2xl font-bold text-foreground md:text-3xl"
             >
               {title}
             </h2>
             <ul
               role="list"
+              data-reveal-group="stagger"
               className="mt-4 divide-y divide-line border-y border-line"
             >
               {references.map(
@@ -57,7 +59,10 @@ export function TransparencyPage({
                           </time>
                         </p>
                       )}
-                      <p className="mt-2 max-w-prose text-muted">
+                      <p
+                        className="mt-2 max-w-prose text-muted"
+                        data-reveal-item=""
+                      >
                         {description}
                       </p>
                       <EditorialLink {...source} />

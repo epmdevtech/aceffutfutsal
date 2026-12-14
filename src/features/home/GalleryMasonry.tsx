@@ -6,6 +6,7 @@ import {
   type ReactNode
 } from 'react';
 import type { GalleryPhoto } from '../../content/schemas/gallery';
+import { observeResize } from '../../lib/observe-resize';
 
 const gap = 10;
 const breakpoints = [
@@ -71,12 +72,20 @@ export function GalleryMasonry({
   const [width, setWidth] = useState<number | null>(null);
 
   useEffect(() => {
-    if (!list.current) return;
-    const observer = new ResizeObserver(([entry]) => {
+    const element = list.current;
+    if (!element) return;
+    const stopObserving = observeResize(element, ([entry]) => {
       if (entry.contentRect.width > 0) setWidth(entry.contentRect.width);
     });
-    observer.observe(list.current);
-    return () => observer.disconnect();
+    if (stopObserving) return stopObserving;
+
+    const measure = () => {
+      const { width } = element.getBoundingClientRect();
+      if (width > 0) setWidth(width);
+    };
+    measure();
+    window.addEventListener('resize', measure);
+    return () => window.removeEventListener('resize', measure);
   }, []);
 
   // Provide CSS-ready positions in the prerendered HTML, then use the exact

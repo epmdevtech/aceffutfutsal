@@ -40,9 +40,17 @@ export const MethodologySection: React.FC = () => (
     </header>
 
     <div className="aceff-methodology__content">
-      <ol className="aceff-methodology__pillars" role="list">
+      <ol
+        className="aceff-methodology__pillars"
+        role="list"
+        data-reveal-group="stagger"
+      >
         {trainingTopics.map(({ title, description }, index) => (
-          <li key={title} className="aceff-methodology__pillar">
+          <li
+            key={title}
+            className="aceff-methodology__pillar"
+            data-reveal-item=""
+          >
             <span className="aceff-methodology__number" aria-hidden="true">
               {String(index + 1).padStart(2, '0')}
             </span>
@@ -61,7 +69,7 @@ export const MethodologySection: React.FC = () => (
           loading="lazy"
         />
         <h3>Treinos em Toledo</h3>
-        <p>
+        <p data-reveal="fade-up">
           Consulte a Aceffut para saber como são as atividades e quais turmas
           estão disponíveis.
         </p>

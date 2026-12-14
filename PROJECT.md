@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-12-13` |
+| Última atualização | `2026-12-14` |
 
 ---
 
@@ -142,10 +142,16 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-042](specs/SPEC-042-regressao-tecnica-refinamento.md) | Regressão técnica do refinamento | `verified` | Elessandro / EPMDEVTECH | 2026-12-05 |
 | [SPEC-043](specs/SPEC-043-evolucao-cromatica-aceffut.md) | Evolução cromática incremental da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-13 |
 | [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md) | Redesign geométrico da Hero da Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-12-13 |
+| [SPEC-045](specs/SPEC-045-piloto-scroll-reveal.md) | Piloto de Scroll Reveal na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
+| [SPEC-046](specs/SPEC-046-expansao-scroll-reveal.md) | Expansão do Scroll Reveal na Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
 O [DISC-040](specs/DISC-040-hero-geometria-tatica.md), o [DESIGN-040](specs/DESIGN-040-hero-geometria-tatica.md) e a [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md) têm G1, G2 e G3 aprovados. A Hero geométrica está implementada com validação local e segue para [revisão G5](reviews/REV-045-hero-geometria-tatica.md).
+
+O [DISC-041](specs/DISC-041-scroll-reveal.md), o [DESIGN-041](specs/DESIGN-041-scroll-reveal.md) e a [SPEC-045](specs/SPEC-045-piloto-scroll-reveal.md) têm G1, G2 e G3 aprovados. A [TASK-049](tasks/TASK-049-piloto-scroll-reveal.md) foi concluída após o aceite G5 do piloto. [REV-046](reviews/REV-046-piloto-scroll-reveal.md)
+
+A TASK-050 concluiu a expansão do Scroll Reveal na Home, nas rotas públicas e no catálogo da prévia. A REV-047 registra o parecer independente e o aceite humano do G5 para o build corrigido. [Design](specs/DESIGN-042-expansao-scroll-reveal.md) · [SPEC-046](specs/SPEC-046-expansao-scroll-reveal.md) · [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) · [REV-047](reviews/REV-047-expansao-scroll-reveal.md)
 
 ### 5.2 Tarefas
 
@@ -199,6 +205,8 @@ O [DISC-040](specs/DISC-040-hero-geometria-tatica.md), o [DESIGN-040](specs/DESI
 | [TASK-046](tasks/TASK-046-evolucao-cromatica-aceffut.md) | SPEC-043 | Fundação cromática, Formação e Hero | `done` |
 | [TASK-047](tasks/TASK-047-validacao-evolucao-cromatica.md) | SPEC-043 | Validação integrada da evolução cromática | `done` |
 | [TASK-048](tasks/TASK-048-hero-geometria-tatica.md) | SPEC-044 | Implementar e validar a Hero com geometria tática | `in-progress` |
+| [TASK-049](tasks/TASK-049-piloto-scroll-reveal.md) | SPEC-045 | Implementar e validar o piloto de Scroll Reveal | `done` |
+| [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) | SPEC-046 | Expandir o Scroll Reveal nas rotas da Aceffut | `done` |
 
 ### 5.3 ADRs
 
@@ -207,6 +215,7 @@ O [DISC-040](specs/DISC-040-hero-geometria-tatica.md), o [DESIGN-040](specs/DESI
 | [ADR-0001](adr/0001-adotar-universal-sdd.md) | Adotar o Universal SDD como processo de desenvolvimento | `accepted` | 2026-11-23 |
 | [ADR-0002](adr/0002-stack-frontend-ssg.md) | Stack Front-end, SSG e Deploy na Cloudflare | `accepted` | 2026-11-23 |
 | [ADR-0003](adr/0003-mapa-dos-polos.md) | Cartografia interativa dos polos da Aceffut | proposta | 2026-11-25 |
+| [ADR-0004](adr/0004-sistema-de-movimento.md) | Controlador compartilhado para revelação por rolagem | `accepted` | 2026-12-14 |
 
 ### 5.4 Reviews
 
@@ -257,6 +266,8 @@ O [DISC-040](specs/DISC-040-hero-geometria-tatica.md), o [DESIGN-040](specs/DESI
 | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) | TASK-045 / SPEC-042 | código + QA | G5 aprovado para `d426a3f` |
 | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md) | TASK-046, TASK-047 / SPEC-043 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
 | [REV-045](reviews/REV-045-hero-geometria-tatica.md) | TASK-048 / SPEC-044 | design + código | Validação local registrada. G5 em revisão |
+| [REV-046](reviews/REV-046-piloto-scroll-reveal.md) | TASK-049 / SPEC-045 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o piloto corrigido |
+| [REV-047](reviews/REV-047-expansao-scroll-reveal.md) | TASK-050 / SPEC-046 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato corrigido |
 
 ---
 
@@ -291,7 +302,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Ambiente | URL | Status |
 | --- | --- | --- |
 | Local | `http://localhost:5219` | Porta estrita para Vite ou Docker. Domínio Caddy registrado |
-| Prévia de revisão | `http://127.0.0.1:5219` | Build combinado em loopback. [Como executar](docs/DEPLOYMENT.md#prévia-combinada) |
+| Prévia de revisão | `http://127.0.0.1:5219` | Build combinado corrigido da REV-047 em loopback. [Verificação do container](docs/audits/scroll-reveal/expansion-review/g5/container.json) · [Como executar](docs/DEPLOYMENT.md#prévia-combinada) |
 | Staging | a definir | — |
 | Domínio canônico observado | `https://aceffut.epmdevtech.com.br` | Servido pela Vercel em 2026-12-03. [Evidência da TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
 | Worker público | `https://aceffutfutsal.elessandrodev.workers.dev` | Versão `d8f6cbfd` de `a27de4d`, servida a 100% do tráfego. [Publicação](tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) |
@@ -319,6 +330,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 15 | O acervo de Transparência depende do aceite público e dos documentos institucionais autorizados | Médio | Validar as três referências da prévia e indicar as versões de estatuto, instrumentos, relatórios e prestações aptas à publicação. [SPEC-029](specs/SPEC-029-transparencia.md) | Aceffut / EPMDEVTECH | aberto |
 | 16 | A versão servida pela Vercel no domínio canônico expunha os perfis demonstrativos da equipe | Alto | O domínio público e o Worker omitem a equipe demonstrativa e retornam 404 para os dez retratos. [TASK-020](tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) | EPMDEVTECH | resolvido |
 | 17 | `/sobre` no domínio canônico redirecionava para `/about`, que retornava 404 | Alto | Reteste de 2026-12-13 confirmou HTTP 200 sem redirecionamento, conteúdo de Sobre e canonical correto no domínio público e no Worker. [Ocorrência original](.sdd/evidencias/task-020-release/canonico-redirect-sobre.txt) · [Reteste](docs/RELEASE-SPEC-043-CANDIDATO.md#artefato-público-verificado-em-13122026) | EPMDEVTECH | resolvido |
+| 18 | Home e Matrículas perdem o conteúdo após a montagem do React quando `IntersectionObserver` está indisponível | Alto | O piloto protege os observadores e preserva o conteúdo quando a API está ausente ou o registro falha. Regressão validada no build local. [Sonda da base](docs/audits/scroll-reveal/baseline/controles.json) · [QA do candidato](reviews/REV-046-piloto-scroll-reveal.md) | EPMDEVTECH | corrigido no candidato local |
 
 ---
 
@@ -431,6 +443,20 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-13 | Elessandro / EPMDEVTECH aprovou o G2 da Hero com geometria tática. SPEC-044 segue para G3. | [DESIGN-040](specs/DESIGN-040-hero-geometria-tatica.md#aprovação-g2) · [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md#aprovação-g3) |
 | 2026-12-13 | G3 da SPEC-044 aprovado por Elessandro / EPMDEVTECH. TASK-048 em implementação. | [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md#aprovação-g3) · [TASK-048](tasks/TASK-048-hero-geometria-tatica.md) |
 | 2026-12-13 | Hero com geometria tática implementada. G4 validado e candidato local encaminhado ao G5. | [REV-045](reviews/REV-045-hero-geometria-tatica.md) |
+| 2026-12-14 | Baseline de Scroll Reveal consolidado nas oito rotas do build público local e recorte do piloto proposto para G1. | [DISC-041](specs/DISC-041-scroll-reveal.md) · [Auditoria](docs/audits/scroll-reveal/README.md) |
+| 2026-12-14 | Elessandro / EPMDEVTECH aprovou o G1 do Scroll Reveal, com piloto na Home e proteção para a ausência da API de interseção. | [Aprovação G1](specs/DISC-041-scroll-reveal.md#7-aprovação-g1) |
+| 2026-12-14 | Design do piloto de Scroll Reveal e proposta de controlador nativo apresentados para revisão G2. | [DESIGN-041](specs/DESIGN-041-scroll-reveal.md) · [ADR-0004](adr/0004-sistema-de-movimento.md) |
+| 2026-12-14 | Elessandro / EPMDEVTECH aprovou o G2, incluindo a integração nativa. A especificação do piloto segue para G3. | [Aprovação G2](specs/DESIGN-041-scroll-reveal.md#6-aprovação-g2) · [SPEC-045](specs/SPEC-045-piloto-scroll-reveal.md) |
+| 2026-12-14 | Elessandro / EPMDEVTECH aprovou o G3 do piloto e foi aberta a TASK-049. | [Aprovação G3](specs/SPEC-045-piloto-scroll-reveal.md#8-aprovação-g3-e-rastreabilidade) · [TASK-049](tasks/TASK-049-piloto-scroll-reveal.md) |
+| 2026-12-14 | Piloto de Scroll Reveal e proteção dos observadores implementados e validados nos dois builds. G5 em revisão. | [REV-046](reviews/REV-046-piloto-scroll-reveal.md) · [Evidências G4](docs/audits/scroll-reveal/implementation-review/README.md) |
+| 2026-12-14 | Mapa de Scroll Reveal para as demais seções da Home e rotas do catálogo submetido à revisão de design. | [DESIGN-042](specs/DESIGN-042-expansao-scroll-reveal.md) |
+| 2026-12-14 | Elessandro / EPMDEVTECH aprovou o mapa da expansão. A SPEC-046 foi submetida ao G3 com o ajuste visual de Apoiadores e Equipe. | [DESIGN-042](specs/DESIGN-042-expansao-scroll-reveal.md) · [SPEC-046](specs/SPEC-046-expansao-scroll-reveal.md) |
+| 2026-12-14 | Elessandro / EPMDEVTECH aprovou a SPEC-046 e o adendo de Apoiadores e Equipe. A TASK-050 foi registrada com dependência do G5 do piloto. | [Aprovação G3](specs/SPEC-046-expansao-scroll-reveal.md#8-aprovação-g3) · [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) |
+| 2026-12-14 | Corrigidos os achados do piloto em fragmentos e falhas de observação. A prévia foi atualizada e o revisor independente emitiu parecer favorável. | [REV-046](reviews/REV-046-piloto-scroll-reveal.md) · [Reteste G5](docs/audits/scroll-reveal/implementation-review/reteste-g5.json) |
+| 2026-12-14 | Elessandro / EPMDEVTECH aprovou o G5 do piloto e liberou a expansão. | [REV-046](reviews/REV-046-piloto-scroll-reveal.md) · [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) |
+| 2026-12-14 | Scroll Reveal aplicado ao catálogo da SPEC-046 com o controlador do piloto. O candidato foi registrado para revisão. | [REV-047](reviews/REV-047-expansao-scroll-reveal.md) · [Evidências](docs/audits/scroll-reveal/expansion-review/README.md) |
+| 2026-12-14 | Corrigidos os achados de observação, foco e primeira dobra. A revisão independente foi favorável e o container de prévia serve o build corrigido da REV-047. | [Parecer](reviews/REV-047-expansao-scroll-reveal.md#candidato-corrigido-e-parecer-independente) · [Container](docs/audits/scroll-reveal/expansion-review/g5/container.json) |
+| 2026-12-14 | Elessandro / EPMDEVTECH aprovou o G5 da expansão. A verificação final do candidato corrigido encerrou a TASK-050 e verificou a SPEC-046. | [REV-047](reviews/REV-047-expansao-scroll-reveal.md#g5) · [Reteste](docs/audits/scroll-reveal/expansion-review/g5/reteste.json) |
 
 ---
 

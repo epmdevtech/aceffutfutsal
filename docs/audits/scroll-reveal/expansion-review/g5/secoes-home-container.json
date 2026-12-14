@@ -1,0 +1,215 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "animatedAreas": [
+      "home-institutional-title",
+      "home-achievements-title",
+      "home-social-title",
+      "home-editorial-title",
+      "galeria-title",
+      "home-sponsors-title",
+      "home-locations-title"
+    ],
+    "home": {
+      "events": [
+        {
+          "area": "home-institutional-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-institutional-title",
+          "id": "",
+          "animation": "aceff-reveal-in"
+        },
+        {
+          "area": "home-achievements-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-achievements-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-achievements-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-social-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-editorial-title",
+          "id": "home-editorial-title",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-editorial-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-editorial-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-editorial-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "galeria-title",
+          "id": "galeria-title",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "galeria-title",
+          "id": "",
+          "animation": "aceff-reveal-in"
+        },
+        {
+          "area": "galeria-title",
+          "id": "",
+          "animation": "aceff-reveal-in"
+        },
+        {
+          "area": "galeria-title",
+          "id": "",
+          "animation": "aceff-reveal-in"
+        },
+        {
+          "area": "home-sponsors-title",
+          "id": "home-sponsors-title",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-locations-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-locations-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        }
+      ],
+      "active": 0
+    },
+    "historyHash": "#historia"
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "animatedAreas": [
+      null,
+      "home-institutional-title",
+      "home-achievements-title",
+      "home-social-title",
+      "home-editorial-title",
+      "galeria-title",
+      "home-sponsors-title",
+      "home-locations-title"
+    ],
+    "home": {
+      "events": [
+        {
+          "id": "",
+          "animation": "aceff-reveal-line"
+        },
+        {
+          "area": "home-institutional-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-institutional-title",
+          "id": "",
+          "animation": "aceff-reveal-mask"
+        },
+        {
+          "area": "home-achievements-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-achievements-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-achievements-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-social-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-editorial-title",
+          "id": "home-editorial-title",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-editorial-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-editorial-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "galeria-title",
+          "id": "galeria-title",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-editorial-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "galeria-title",
+          "id": "",
+          "animation": "aceff-reveal-scale"
+        },
+        {
+          "area": "galeria-title",
+          "id": "",
+          "animation": "aceff-reveal-scale"
+        },
+        {
+          "area": "galeria-title",
+          "id": "",
+          "animation": "aceff-reveal-scale"
+        },
+        {
+          "area": "home-sponsors-title",
+          "id": "home-sponsors-title",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-locations-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        },
+        {
+          "area": "home-locations-title",
+          "id": "",
+          "animation": "aceff-reveal-up"
+        }
+      ],
+      "active": 0
+    },
+    "historyHash": "#historia"
+  }
+]

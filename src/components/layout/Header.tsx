@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Menu, X } from 'lucide-react';
+import { getMediaQuery } from '../../lib/media-query';
 import {
   enrollmentLink,
   getNavigationCurrent,
@@ -19,16 +20,16 @@ export function Header({ links, pathname }: NavigationProps) {
     });
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    const desktop = window.matchMedia('(min-width: 1280px)');
+    const desktop = getMediaQuery('(min-width: 1280px)');
     const closeOnDesktop = (event: MediaQueryListEvent) => {
       if (event.matches) setIsMobileMenuOpen(false);
     };
-    desktop.addEventListener('change', closeOnDesktop);
+    desktop?.addEventListener?.('change', closeOnDesktop);
 
     return () => {
       cancelAnimationFrame(focusFirstLink);
       document.body.style.overflow = previousOverflow;
-      desktop.removeEventListener('change', closeOnDesktop);
+      desktop?.removeEventListener?.('change', closeOnDesktop);
     };
   }, [isMobileMenuOpen]);
 

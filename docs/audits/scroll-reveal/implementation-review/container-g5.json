@@ -1,0 +1,36 @@
+{
+  "origin": "http://localhost:5219",
+  "container": "aceffutfutsal-acervo-previa",
+  "backup": "aceffutfutsal-acervo-previa-antes-reteste-g5",
+  "mode": "prototype",
+  "asset": "index-Ddz_bMKI.js",
+  "assetSha256": "eea3f06f9d4465637064d248d7ca4cc3d6d69847b68262aba90eaf0a7630920a",
+  "browser": "159.0.8154.6",
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "animations": [
+        "aceff-reveal-line",
+        "aceff-reveal-up",
+        "aceff-reveal-mask"
+      ],
+      "reducedMotion": "static",
+      "nativeFragmentState": null,
+      "enrollment": "/matriculas",
+      "prototypeTeam": 200
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "animations": [
+        "aceff-reveal-up",
+        "aceff-reveal-in"
+      ],
+      "reducedMotion": "static",
+      "nativeFragmentState": null,
+      "enrollment": "/matriculas",
+      "prototypeTeam": 200
+    }
+  ]
+}

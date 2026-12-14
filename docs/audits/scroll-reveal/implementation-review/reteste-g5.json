@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "review": "REV-046",
+  "sourceManifestSha256": "793b99b5ee232abc689b5af93f4dc3eceae4202fe0b658ca51fb3161e07a3627",
+  "builds": {
+    "public": {
+      "files": 66,
+      "manifestSha256": "275187c48085a0b5e83f42768f0074d4c8e379146f9f8897ba7d7103d8e6474c",
+      "asset": "index-KaT2_oe7.js",
+      "assetSha256": "d387efd29f5b9ef15a1895938961c82394e3a2c3f01deb3f241422b7499fc1dd"
+    },
+    "prototype": {
+      "files": 83,
+      "manifestSha256": "db07c9bb7cfff74c52b565269a0755cb233ec9a5a46437f7a587e88865f006a9",
+      "asset": "index-Ddz_bMKI.js",
+      "assetSha256": "eea3f06f9d4465637064d248d7ca4cc3d6d69847b68262aba90eaf0a7630920a",
+      "additionalJsBytesComparedToInitialPrototype": 152
+    }
+  },
+  "playwright": {
+    "projects": ["Mobile Modern (390px)", "Desktop Standard (1366px)"],
+    "suites": ["scroll-reveal.spec.ts", "home.spec.ts", "prerender.spec.ts"],
+    "earlierPrototypeNewRegressions": {
+      "expectedFailures": 6,
+      "cases": [
+        "estado do ancestral durante hashchange",
+        "ausência de matchMedia",
+        "ausência de AbortController",
+        "exceção ao construir ResizeObserver",
+        "exceção ao inscrever ResizeObserver no fallback direto",
+        "exceção ao inscrever ResizeObserver na ativação tardia"
+      ]
+    },
+    "correctedPublic": { "passed": 51, "skipped": 15, "failed": 0 },
+    "correctedPrototype": { "passed": 51, "skipped": 15, "failed": 0 }
+  },
+  "independentJsdom": { "public": { "passed": 8 }, "prototype": { "passed": 8 } },
+  "unitTests": { "passed": 63 },
+  "checks": ["typecheck", "lint", "format:check", "audit:design", "build", "build:prototype"]
+}

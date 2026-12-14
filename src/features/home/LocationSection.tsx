@@ -45,7 +45,7 @@ export const LocationSection: React.FC = () => {
             comparecer.
           </p>
 
-          <div className="aceff-location__poles">
+          <div className="aceff-location__poles" data-reveal-group="stagger">
             {locationPoints.map((point) => {
               const selected = point.id === activeId;
               const headingId = `location-${point.id}-title`;
@@ -57,7 +57,9 @@ export const LocationSection: React.FC = () => {
                   data-active={selected}
                 >
                   <div>
-                    <p className="aceff-location__eyebrow">{point.label}</p>
+                    <p className="aceff-location__eyebrow" data-reveal-item="">
+                      {point.label}
+                    </p>
                     <h3
                       id={headingId}
                       tabIndex={-1}

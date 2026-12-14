@@ -1,0 +1,424 @@
+{
+  "browser": "159.0.8154.6",
+  "origins": {
+    "base": "http://127.0.0.5:5219",
+    "candidate": "http://127.0.0.6:5219"
+  },
+  "pairs": 3,
+  "routes": {
+    "/sobre": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 2516,
+              "url": "http://127.0.0.5:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0064261553236659,
+            "requests": 6,
+            "bytes": 412817,
+            "javascript": 128489,
+            "longTasks": [
+              211,
+              202,
+              121
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2524,
+              "url": "http://127.0.0.5:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0064261553236659,
+            "requests": 6,
+            "bytes": 412817,
+            "javascript": 128489,
+            "longTasks": [
+              128,
+              277,
+              184
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2492,
+              "url": "http://127.0.0.5:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0064261553236659,
+            "requests": 6,
+            "bytes": 412817,
+            "javascript": 128489,
+            "longTasks": [
+              215,
+              197,
+              133
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 2516,
+              "url": "http://127.0.0.6:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0064261553236659,
+            "requests": 6,
+            "bytes": 413679,
+            "javascript": 129192,
+            "longTasks": [
+              145,
+              203,
+              126
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2500,
+              "url": "http://127.0.0.6:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0064261553236659,
+            "requests": 6,
+            "bytes": 413679,
+            "javascript": 129192,
+            "longTasks": [
+              118,
+              256,
+              148
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2492,
+              "url": "http://127.0.0.6:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0064261553236659,
+            "requests": 6,
+            "bytes": 413679,
+            "javascript": 129192,
+            "longTasks": [
+              111,
+              219,
+              147
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 428,
+              "url": "http://127.0.0.5:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.004087294238683127,
+            "requests": 9,
+            "bytes": 960675,
+            "javascript": 128489,
+            "longTasks": [
+              142,
+              57
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 360,
+              "url": "http://127.0.0.5:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.004087294238683127,
+            "requests": 9,
+            "bytes": 960675,
+            "javascript": 128489,
+            "longTasks": [
+              58,
+              57
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 260,
+              "url": "http://127.0.0.5:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.004087294238683127,
+            "requests": 9,
+            "bytes": 960675,
+            "javascript": 128489,
+            "longTasks": [
+              50,
+              64
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 256,
+              "url": "http://127.0.0.6:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.004087294238683127,
+            "requests": 9,
+            "bytes": 961537,
+            "javascript": 129192,
+            "longTasks": [
+              50
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 276,
+              "url": "http://127.0.0.6:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.004087294238683127,
+            "requests": 9,
+            "bytes": 961537,
+            "javascript": 129192,
+            "longTasks": [
+              64
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 312,
+              "url": "http://127.0.0.6:5219/images/institutional/idealizadores.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.004087294238683127,
+            "requests": 9,
+            "bytes": 961537,
+            "javascript": 129192,
+            "longTasks": [
+              90
+            ]
+          }
+        ]
+      }
+    },
+    "/noticias": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 2672,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 308139,
+            "javascript": 128489,
+            "longTasks": [
+              141,
+              285,
+              146
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2596,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 308139,
+            "javascript": 128489,
+            "longTasks": [
+              109,
+              205,
+              144
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2564,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.06808582661360864,
+            "requests": 7,
+            "bytes": 308139,
+            "javascript": 128489,
+            "longTasks": [
+              113,
+              214,
+              118
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 2584,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              160,
+              217,
+              122
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2640,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              135,
+              245,
+              129
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2568,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              102,
+              197,
+              127
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 372,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 308139,
+            "javascript": 128489,
+            "longTasks": [
+              58,
+              60
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 348,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 308139,
+            "javascript": 128489,
+            "longTasks": [
+              67
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 304,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.04340786608367627,
+            "requests": 7,
+            "bytes": 308139,
+            "javascript": 128489,
+            "longTasks": [
+              53,
+              55
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 308,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": []
+          },
+          {
+            "lcp": {
+              "ms": 332,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              65
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 288,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": []
+          }
+        ]
+      }
+    }
+  },
+  "scroll": {}
+}

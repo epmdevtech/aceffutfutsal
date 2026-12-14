@@ -48,7 +48,11 @@ function NewsArticle({
       )}
       <div className={showCover ? 'sm:self-end' : undefined}>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted">
-          {date && <time dateTime={date}>{formatDate(date)}</time>}
+          {date && (
+            <time dateTime={date} data-reveal-item={featured ? undefined : ''}>
+              {formatDate(date)}
+            </time>
+          )}
           {post.status === 'review' && <EditorialReviewNotice />}
         </div>
         <h3
@@ -68,6 +72,7 @@ function NewsArticle({
       </div>
       {featured && (
         <p
+          data-reveal="fade-up"
           className={`max-w-prose leading-relaxed text-foreground ${showCover ? 'min-[22.5rem]:col-span-2 sm:col-span-1 sm:self-start' : 'mt-2'}`}
         >
           {post.description}
@@ -94,6 +99,7 @@ export function HomeNews({
     >
       <h2
         id="home-editorial-title"
+        data-reveal="fade-up"
         className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
       >
         Notícias da Aceffut
@@ -105,6 +111,7 @@ export function HomeNews({
         {recent.length > 0 && (
           <ul
             role="list"
+            data-reveal-group="stagger"
             className="divide-y divide-line border-t border-line lg:border-t-0 lg:border-l lg:pl-8"
           >
             {recent.map((post) => (

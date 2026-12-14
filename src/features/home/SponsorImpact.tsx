@@ -54,7 +54,10 @@ export function SponsorImpact({ pageHeading }: { pageHeading: boolean }) {
             <RecordHeading className="mt-1 text-xl font-bold">
               {title}
             </RecordHeading>
-            <p className="mt-2 max-w-prose leading-relaxed text-foreground">
+            <p
+              className="mt-2 max-w-prose leading-relaxed text-foreground"
+              data-reveal="fade-up"
+            >
               {description}
             </p>
             <div className="mt-1">

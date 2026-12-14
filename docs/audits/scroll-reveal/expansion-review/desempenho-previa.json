@@ -1,0 +1,644 @@
+{
+  "browser": "159.0.8154.6",
+  "origins": {
+    "base": "http://127.0.0.4:5219",
+    "candidate": "http://127.0.0.7:5219"
+  },
+  "pairs": 1,
+  "routes": {
+    "/noticias": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 908,
+              "url": null,
+              "target": "H2",
+              "text": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025"
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 312252,
+            "javascript": 131980,
+            "longTasks": [
+              200,
+              270,
+              203
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 748,
+              "url": null,
+              "target": "H2",
+              "text": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025"
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 313094,
+            "javascript": 132672,
+            "longTasks": [
+              103,
+              371,
+              166
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 348,
+              "url": null,
+              "target": "H2",
+              "text": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025"
+            },
+            "cls": 0.0030095550411522636,
+            "requests": 7,
+            "bytes": 312252,
+            "javascript": 131980,
+            "longTasks": [
+              88,
+              57
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 268,
+              "url": null,
+              "target": "H2",
+              "text": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025"
+            },
+            "cls": 0.0030095550411522636,
+            "requests": 7,
+            "bytes": 313094,
+            "javascript": 132672,
+            "longTasks": [
+              70
+            ]
+          }
+        ]
+      }
+    },
+    "/equipe": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 2428,
+              "url": "http://127.0.0.4:5219/images/team-demo/01.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0397155511410776,
+            "requests": 9,
+            "bytes": 316629,
+            "javascript": 131980,
+            "longTasks": [
+              128,
+              218,
+              129
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 2392,
+              "url": "http://127.0.0.7:5219/images/team-demo/01.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.0397155511410776,
+            "requests": 9,
+            "bytes": 317525,
+            "javascript": 132672,
+            "longTasks": [
+              134,
+              205,
+              139
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 296,
+              "url": "http://127.0.0.4:5219/images/team-demo/01.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.03202487496584041,
+            "requests": 15,
+            "bytes": 532999,
+            "javascript": 131980,
+            "longTasks": [
+              55,
+              59
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 368,
+              "url": "http://127.0.0.7:5219/images/team-demo/01.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.03202487496584041,
+            "requests": 15,
+            "bytes": 533895,
+            "javascript": 132672,
+            "longTasks": [
+              64,
+              88
+            ]
+          }
+        ]
+      }
+    },
+    "/conquistas": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 768,
+              "url": null,
+              "target": "P",
+              "text": "Resultados da Aceffut em competições de futsal, organizados por temporada."
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 199444,
+            "javascript": 131980,
+            "longTasks": [
+              115,
+              207,
+              124
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 828,
+              "url": null,
+              "target": "P",
+              "text": "Resultados da Aceffut em competições de futsal, organizados por temporada."
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 200275,
+            "javascript": 132672,
+            "longTasks": [
+              124,
+              211,
+              112
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 220,
+              "url": null,
+              "target": "H1",
+              "text": "Conquistas"
+            },
+            "cls": 0.0005857349537037037,
+            "requests": 6,
+            "bytes": 199444,
+            "javascript": 131980,
+            "longTasks": [
+              52,
+              55
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 252,
+              "url": null,
+              "target": "H1",
+              "text": "Conquistas"
+            },
+            "cls": 0.0005857349537037037,
+            "requests": 6,
+            "bytes": 200275,
+            "javascript": 132672,
+            "longTasks": [
+              67
+            ]
+          }
+        ]
+      }
+    },
+    "/projetos-sociais": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 812,
+              "url": null,
+              "target": "P",
+              "text": "A Prati-Donaduzzi divulgou o lançamento do projeto de futsal no contraturno escolar em agosto. Em ou"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 199406,
+            "javascript": 131980,
+            "longTasks": [
+              121,
+              215,
+              122
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 768,
+              "url": null,
+              "target": "P",
+              "text": "A Prati-Donaduzzi divulgou o lançamento do projeto de futsal no contraturno escolar em agosto. Em ou"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 200237,
+            "javascript": 132672,
+            "longTasks": [
+              121,
+              204,
+              125
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 268,
+              "url": null,
+              "target": "P",
+              "text": "A Prati-Donaduzzi divulgou o lançamento do projeto de futsal no contraturno escolar em agosto. Em ou"
+            },
+            "cls": 0.0005857349537037037,
+            "requests": 6,
+            "bytes": 199406,
+            "javascript": 131980,
+            "longTasks": [
+              58,
+              67
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 212,
+              "url": null,
+              "target": "P",
+              "text": "A Prati-Donaduzzi divulgou o lançamento do projeto de futsal no contraturno escolar em agosto. Em ou"
+            },
+            "cls": 0.0005857349537037037,
+            "requests": 6,
+            "bytes": 200237,
+            "javascript": 132672,
+            "longTasks": [
+              56
+            ]
+          }
+        ]
+      }
+    },
+    "/atletas-revelados": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 1824,
+              "url": null,
+              "target": "H1",
+              "text": "Trajetórias esportivas"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 199124,
+            "javascript": 131980,
+            "longTasks": [
+              99,
+              225,
+              134
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 1892,
+              "url": null,
+              "target": "H1",
+              "text": "Trajetórias esportivas"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 199953,
+            "javascript": 132672,
+            "longTasks": [
+              92,
+              324,
+              116
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 228,
+              "url": null,
+              "target": "H1",
+              "text": "Trajetórias esportivas"
+            },
+            "cls": 0.0005857349537037037,
+            "requests": 6,
+            "bytes": 199124,
+            "javascript": 131980,
+            "longTasks": [
+              63
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 204,
+              "url": null,
+              "target": "H1",
+              "text": "Trajetórias esportivas"
+            },
+            "cls": 0.0005857349537037037,
+            "requests": 6,
+            "bytes": 199953,
+            "javascript": 132672,
+            "longTasks": [
+              54
+            ]
+          }
+        ]
+      }
+    },
+    "/transparencia": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 812,
+              "url": null,
+              "target": "P",
+              "text": "A Assembleia Legislativa do Paraná registra o reconhecimento de utilidade pública estadual da Aceffu"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 199526,
+            "javascript": 131980,
+            "longTasks": [
+              130,
+              263,
+              166
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 740,
+              "url": null,
+              "target": "P",
+              "text": "A Assembleia Legislativa do Paraná registra o reconhecimento de utilidade pública estadual da Aceffu"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 200359,
+            "javascript": 132672,
+            "longTasks": [
+              96,
+              243,
+              122
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 296,
+              "url": null,
+              "target": "H1",
+              "text": "Transparência"
+            },
+            "cls": 0.0005857349537037037,
+            "requests": 6,
+            "bytes": 199526,
+            "javascript": 131980,
+            "longTasks": [
+              61,
+              79
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 232,
+              "url": null,
+              "target": "H1",
+              "text": "Transparência"
+            },
+            "cls": 0.0005857349537037037,
+            "requests": 6,
+            "bytes": 200359,
+            "javascript": 132672,
+            "longTasks": [
+              52
+            ]
+          }
+        ]
+      }
+    },
+    "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 808,
+              "url": null,
+              "target": "H1",
+              "text": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 199524,
+            "javascript": 131980,
+            "longTasks": [
+              121,
+              300,
+              176
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 760,
+              "url": null,
+              "target": "H1",
+              "text": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 200444,
+            "javascript": 132672,
+            "longTasks": [
+              99,
+              229,
+              146
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 396,
+              "url": null,
+              "target": "H1",
+              "text": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025"
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 6,
+            "bytes": 199524,
+            "javascript": 131980,
+            "longTasks": [
+              77,
+              91
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 320,
+              "url": null,
+              "target": "H1",
+              "text": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025"
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 6,
+            "bytes": 200444,
+            "javascript": 132672,
+            "longTasks": [
+              62,
+              75
+            ]
+          }
+        ]
+      }
+    },
+    "/noticias/sub-10-terceiro-lugar-copa-nfp-2026": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 816,
+              "url": null,
+              "target": "H1",
+              "text": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 199526,
+            "javascript": 131980,
+            "longTasks": [
+              144,
+              267,
+              197
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 820,
+              "url": null,
+              "target": "H1",
+              "text": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas"
+            },
+            "cls": 0,
+            "requests": 6,
+            "bytes": 200447,
+            "javascript": 132672,
+            "longTasks": [
+              106,
+              234,
+              133
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 300,
+              "url": null,
+              "target": "H1",
+              "text": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas"
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 6,
+            "bytes": 199526,
+            "javascript": 131980,
+            "longTasks": [
+              57,
+              82
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 276,
+              "url": null,
+              "target": "H1",
+              "text": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas"
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 6,
+            "bytes": 200447,
+            "javascript": 132672,
+            "longTasks": [
+              51
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "scroll": {}
+}

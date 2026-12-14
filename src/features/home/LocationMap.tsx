@@ -121,28 +121,49 @@ export function LocationMap({ activeId, onSelect }: LocationMapProps) {
 
   useEffect(() => {
     const element = viewport.current;
-    if (!element) return;
-    const resize = new ResizeObserver(([entry]) => {
-      const { width, height } = entry.contentRect;
-      if (width && height) {
-        setSize((current) =>
-          current?.width === width && current.height === height
-            ? current
-            : { width, height }
-        );
-      }
-    });
-    const visibility = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
+    if (!element || typeof ResizeObserver !== 'function') return;
+    let resize: ResizeObserver;
+    try {
+      resize = new ResizeObserver(([entry]) => {
+        const { width, height } = entry.contentRect;
+        if (width && height) {
+          setSize((current) =>
+            current?.width === width && current.height === height
+              ? current
+              : { width, height }
+          );
+        }
+      });
+    } catch {
+      return;
+    }
+    const startMeasurement = () => {
+      try {
         resize.observe(element);
-        visibility.disconnect();
-      },
-      { rootMargin: '200px' }
-    );
-    visibility.observe(element);
+      } catch {
+        resize.disconnect();
+      }
+    };
+    let visibility: IntersectionObserver | undefined;
+    if (typeof IntersectionObserver === 'function') {
+      try {
+        visibility = new IntersectionObserver(
+          ([entry]) => {
+            if (!entry.isIntersecting) return;
+            visibility?.disconnect();
+            startMeasurement();
+          },
+          { rootMargin: '200px' }
+        );
+        visibility.observe(element);
+      } catch {
+        visibility?.disconnect();
+        visibility = undefined;
+      }
+    }
+    if (!visibility) startMeasurement();
     return () => {
-      visibility.disconnect();
+      visibility?.disconnect();
       resize.disconnect();
     };
   }, []);

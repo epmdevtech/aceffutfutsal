@@ -1,0 +1,123 @@
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    --motion-fade-up-duration: 400ms;
+    --motion-fade-in-duration: 350ms;
+    --motion-distance: 10px;
+    --motion-stagger-step: 60ms;
+    --motion-stagger-max: 180ms;
+  }
+
+  [data-reveal-state='prepared']:not(:focus-within, :target) {
+    opacity: 0;
+  }
+
+  :is(
+    [data-reveal='fade-up'],
+    [data-reveal-item]
+  )[data-reveal-state='entering'] {
+    animation: aceff-reveal-up var(--motion-fade-up-duration) var(--motion-ease)
+      both;
+  }
+
+  [data-reveal-item][data-reveal-state='entering'] {
+    animation-delay: min(
+      calc(var(--motion-stagger-step) * var(--motion-stagger-index, 0)),
+      var(--motion-stagger-max)
+    );
+  }
+
+  :is(
+    [data-reveal='fade-in'],
+    [data-reveal='image-mask'],
+    [data-reveal='scale']
+  )[data-reveal-state='entering'] {
+    animation: aceff-reveal-in var(--motion-fade-in-duration) var(--motion-ease)
+      both;
+  }
+
+  @media (min-width: 1024px) {
+    :root {
+      --motion-fade-up-duration: 520ms;
+      --motion-fade-in-duration: 420ms;
+      --motion-distance: 20px;
+      --motion-stagger-step: 80ms;
+      --motion-stagger-max: 320ms;
+      --motion-mask-duration: 600ms;
+      --motion-line-duration: 420ms;
+      --motion-mask-start: polygon(0 0, 64% 0, 43% 100%, 0 100%);
+    }
+
+    [data-reveal='image-mask'][data-reveal-state='prepared']:not(
+        :focus-within,
+        :target
+      ) {
+      opacity: 1;
+      clip-path: var(--motion-mask-start);
+    }
+
+    [data-reveal='image-mask'][data-reveal-state='entering'] {
+      animation: aceff-reveal-mask var(--motion-mask-duration)
+        var(--motion-ease) both;
+    }
+
+    [data-reveal='scale'][data-reveal-state='entering'] {
+      animation-name: aceff-reveal-scale;
+    }
+
+    [data-reveal='line'][data-reveal-state='entering'] {
+      stroke-dasharray: 1;
+      animation: aceff-reveal-line var(--motion-line-duration)
+        var(--motion-ease) both;
+    }
+  }
+
+  @keyframes aceff-reveal-up {
+    from {
+      opacity: 0;
+      transform: translateY(var(--motion-distance));
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes aceff-reveal-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes aceff-reveal-scale {
+    from {
+      opacity: 0;
+      transform: scale(0.97);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes aceff-reveal-mask {
+    from {
+      clip-path: var(--motion-mask-start);
+    }
+    to {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+  }
+
+  @keyframes aceff-reveal-line {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+}

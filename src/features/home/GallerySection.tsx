@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import {
   GALLERY_CATEGORIES,
   type Gallery,
@@ -8,6 +8,7 @@ import {
 import { LightboxModal } from './LightboxModal';
 import { GalleryMasonry } from './GalleryMasonry';
 import { EditorialLink } from '../blog/EditorialLinks';
+import { settleScrollReveal } from '../../lib/scroll-reveal';
 
 const editorialFrames = [
   'col-span-2 aspect-[3/2] md:col-span-10 md:row-span-2 md:aspect-auto',
@@ -71,6 +72,7 @@ export function GallerySection({
 }) {
   const [category, setCategory] = useState<GalleryCategory>('Todos');
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const collection = useRef<HTMLElement>(null);
   const photos = complete ? gallery.full : gallery.home;
   const filtered =
     category === 'Todos'
@@ -116,6 +118,7 @@ export function GallerySection({
           height={photo.height}
           alt={photo.alt}
           aria-hidden="true"
+          data-reveal={index > 0 && category === 'Todos' ? 'scale' : undefined}
           className={
             editorial
               ? 'block h-full w-full object-cover'
@@ -135,6 +138,8 @@ export function GallerySection({
     <section
       id="galeria"
       aria-labelledby="galeria-title"
+      ref={collection}
+      data-reveal-group="gallery"
       className={
         homePreview
           ? 'border-t border-line bg-background py-10 sm:py-12'
@@ -155,6 +160,7 @@ export function GallerySection({
         >
           <Heading
             id="galeria-title"
+            data-reveal={homePreview ? 'fade-up' : undefined}
             className={
               homePreview
                 ? 'font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl'
@@ -182,6 +188,8 @@ export function GallerySection({
                 type="button"
                 aria-pressed={option === category}
                 onClick={() => {
+                  if (option !== category)
+                    settleScrollReveal(collection.current);
                   setCategory(option);
                   setActiveIndex(null);
                 }}

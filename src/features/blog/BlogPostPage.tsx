@@ -9,6 +9,7 @@ import { NotFoundPage } from '@/features/NotFoundPage';
 import type { Post } from '@/content/schemas/post';
 import type { NavigationLink } from '@/app/site-navigation';
 import { EditorialResults, EditorialReviewNotice } from './EditorialLinks';
+import { PostTags } from './PostTags';
 
 export const BlogPostPage: React.FC<{
   posts: readonly Post[];
@@ -95,20 +96,7 @@ export const BlogPostPage: React.FC<{
         />
         <EditorialResults links={resultsByNews.get(frontmatter.slug)} />
 
-        {/* Tags */}
-        <div className="mt-10 pt-6 border-t border-line flex flex-wrap items-center gap-2">
-          <span className="text-xs font-bold text-muted uppercase flex items-center gap-1 mr-2">
-            <span>Tags:</span>
-          </span>
-          {frontmatter.tags.map((tag) => (
-            <span
-              key={tag}
-              className="px-2.5 py-1 rounded-md bg-surface border border-line text-xs text-muted font-medium"
-            >
-              #{tag}
-            </span>
-          ))}
-        </div>
+        <PostTags tags={frontmatter.tags} />
 
         {/* Social Sharing */}
         <div className="mt-8">
@@ -118,7 +106,10 @@ export const BlogPostPage: React.FC<{
         {/* Related Posts */}
         {relatedPosts.length > 0 && (
           <section className="mt-16 pt-12 border-t border-line">
-            <h2 className="text-2xl font-black text-foreground tracking-tight mb-8">
+            <h2
+              className="text-2xl font-black text-foreground tracking-tight mb-8"
+              data-reveal="fade-up"
+            >
               Notícias Relacionadas
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

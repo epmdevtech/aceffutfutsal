@@ -75,3 +75,21 @@ O cabeçalho e o nome da categoria usam serifa local. Três fases e seis control
 O cabeçalho branco mantém a marca oficial, a navegação principal e o CTA Matrículas. Em telas abaixo de 1280 px, os destinos passam ao menu móvel. O Hero usa a fotografia institucional existente, título em Barlow Condensed, painel sólido bordô e faixa off-white com os dois dados confirmados pela Aceffut: faixa etária e quantidade de categorias. A fotografia fica sem filtros e usa enquadramento por breakpoint. A apresentação institucional abaixo da faixa usa fotografia em proporção natural e um link editorial para Sobre. [DESIGN-032](../specs/DESIGN-032-apresentacao-institucional-home.md)
 
 O palco da Home usa `--hero-dark` no fundo, `--hero-wine` na superfície chanfrada do painel e `--hero-gold` no contorno que liga painel e foto. Em desktop, círculo parcial, diagonais e setas tracejadas ficam nas áreas livres. A variante compacta usa molduras simples e mantém o CTA antes da foto. As máscaras agem no fundo do painel e na fotografia. O anel de foco e a seleção de texto ocupam o plano de conteúdo. [DESIGN-040](../specs/DESIGN-040-hero-geometria-tatica.md)
+
+## Scroll Reveal nas rotas da Aceffut
+
+O conteúdo de cada rota usa o mesmo controlador. Os tokens e os estilos dos efeitos ficam em `src/styles/scroll-reveal.css`. [Design do piloto](../specs/DESIGN-041-scroll-reveal.md) · [Mapa por rota](../specs/DESIGN-042-expansao-scroll-reveal.md) · [Controlador](../src/lib/scroll-reveal.ts)
+
+| Marcação | Onde usar |
+| --- | --- |
+| `data-reveal="fade-up"` | Bloco editorial curto que pode aparecer abaixo da dobra. Separar o texto do contêiner que contém links ou outros controles |
+| `data-reveal="fade-in"` | Logotipo, foto editorial secundária, tags de notícia ou divisor decorativo |
+| `data-reveal="scale"` | Miniatura secundária dentro do botão de galeria. Usa escala de 0,97 a 1 em desktop e opacidade em telas menores |
+| `data-reveal="image-mask"` | Foto editorial secundária, com dimensões reservadas e carregamento existente. Usa máscara a partir de 1024 px e opacidade nas larguras menores |
+| `data-reveal="line"` | Arco decorativo da Hero com `pathLength="1"`. Entra apenas na abertura em desktop, com movimento permitido |
+| `data-reveal-group="stagger"` e `data-reveal-item` | Grupo curto cujos itens podem entrar juntos. O intervalo acompanha a ordem do DOM e só se aplica aos itens que entram na mesma leitura do observador |
+| `data-reveal-group="gallery"` | Coleção com até quatro miniaturas em movimento ao mesmo tempo. As demais ficam imediatamente no estado final |
+
+O controlador escreve e remove `data-reveal-state`. Mantenha CTAs, candidatos a LCP e controles fora dos alvos. Ao substituir uma coleção por filtro, chame `settleScrollReveal` com seu contêiner antes da atualização. Isso conclui os alvos e libera a inscrição dos itens. Confira a primeira dobra, o foco e a âncora, o estado com movimento reduzido, a ausência de JavaScript e o repouso após rolar de volta.
+
+Rótulos de regiões com `aria-labelledby` ficam em repouso no evento de foco. Alvos que passam para a área visível enquanto a página permanece na posição inicial de rolagem também ficam imediatamente em repouso. [Retestes da REV-047](../reviews/REV-047-expansao-scroll-reveal.md#achados-e-correções)

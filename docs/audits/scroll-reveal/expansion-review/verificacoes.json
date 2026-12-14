@@ -1,0 +1,38 @@
+{
+  "staticChecksPassed": [
+    "pnpm lint",
+    "pnpm format:check",
+    "pnpm typecheck",
+    "pnpm audit:design",
+    "git diff --check"
+  ],
+  "buildsPassed": [
+    "pnpm build",
+    "pnpm build:prototype"
+  ],
+  "vitest": {
+    "passed": 63,
+    "files": 9
+  },
+  "playwright": {
+    "publico": {
+      "fullRun": {
+        "passed": 400,
+        "skipped": 169,
+        "failed": 1
+      },
+      "lastFailed": {
+        "passed": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "effectivePassed": 401,
+      "retestReason": "O cenário artificial de duas notificações recebeu detail nulo na segunda. A correção do simulador foi validada no mesmo build."
+    },
+    "prototype": {
+      "passed": 404,
+      "skipped": 166,
+      "failed": 0
+    }
+  }
+}

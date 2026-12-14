@@ -18,13 +18,14 @@ export function PressCoverage() {
     >
       <h2
         id="press-title"
+        data-reveal="fade-up"
         className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
       >
         {pressNavigation.label}
       </h2>
       <div className="mt-2 flex flex-wrap items-center gap-x-6 border-b border-line py-2">
         <EditorialLink path={href} label={title} />
-        <p className="text-sm text-muted">
+        <p className="text-sm text-muted" data-reveal="fade-up">
           {outlet} · <time dateTime={date}>{formatDate(date)}</time>
         </p>
       </div>

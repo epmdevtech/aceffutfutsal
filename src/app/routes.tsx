@@ -5,6 +5,7 @@ import { BlogPostPage } from '@/features/blog/BlogPostPage';
 import { NotFoundPage } from '@/features/NotFoundPage';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
+import { startScrollReveal } from '@/lib/scroll-reveal';
 import { getLegacyDestination } from './site-navigation';
 import {
   applyDocumentMetadata,
@@ -20,6 +21,7 @@ export function AppRoutes() {
   const { links, pages, hasAchievements, resultsByNews, transparencyLink } =
     getSitePages(data, search);
   const preserveNoIndexRef = useRef<boolean | null>(null);
+  const scrollReveal = useRef<ReturnType<typeof startScrollReveal>>(undefined);
 
   useEffect(() => {
     if (preserveNoIndexRef.current === null) {
@@ -41,6 +43,18 @@ export function AppRoutes() {
   }, [data.posts, pages, pathname]);
 
   useEffect(() => {
+    const main = document.getElementById('main-content');
+    if (!main) return;
+    const reveal = startScrollReveal(main);
+    scrollReveal.current = reveal;
+    return () => {
+      reveal?.dispose();
+      scrollReveal.current = undefined;
+    };
+  }, [pathname]);
+
+  useEffect(() => {
+    scrollReveal.current?.revealFragment(hash);
     if (!hash) return;
     if (hash === '#main-content') {
       document.getElementById('main-content')?.focus();

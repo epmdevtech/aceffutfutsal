@@ -1,0 +1,70 @@
+{
+  "initialCandidate": {
+    "prototype": "index-LQ7Rp4Ht.js",
+    "ResizeObserver": {
+      "passed": 0,
+      "failed": 6,
+      "skipped": 0
+    },
+    "focoEMatchMedia": {
+      "passed": 0,
+      "failed": 3,
+      "skipped": 0
+    },
+    "fonteTardia": {
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0
+    }
+  },
+  "correctedCandidate": {
+    "publico": {
+      "bundle": "index-Db7Uegzb.js",
+      "focused": {
+        "passed": 8,
+        "failed": 0,
+        "skipped": 14
+      },
+      "full": {
+        "passed": 408,
+        "skipped": 212,
+        "failed": 0
+      }
+    },
+    "prototype": {
+      "bundle": "index-C5gI3cc2.js",
+      "focused": {
+        "passed": 11,
+        "failed": 0,
+        "skipped": 11
+      },
+      "full": {
+        "passed": 414,
+        "skipped": 206,
+        "failed": 0
+      }
+    }
+  },
+  "independentReview": {
+    "browser": "Chromium 159.0.8154.6",
+    "passed": 17,
+    "pageErrors": 0,
+    "scenarios": {
+      "resizeObserverFallback": 9,
+      "matchMediaFallback": 2,
+      "focusOnNamedRegion": 4,
+      "openingViewportWithDelayedFont": 2
+    }
+  },
+  "vitest": {
+    "passed": 63,
+    "files": 9
+  },
+  "passedStaticChecks": [
+    "pnpm lint",
+    "pnpm format:check",
+    "pnpm typecheck",
+    "pnpm audit:design",
+    "git diff --check"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "zoom": {
+    "factor": 2,
+    "checked": [
+      {
+        "route": "/",
+        "innerWidth": 640,
+        "innerHeight": 468,
+        "documentWidth": 640,
+        "focusVisible": true,
+        "opacity": "1"
+      },
+      {
+        "route": "/sobre",
+        "innerWidth": 640,
+        "innerHeight": 468,
+        "documentWidth": 640,
+        "focusVisible": false,
+        "opacity": "1"
+      },
+      {
+        "route": "/formacao",
+        "innerWidth": 640,
+        "innerHeight": 468,
+        "documentWidth": 640,
+        "focusVisible": true,
+        "opacity": "1"
+      },
+      {
+        "route": "/galeria",
+        "innerWidth": 640,
+        "innerHeight": 468,
+        "documentWidth": 640,
+        "focusVisible": true,
+        "opacity": "1"
+      },
+      {
+        "route": "/noticias",
+        "innerWidth": 640,
+        "innerHeight": 468,
+        "documentWidth": 640,
+        "focusVisible": true,
+        "opacity": "1"
+      },
+      {
+        "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+        "innerWidth": 640,
+        "innerHeight": 468,
+        "documentWidth": 640,
+        "focusVisible": true,
+        "opacity": "1"
+      },
+      {
+        "route": "/apoiadores",
+        "innerWidth": 640,
+        "innerHeight": 468,
+        "documentWidth": 640,
+        "focusVisible": true,
+        "opacity": "1"
+      },
+      {
+        "route": "/matriculas",
+        "innerWidth": 640,
+        "innerHeight": 468,
+        "documentWidth": 640,
+        "focusVisible": true,
+        "opacity": "1"
+      }
+    ]
+  },
+  "history": {
+    "before": {
+      "y": 1685,
+      "entrances": 1
+    },
+    "restored": {
+      "persisted": true,
+      "y": 1685,
+      "entrances": 1,
+      "navigation": "navigate",
+      "state": null
+    },
+    "newResponse": false,
+    "simulatedRestorationEntrances": 1,
+    "explanations": []
+  }
+}

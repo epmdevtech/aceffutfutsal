@@ -1,0 +1,651 @@
+{
+  "browser": "159.0.8154.6",
+  "origins": {
+    "base": "http://127.0.0.5:5219",
+    "candidate": "http://127.0.0.6:5219"
+  },
+  "pairs": 3,
+  "routes": {
+    "/galeria": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 1664,
+              "url": "http://127.0.0.5:5219/images/thumbnails/atleta-conducao-bola-thumb.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 18,
+            "bytes": 779620,
+            "javascript": 129192,
+            "longTasks": [
+              169,
+              213,
+              168
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1604,
+              "url": "http://127.0.0.5:5219/images/thumbnails/atleta-conducao-bola-thumb.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 18,
+            "bytes": 779620,
+            "javascript": 129192,
+            "longTasks": [
+              122,
+              213,
+              151,
+              62
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1604,
+              "url": "http://127.0.0.5:5219/images/thumbnails/atleta-conducao-bola-thumb.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 18,
+            "bytes": 779620,
+            "javascript": 129192,
+            "longTasks": [
+              123,
+              293,
+              175,
+              54
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 1660,
+              "url": "http://127.0.0.6:5219/images/thumbnails/atleta-conducao-bola-thumb.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 18,
+            "bytes": 779937,
+            "javascript": 129509,
+            "longTasks": [
+              137,
+              225,
+              165,
+              64
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1588,
+              "url": "http://127.0.0.6:5219/images/thumbnails/atleta-conducao-bola-thumb.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 18,
+            "bytes": 779937,
+            "javascript": 129509,
+            "longTasks": [
+              115,
+              207,
+              195,
+              83
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 1648,
+              "url": "http://127.0.0.6:5219/images/thumbnails/atleta-conducao-bola-thumb.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 18,
+            "bytes": 779937,
+            "javascript": 129509,
+            "longTasks": [
+              137,
+              233,
+              146,
+              55
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 420,
+              "url": "http://127.0.0.5:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 18,
+            "bytes": 439230,
+            "javascript": 129192,
+            "longTasks": [
+              85,
+              105
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 404,
+              "url": "http://127.0.0.5:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 18,
+            "bytes": 439230,
+            "javascript": 129192,
+            "longTasks": [
+              56,
+              82,
+              70
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 316,
+              "url": "http://127.0.0.5:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 18,
+            "bytes": 439230,
+            "javascript": 129192,
+            "longTasks": [
+              82
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 332,
+              "url": "http://127.0.0.6:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 18,
+            "bytes": 439547,
+            "javascript": 129509,
+            "longTasks": [
+              89,
+              55
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 344,
+              "url": "http://127.0.0.6:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 18,
+            "bytes": 439547,
+            "javascript": 129509,
+            "longTasks": [
+              88
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 288,
+              "url": "http://127.0.0.6:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.000005880272633744856,
+            "requests": 18,
+            "bytes": 439547,
+            "javascript": 129509,
+            "longTasks": [
+              64
+            ]
+          }
+        ]
+      }
+    },
+    "/matriculas": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 892,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 193117,
+            "javascript": 129192,
+            "longTasks": [
+              228,
+              233,
+              152
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 876,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 193117,
+            "javascript": 129192,
+            "longTasks": [
+              182,
+              228,
+              154
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 828,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 193117,
+            "javascript": 129192,
+            "longTasks": [
+              158,
+              242,
+              194
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 812,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 193433,
+            "javascript": 129509,
+            "longTasks": [
+              152,
+              214,
+              202
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 812,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 193433,
+            "javascript": 129509,
+            "longTasks": [
+              143,
+              222,
+              155
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 796,
+              "url": null,
+              "target": "P",
+              "text": "Consulte as turmas de futsal e a possibilidade de uma aula experimental em Toledo."
+            },
+            "cls": 0,
+            "requests": 5,
+            "bytes": 193433,
+            "javascript": 129509,
+            "longTasks": [
+              138,
+              221,
+              157
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 376,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 198421,
+            "javascript": 129192,
+            "longTasks": [
+              106,
+              76
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 260,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 198421,
+            "javascript": 129192,
+            "longTasks": [
+              59,
+              56
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 288,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 198421,
+            "javascript": 129192,
+            "longTasks": [
+              63,
+              71
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 324,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 198737,
+            "javascript": 129509,
+            "longTasks": [
+              73,
+              79
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 268,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 198737,
+            "javascript": 129509,
+            "longTasks": [
+              54,
+              67
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 308,
+              "url": null,
+              "target": "H2",
+              "text": "Onde fica a Aceffut"
+            },
+            "cls": 0.0059932939191904575,
+            "requests": 6,
+            "bytes": 198737,
+            "javascript": 129509,
+            "longTasks": [
+              68
+            ]
+          }
+        ]
+      }
+    },
+    "/noticias": {
+      "mobile": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 2676,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              110,
+              273,
+              162
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2740,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              169,
+              253,
+              154
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2736,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              117,
+              255,
+              197
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 3024,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00021787464516354765,
+            "requests": 7,
+            "bytes": 309302,
+            "javascript": 129509,
+            "longTasks": [
+              291,
+              346,
+              198
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2860,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00021787464516354765,
+            "requests": 7,
+            "bytes": 309302,
+            "javascript": 129509,
+            "longTasks": [
+              225,
+              291,
+              158
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 2816,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0,
+            "requests": 7,
+            "bytes": 309302,
+            "javascript": 129509,
+            "longTasks": [
+              120,
+              292,
+              179
+            ]
+          }
+        ]
+      },
+      "desktop": {
+        "base": [
+          {
+            "lcp": {
+              "ms": 404,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              60,
+              73
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 372,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              53,
+              70
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 580,
+              "url": "http://127.0.0.5:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 308986,
+            "javascript": 129192,
+            "longTasks": [
+              105,
+              134,
+              57
+            ]
+          }
+        ],
+        "candidate": [
+          {
+            "lcp": {
+              "ms": 484,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 309302,
+            "javascript": 129509,
+            "longTasks": [
+              94,
+              92,
+              51
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 376,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 309302,
+            "javascript": 129509,
+            "longTasks": [
+              68,
+              79
+            ]
+          },
+          {
+            "lcp": {
+              "ms": 448,
+              "url": "http://127.0.0.6:5219/images/institutional/treinador-orientacao.webp",
+              "target": "IMG",
+              "text": null
+            },
+            "cls": 0.00012066615226337449,
+            "requests": 7,
+            "bytes": 309302,
+            "javascript": 129509,
+            "longTasks": [
+              56,
+              69
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "scroll": {}
+}

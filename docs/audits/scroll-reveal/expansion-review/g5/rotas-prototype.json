@@ -1,0 +1,921 @@
+{
+  "mode": "prototype",
+  "origin": "http://127.0.0.7:5219",
+  "browser": "159.0.8154.6",
+  "results": [
+    {
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Do primeirodrible à altacompetição.",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": {
+          "src": "/images/hero/hero-champion.webp",
+          "fetch": "high",
+          "opacity": "1"
+        },
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 3,
+        "name": "aceff-reveal-up",
+        "id": "home-editorial-title",
+        "text": "Notícias da Aceffut",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Sobre a Aceffut",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 13,
+        "name": "aceff-reveal-up",
+        "id": "history-title",
+        "text": "Marcos da Aceffut",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Formação no futsal",
+        "firstFoldElements": 1,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 2,
+        "name": "aceff-reveal-up",
+        "id": "",
+        "text": "Consulte a Aceffut para saber como são as atividades e quais turmas estão disponíveis.",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Aceffut em imagens",
+        "firstFoldElements": 21,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 5,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "",
+        "image": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Notícias da Aceffut",
+        "firstFoldElements": 12,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "press-title",
+        "text": "Aceffut na mídia",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Da iniciação ao rendimento no futsal de base",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "Tags:#formacao#metodologia#escolinha#iniciacao",
+        "image": null,
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Apoiadores da Aceffut",
+        "firstFoldElements": 6,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "",
+        "image": null,
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Matrículas",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "faq-title",
+        "text": "Perguntas Frequentes",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/equipe",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Quem faz a formação acontecer.",
+        "firstFoldElements": 13,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "",
+        "image": null,
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/conquistas",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Conquistas",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "",
+        "text": "2º lugar",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/atletas-revelados",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Trajetórias esportivas",
+        "firstFoldElements": 1,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "imediato na primeira dobra",
+        "prepared": 0
+      },
+      "errors": []
+    },
+    {
+      "route": "/projetos-sociais",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Projetos sociais",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "imediato na primeira dobra",
+        "prepared": 0
+      },
+      "errors": []
+    },
+    {
+      "route": "/transparencia",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Transparência",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "",
+        "text": "A Prefeitura de Toledo incluiu a Aceffut entre as entidades contempladas pelo programa no ",
+        "image": null,
+        "opacity": "0.764865",
+        "transform": "matrix(1, 0, 0, 1, 0, 2.35135)",
+        "duration": "0.4s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025",
+        "firstFoldElements": 5,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 2,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "Tags:#sub-12#sub-13#estadual-nfp#temporada-2025",
+        "image": null,
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias/sub-10-terceiro-lugar-copa-nfp-2026",
+      "width": 390,
+      "height": 844,
+      "after": {
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "h1": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 2,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "Tags:#sub-10#copa-nfp#temporada-2026",
+        "image": null,
+        "opacity": "0.815028",
+        "transform": "none",
+        "duration": "0.35s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Do primeirodrible à altacompetição.",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": {
+          "src": "/images/hero/hero-champion.webp",
+          "fetch": "high",
+          "opacity": "1"
+        },
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 3,
+        "name": "aceff-reveal-up",
+        "id": "home-editorial-title",
+        "text": "Notícias da Aceffut",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Sobre a Aceffut",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 13,
+        "name": "aceff-reveal-up",
+        "id": "history-title",
+        "text": "Marcos da Aceffut",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Formação no futsal",
+        "firstFoldElements": 2,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 3,
+        "name": "aceff-reveal-up",
+        "id": "",
+        "text": "05CompetiçãoAprender com erros e lidar com vitórias e derrotas.",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Aceffut em imagens",
+        "firstFoldElements": 27,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 2,
+        "name": "aceff-reveal-scale",
+        "id": "",
+        "text": "",
+        "image": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "opacity": "0.745577",
+        "transform": "matrix(0.992367, 0, 0, 0.992367, 0, 0)",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Notícias da Aceffut",
+        "firstFoldElements": 15,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "press-title",
+        "text": "Aceffut na mídia",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Da iniciação ao rendimento no futsal de base",
+        "firstFoldElements": 4,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "Tags:#formacao#metodologia#escolinha#iniciacao",
+        "image": null,
+        "opacity": "0.745577",
+        "transform": "none",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Apoiadores da Aceffut",
+        "firstFoldElements": 7,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "",
+        "image": null,
+        "opacity": "0.745577",
+        "transform": "none",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Matrículas",
+        "firstFoldElements": 15,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "faq-title",
+        "text": "Perguntas Frequentes",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/equipe",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Quem faz a formação acontecer.",
+        "firstFoldElements": 13,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "",
+        "image": null,
+        "opacity": "0.745577",
+        "transform": "none",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/conquistas",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Conquistas",
+        "firstFoldElements": 7,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "imediato na primeira dobra",
+        "prepared": 0
+      },
+      "errors": []
+    },
+    {
+      "route": "/atletas-revelados",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Trajetórias esportivas",
+        "firstFoldElements": 1,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "imediato na primeira dobra",
+        "prepared": 0
+      },
+      "errors": []
+    },
+    {
+      "route": "/projetos-sociais",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Projetos sociais",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "imediato na primeira dobra",
+        "prepared": 0
+      },
+      "errors": []
+    },
+    {
+      "route": "/transparencia",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Transparência",
+        "firstFoldElements": 3,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 1,
+        "name": "aceff-reveal-up",
+        "id": "",
+        "text": "A Prefeitura de Toledo incluiu a Aceffut entre as entidades contempladas pelo programa no ",
+        "image": null,
+        "opacity": "0.657541",
+        "transform": "matrix(1, 0, 0, 1, 0, 6.84918)",
+        "duration": "0.52s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025",
+        "firstFoldElements": 7,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 2,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "Tags:#sub-12#sub-13#estadual-nfp#temporada-2025",
+        "image": null,
+        "opacity": "0.745577",
+        "transform": "none",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    },
+    {
+      "route": "/noticias/sub-10-terceiro-lugar-copa-nfp-2026",
+      "width": 1440,
+      "height": 900,
+      "after": {
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "h1": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas",
+        "firstFoldElements": 6,
+        "hiddenFirstFold": [],
+        "priority": null,
+        "robots": "noindex, nofollow",
+        "preparedInside": []
+      },
+      "motion": {
+        "status": "entrada observada",
+        "prepared": 2,
+        "name": "aceff-reveal-in",
+        "id": "",
+        "text": "Tags:#sub-10#copa-nfp#temporada-2026",
+        "image": null,
+        "opacity": "0.745577",
+        "transform": "none",
+        "duration": "0.42s",
+        "state": "entering"
+      },
+      "errors": []
+    }
+  ],
+  "noJs": [
+    {
+      "route": "/",
+      "targets": 23
+    },
+    {
+      "route": "/sobre",
+      "targets": 13
+    },
+    {
+      "route": "/formacao",
+      "targets": 7
+    },
+    {
+      "route": "/galeria",
+      "targets": 11
+    },
+    {
+      "route": "/noticias",
+      "targets": 4
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "targets": 1
+    },
+    {
+      "route": "/apoiadores",
+      "targets": 6
+    },
+    {
+      "route": "/matriculas",
+      "targets": 3
+    },
+    {
+      "route": "/equipe",
+      "targets": 2
+    },
+    {
+      "route": "/conquistas",
+      "targets": 5
+    },
+    {
+      "route": "/atletas-revelados",
+      "targets": 3
+    },
+    {
+      "route": "/projetos-sociais",
+      "targets": 3
+    },
+    {
+      "route": "/transparencia",
+      "targets": 5
+    },
+    {
+      "route": "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025",
+      "targets": 1
+    },
+    {
+      "route": "/noticias/sub-10-terceiro-lugar-copa-nfp-2026",
+      "targets": 1
+    }
+  ],
+  "immediate": {
+    "noScroll": "/apoiadores 1440×2200",
+    "reduced": [
+      "/",
+      "/sobre",
+      "/formacao",
+      "/galeria",
+      "/noticias",
+      "/noticias/metodologia-iniciacao-ao-rendimento",
+      "/apoiadores",
+      "/matriculas"
+    ],
+    "delayedScript": "/noticias/metodologia-iniciacao-ao-rendimento"
+  }
+}

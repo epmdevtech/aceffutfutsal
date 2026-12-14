@@ -88,20 +88,26 @@ export const AboutSection: React.FC<{
           className="aceff-about__history"
           aria-labelledby="history-title"
         >
-          <h2 id="history-title">Marcos da Aceffut</h2>
+          <h2 id="history-title" data-reveal="fade-up">
+            Marcos da Aceffut
+          </h2>
           {history.editorialReview && (
             <p className="aceff-about__history-note">
               Cronologia em revisão editorial
             </p>
           )}
-          <ol role="list" aria-label="Linha do tempo da Aceffut">
+          <ol
+            role="list"
+            aria-label="Linha do tempo da Aceffut"
+            data-reveal-group="stagger"
+          >
             {history.milestones.map(
               ({ date, dateLabel, title, description, source }) => (
                 <li key={date + title}>
                   <time dateTime={date}>{dateLabel}</time>
                   <div>
                     <h3>{title}</h3>
-                    <p>{description}</p>
+                    <p data-reveal-item="">{description}</p>
                     <a href={source.href}>{source.label}</a>
                   </div>
                 </li>
@@ -116,12 +122,20 @@ export const AboutSection: React.FC<{
         className="aceff-about__values"
         aria-labelledby="pillars-title"
       >
-        <h2 id="pillars-title" className="aceff-about__pillars-title">
+        <h2
+          id="pillars-title"
+          className="aceff-about__pillars-title"
+          data-reveal="fade-up"
+        >
           Pilares da Aceffut
         </h2>
-        <ul className="aceff-about__pillars" role="list">
+        <ul
+          className="aceff-about__pillars"
+          role="list"
+          data-reveal-group="stagger"
+        >
           {pillars.map(({ title, description }) => (
-            <li key={title}>
+            <li key={title} data-reveal-item="">
               <h3>{title}</h3>
               <p>{description}</p>
             </li>
@@ -135,14 +149,20 @@ export const AboutSection: React.FC<{
           className="aceff-about__indicators"
           aria-labelledby="indicators-title"
         >
-          <h2 id="indicators-title">Aceffut em números</h2>
+          <h2 id="indicators-title" data-reveal="fade-up">
+            Aceffut em números
+          </h2>
           <p>Os números abaixo registram períodos e atividades diferentes.</p>
           {indicators.editorialReview && (
             <p className="aceff-about__indicator-notice">
               Indicadores em revisão editorial
             </p>
           )}
-          <ul role="list" className="aceff-about__indicator-list">
+          <ul
+            role="list"
+            className="aceff-about__indicator-list"
+            data-reveal-group="stagger"
+          >
             {indicators.items.map(
               ({ id, title, minimum, scope, period, source }) => (
                 <li key={id}>
@@ -150,7 +170,7 @@ export const AboutSection: React.FC<{
                   <p className="aceff-about__indicator-value">
                     Mais de {minimum}
                   </p>
-                  <p>{scope}</p>
+                  <p data-reveal-item="">{scope}</p>
                   <a href={source.href}>
                     {source.label} ·{' '}
                     <time dateTime={period.dateTime}>{period.label}</time>
@@ -166,6 +186,7 @@ export const AboutSection: React.FC<{
         {scenes.map(({ photo, position, alt, caption }) => (
           <figure key={position} className={`aceff-about__scene--${position}`}>
             <img
+              data-reveal="fade-in"
               {...photo}
               sizes="(min-width: 1288px) 604px, (min-width: 768px) calc(50vw - 40px), calc(100vw - 40px)"
               alt={alt}

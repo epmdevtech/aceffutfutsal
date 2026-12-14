@@ -35,7 +35,10 @@ export function HomeAchievements({
               <EditorialReviewNotice />
             </div>
           )}
-          <div className="mt-5 border-l-4 border-[var(--hero-gold)] pl-4">
+          <div
+            className="mt-5 border-l-4 border-[var(--hero-gold)] pl-4"
+            data-reveal="fade-up"
+          >
             <h3 className="font-[family-name:var(--font-display)] text-4xl leading-none font-bold text-primary sm:text-5xl lg:text-6xl">
               {featured.place === 1 ? 'Campeã ' : `${featured.place}º lugar · `}
               <span className="whitespace-nowrap">Sub-{featured.category}</span>
@@ -48,9 +51,10 @@ export function HomeAchievements({
             <ul
               role="list"
               className="mt-5 divide-y divide-line border-y border-line"
+              data-reveal-group="stagger"
             >
               {recent.map(({ id, competition, season, category, place }) => (
-                <li key={id} className="py-2.5">
+                <li key={id} className="py-2.5" data-reveal-item="">
                   <p className="font-semibold text-foreground">
                     {place === 2 ? 'Vice-campeã' : `${place}º lugar`} · Sub-
                     {category}

@@ -12,6 +12,7 @@ export function FAQSection() {
       <div className="mx-auto w-[calc(100%-3rem)] max-w-[77.5rem]">
         <h2
           id="faq-title"
+          data-reveal="fade-up"
           className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
         >
           Perguntas Frequentes

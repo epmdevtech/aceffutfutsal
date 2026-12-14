@@ -24,7 +24,13 @@ function HeroGeometry() {
       >
         <g stroke="currentColor" strokeWidth="1">
           <path d="M0 431 808 0 M11 835 350 555" opacity=".46" />
-          <path d="M427 0 686 240 M828 231 Q923 25 1128 0" opacity=".35" />
+          <path d="M427 0 686 240" opacity=".35" />
+          <path
+            d="M828 231 Q923 25 1128 0"
+            opacity=".35"
+            pathLength="1"
+            data-reveal="line"
+          />
           <circle cx="173" cy="519" r="98" opacity=".25" />
           <path d="M0 519 H309 M173 348 V668" opacity=".27" />
           <circle cx="173" cy="519" r="5.6" fill="currentColor" opacity=".65" />

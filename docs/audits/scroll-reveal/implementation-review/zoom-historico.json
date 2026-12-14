@@ -1,0 +1,27 @@
+{
+  "zoom": {
+    "factor": 2,
+    "innerWidth": 640,
+    "innerHeight": 468,
+    "documentWidth": 640,
+    "focusVisible": true
+  },
+  "history": {
+    "before": {
+      "y": 778,
+      "entrances": 1
+    },
+    "restored": {
+      "persisted": false,
+      "y": 778,
+      "entrances": 0,
+      "navigation": "back_forward"
+    },
+    "newResponse": true,
+    "simulatedRestorationEntrances": 1,
+    "explanations": [
+      "BrowsingInstanceNotSwapped",
+      "BackForwardCacheDisabledForDelegate"
+    ]
+  }
+}

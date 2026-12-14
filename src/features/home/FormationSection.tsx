@@ -40,7 +40,7 @@ export function FormationSection({ media }: FormationSectionProps) {
       aria-labelledby="formation-title"
     >
       <div className="formation-journey__body">
-        <div className="formation-intro">
+        <div className="formation-intro" data-reveal="fade-up">
           <p className="formation-intro__eyebrow">
             Formação de atletas · Futsal de base
           </p>

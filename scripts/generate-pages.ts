@@ -25,6 +25,7 @@ import { NotFoundPage } from '../src/features/NotFoundPage';
 import { AchievementsLink } from '../src/features/achievements/AchievementsArchive';
 import { BlogCard } from '../src/features/blog/BlogCard';
 import { PressCoverage } from '../src/features/blog/PressCoverage';
+import { PostTags } from '../src/features/blog/PostTags';
 import {
   EditorialResults,
   EditorialReviewNotice
@@ -163,21 +164,24 @@ function generateStaticPages(): void {
         <h1 class="text-3xl md:text-5xl font-black text-accent">Notícias da Aceffut</h1>
         <p class="mt-2 text-muted">Notícias sobre formação, atividades e competições da Aceffut.</p>
         ${hasAchievements ? renderToStaticMarkup(createElement(AchievementsLink)) : ''}
-        <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-reveal-group="stagger">
           ${sitePosts
-            .map((post) => {
+            .map((post, index) => {
               const { frontmatter } = post;
+              const revealSummary = index > 0;
               if (
                 frontmatter.status === 'review' ||
                 frontmatter.achievementIds?.length
               ) {
-                return renderToStaticMarkup(createElement(BlogCard, { post }));
+                return renderToStaticMarkup(
+                  createElement(BlogCard, { post, revealSummary })
+                );
               }
               return `
             <article class="p-6 rounded-panel bg-surface border border-line">
               <span class="text-xs font-semibold text-accent">${escapeHtml(frontmatter.category)}</span>
               <h2 class="mt-2 text-xl font-bold"><a class="underline underline-offset-4" href="/noticias/${frontmatter.slug}">${escapeHtml(frontmatter.title)}</a></h2>
-              <p class="mt-2 text-sm text-muted">${escapeHtml(frontmatter.description)}</p>
+              <p class="mt-2 text-sm text-muted"${revealSummary ? ' data-reveal-item=""' : ''}>${escapeHtml(frontmatter.description)}</p>
               <time class="mt-4 block text-xs text-muted">${formatDate(frontmatter.publishedAt)}</time>
             </article>
           `;
@@ -237,6 +241,7 @@ function generateStaticPages(): void {
             ${post.htmlContent}
           </div>
           ${renderToStaticMarkup(createElement(EditorialResults, { links: resultsByNews.get(slug) }))}
+          ${renderToStaticMarkup(createElement(PostTags, { tags: frontmatter.tags }))}
         </article>
         </main>
       `

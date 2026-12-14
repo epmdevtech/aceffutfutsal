@@ -1,0 +1,2354 @@
+{
+  "origin": "http://127.0.0.6:5219",
+  "browser": "159.0.8154.6",
+  "routes": [
+    "/",
+    "/sobre",
+    "/formacao",
+    "/galeria",
+    "/apoiadores",
+    "/matriculas",
+    "/noticias",
+    "/noticias/metodologia-iniciacao-ao-rendimento"
+  ],
+  "matrix": [
+    {
+      "route": "/",
+      "status": 200,
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "main": "main-content",
+      "h1s": [
+        "Do primeirodrible à altacompetição."
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "tag": "H2",
+          "text": "Notícias da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut em imagens"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoiadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Polos de treinamento em Toledo"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "labelledBy": null
+        },
+        {
+          "id": "",
+          "labelledBy": "home-institutional-title",
+          "heading": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-editorial-title",
+          "heading": "Notícias da Aceffut"
+        },
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title",
+          "heading": "Aceffut em imagens"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-sponsors-title",
+          "heading": "Apoiadores da Aceffut"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-locations-title",
+          "heading": "Polos de treinamento em Toledo"
+        }
+      ],
+      "images": 12,
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "status": 200,
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "main": "main-content",
+      "h1s": [
+        "Sobre a Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Idealizadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Marcos da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Constituição da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública municipal"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública estadual"
+        },
+        {
+          "tag": "H2",
+          "text": "Pilares da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Formação integral"
+        },
+        {
+          "tag": "H3",
+          "text": "Integração familiar"
+        },
+        {
+          "tag": "H3",
+          "text": "Esporte e comunidade"
+        }
+      ],
+      "sections": [
+        {
+          "id": "sobre",
+          "labelledBy": "sobre-title",
+          "heading": "Idealizadores da Aceffut"
+        },
+        {
+          "id": "historia",
+          "labelledBy": "history-title",
+          "heading": "Marcos da Aceffut"
+        },
+        {
+          "id": "pilares",
+          "labelledBy": "pillars-title",
+          "heading": "Pilares da Aceffut"
+        }
+      ],
+      "images": 3,
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "status": 200,
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "main": "main-content",
+      "h1s": [
+        "Formação no futsal"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Como se aprende futsal"
+        },
+        {
+          "tag": "H3",
+          "text": "Fundamentos com a bola"
+        },
+        {
+          "tag": "H3",
+          "text": "Leitura de jogo"
+        },
+        {
+          "tag": "H3",
+          "text": "Respeito às regras"
+        },
+        {
+          "tag": "H3",
+          "text": "Trabalho em equipe"
+        },
+        {
+          "tag": "H3",
+          "text": "Competição"
+        },
+        {
+          "tag": "H3",
+          "text": "Treinos em Toledo"
+        },
+        {
+          "tag": "H2",
+          "text": "Etapas da Formação Esportiva"
+        },
+        {
+          "tag": "H3",
+          "text": "SUB-11"
+        }
+      ],
+      "sections": [
+        {
+          "id": "",
+          "labelledBy": "methodology-title",
+          "heading": "Como se aprende futsal"
+        },
+        {
+          "id": "formacao",
+          "labelledBy": "formation-title",
+          "heading": "Etapas da Formação Esportiva"
+        }
+      ],
+      "images": 2,
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "status": 200,
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "main": "main-content",
+      "h1s": [
+        "Aceffut em imagens"
+      ],
+      "headings": [],
+      "sections": [
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title"
+        }
+      ],
+      "images": 12,
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "status": 200,
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "main": "main-content",
+      "h1s": [
+        "Apoiadores da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Atuação esportiva e social"
+        },
+        {
+          "tag": "H3",
+          "text": "Competições de base"
+        },
+        {
+          "tag": "H3",
+          "text": "Futsal no contraturno escolar"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoie a formação no futsal"
+        }
+      ],
+      "sections": [
+        {
+          "id": "patrocinadores",
+          "labelledBy": "sponsor-heading",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "",
+          "labelledBy": "sponsor-impact-title",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "patrocinio",
+          "labelledBy": "sponsor-contact-title",
+          "heading": "Apoie a formação no futsal"
+        }
+      ],
+      "images": 4,
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "status": 200,
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "main": "main-content",
+      "h1s": [
+        "Matrículas"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Mensagem pronta"
+        },
+        {
+          "tag": "H2",
+          "text": "Onde fica a Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        },
+        {
+          "tag": "H2",
+          "text": "Perguntas Frequentes"
+        }
+      ],
+      "sections": [
+        {
+          "id": "matricula",
+          "labelledBy": "enrollment-title",
+          "heading": "Mensagem pronta"
+        },
+        {
+          "id": "localizacao",
+          "labelledBy": "location-title",
+          "heading": "Onde fica a Aceffut"
+        },
+        {
+          "id": "aceff-location-map",
+          "labelledBy": null
+        },
+        {
+          "id": "faq",
+          "labelledBy": "faq-title",
+          "heading": "Perguntas Frequentes"
+        }
+      ],
+      "images": 0,
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "status": 200,
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "main": "main-content",
+      "h1s": [
+        "Notícias da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut na mídia"
+        }
+      ],
+      "sections": [
+        {
+          "id": "aceffut-na-midia",
+          "labelledBy": "press-title",
+          "heading": "Aceffut na mídia"
+        }
+      ],
+      "images": 1,
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "status": 200,
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "main": "main-content",
+      "h1s": [
+        "Da iniciação ao rendimento no futsal de base"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Primeiros contatos com a bola"
+        },
+        {
+          "tag": "H2",
+          "text": "Fundamentos e trabalho em equipe"
+        }
+      ],
+      "sections": [],
+      "images": 1,
+      "errors": []
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "main": "main-content",
+      "h1s": [
+        "Do primeirodrible à altacompetição."
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "tag": "H2",
+          "text": "Notícias da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut em imagens"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoiadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Polos de treinamento em Toledo"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "labelledBy": null
+        },
+        {
+          "id": "",
+          "labelledBy": "home-institutional-title",
+          "heading": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-editorial-title",
+          "heading": "Notícias da Aceffut"
+        },
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title",
+          "heading": "Aceffut em imagens"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-sponsors-title",
+          "heading": "Apoiadores da Aceffut"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-locations-title",
+          "heading": "Polos de treinamento em Toledo"
+        }
+      ],
+      "images": 12,
+      "errors": [],
+      "screenshot": "screenshots/home-390x844.png"
+    },
+    {
+      "route": "/sobre",
+      "status": 200,
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "main": "main-content",
+      "h1s": [
+        "Sobre a Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Idealizadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Marcos da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Constituição da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública municipal"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública estadual"
+        },
+        {
+          "tag": "H2",
+          "text": "Pilares da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Formação integral"
+        },
+        {
+          "tag": "H3",
+          "text": "Integração familiar"
+        },
+        {
+          "tag": "H3",
+          "text": "Esporte e comunidade"
+        }
+      ],
+      "sections": [
+        {
+          "id": "sobre",
+          "labelledBy": "sobre-title",
+          "heading": "Idealizadores da Aceffut"
+        },
+        {
+          "id": "historia",
+          "labelledBy": "history-title",
+          "heading": "Marcos da Aceffut"
+        },
+        {
+          "id": "pilares",
+          "labelledBy": "pillars-title",
+          "heading": "Pilares da Aceffut"
+        }
+      ],
+      "images": 3,
+      "errors": [],
+      "screenshot": "screenshots/sobre-390x844.png"
+    },
+    {
+      "route": "/formacao",
+      "status": 200,
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "main": "main-content",
+      "h1s": [
+        "Formação no futsal"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Como se aprende futsal"
+        },
+        {
+          "tag": "H3",
+          "text": "Fundamentos com a bola"
+        },
+        {
+          "tag": "H3",
+          "text": "Leitura de jogo"
+        },
+        {
+          "tag": "H3",
+          "text": "Respeito às regras"
+        },
+        {
+          "tag": "H3",
+          "text": "Trabalho em equipe"
+        },
+        {
+          "tag": "H3",
+          "text": "Competição"
+        },
+        {
+          "tag": "H3",
+          "text": "Treinos em Toledo"
+        },
+        {
+          "tag": "H2",
+          "text": "Etapas da Formação Esportiva"
+        },
+        {
+          "tag": "H3",
+          "text": "SUB-11"
+        }
+      ],
+      "sections": [
+        {
+          "id": "",
+          "labelledBy": "methodology-title",
+          "heading": "Como se aprende futsal"
+        },
+        {
+          "id": "formacao",
+          "labelledBy": "formation-title",
+          "heading": "Etapas da Formação Esportiva"
+        }
+      ],
+      "images": 2,
+      "errors": [],
+      "screenshot": "screenshots/formacao-390x844.png"
+    },
+    {
+      "route": "/galeria",
+      "status": 200,
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "main": "main-content",
+      "h1s": [
+        "Aceffut em imagens"
+      ],
+      "headings": [],
+      "sections": [
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title"
+        }
+      ],
+      "images": 12,
+      "errors": [],
+      "screenshot": "screenshots/galeria-390x844.png"
+    },
+    {
+      "route": "/apoiadores",
+      "status": 200,
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "main": "main-content",
+      "h1s": [
+        "Apoiadores da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Atuação esportiva e social"
+        },
+        {
+          "tag": "H3",
+          "text": "Competições de base"
+        },
+        {
+          "tag": "H3",
+          "text": "Futsal no contraturno escolar"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoie a formação no futsal"
+        }
+      ],
+      "sections": [
+        {
+          "id": "patrocinadores",
+          "labelledBy": "sponsor-heading",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "",
+          "labelledBy": "sponsor-impact-title",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "patrocinio",
+          "labelledBy": "sponsor-contact-title",
+          "heading": "Apoie a formação no futsal"
+        }
+      ],
+      "images": 4,
+      "errors": [],
+      "screenshot": "screenshots/apoiadores-390x844.png"
+    },
+    {
+      "route": "/matriculas",
+      "status": 200,
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "main": "main-content",
+      "h1s": [
+        "Matrículas"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Mensagem pronta"
+        },
+        {
+          "tag": "H2",
+          "text": "Onde fica a Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        },
+        {
+          "tag": "H2",
+          "text": "Perguntas Frequentes"
+        }
+      ],
+      "sections": [
+        {
+          "id": "matricula",
+          "labelledBy": "enrollment-title",
+          "heading": "Mensagem pronta"
+        },
+        {
+          "id": "localizacao",
+          "labelledBy": "location-title",
+          "heading": "Onde fica a Aceffut"
+        },
+        {
+          "id": "aceff-location-map",
+          "labelledBy": null
+        },
+        {
+          "id": "faq",
+          "labelledBy": "faq-title",
+          "heading": "Perguntas Frequentes"
+        }
+      ],
+      "images": 0,
+      "errors": [],
+      "screenshot": "screenshots/matriculas-390x844.png"
+    },
+    {
+      "route": "/noticias",
+      "status": 200,
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "main": "main-content",
+      "h1s": [
+        "Notícias da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut na mídia"
+        }
+      ],
+      "sections": [
+        {
+          "id": "aceffut-na-midia",
+          "labelledBy": "press-title",
+          "heading": "Aceffut na mídia"
+        }
+      ],
+      "images": 1,
+      "errors": [],
+      "screenshot": "screenshots/noticias-390x844.png"
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "status": 200,
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "main": "main-content",
+      "h1s": [
+        "Da iniciação ao rendimento no futsal de base"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Primeiros contatos com a bola"
+        },
+        {
+          "tag": "H2",
+          "text": "Fundamentos e trabalho em equipe"
+        }
+      ],
+      "sections": [],
+      "images": 1,
+      "errors": [],
+      "screenshot": "screenshots/noticias-metodologia-iniciacao-ao-rendimento-390x844.png"
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "main": "main-content",
+      "h1s": [
+        "Do primeirodrible à altacompetição."
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "tag": "H2",
+          "text": "Notícias da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut em imagens"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoiadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Polos de treinamento em Toledo"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "labelledBy": null
+        },
+        {
+          "id": "",
+          "labelledBy": "home-institutional-title",
+          "heading": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-editorial-title",
+          "heading": "Notícias da Aceffut"
+        },
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title",
+          "heading": "Aceffut em imagens"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-sponsors-title",
+          "heading": "Apoiadores da Aceffut"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-locations-title",
+          "heading": "Polos de treinamento em Toledo"
+        }
+      ],
+      "images": 12,
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "status": 200,
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "main": "main-content",
+      "h1s": [
+        "Sobre a Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Idealizadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Marcos da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Constituição da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública municipal"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública estadual"
+        },
+        {
+          "tag": "H2",
+          "text": "Pilares da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Formação integral"
+        },
+        {
+          "tag": "H3",
+          "text": "Integração familiar"
+        },
+        {
+          "tag": "H3",
+          "text": "Esporte e comunidade"
+        }
+      ],
+      "sections": [
+        {
+          "id": "sobre",
+          "labelledBy": "sobre-title",
+          "heading": "Idealizadores da Aceffut"
+        },
+        {
+          "id": "historia",
+          "labelledBy": "history-title",
+          "heading": "Marcos da Aceffut"
+        },
+        {
+          "id": "pilares",
+          "labelledBy": "pillars-title",
+          "heading": "Pilares da Aceffut"
+        }
+      ],
+      "images": 3,
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "status": 200,
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "main": "main-content",
+      "h1s": [
+        "Formação no futsal"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Como se aprende futsal"
+        },
+        {
+          "tag": "H3",
+          "text": "Fundamentos com a bola"
+        },
+        {
+          "tag": "H3",
+          "text": "Leitura de jogo"
+        },
+        {
+          "tag": "H3",
+          "text": "Respeito às regras"
+        },
+        {
+          "tag": "H3",
+          "text": "Trabalho em equipe"
+        },
+        {
+          "tag": "H3",
+          "text": "Competição"
+        },
+        {
+          "tag": "H3",
+          "text": "Treinos em Toledo"
+        },
+        {
+          "tag": "H2",
+          "text": "Etapas da Formação Esportiva"
+        },
+        {
+          "tag": "H3",
+          "text": "SUB-11"
+        }
+      ],
+      "sections": [
+        {
+          "id": "",
+          "labelledBy": "methodology-title",
+          "heading": "Como se aprende futsal"
+        },
+        {
+          "id": "formacao",
+          "labelledBy": "formation-title",
+          "heading": "Etapas da Formação Esportiva"
+        }
+      ],
+      "images": 2,
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "status": 200,
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "main": "main-content",
+      "h1s": [
+        "Aceffut em imagens"
+      ],
+      "headings": [],
+      "sections": [
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title"
+        }
+      ],
+      "images": 12,
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "status": 200,
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "main": "main-content",
+      "h1s": [
+        "Apoiadores da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Atuação esportiva e social"
+        },
+        {
+          "tag": "H3",
+          "text": "Competições de base"
+        },
+        {
+          "tag": "H3",
+          "text": "Futsal no contraturno escolar"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoie a formação no futsal"
+        }
+      ],
+      "sections": [
+        {
+          "id": "patrocinadores",
+          "labelledBy": "sponsor-heading",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "",
+          "labelledBy": "sponsor-impact-title",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "patrocinio",
+          "labelledBy": "sponsor-contact-title",
+          "heading": "Apoie a formação no futsal"
+        }
+      ],
+      "images": 4,
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "status": 200,
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "main": "main-content",
+      "h1s": [
+        "Matrículas"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Mensagem pronta"
+        },
+        {
+          "tag": "H2",
+          "text": "Onde fica a Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        },
+        {
+          "tag": "H2",
+          "text": "Perguntas Frequentes"
+        }
+      ],
+      "sections": [
+        {
+          "id": "matricula",
+          "labelledBy": "enrollment-title",
+          "heading": "Mensagem pronta"
+        },
+        {
+          "id": "localizacao",
+          "labelledBy": "location-title",
+          "heading": "Onde fica a Aceffut"
+        },
+        {
+          "id": "aceff-location-map",
+          "labelledBy": null
+        },
+        {
+          "id": "faq",
+          "labelledBy": "faq-title",
+          "heading": "Perguntas Frequentes"
+        }
+      ],
+      "images": 0,
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "status": 200,
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "main": "main-content",
+      "h1s": [
+        "Notícias da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut na mídia"
+        }
+      ],
+      "sections": [
+        {
+          "id": "aceffut-na-midia",
+          "labelledBy": "press-title",
+          "heading": "Aceffut na mídia"
+        }
+      ],
+      "images": 1,
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "status": 200,
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "main": "main-content",
+      "h1s": [
+        "Da iniciação ao rendimento no futsal de base"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Primeiros contatos com a bola"
+        },
+        {
+          "tag": "H2",
+          "text": "Fundamentos e trabalho em equipe"
+        }
+      ],
+      "sections": [],
+      "images": 1,
+      "errors": []
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "main": "main-content",
+      "h1s": [
+        "Do primeirodrible à altacompetição."
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "tag": "H2",
+          "text": "Notícias da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut em imagens"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoiadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Polos de treinamento em Toledo"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "labelledBy": null
+        },
+        {
+          "id": "",
+          "labelledBy": "home-institutional-title",
+          "heading": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-editorial-title",
+          "heading": "Notícias da Aceffut"
+        },
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title",
+          "heading": "Aceffut em imagens"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-sponsors-title",
+          "heading": "Apoiadores da Aceffut"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-locations-title",
+          "heading": "Polos de treinamento em Toledo"
+        }
+      ],
+      "images": 12,
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "status": 200,
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "main": "main-content",
+      "h1s": [
+        "Sobre a Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Idealizadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Marcos da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Constituição da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública municipal"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública estadual"
+        },
+        {
+          "tag": "H2",
+          "text": "Pilares da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Formação integral"
+        },
+        {
+          "tag": "H3",
+          "text": "Integração familiar"
+        },
+        {
+          "tag": "H3",
+          "text": "Esporte e comunidade"
+        }
+      ],
+      "sections": [
+        {
+          "id": "sobre",
+          "labelledBy": "sobre-title",
+          "heading": "Idealizadores da Aceffut"
+        },
+        {
+          "id": "historia",
+          "labelledBy": "history-title",
+          "heading": "Marcos da Aceffut"
+        },
+        {
+          "id": "pilares",
+          "labelledBy": "pillars-title",
+          "heading": "Pilares da Aceffut"
+        }
+      ],
+      "images": 3,
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "status": 200,
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "main": "main-content",
+      "h1s": [
+        "Formação no futsal"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Como se aprende futsal"
+        },
+        {
+          "tag": "H3",
+          "text": "Fundamentos com a bola"
+        },
+        {
+          "tag": "H3",
+          "text": "Leitura de jogo"
+        },
+        {
+          "tag": "H3",
+          "text": "Respeito às regras"
+        },
+        {
+          "tag": "H3",
+          "text": "Trabalho em equipe"
+        },
+        {
+          "tag": "H3",
+          "text": "Competição"
+        },
+        {
+          "tag": "H3",
+          "text": "Treinos em Toledo"
+        },
+        {
+          "tag": "H2",
+          "text": "Etapas da Formação Esportiva"
+        },
+        {
+          "tag": "H3",
+          "text": "SUB-11"
+        }
+      ],
+      "sections": [
+        {
+          "id": "",
+          "labelledBy": "methodology-title",
+          "heading": "Como se aprende futsal"
+        },
+        {
+          "id": "formacao",
+          "labelledBy": "formation-title",
+          "heading": "Etapas da Formação Esportiva"
+        }
+      ],
+      "images": 2,
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "status": 200,
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "main": "main-content",
+      "h1s": [
+        "Aceffut em imagens"
+      ],
+      "headings": [],
+      "sections": [
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title"
+        }
+      ],
+      "images": 12,
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "status": 200,
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "main": "main-content",
+      "h1s": [
+        "Apoiadores da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Atuação esportiva e social"
+        },
+        {
+          "tag": "H3",
+          "text": "Competições de base"
+        },
+        {
+          "tag": "H3",
+          "text": "Futsal no contraturno escolar"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoie a formação no futsal"
+        }
+      ],
+      "sections": [
+        {
+          "id": "patrocinadores",
+          "labelledBy": "sponsor-heading",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "",
+          "labelledBy": "sponsor-impact-title",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "patrocinio",
+          "labelledBy": "sponsor-contact-title",
+          "heading": "Apoie a formação no futsal"
+        }
+      ],
+      "images": 4,
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "status": 200,
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "main": "main-content",
+      "h1s": [
+        "Matrículas"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Mensagem pronta"
+        },
+        {
+          "tag": "H2",
+          "text": "Onde fica a Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        },
+        {
+          "tag": "H2",
+          "text": "Perguntas Frequentes"
+        }
+      ],
+      "sections": [
+        {
+          "id": "matricula",
+          "labelledBy": "enrollment-title",
+          "heading": "Mensagem pronta"
+        },
+        {
+          "id": "localizacao",
+          "labelledBy": "location-title",
+          "heading": "Onde fica a Aceffut"
+        },
+        {
+          "id": "aceff-location-map",
+          "labelledBy": null
+        },
+        {
+          "id": "faq",
+          "labelledBy": "faq-title",
+          "heading": "Perguntas Frequentes"
+        }
+      ],
+      "images": 0,
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "status": 200,
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "main": "main-content",
+      "h1s": [
+        "Notícias da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut na mídia"
+        }
+      ],
+      "sections": [
+        {
+          "id": "aceffut-na-midia",
+          "labelledBy": "press-title",
+          "heading": "Aceffut na mídia"
+        }
+      ],
+      "images": 1,
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "status": 200,
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "main": "main-content",
+      "h1s": [
+        "Da iniciação ao rendimento no futsal de base"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Primeiros contatos com a bola"
+        },
+        {
+          "tag": "H2",
+          "text": "Fundamentos e trabalho em equipe"
+        }
+      ],
+      "sections": [],
+      "images": 1,
+      "errors": []
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "main": "main-content",
+      "h1s": [
+        "Do primeirodrible à altacompetição."
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "tag": "H2",
+          "text": "Notícias da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut em imagens"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoiadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Polos de treinamento em Toledo"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "labelledBy": null
+        },
+        {
+          "id": "",
+          "labelledBy": "home-institutional-title",
+          "heading": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-editorial-title",
+          "heading": "Notícias da Aceffut"
+        },
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title",
+          "heading": "Aceffut em imagens"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-sponsors-title",
+          "heading": "Apoiadores da Aceffut"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-locations-title",
+          "heading": "Polos de treinamento em Toledo"
+        }
+      ],
+      "images": 12,
+      "errors": [],
+      "screenshot": "screenshots/home-1440x900.png"
+    },
+    {
+      "route": "/sobre",
+      "status": 200,
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "main": "main-content",
+      "h1s": [
+        "Sobre a Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Idealizadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Marcos da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Constituição da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública municipal"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública estadual"
+        },
+        {
+          "tag": "H2",
+          "text": "Pilares da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Formação integral"
+        },
+        {
+          "tag": "H3",
+          "text": "Integração familiar"
+        },
+        {
+          "tag": "H3",
+          "text": "Esporte e comunidade"
+        }
+      ],
+      "sections": [
+        {
+          "id": "sobre",
+          "labelledBy": "sobre-title",
+          "heading": "Idealizadores da Aceffut"
+        },
+        {
+          "id": "historia",
+          "labelledBy": "history-title",
+          "heading": "Marcos da Aceffut"
+        },
+        {
+          "id": "pilares",
+          "labelledBy": "pillars-title",
+          "heading": "Pilares da Aceffut"
+        }
+      ],
+      "images": 3,
+      "errors": [],
+      "screenshot": "screenshots/sobre-1440x900.png"
+    },
+    {
+      "route": "/formacao",
+      "status": 200,
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "main": "main-content",
+      "h1s": [
+        "Formação no futsal"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Como se aprende futsal"
+        },
+        {
+          "tag": "H3",
+          "text": "Fundamentos com a bola"
+        },
+        {
+          "tag": "H3",
+          "text": "Leitura de jogo"
+        },
+        {
+          "tag": "H3",
+          "text": "Respeito às regras"
+        },
+        {
+          "tag": "H3",
+          "text": "Trabalho em equipe"
+        },
+        {
+          "tag": "H3",
+          "text": "Competição"
+        },
+        {
+          "tag": "H3",
+          "text": "Treinos em Toledo"
+        },
+        {
+          "tag": "H2",
+          "text": "Etapas da Formação Esportiva"
+        },
+        {
+          "tag": "H3",
+          "text": "SUB-11"
+        }
+      ],
+      "sections": [
+        {
+          "id": "",
+          "labelledBy": "methodology-title",
+          "heading": "Como se aprende futsal"
+        },
+        {
+          "id": "formacao",
+          "labelledBy": "formation-title",
+          "heading": "Etapas da Formação Esportiva"
+        }
+      ],
+      "images": 2,
+      "errors": [],
+      "screenshot": "screenshots/formacao-1440x900.png"
+    },
+    {
+      "route": "/galeria",
+      "status": 200,
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "main": "main-content",
+      "h1s": [
+        "Aceffut em imagens"
+      ],
+      "headings": [],
+      "sections": [
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title"
+        }
+      ],
+      "images": 12,
+      "errors": [],
+      "screenshot": "screenshots/galeria-1440x900.png"
+    },
+    {
+      "route": "/apoiadores",
+      "status": 200,
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "main": "main-content",
+      "h1s": [
+        "Apoiadores da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Atuação esportiva e social"
+        },
+        {
+          "tag": "H3",
+          "text": "Competições de base"
+        },
+        {
+          "tag": "H3",
+          "text": "Futsal no contraturno escolar"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoie a formação no futsal"
+        }
+      ],
+      "sections": [
+        {
+          "id": "patrocinadores",
+          "labelledBy": "sponsor-heading",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "",
+          "labelledBy": "sponsor-impact-title",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "patrocinio",
+          "labelledBy": "sponsor-contact-title",
+          "heading": "Apoie a formação no futsal"
+        }
+      ],
+      "images": 4,
+      "errors": [],
+      "screenshot": "screenshots/apoiadores-1440x900.png"
+    },
+    {
+      "route": "/matriculas",
+      "status": 200,
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "main": "main-content",
+      "h1s": [
+        "Matrículas"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Mensagem pronta"
+        },
+        {
+          "tag": "H2",
+          "text": "Onde fica a Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        },
+        {
+          "tag": "H2",
+          "text": "Perguntas Frequentes"
+        }
+      ],
+      "sections": [
+        {
+          "id": "matricula",
+          "labelledBy": "enrollment-title",
+          "heading": "Mensagem pronta"
+        },
+        {
+          "id": "localizacao",
+          "labelledBy": "location-title",
+          "heading": "Onde fica a Aceffut"
+        },
+        {
+          "id": "aceff-location-map",
+          "labelledBy": null
+        },
+        {
+          "id": "faq",
+          "labelledBy": "faq-title",
+          "heading": "Perguntas Frequentes"
+        }
+      ],
+      "images": 0,
+      "errors": [],
+      "screenshot": "screenshots/matriculas-1440x900.png"
+    },
+    {
+      "route": "/noticias",
+      "status": 200,
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "main": "main-content",
+      "h1s": [
+        "Notícias da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut na mídia"
+        }
+      ],
+      "sections": [
+        {
+          "id": "aceffut-na-midia",
+          "labelledBy": "press-title",
+          "heading": "Aceffut na mídia"
+        }
+      ],
+      "images": 1,
+      "errors": [],
+      "screenshot": "screenshots/noticias-1440x900.png"
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "status": 200,
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "main": "main-content",
+      "h1s": [
+        "Da iniciação ao rendimento no futsal de base"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Primeiros contatos com a bola"
+        },
+        {
+          "tag": "H2",
+          "text": "Fundamentos e trabalho em equipe"
+        }
+      ],
+      "sections": [],
+      "images": 1,
+      "errors": [],
+      "screenshot": "screenshots/noticias-metodologia-iniciacao-ao-rendimento-1440x900.png"
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "main": "main-content",
+      "h1s": [
+        "Do primeirodrible à altacompetição."
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "tag": "H2",
+          "text": "Notícias da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut em imagens"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoiadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Polos de treinamento em Toledo"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        }
+      ],
+      "sections": [
+        {
+          "id": "hero",
+          "labelledBy": null
+        },
+        {
+          "id": "",
+          "labelledBy": "home-institutional-title",
+          "heading": "Futsal que aproxima atletas e famílias"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-editorial-title",
+          "heading": "Notícias da Aceffut"
+        },
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title",
+          "heading": "Aceffut em imagens"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-sponsors-title",
+          "heading": "Apoiadores da Aceffut"
+        },
+        {
+          "id": "",
+          "labelledBy": "home-locations-title",
+          "heading": "Polos de treinamento em Toledo"
+        }
+      ],
+      "images": 12,
+      "errors": []
+    },
+    {
+      "route": "/sobre",
+      "status": 200,
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "main": "main-content",
+      "h1s": [
+        "Sobre a Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Idealizadores da Aceffut"
+        },
+        {
+          "tag": "H2",
+          "text": "Marcos da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Constituição da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública municipal"
+        },
+        {
+          "tag": "H3",
+          "text": "Utilidade pública estadual"
+        },
+        {
+          "tag": "H2",
+          "text": "Pilares da Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Formação integral"
+        },
+        {
+          "tag": "H3",
+          "text": "Integração familiar"
+        },
+        {
+          "tag": "H3",
+          "text": "Esporte e comunidade"
+        }
+      ],
+      "sections": [
+        {
+          "id": "sobre",
+          "labelledBy": "sobre-title",
+          "heading": "Idealizadores da Aceffut"
+        },
+        {
+          "id": "historia",
+          "labelledBy": "history-title",
+          "heading": "Marcos da Aceffut"
+        },
+        {
+          "id": "pilares",
+          "labelledBy": "pillars-title",
+          "heading": "Pilares da Aceffut"
+        }
+      ],
+      "images": 3,
+      "errors": []
+    },
+    {
+      "route": "/formacao",
+      "status": 200,
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "main": "main-content",
+      "h1s": [
+        "Formação no futsal"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Como se aprende futsal"
+        },
+        {
+          "tag": "H3",
+          "text": "Fundamentos com a bola"
+        },
+        {
+          "tag": "H3",
+          "text": "Leitura de jogo"
+        },
+        {
+          "tag": "H3",
+          "text": "Respeito às regras"
+        },
+        {
+          "tag": "H3",
+          "text": "Trabalho em equipe"
+        },
+        {
+          "tag": "H3",
+          "text": "Competição"
+        },
+        {
+          "tag": "H3",
+          "text": "Treinos em Toledo"
+        },
+        {
+          "tag": "H2",
+          "text": "Etapas da Formação Esportiva"
+        },
+        {
+          "tag": "H3",
+          "text": "SUB-11"
+        }
+      ],
+      "sections": [
+        {
+          "id": "",
+          "labelledBy": "methodology-title",
+          "heading": "Como se aprende futsal"
+        },
+        {
+          "id": "formacao",
+          "labelledBy": "formation-title",
+          "heading": "Etapas da Formação Esportiva"
+        }
+      ],
+      "images": 2,
+      "errors": []
+    },
+    {
+      "route": "/galeria",
+      "status": 200,
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "main": "main-content",
+      "h1s": [
+        "Aceffut em imagens"
+      ],
+      "headings": [],
+      "sections": [
+        {
+          "id": "galeria",
+          "labelledBy": "galeria-title"
+        }
+      ],
+      "images": 12,
+      "errors": []
+    },
+    {
+      "route": "/apoiadores",
+      "status": 200,
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "main": "main-content",
+      "h1s": [
+        "Apoiadores da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Atuação esportiva e social"
+        },
+        {
+          "tag": "H3",
+          "text": "Competições de base"
+        },
+        {
+          "tag": "H3",
+          "text": "Futsal no contraturno escolar"
+        },
+        {
+          "tag": "H2",
+          "text": "Apoie a formação no futsal"
+        }
+      ],
+      "sections": [
+        {
+          "id": "patrocinadores",
+          "labelledBy": "sponsor-heading",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "",
+          "labelledBy": "sponsor-impact-title",
+          "heading": "Atuação esportiva e social"
+        },
+        {
+          "id": "patrocinio",
+          "labelledBy": "sponsor-contact-title",
+          "heading": "Apoie a formação no futsal"
+        }
+      ],
+      "images": 4,
+      "errors": []
+    },
+    {
+      "route": "/matriculas",
+      "status": 200,
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "main": "main-content",
+      "h1s": [
+        "Matrículas"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Mensagem pronta"
+        },
+        {
+          "tag": "H2",
+          "text": "Onde fica a Aceffut"
+        },
+        {
+          "tag": "H3",
+          "text": "Jardim Panorama"
+        },
+        {
+          "tag": "H3",
+          "text": "Colégio Vicentino Incomar"
+        },
+        {
+          "tag": "H2",
+          "text": "Perguntas Frequentes"
+        }
+      ],
+      "sections": [
+        {
+          "id": "matricula",
+          "labelledBy": "enrollment-title",
+          "heading": "Mensagem pronta"
+        },
+        {
+          "id": "localizacao",
+          "labelledBy": "location-title",
+          "heading": "Onde fica a Aceffut"
+        },
+        {
+          "id": "aceff-location-map",
+          "labelledBy": null
+        },
+        {
+          "id": "faq",
+          "labelledBy": "faq-title",
+          "heading": "Perguntas Frequentes"
+        }
+      ],
+      "images": 0,
+      "errors": []
+    },
+    {
+      "route": "/noticias",
+      "status": 200,
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "main": "main-content",
+      "h1s": [
+        "Notícias da Aceffut"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Da iniciação ao rendimento no futsal de base"
+        },
+        {
+          "tag": "H2",
+          "text": "Aceffut na mídia"
+        }
+      ],
+      "sections": [
+        {
+          "id": "aceffut-na-midia",
+          "labelledBy": "press-title",
+          "heading": "Aceffut na mídia"
+        }
+      ],
+      "images": 1,
+      "errors": []
+    },
+    {
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "status": 200,
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "main": "main-content",
+      "h1s": [
+        "Da iniciação ao rendimento no futsal de base"
+      ],
+      "headings": [
+        {
+          "tag": "H2",
+          "text": "Primeiros contatos com a bola"
+        },
+        {
+          "tag": "H2",
+          "text": "Fundamentos e trabalho em equipe"
+        }
+      ],
+      "sections": [],
+      "images": 1,
+      "errors": []
+    }
+  ]
+}

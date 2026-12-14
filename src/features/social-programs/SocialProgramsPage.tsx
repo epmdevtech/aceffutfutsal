@@ -26,6 +26,7 @@ export function SocialProgramsPage({
       >
         <h2
           id="futsal-contraturno"
+          data-reveal="fade-up"
           className="text-2xl font-bold text-foreground md:text-3xl"
         >
           {programTitle}
@@ -34,7 +35,11 @@ export function SocialProgramsPage({
           {introduction}
         </p>
 
-        <ol role="list" className="mt-5 grid gap-4 md:grid-cols-2">
+        <ol
+          role="list"
+          className="mt-5 grid gap-4 md:grid-cols-2"
+          data-reveal-group="stagger"
+        >
           {records.map(({ period, description, source }) => (
             <li
               key={period.dateTime}
@@ -43,7 +48,9 @@ export function SocialProgramsPage({
               <h3 className="text-lg font-bold text-primary">
                 <time dateTime={period.dateTime}>{period.label}</time>
               </h3>
-              <p className="mt-2 max-w-prose text-muted">{description}</p>
+              <p className="mt-2 max-w-prose text-muted" data-reveal-item="">
+                {description}
+              </p>
               <div className="mt-2">
                 <EditorialLink path={source.href} label={source.label} />
               </div>

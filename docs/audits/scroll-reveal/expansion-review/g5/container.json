@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-14T22:10:02.966Z",
+  "container": "aceffutfutsal-acervo-previa",
+  "id": "179523a63adb55269f3e87f1ac88756719a0995cf569d277c0ced2d1c4d2a771",
+  "rollback": "aceffutfutsal-acervo-previa-antes-g5-expansao",
+  "rollbackId": "b5a74b412880d571992407467fb1f543fe0a5f88b99932796a3de342e537a18a",
+  "origin": "http://localhost:5219",
+  "status": "running",
+  "readOnlyBuild": true,
+  "port": 5219,
+  "assets": [
+    {
+      "asset": "/assets/index-C5gI3cc2.js",
+      "sha256": "5fad35e9dad78aba6cccc2f09c2f88d6e5612ffe79864ff00a56b475ad2b6d64"
+    },
+    {
+      "asset": "/assets/index-BQihlV1R.css",
+      "sha256": "12743d3b03a5ab8e5051c35ccb678fd9b9bb08a132f4deab517ecbcad2b25df0"
+    }
+  ],
+  "manifestSha256": "106927ebb154945449e4904653c49b64de88cfc8af937932d82211ca5e45aa11",
+  "browserMatrix": "rotas-container.json"
+}

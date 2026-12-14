@@ -66,27 +66,30 @@ export function HomePage({
         className="mx-auto grid w-[calc(100%-3rem)] max-w-[77.5rem] gap-6 py-12 md:grid-cols-2 md:items-center md:gap-8 md:py-16 lg:gap-12"
       >
         <div>
-          <h2
-            id="home-institutional-title"
-            className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
-          >
-            Futsal que aproxima atletas e famílias
-          </h2>
-          <p className="mt-4 text-base leading-relaxed text-foreground">
-            Na Aceffut, crianças e adolescentes aprendem os fundamentos do
-            futsal e a jogar em equipe. Pais e responsáveis podem acompanhar as
-            atividades e participar da vida esportiva dos atletas.
-          </p>
-          <p className="mt-3 text-base leading-relaxed text-foreground">
-            A aprendizagem progride pelas fases de iniciação, desenvolvimento e
-            rendimento. As categorias organizam os grupos por idade.
-          </p>
+          <div data-reveal="fade-up">
+            <h2
+              id="home-institutional-title"
+              className="font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl"
+            >
+              Futsal que aproxima atletas e famílias
+            </h2>
+            <p className="mt-4 text-base leading-relaxed text-foreground">
+              Na Aceffut, crianças e adolescentes aprendem os fundamentos do
+              futsal e a jogar em equipe. Pais e responsáveis podem acompanhar
+              as atividades e participar da vida esportiva dos atletas.
+            </p>
+            <p className="mt-3 text-base leading-relaxed text-foreground">
+              A aprendizagem progride pelas fases de iniciação, desenvolvimento
+              e rendimento. As categorias organizam os grupos por idade.
+            </p>
+          </div>
           <div className="mt-2">
             <EditorialLink path="/sobre" label="Conheça a Aceffut" />
           </div>
         </div>
         <img
           {...institutionalPhotos.community}
+          data-reveal="image-mask"
           sizes="(min-width: 1288px) 600px, (min-width: 768px) 50vw, calc(100vw - 3rem)"
           alt="Atletas e famílias da Aceffut reunidos em frente ao gol do ginásio"
           loading="lazy"
@@ -111,7 +114,10 @@ export function HomePage({
               {socialProgram.notice}
             </p>
           )}
-          <p className="mt-3 max-w-prose text-base text-foreground">
+          <p
+            className="mt-3 max-w-prose text-base text-foreground"
+            data-reveal="fade-up"
+          >
             {socialProgram.description}
           </p>
           <p className="mt-2 max-w-prose text-base text-foreground">

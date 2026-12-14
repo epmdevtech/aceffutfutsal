@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import type { TeamPresentation } from '../../data/team';
+import { getScrollBehavior } from '../../lib/media-query';
+import { observeResize } from '../../lib/observe-resize';
 
 type VisibleProfiles = { first: number; last: number };
 
@@ -34,21 +36,21 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
   useEffect(() => {
     const list = track.current;
     if (!list) return;
-    const size = new ResizeObserver(updateVisible);
-    size.observe(list);
-    return () => size.disconnect();
+    const stopObserving = observeResize(list, updateVisible);
+    if (stopObserving) return stopObserving;
+
+    updateVisible();
+    window.addEventListener('resize', updateVisible);
+    return () => window.removeEventListener('resize', updateVisible);
   }, []);
 
   function goTo(index: number) {
     const list = track.current;
     const card = list?.children[index];
     if (!list || !(card instanceof HTMLElement)) return;
-    const reduceMotion = window.matchMedia(
-      '(prefers-reduced-motion: reduce)'
-    ).matches;
     list.scrollTo({
       left: card.offsetLeft,
-      behavior: reduceMotion ? 'instant' : 'smooth'
+      behavior: getScrollBehavior()
     });
   }
 
@@ -73,7 +75,11 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
   }
 
   return (
-    <section id="equipe" className="team-section" aria-labelledby="team-title">
+    <section
+      id="equipe"
+      className="team-section relative"
+      aria-labelledby="team-title"
+    >
       <div className="team-section__inner">
         <header className="team-section__intro">
           <div>
@@ -82,7 +88,7 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
               Quem faz a formação <span>acontecer.</span>
             </h1>
           </div>
-          <p className="team-section__lead">
+          <p className="team-section__lead" data-reveal="fade-up">
             Conheça as pessoas que contribuem para a formação esportiva e o
             desenvolvimento dos atletas, dentro e fora das quadras.
           </p>
@@ -150,6 +156,11 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
           ))}
         </ul>
       </div>
+      <span
+        aria-hidden="true"
+        data-reveal="fade-in"
+        className="pointer-events-none absolute inset-x-6 bottom-6 mx-auto h-px max-w-[77.5rem] bg-[var(--team-line)]"
+      />
     </section>
   );
 }
