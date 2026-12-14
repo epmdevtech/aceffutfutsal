@@ -141,8 +141,11 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-041](specs/SPEC-041-refinamento-visual-responsivo.md) | Refinamento visual e responsividade | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-042](specs/SPEC-042-regressao-tecnica-refinamento.md) | Regressão técnica do refinamento | `verified` | Elessandro / EPMDEVTECH | 2026-12-05 |
 | [SPEC-043](specs/SPEC-043-evolucao-cromatica-aceffut.md) | Evolução cromática incremental da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-13 |
+| [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md) | Redesign geométrico da Hero da Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-12-13 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
+
+O [DISC-040](specs/DISC-040-hero-geometria-tatica.md), o [DESIGN-040](specs/DESIGN-040-hero-geometria-tatica.md) e a [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md) têm G1, G2 e G3 aprovados. A Hero geométrica está implementada com validação local e segue para [revisão G5](reviews/REV-045-hero-geometria-tatica.md).
 
 ### 5.2 Tarefas
 
@@ -195,6 +198,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [TASK-045](tasks/TASK-045-regressao-tecnica-refinamento.md) | SPEC-042 | SEO, acessibilidade e performance | `done` |
 | [TASK-046](tasks/TASK-046-evolucao-cromatica-aceffut.md) | SPEC-043 | Fundação cromática, Formação e Hero | `done` |
 | [TASK-047](tasks/TASK-047-validacao-evolucao-cromatica.md) | SPEC-043 | Validação integrada da evolução cromática | `done` |
+| [TASK-048](tasks/TASK-048-hero-geometria-tatica.md) | SPEC-044 | Implementar e validar a Hero com geometria tática | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -252,6 +256,7 @@ O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. 
 | [REV-042](reviews/REV-042-refinamento-visual-responsivo.md) | TASK-044 / SPEC-041 | design + código | G5 aprovado |
 | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) | TASK-045 / SPEC-042 | código + QA | G5 aprovado para `d426a3f` |
 | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md) | TASK-046, TASK-047 / SPEC-043 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
+| [REV-045](reviews/REV-045-hero-geometria-tatica.md) | TASK-048 / SPEC-044 | design + código | Validação local registrada. G5 em revisão |
 
 ---
 
@@ -420,6 +425,12 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-13 | Aceite visual da SPEC-043 registrado após conferência do container. Orca validou os anúncios da Home e de Formação. Parecer independente de código pendente. | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md#parecer-g5) |
 | 2026-12-13 | Parecer independente da SPEC-043 favorável. Build público e dry-run verificados para a preparação da release. | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md#parecer-g5) · [Checklist da release](docs/RELEASE-SPEC-043-CANDIDATO.md) |
 | 2026-12-13 | G5 aprovado para o candidato local da SPEC-043. TASK-046 e TASK-047 concluídas. Release em preparação. | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md#parecer-g5) · [Checklist da release](docs/RELEASE-SPEC-043-CANDIDATO.md) |
+| 2026-12-13 | Baseline da Hero registrado e discovery do redesign com geometria tática encaminhado ao G1. | [DISC-040](specs/DISC-040-hero-geometria-tatica.md) · [Baseline visual e de desempenho](docs/audits/hero-tactical-geometry/README.md) |
+| 2026-12-13 | Elessandro / EPMDEVTECH aprovou o discovery da Hero com geometria tática. | [DISC-040](specs/DISC-040-hero-geometria-tatica.md#aprovação-g1) |
+| 2026-12-13 | Prévia de design da Hero apresentada ao G2 com a composição da referência e os ensaios responsivos. | [DESIGN-040](specs/DESIGN-040-hero-geometria-tatica.md#aprovação-g2) · [Evidências](docs/audits/hero-tactical-geometry/design-review/README.md) |
+| 2026-12-13 | Elessandro / EPMDEVTECH aprovou o G2 da Hero com geometria tática. SPEC-044 segue para G3. | [DESIGN-040](specs/DESIGN-040-hero-geometria-tatica.md#aprovação-g2) · [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md#aprovação-g3) |
+| 2026-12-13 | G3 da SPEC-044 aprovado por Elessandro / EPMDEVTECH. TASK-048 em implementação. | [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md#aprovação-g3) · [TASK-048](tasks/TASK-048-hero-geometria-tatica.md) |
+| 2026-12-13 | Hero com geometria tática implementada. G4 validado e candidato local encaminhado ao G5. | [REV-045](reviews/REV-045-hero-geometria-tatica.md) |
 
 ---
 

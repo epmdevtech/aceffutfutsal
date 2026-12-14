@@ -9,10 +9,11 @@ const viewports = [
   [1024, 768],
   [1366, 768],
   [1440, 900],
-  [1920, 1080]
+  [1920, 1080],
+  [2560, 1080]
 ];
 
-test('preserva os rostos, a taça e as proporções institucionais em nove viewports', async ({
+test('preserva os rostos, a taça e as proporções institucionais em dez viewports', async ({
   page
 }, testInfo) => {
   test.skip(
@@ -38,14 +39,52 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
         await photo.decode();
         const image = photo.getBoundingClientRect();
         const hero = document.querySelector('#hero')!.getBoundingClientRect();
+        const panel = document.querySelector('.hero__panel')!;
         const header = document
           .querySelector('header')!
           .getBoundingClientRect();
+
+        function polygonTest(rect: DOMRect, clipPath: string) {
+          const vertices = clipPath
+            .slice('polygon('.length, -1)
+            .split(',')
+            .map((pair) =>
+              pair
+                .trim()
+                .split(/\s+/)
+                .map((coordinate) => Number.parseFloat(coordinate) / 100)
+            );
+          return (left: number, top: number) => {
+            const x = (left - rect.left) / rect.width;
+            const y = (top - rect.top) / rect.height;
+            let inside = false;
+            for (
+              let i = 0, j = vertices.length - 1;
+              i < vertices.length;
+              j = i++
+            ) {
+              const [xi, yi] = vertices[i];
+              const [xj, yj] = vertices[j];
+              if (
+                yi > y !== yj > y &&
+                x < xi + ((xj - xi) * (y - yi)) / (yj - yi)
+              ) {
+                inside = !inside;
+              }
+            }
+            return inside;
+          };
+        }
+
         // Regions marked on the 1170 × 780 source.
-        const scale = Math.max(image.width / 1170, image.height / 780);
-        const positionX =
-          Number.parseFloat(getComputedStyle(photo).objectPosition) / 100;
+        const { objectFit, objectPosition, clipPath } = getComputedStyle(photo);
+        const fit = objectFit === 'contain' ? Math.min : Math.max;
+        const scale = fit(image.width / 1170, image.height / 780);
+        const [positionX, positionY] = objectPosition
+          .split(' ')
+          .map((position) => Number.parseFloat(position) / 100);
         const imageLeft = image.left + (image.width - 1170 * scale) * positionX;
+        const imageTop = image.top + (image.height - 780 * scale) * positionY;
         const project = (
           left: number,
           top: number,
@@ -53,9 +92,9 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
           bottom: number
         ) => ({
           left: imageLeft + left * scale,
-          top: image.top + top * scale,
+          top: imageTop + top * scale,
           right: imageLeft + right * scale,
-          bottom: image.top + bottom * scale
+          bottom: imageTop + bottom * scale
         });
         const faces = project(270, 90, 1012, 373);
         const trophy = project(724, 365, 842, 725);
@@ -65,6 +104,22 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
             right <= hero.right &&
             top >= header.bottom &&
             bottom <= hero.bottom
+        );
+        const insidePhoto = polygonTest(image, clipPath);
+        const underPanel = polygonTest(
+          panel.getBoundingClientRect(),
+          getComputedStyle(panel, '::before').clipPath
+        );
+        const subjectsClear = [faces, trophy].every(
+          ({ left, top, right, bottom }) => {
+            const centerX = (left + right) / 2;
+            const centerY = (top + bottom) / 2;
+            return [left, centerX, right].every((x) =>
+              [top, centerY, bottom].every(
+                (y) => insidePhoto(x, y) && !underPanel(x, y)
+              )
+            );
+          }
         );
         const labels = [
           ...document.querySelectorAll(
@@ -85,12 +140,14 @@ test('preserva os rostos, a taça e as proporções institucionais em nove viewp
         return {
           overlapsFaces,
           subjectsVisible,
+          subjectsClear,
           overflow: document.documentElement.scrollWidth > innerWidth
         };
       });
     expect(heroLayout).toEqual({
       overlapsFaces: false,
       subjectsVisible: true,
+      subjectsClear: true,
       overflow: false
     });
 

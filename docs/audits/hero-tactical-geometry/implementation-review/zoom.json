@@ -1,0 +1,16 @@
+[
+  {
+    "route": "/",
+    "factor": 2,
+    "zoom": 2,
+    "innerWidth": 640,
+    "innerHeight": 468,
+    "scrollWidth": 640,
+    "focusVisible": true,
+    "control": {
+      "top": 412.453125,
+      "bottom": 468.453125
+    },
+    "headerBottom": 72
+  }
+]

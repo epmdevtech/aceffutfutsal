@@ -1,0 +1,12 @@
+13/12/2026 · Orca 46.1, AT-SPI e Chromium em sessão X11 isolada com Xvfb.
+Build real em http://127.0.0.6:5219/, viewport 390 × 844.
+Tab alcançou o CTA. Enter abriu /matriculas.
+Trechos da saída de fala registrada com a síntese de áudio desativada.
+
+21:43:17.701730 - SPEECH OUTPUT: 'ACEFFUT · TOLEDO, PR'
+21:43:18.138885 - SPEECH OUTPUT: 'DO PRIMEIRO
+                  DRIBLE À ALTA
+                  COMPETIÇÃO.'
+21:43:18.651846 - SPEECH OUTPUT: 'Formação esportiva no futsal para crianças e adolescentes de 5 a 17 anos, em Toledo.'
+21:43:19.528587 - SPEECH OUTPUT: 'INFORMAÇÕES SOBRE MATRÍCULAS'
+21:43:19.736207 - SPEECH OUTPUT: 'Elenco da Aceffut reunido em quadra com o troféu de campeão'

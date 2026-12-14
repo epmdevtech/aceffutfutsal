@@ -1,6 +1,6 @@
 # Design system da Aceffut
 
-**Estado** · Base da TASK-005 e candidato da SPEC-043 em revisão local. [DESIGN-002](../specs/DESIGN-002-refinamento-identidade-aceff.md) · [DESIGN-001](../specs/DESIGN-001-site-institucional.md)
+**Estado** · Identidade cromática verificada na SPEC-043 e candidato geométrico da Hero em revisão local. [DESIGN-040](../specs/DESIGN-040-hero-geometria-tatica.md) · [DESIGN-002](../specs/DESIGN-002-refinamento-identidade-aceff.md)
 
 ## Referência de marca
 
@@ -28,7 +28,7 @@ Os papéis semânticos ficam em `src/styles/globals.css`, com aliases Tailwind 4
 
 Na SPEC-043, Formação tem abertura #790E20, subtítulo #D0AE5F, corpo branco e painel da categoria ativa #420609. O texto editorial #514744 usa `--text-secondary-editorial` em Formação, Sobre, Localização e Equipe. A trilha conserva forma, texto e semântica de seleção.
 
-O CTA contextual do Hero usa #252122 sobre #D0AE5F em repouso (7,51:1), #F2EFEC em hover (13,90:1) e #C6A04A enquanto pressionado (6,46:1). O foco branco tem 3 px com afastamento de 3 px. Entre 768 e 1023 px, a imagem tem altura limitada para manter a ação na primeira dobra. [Design aprovado](../specs/DESIGN-039-evolucao-cromatica-aceffut.md) · [Validação do candidato](../reviews/REV-044-evolucao-cromatica-aceffut.md)
+O CTA contextual do Hero usa #252122 sobre #D0AE5F em repouso (7,51:1), #F2EFEC em hover (13,90:1) e #C6A04A enquanto pressionado (6,46:1). O foco branco tem 3 px com afastamento de 3 px. O redesign mantém esses estados e posiciona o painel antes da foto em telas abaixo de 1024 px. [Design cromático aprovado](../specs/DESIGN-039-evolucao-cromatica-aceffut.md) · [Design geométrico aprovado](../specs/DESIGN-040-hero-geometria-tatica.md)
 
 ## Contrastes calculados para as combinações sólidas
 
@@ -73,3 +73,5 @@ O cabeçalho e o nome da categoria usam serifa local. Três fases e seis control
 ## Cabeçalho e Hero institucional
 
 O cabeçalho branco mantém a marca oficial, a navegação principal e o CTA Matrículas. Em telas abaixo de 1280 px, os destinos passam ao menu móvel. O Hero usa a fotografia institucional existente, título em Barlow Condensed, painel sólido bordô e faixa off-white com os dois dados confirmados pela Aceffut: faixa etária e quantidade de categorias. A fotografia fica sem filtros e usa enquadramento por breakpoint. A apresentação institucional abaixo da faixa usa fotografia em proporção natural e um link editorial para Sobre. [DESIGN-032](../specs/DESIGN-032-apresentacao-institucional-home.md)
+
+O palco da Home usa `--hero-dark` no fundo, `--hero-wine` na superfície chanfrada do painel e `--hero-gold` no contorno que liga painel e foto. Em desktop, círculo parcial, diagonais e setas tracejadas ficam nas áreas livres. A variante compacta usa molduras simples e mantém o CTA antes da foto. As máscaras agem no fundo do painel e na fotografia. O anel de foco e a seleção de texto ocupam o plano de conteúdo. [DESIGN-040](../specs/DESIGN-040-hero-geometria-tatica.md)

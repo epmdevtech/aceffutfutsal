@@ -1,0 +1,28 @@
+[
+  {
+    "width": 390,
+    "normalization": "1200px hero height in both browser pages",
+    "before": [
+      390,
+      3747
+    ],
+    "after": [
+      390,
+      3747
+    ],
+    "changedPixels": 0
+  },
+  {
+    "width": 1440,
+    "normalization": "1200px hero height in both browser pages",
+    "before": [
+      1440,
+      3142
+    ],
+    "after": [
+      1440,
+      3142
+    ],
+    "changedPixels": 0
+  }
+]

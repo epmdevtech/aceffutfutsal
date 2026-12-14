@@ -1,0 +1,96 @@
+{
+  "destination": "/matriculas",
+  "tap": true,
+  "checked": [
+    {
+      "width": 320,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 430,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 640,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 767,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 768,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 769,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1023,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1024,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1199,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1200,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1279,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1280,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1439,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1440,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1919,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1920,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 1921,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    },
+    {
+      "width": 2560,
+      "ctaReceivesPointer": true,
+      "hasOverflow": false
+    }
+  ]
+}

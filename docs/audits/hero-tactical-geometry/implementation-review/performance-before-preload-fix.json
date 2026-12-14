@@ -1,0 +1,413 @@
+{
+  "browser": "159.0.8154.6",
+  "versions": {
+    "baseline": "http://127.0.0.3:5219",
+    "candidate": "http://127.0.0.6:5219"
+  },
+  "pairs": {
+    "mobile": [
+      {
+        "order": [
+          "baseline",
+          "candidate"
+        ],
+        "baseline": {
+          "lcp": {
+            "ms": 1680,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0025886132733218647,
+          "requests": 8,
+          "bytes": 507586,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        },
+        "candidate": {
+          "lcp": {
+            "ms": 2096,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0023282951780599893,
+          "requests": 9,
+          "bytes": 578474,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        }
+      },
+      {
+        "order": [
+          "candidate",
+          "baseline"
+        ],
+        "candidate": {
+          "lcp": {
+            "ms": 2112,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0023282951780599893,
+          "requests": 9,
+          "bytes": 578474,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        },
+        "baseline": {
+          "lcp": {
+            "ms": 1700,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0025886132733218647,
+          "requests": 8,
+          "bytes": 507586,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        }
+      },
+      {
+        "order": [
+          "baseline",
+          "candidate"
+        ],
+        "baseline": {
+          "lcp": {
+            "ms": 1704,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0025886132733218647,
+          "requests": 8,
+          "bytes": 507586,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        },
+        "candidate": {
+          "lcp": {
+            "ms": 2108,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0023282951780599893,
+          "requests": 9,
+          "bytes": 578474,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        }
+      },
+      {
+        "order": [
+          "candidate",
+          "baseline"
+        ],
+        "candidate": {
+          "lcp": {
+            "ms": 2096,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0023282951780599893,
+          "requests": 9,
+          "bytes": 578474,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        },
+        "baseline": {
+          "lcp": {
+            "ms": 1700,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0025886132733218647,
+          "requests": 8,
+          "bytes": 507586,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        }
+      },
+      {
+        "order": [
+          "baseline",
+          "candidate"
+        ],
+        "baseline": {
+          "lcp": {
+            "ms": 1704,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0025886132733218647,
+          "requests": 8,
+          "bytes": 507586,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        },
+        "candidate": {
+          "lcp": {
+            "ms": 2100,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0023282951780599893,
+          "requests": 9,
+          "bytes": 578474,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        }
+      }
+    ],
+    "desktop": [
+      {
+        "order": [
+          "baseline",
+          "candidate"
+        ],
+        "baseline": {
+          "lcp": {
+            "ms": 380,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0011513975962362825,
+          "requests": 18,
+          "bytes": 663608,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        },
+        "candidate": {
+          "lcp": {
+            "ms": 400,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion.webp",
+            "target": "IMG"
+          },
+          "cls": 0.011551535992825145,
+          "requests": 18,
+          "bytes": 792948,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion.webp"
+        }
+      },
+      {
+        "order": [
+          "candidate",
+          "baseline"
+        ],
+        "candidate": {
+          "lcp": {
+            "ms": 360,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion.webp",
+            "target": "IMG"
+          },
+          "cls": 0.011551535992825145,
+          "requests": 18,
+          "bytes": 792948,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion.webp"
+        },
+        "baseline": {
+          "lcp": {
+            "ms": 296,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0011513975962362825,
+          "requests": 18,
+          "bytes": 663608,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        }
+      },
+      {
+        "order": [
+          "baseline",
+          "candidate"
+        ],
+        "baseline": {
+          "lcp": {
+            "ms": 332,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0,
+          "requests": 18,
+          "bytes": 663608,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        },
+        "candidate": {
+          "lcp": {
+            "ms": 336,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion.webp",
+            "target": "IMG"
+          },
+          "cls": 0.011551535992825145,
+          "requests": 18,
+          "bytes": 792948,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion.webp"
+        }
+      },
+      {
+        "order": [
+          "candidate",
+          "baseline"
+        ],
+        "candidate": {
+          "lcp": {
+            "ms": 392,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion.webp",
+            "target": "IMG"
+          },
+          "cls": 0.011551535992825145,
+          "requests": 18,
+          "bytes": 792948,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion.webp"
+        },
+        "baseline": {
+          "lcp": {
+            "ms": 324,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0.0011513975962362825,
+          "requests": 18,
+          "bytes": 663608,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        }
+      },
+      {
+        "order": [
+          "baseline",
+          "candidate"
+        ],
+        "baseline": {
+          "lcp": {
+            "ms": 312,
+            "url": "http://127.0.0.3:5219/images/hero/hero-champion-800.webp",
+            "target": "IMG"
+          },
+          "cls": 0,
+          "requests": 18,
+          "bytes": 663608,
+          "javascript": [
+            {
+              "path": "/assets/index-qBHdfLoT.js",
+              "bytes": 126390
+            }
+          ],
+          "photo": "/images/hero/hero-champion-800.webp"
+        },
+        "candidate": {
+          "lcp": {
+            "ms": 388,
+            "url": "http://127.0.0.6:5219/images/hero/hero-champion.webp",
+            "target": "IMG"
+          },
+          "cls": 0.011551535992825145,
+          "requests": 18,
+          "bytes": 792948,
+          "javascript": [
+            {
+              "path": "/assets/index-BlJR-3d4.js",
+              "bytes": 127212
+            }
+          ],
+          "photo": "/images/hero/hero-champion.webp"
+        }
+      }
+    ]
+  }
+}

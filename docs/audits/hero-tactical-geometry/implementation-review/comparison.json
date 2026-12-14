@@ -1,0 +1,295 @@
+{
+  "design": [
+    {
+      "file": "1024x768-dobra.png",
+      "size": [
+        1024,
+        768
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "file": "1366x768-dobra.png",
+      "size": [
+        1366,
+        768
+      ],
+      "bbox": [
+        648,
+        166,
+        740,
+        253
+      ],
+      "changedPixels": 116
+    },
+    {
+      "file": "1440x900-dobra.png",
+      "size": [
+        1440,
+        900
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "file": "1860x960-palco.png",
+      "size": [
+        1860,
+        847
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "file": "1860x960-dobra.png",
+      "size": [
+        1860,
+        960
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "file": "1920x1080-dobra.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "file": "2560x1080-dobra.png",
+      "size": [
+        2560,
+        1080
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "file": "320x568-dobra.png",
+      "size": [
+        320,
+        568
+      ],
+      "bbox": [
+        14,
+        467,
+        38,
+        491
+      ],
+      "changedPixels": 42
+    },
+    {
+      "file": "390x844-dobra.png",
+      "size": [
+        390,
+        844
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "file": "430x932-dobra.png",
+      "size": [
+        430,
+        932
+      ],
+      "bbox": [
+        20,
+        454,
+        46,
+        480
+      ],
+      "changedPixels": 51
+    },
+    {
+      "file": "768x1024-dobra.png",
+      "size": [
+        768,
+        1024
+      ],
+      "bbox": [
+        693,
+        949,
+        736,
+        986
+      ],
+      "changedPixels": 40
+    }
+  ],
+  "otherSurfaces": [
+    {
+      "width": 390,
+      "route": "/",
+      "size": [
+        390,
+        3747
+      ],
+      "bbox": [
+        0,
+        821,
+        390,
+        3409
+      ],
+      "changedPixels": 72574
+    },
+    {
+      "width": 390,
+      "route": "/sobre",
+      "size": [
+        390,
+        3834
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 390,
+      "route": "/formacao",
+      "size": [
+        390,
+        3658
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 390,
+      "route": "/galeria",
+      "size": [
+        390,
+        2348
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 390,
+      "route": "/apoiadores",
+      "size": [
+        390,
+        2481
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 390,
+      "route": "/matriculas",
+      "size": [
+        390,
+        3436
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 390,
+      "route": "/noticias",
+      "size": [
+        390,
+        2464
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 390,
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "size": [
+        390,
+        2878
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "value": "dimensions",
+      "sizes": [
+        [
+          1440,
+          3142
+        ],
+        [
+          1440,
+          3141
+        ]
+      ]
+    },
+    {
+      "width": 1440,
+      "route": "/sobre",
+      "size": [
+        1440,
+        2980
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 1440,
+      "route": "/formacao",
+      "size": [
+        1440,
+        2602
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 1440,
+      "route": "/galeria",
+      "size": [
+        1440,
+        1805
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 1440,
+      "route": "/apoiadores",
+      "size": [
+        1440,
+        1655
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 1440,
+      "route": "/matriculas",
+      "size": [
+        1440,
+        2444
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 1440,
+      "route": "/noticias",
+      "size": [
+        1440,
+        1578
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    },
+    {
+      "width": 1440,
+      "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+      "size": [
+        1440,
+        2151
+      ],
+      "bbox": null,
+      "changedPixels": 0
+    }
+  ]
+}

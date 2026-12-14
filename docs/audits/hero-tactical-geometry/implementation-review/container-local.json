@@ -1,0 +1,27 @@
+{
+  "origin": "http://localhost:5219",
+  "container": "aceffutfutsal-acervo-previa",
+  "mode": "prototype",
+  "asset": "index-ZvjzM-t8.js",
+  "browser": "159.0.8154.6",
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "visibleOutline": true,
+      "source": "/images/hero/hero-champion.webp",
+      "ctaBottom": 646.8,
+      "destination": "/matriculas",
+      "prototypeTeam": 200
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "visibleOutline": true,
+      "source": "/images/hero/hero-champion-640.webp",
+      "ctaBottom": 405.31,
+      "destination": "/matriculas",
+      "prototypeTeam": 200
+    }
+  ]
+}

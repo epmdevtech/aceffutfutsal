@@ -1,0 +1,463 @@
+{
+  "browser": "159.0.8154.6",
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "stage": {
+        "x": 0,
+        "y": 72,
+        "width": 320,
+        "height": 607.55,
+        "bottom": 679.55
+      },
+      "panel": {
+        "x": 14,
+        "y": 86,
+        "width": 292,
+        "height": 372.89,
+        "bottom": 458.89
+      },
+      "photo": {
+        "x": 14,
+        "y": 466.89,
+        "width": 292,
+        "height": 194.66,
+        "bottom": 661.55
+      },
+      "cta": {
+        "x": 32.39,
+        "y": 363.73,
+        "width": 255.22,
+        "height": 67.16,
+        "bottom": 430.89
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion-640.webp",
+      "failures": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "stage": {
+        "x": 0,
+        "y": 72,
+        "width": 390,
+        "height": 628.64,
+        "bottom": 700.64
+      },
+      "panel": {
+        "x": 14,
+        "y": 86,
+        "width": 362,
+        "height": 347.31,
+        "bottom": 433.31
+      },
+      "photo": {
+        "x": 14,
+        "y": 441.31,
+        "width": 362,
+        "height": 241.33,
+        "bottom": 682.64
+      },
+      "cta": {
+        "x": 32.39,
+        "y": 349.31,
+        "width": 325.22,
+        "height": 56,
+        "bottom": 405.31
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion-640.webp",
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      "failures": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "stage": {
+        "x": 0,
+        "y": 72,
+        "width": 430,
+        "height": 667.64,
+        "bottom": 739.64
+      },
+      "panel": {
+        "x": 14,
+        "y": 86,
+        "width": 402,
+        "height": 359.64,
+        "bottom": 445.64
+      },
+      "photo": {
+        "x": 14,
+        "y": 453.64,
+        "width": 402,
+        "height": 268,
+        "bottom": 721.64
+      },
+      "cta": {
+        "x": 32.39,
+        "y": 361.64,
+        "width": 365.22,
+        "height": 56,
+        "bottom": 417.64
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion-640.webp",
+      "failures": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "stage": {
+        "x": 0,
+        "y": 88,
+        "width": 768,
+        "height": 916.3,
+        "bottom": 1004.3
+      },
+      "panel": {
+        "x": 24,
+        "y": 102,
+        "width": 720,
+        "height": 396.3,
+        "bottom": 498.3
+      },
+      "photo": {
+        "x": 24,
+        "y": 506.3,
+        "width": 720,
+        "height": 480,
+        "bottom": 986.3
+      },
+      "cta": {
+        "x": 56,
+        "y": 414.3,
+        "width": 400,
+        "height": 56,
+        "bottom": 470.3
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion-800.webp",
+      "failures": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "stage": {
+        "x": 0,
+        "y": 88,
+        "width": 1024,
+        "height": 551.97,
+        "bottom": 639.97
+      },
+      "panel": {
+        "x": 112.63,
+        "y": 225.98,
+        "width": 368.63,
+        "height": 367.67,
+        "bottom": 593.66
+      },
+      "photo": {
+        "x": 430.06,
+        "y": 157.16,
+        "width": 593.91,
+        "height": 419.56,
+        "bottom": 576.72
+      },
+      "cta": {
+        "x": 141.3,
+        "y": 483.81,
+        "width": 311.28,
+        "height": 52,
+        "bottom": 535.81
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion-640.webp",
+      "failures": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "stage": {
+        "x": 0,
+        "y": 88,
+        "width": 1366,
+        "height": 633.88,
+        "bottom": 721.88
+      },
+      "panel": {
+        "x": 226.92,
+        "y": 256.92,
+        "width": 414.94,
+        "height": 412.83,
+        "bottom": 669.75
+      },
+      "photo": {
+        "x": 569.16,
+        "y": 165.84,
+        "width": 796.83,
+        "height": 484.84,
+        "bottom": 650.69
+      },
+      "cta": {
+        "x": 265.16,
+        "y": 571.31,
+        "width": 338.47,
+        "height": 52,
+        "bottom": 623.31
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion-800.webp",
+      "failures": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "stage": {
+        "x": 0,
+        "y": 88,
+        "width": 1440,
+        "height": 662.69,
+        "bottom": 750.69
+      },
+      "panel": {
+        "x": 239.22,
+        "y": 266.08,
+        "width": 437.41,
+        "height": 429.67,
+        "bottom": 695.75
+      },
+      "photo": {
+        "x": 599.98,
+        "y": 170.06,
+        "width": 839.98,
+        "height": 505.59,
+        "bottom": 675.66
+      },
+      "cta": {
+        "x": 279.53,
+        "y": 594.8,
+        "width": 356.78,
+        "height": 52,
+        "bottom": 646.8
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion.webp",
+      "failures": []
+    },
+    {
+      "width": 1860,
+      "height": 960,
+      "stage": {
+        "x": 0,
+        "y": 88,
+        "width": 1860,
+        "height": 846.8,
+        "bottom": 934.8
+      },
+      "panel": {
+        "x": 308.98,
+        "y": 318.02,
+        "width": 565,
+        "height": 545.81,
+        "bottom": 863.83
+      },
+      "photo": {
+        "x": 774.98,
+        "y": 194,
+        "width": 1084.98,
+        "height": 643.86,
+        "bottom": 837.86
+      },
+      "cta": {
+        "x": 361.06,
+        "y": 742.56,
+        "width": 394.39,
+        "height": 58.03,
+        "bottom": 800.59
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion.webp",
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      "failures": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "stage": {
+        "x": 0,
+        "y": 88,
+        "width": 1920,
+        "height": 873.45,
+        "bottom": 961.45
+      },
+      "panel": {
+        "x": 318.95,
+        "y": 325.44,
+        "width": 583.22,
+        "height": 562.75,
+        "bottom": 888.19
+      },
+      "photo": {
+        "x": 799.98,
+        "y": 197.42,
+        "width": 1119.98,
+        "height": 663.97,
+        "bottom": 861.39
+      },
+      "cta": {
+        "x": 372.55,
+        "y": 763.5,
+        "width": 394.39,
+        "height": 59.89,
+        "bottom": 823.39
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion.webp",
+      "failures": []
+    },
+    {
+      "width": 2560,
+      "height": 1080,
+      "stage": {
+        "x": 320,
+        "y": 88,
+        "width": 1920,
+        "height": 873.45,
+        "bottom": 961.45
+      },
+      "panel": {
+        "x": 638.95,
+        "y": 325.44,
+        "width": 583.22,
+        "height": 562.75,
+        "bottom": 888.19
+      },
+      "photo": {
+        "x": 1119.98,
+        "y": 197.42,
+        "width": 1119.98,
+        "height": 663.97,
+        "bottom": 861.39
+      },
+      "cta": {
+        "x": 692.55,
+        "y": 763.5,
+        "width": 394.39,
+        "height": 59.89,
+        "bottom": 823.39
+      },
+      "subjectChecks": {
+        "faces": true,
+        "trophy": true
+      },
+      "visibleInFold": true,
+      "textFits": true,
+      "h1": 1,
+      "ctaHref": "/matriculas",
+      "overflow": false,
+      "panelFirst": true,
+      "src": "/images/hero/hero-champion.webp",
+      "failures": []
+    }
+  ],
+  "keyboard": {
+    "width": "3px",
+    "offset": "3px",
+    "color": "rgb(255, 255, 255)",
+    "url": "/matriculas"
+  }
+}
