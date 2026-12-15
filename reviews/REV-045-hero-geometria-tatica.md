@@ -2,7 +2,7 @@
 
 ```yaml
 id: REV-045
-status: in-review
+status: approved
 type: [design, code, qa]
 spec: SPEC-044
 tasks: [TASK-048]
@@ -33,20 +33,24 @@ Na prévia integrada, os oito casos Playwright aplicáveis passaram. O zoom nati
 
 Em 15/12/2026, o GitHub confirmou CI e os dois jobs de navegador concluídos com sucesso para `ce799c508564a0b8b038cdf7dd33bade8e70f71a`. A Home em localhost coincidiu com o HTML da prévia local. O JavaScript e o CSS servidos coincidiram com os hashes do container registrado no G5 da integração. [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126183) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126079) · [Hashes do container](../docs/audits/scroll-reveal/expansion-review/g5/container.json)
 
+## Aceite G5
+
+Elessandro / EPMDEVTECH aprovou o design e a qualidade da Hero no candidato integrado `ce799c5` em 15/12/2026. O aceite e o parecer independente encerram a TASK-048 e verificam a SPEC-044.
+
 ## Handoff — 2026-12-15 — TASK-048
 
 ```yaml
 task: TASK-048
 spec: SPEC-044
 from: Implementação e QA
-to: Revisão G5
-state: parcial
+to: Elessandro / EPMDEVTECH
+state: concluída
 ```
 
-- **Feito.** Implementação, validações de G4 nos dois builds, parecer independente favorável e conferência do candidato integrado em localhost e no GitHub Actions.
-- **Pendente.** Aceite humano de design e qualidade para fechar o G5.
+- **Feito.** Implementação, validações de G4 nos dois builds, parecer independente favorável, conferência da integração e registro do aceite humano do G5.
+- **Pendente.** G6 da publicação, que tem aprovação própria.
 - **Decisões.** Reusar as cores e a foto aprovadas. Isolar o tamanho intrínseco da célula da foto no Grid desktop. Manter `100vw` como estimativa conservadora do slot de imagem móvel para preservar a seleção do preload.
 - **Riscos.** LCP móvel simulado acima da referência, transferência desktop maior e INP de campo sem amostra. [Desempenho](../docs/audits/hero-tactical-geometry/implementation-review/desempenho.md)
-- **Próximo passo.** Registrar a decisão de aceite do responsável para o candidato integrado.
+- **Próximo passo.** Confirmar o SHA e o destino de publicação no G6.
 - **Arquivos tocados.** HeroSection.tsx, hero.css, design.spec.ts, photo-framing.spec.ts, documentação SDD, Design System e evidências.
 - **Contexto.** Baseline em `127.0.0.3:5219`, G2 em `127.0.0.5:5219`, candidato público em `127.0.0.6:5219` e prototype em `127.0.0.7:5219` e `localhost:5219`. A alteração local no checklist da SPEC-043 segue independente da TASK-048. [Verificação do container padrão](../docs/audits/hero-tactical-geometry/implementation-review/container-local.json)

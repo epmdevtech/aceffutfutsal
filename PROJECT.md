@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-12-14` |
+| Última atualização | `2026-12-15` |
 
 ---
 
@@ -141,13 +141,13 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-041](specs/SPEC-041-refinamento-visual-responsivo.md) | Refinamento visual e responsividade | `verified` | Elessandro / EPMDEVTECH | 2026-12-04 |
 | [SPEC-042](specs/SPEC-042-regressao-tecnica-refinamento.md) | Regressão técnica do refinamento | `verified` | Elessandro / EPMDEVTECH | 2026-12-05 |
 | [SPEC-043](specs/SPEC-043-evolucao-cromatica-aceffut.md) | Evolução cromática incremental da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-13 |
-| [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md) | Redesign geométrico da Hero da Aceffut | `implemented` | Elessandro / EPMDEVTECH | 2026-12-13 |
+| [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md) | Redesign geométrico da Hero da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-13 |
 | [SPEC-045](specs/SPEC-045-piloto-scroll-reveal.md) | Piloto de Scroll Reveal na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
 | [SPEC-046](specs/SPEC-046-expansao-scroll-reveal.md) | Expansão do Scroll Reveal na Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
-O [DISC-040](specs/DISC-040-hero-geometria-tatica.md), o [DESIGN-040](specs/DESIGN-040-hero-geometria-tatica.md) e a [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md) têm G1, G2 e G3 aprovados. A Hero geométrica está implementada com validação local e segue para [revisão G5](reviews/REV-045-hero-geometria-tatica.md).
+O [DISC-040](specs/DISC-040-hero-geometria-tatica.md), o [DESIGN-040](specs/DESIGN-040-hero-geometria-tatica.md) e a [SPEC-044](specs/SPEC-044-hero-geometria-tatica.md) têm G1, G2 e G3 aprovados. A Hero geométrica passou pelo G5 no candidato integrado `ce799c5`. [REV-045](reviews/REV-045-hero-geometria-tatica.md#aceite-g5)
 
 O [DISC-041](specs/DISC-041-scroll-reveal.md), o [DESIGN-041](specs/DESIGN-041-scroll-reveal.md) e a [SPEC-045](specs/SPEC-045-piloto-scroll-reveal.md) têm G1, G2 e G3 aprovados. A [TASK-049](tasks/TASK-049-piloto-scroll-reveal.md) foi concluída após o aceite G5 do piloto. [REV-046](reviews/REV-046-piloto-scroll-reveal.md)
 
@@ -204,7 +204,7 @@ A TASK-050 concluiu a expansão do Scroll Reveal na Home, nas rotas públicas e 
 | [TASK-045](tasks/TASK-045-regressao-tecnica-refinamento.md) | SPEC-042 | SEO, acessibilidade e performance | `done` |
 | [TASK-046](tasks/TASK-046-evolucao-cromatica-aceffut.md) | SPEC-043 | Fundação cromática, Formação e Hero | `done` |
 | [TASK-047](tasks/TASK-047-validacao-evolucao-cromatica.md) | SPEC-043 | Validação integrada da evolução cromática | `done` |
-| [TASK-048](tasks/TASK-048-hero-geometria-tatica.md) | SPEC-044 | Implementar e validar a Hero com geometria tática | `in-progress` |
+| [TASK-048](tasks/TASK-048-hero-geometria-tatica.md) | SPEC-044 | Implementar e validar a Hero com geometria tática | `done` |
 | [TASK-049](tasks/TASK-049-piloto-scroll-reveal.md) | SPEC-045 | Implementar e validar o piloto de Scroll Reveal | `done` |
 | [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) | SPEC-046 | Expandir o Scroll Reveal nas rotas da Aceffut | `done` |
 
@@ -265,7 +265,7 @@ A TASK-050 concluiu a expansão do Scroll Reveal na Home, nas rotas públicas e 
 | [REV-042](reviews/REV-042-refinamento-visual-responsivo.md) | TASK-044 / SPEC-041 | design + código | G5 aprovado |
 | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) | TASK-045 / SPEC-042 | código + QA | G5 aprovado para `d426a3f` |
 | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md) | TASK-046, TASK-047 / SPEC-043 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
-| [REV-045](reviews/REV-045-hero-geometria-tatica.md) | TASK-048 / SPEC-044 | design + código | Parecer técnico independente favorável. Aceite humano pendente |
+| [REV-045](reviews/REV-045-hero-geometria-tatica.md) | TASK-048 / SPEC-044 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para `ce799c5` |
 | [REV-046](reviews/REV-046-piloto-scroll-reveal.md) | TASK-049 / SPEC-045 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o piloto corrigido |
 | [REV-047](reviews/REV-047-expansao-scroll-reveal.md) | TASK-050 / SPEC-046 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato corrigido |
 
@@ -458,6 +458,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-14 | Corrigidos os achados de observação, foco e primeira dobra. A revisão independente foi favorável e o container de prévia serve o build corrigido da REV-047. | [Parecer](reviews/REV-047-expansao-scroll-reveal.md#candidato-corrigido-e-parecer-independente) · [Container](docs/audits/scroll-reveal/expansion-review/g5/container.json) |
 | 2026-12-14 | Elessandro / EPMDEVTECH aprovou o G5 da expansão. A verificação final do candidato corrigido encerrou a TASK-050 e verificou a SPEC-046. | [REV-047](reviews/REV-047-expansao-scroll-reveal.md#g5) · [Reteste](docs/audits/scroll-reveal/expansion-review/g5/reteste.json) |
 | 2026-12-14 | A Hero e o Scroll Reveal integrados foram enviados para `develop` em `ce799c5`. CI e os dois jobs de navegador passaram. A revisão independente da Hero foi favorável ao candidato integrado. | [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126183) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126079) · [REV-045](reviews/REV-045-hero-geometria-tatica.md) |
+| 2026-12-15 | Elessandro / EPMDEVTECH aprovou o G5 da Hero em `ce799c5`. A TASK-048 foi concluída e a SPEC-044 foi verificada. | [REV-045](reviews/REV-045-hero-geometria-tatica.md#aceite-g5) |
 
 ---
 

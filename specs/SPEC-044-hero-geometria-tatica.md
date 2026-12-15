@@ -3,12 +3,12 @@
 ```yaml
 id: SPEC-044
 title: Redesign geométrico da Hero da Aceffut
-status: implemented
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 approved_at: 2026-12-13
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-15
 discovery: DISC-040
 design: DESIGN-040
 adrs: [ADR-0002]
@@ -68,6 +68,10 @@ O candidato deve reproduzir o [estudo G2 aprovado](../docs/audits/hero-tactical-
 | Aprovador | Elessandro / EPMDEVTECH |
 | Estado | Aprovada em 13/12/2026 |
 | Entrega de referência | [DISC-040 aprovado](DISC-040-hero-geometria-tatica.md) e [DESIGN-040 aprovado](DESIGN-040-hero-geometria-tatica.md) |
+
+## Verificação e aceite G5
+
+Elessandro / EPMDEVTECH aprovou em 15/12/2026 o design e a qualidade da Hero no candidato integrado `ce799c5`, com parecer independente favorável. [REV-045](../reviews/REV-045-hero-geometria-tatica.md#aceite-g5)
 
 ## Handoff — 2026-12-13 — SPEC-044
 
