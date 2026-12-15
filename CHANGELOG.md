@@ -10,6 +10,8 @@ que, antes de `1.0.0`, a API documental pode mudar.
 
 ## [Não publicado]
 
+## [1.1.0] — 2026-12-15
+
 ### Adicionado
 
 - Entrada de conteúdo por rolagem nas oito rotas públicas e no conteúdo elegível da prévia, com suporte a movimento reduzido e preservação do foco.
