@@ -60,7 +60,7 @@
 | Testes | Vitest + React Testing Library + Playwright E2E | [`standards/testing.md`](standards/testing.md) |
 | Infraestrutura / deploy | Cloudflare Workers + Static Assets + Wrangler | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
 | Containerização | Docker + Docker Compose (web, e2e, preview) | [`ADR-0002`](adr/0002-stack-frontend-ssg.md) |
-| Automação CI/CD | GitHub Actions (`ci.yml`, `quality.yml`, `deploy.yml`), com deploy automático em `main` após CI + Quality | [`.github/workflows/`](.github/workflows/) |
+| Automação CI/CD | GitHub Actions executa CI e Quality em `develop`. O gatilho automático para `main` está em `develop` e o CD depende do secret da Cloudflare no GitHub. A versão 1.1.0 foi publicada pelo Wrangler local | [Workflows](.github/workflows/) · [Release 1.1.0](docs/RELEASE-1.1.0-CANDIDATO.md) |
 | Porta Local | `5219` estrita | `PORTS.md` |
 
 ---
@@ -88,7 +88,7 @@
 └── workflows/
 ```
 
-A implementação de base foi validada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main` para esse commit. O [checklist histórico](docs/RELEASE-1.0.0.md) registra o candidato `6cf6cbe` com as correções das TASK-002, TASK-003 e TASK-004. O [checklist do candidato atual](docs/RELEASE-1.0.0-CANDIDATO.md) reúne o recorte público validado localmente, os G5 aplicáveis e as pendências para identificar e aprovar o SHA de release. Em 2026-12-07, `develop` foi promovida a `main` por fast-forward de `a27de4d` para `fc380ad`; a produção no Worker permanece em `a27de4d` até um novo deploy.
+A implementação de base foi validada nas branches `develop` e `main` no commit `c86fc31`, com CI e Quality verdes na `main` para esse commit. O [checklist histórico](docs/RELEASE-1.0.0.md) registra o candidato `6cf6cbe` com as correções das TASK-002, TASK-003 e TASK-004. O [candidato 1.0.0](docs/RELEASE-1.0.0-CANDIDATO.md) documenta a promoção de dezembro. O Worker serve a versão 1.1.0 de `44276c8`, publicada pelo Wrangler local após CI e Quality verdes em `develop`. [Registro da release](docs/RELEASE-1.1.0-CANDIDATO.md)
 
 ---
 
@@ -304,8 +304,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Local | `http://localhost:5219` | Porta estrita para Vite ou Docker. Domínio Caddy registrado |
 | Prévia de revisão | `http://127.0.0.1:5219` | Build combinado corrigido da REV-047 em loopback. [Verificação do container](docs/audits/scroll-reveal/expansion-review/g5/container.json) · [Como executar](docs/DEPLOYMENT.md#prévia-combinada) |
 | Staging | a definir | — |
-| Domínio canônico observado | `https://aceffut.epmdevtech.com.br` | Servido pela Vercel em 2026-12-03. [Evidência da TASK-020](tasks/TASK-020-publicacao-conteudo.md#verificação-de-2026-12-03) |
-| Worker público | `https://aceffutfutsal.elessandrodev.workers.dev` | Versão `d8f6cbfd` de `a27de4d`, servida a 100% do tráfego. [Publicação](tasks/TASK-020-publicacao-conteudo.md#publicação-e-verificação-final-em-2026-12-03) |
+| Domínio canônico observado | `https://aceffut.epmdevtech.com.br` | DNS aponta para a Vercel. A Home serviu os assets da versão 1.1.0 na verificação de 15/12/2026. [Verificação](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
+| Worker público | `https://aceffutfutsal.elessandrodev.workers.dev` | Release 1.1.0 de `44276c8`, versão `f084d359` a 100% do tráfego. [Verificação](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
 
 ---
 
@@ -459,6 +459,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-14 | Elessandro / EPMDEVTECH aprovou o G5 da expansão. A verificação final do candidato corrigido encerrou a TASK-050 e verificou a SPEC-046. | [REV-047](reviews/REV-047-expansao-scroll-reveal.md#g5) · [Reteste](docs/audits/scroll-reveal/expansion-review/g5/reteste.json) |
 | 2026-12-14 | A Hero e o Scroll Reveal integrados foram enviados para `develop` em `ce799c5`. CI e os dois jobs de navegador passaram. A revisão independente da Hero foi favorável ao candidato integrado. | [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126183) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126079) · [REV-045](reviews/REV-045-hero-geometria-tatica.md) |
 | 2026-12-15 | Elessandro / EPMDEVTECH aprovou o G5 da Hero em `ce799c5`. A TASK-048 foi concluída e a SPEC-044 foi verificada. | [REV-045](reviews/REV-045-hero-geometria-tatica.md#aceite-g5) |
+| 2026-12-15 | Elessandro / EPMDEVTECH autorizou a publicação da versão 1.1.0. O Wrangler publicou `44276c8` no Worker e as verificações públicas e o fluxo de Matrículas passaram. | [Release 1.1.0](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
 
 ---
 
