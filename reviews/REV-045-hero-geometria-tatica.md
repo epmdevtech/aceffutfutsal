@@ -25,9 +25,15 @@ O candidato real reproduz o palco do G2 com painel chanfrado, contorno dourado c
 
 ## Parecer para revisão G5
 
-**GO COM RESSALVAS** para avaliação humana. O candidato cumpre o arranjo aprovado e mantém as medianas diretas perto do baseline. A simulação móvel do Lighthouse segue acima da referência de LCP nos dois builds. O quadro desktop maior eleva a transferência da foto, e o CLS medido continua abaixo de 0,1. Falta o parecer independente e o aceite de qualidade do G5.
+**Parecer técnico independente favorável** em 2026-12-14 para a Hero em `ddb4d65` e sua integração com Scroll Reveal em `ce799c5`. O Chromium verificou 13 tamanhos em cada build, de 320 a 2560 px, a primeira dobra de 1860 px, navegação por teclado com JavaScript desativado e toque com a foto indisponível. As duas variantes selecionaram uma única derivada da foto por navegação. [Sonda independente](../docs/audits/hero-tactical-geometry/implementation-review/parecer-g5-independente.json) · [Prévia integrada](http://localhost:5219/)
 
-## Handoff — 2026-12-13 — TASK-048
+No ensaio independente, o LCP móvel direto mediano da Hero foi de 1,812 s no build original e 1,776 s no integrado. No desktop, foi de 0,312 s e 0,340 s. O CLS medido permaneceu em 0,00233 no celular e 0,01155 no desktop. O Lighthouse móvel simulado do G4 continua acima da referência, com 3,531 s. [Desempenho](../docs/audits/hero-tactical-geometry/implementation-review/desempenho.md)
+
+Na prévia integrada, os oito casos Playwright aplicáveis passaram. O zoom nativo de 200% preservou reflow, foco e navegação por Enter. Em 1440 px, o arco decorativo entrou uma vez com foto e CTA visíveis desde a abertura. O arco permaneceu em repouso em 390 px e com movimento reduzido. [Zoom, arco e estados de movimento](../docs/audits/hero-tactical-geometry/implementation-review/zoom-arco-g5.json)
+
+Em 15/12/2026, o GitHub confirmou CI e os dois jobs de navegador concluídos com sucesso para `ce799c508564a0b8b038cdf7dd33bade8e70f71a`. A Home em localhost coincidiu com o HTML da prévia local. O JavaScript e o CSS servidos coincidiram com os hashes do container registrado no G5 da integração. [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126183) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126079) · [Hashes do container](../docs/audits/scroll-reveal/expansion-review/g5/container.json)
+
+## Handoff — 2026-12-15 — TASK-048
 
 ```yaml
 task: TASK-048
@@ -37,10 +43,10 @@ to: Revisão G5
 state: parcial
 ```
 
-- **Feito.** Implementação da Hero e validações de G4 no build público e no prototype. A rota de matrícula, o acervo e as demais páginas foram verificados.
-- **Pendente.** Revisão humana de design, parecer independente de código e registro do aceite G5.
+- **Feito.** Implementação, validações de G4 nos dois builds, parecer independente favorável e conferência do candidato integrado em localhost e no GitHub Actions.
+- **Pendente.** Aceite humano de design e qualidade para fechar o G5.
 - **Decisões.** Reusar as cores e a foto aprovadas. Isolar o tamanho intrínseco da célula da foto no Grid desktop. Manter `100vw` como estimativa conservadora do slot de imagem móvel para preservar a seleção do preload.
 - **Riscos.** LCP móvel simulado acima da referência, transferência desktop maior e INP de campo sem amostra. [Desempenho](../docs/audits/hero-tactical-geometry/implementation-review/desempenho.md)
-- **Próximo passo.** Revisar a composição e o diff da TASK-048 contra o DESIGN-040 aprovado.
+- **Próximo passo.** Registrar a decisão de aceite do responsável para o candidato integrado.
 - **Arquivos tocados.** HeroSection.tsx, hero.css, design.spec.ts, photo-framing.spec.ts, documentação SDD, Design System e evidências.
 - **Contexto.** Baseline em `127.0.0.3:5219`, G2 em `127.0.0.5:5219`, candidato público em `127.0.0.6:5219` e prototype em `127.0.0.7:5219` e `localhost:5219`. A alteração local no checklist da SPEC-043 segue independente da TASK-048. [Verificação do container padrão](../docs/audits/hero-tactical-geometry/implementation-review/container-local.json)

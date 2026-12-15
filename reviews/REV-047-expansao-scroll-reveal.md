@@ -54,6 +54,7 @@ Em 2026-12-14, o revisor independente emitiu parecer técnico **favorável** aos
 | Parecer independente de código | Favorável aos dois builds corrigidos em 2026-12-14 |
 | Aceite humano de design e qualidade | Aprovado por Elessandro / EPMDEVTECH em 2026-12-14 para o build corrigido da prévia |
 | Verificação final | 408 casos aprovados no público e 414 na prévia. Reteste de desempenho concluído. [Regressão](../docs/audits/scroll-reveal/expansion-review/g5/reteste.json) · [Desempenho](../docs/audits/scroll-reveal/expansion-review/README.md#desempenho-do-build-corrigido) |
+| Validação remota do código | `ce799c508564a0b8b038cdf7dd33bade8e70f71a` em `develop`, com CI e os dois jobs de Quality aprovados. [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126183) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126079) |
 | Encerramento | G5 aprovado para os artefatos corrigidos. TASK-050 concluída |
 
 ## Handoff — 2026-12-14 — TASK-050

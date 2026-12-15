@@ -265,7 +265,7 @@ A TASK-050 concluiu a expansão do Scroll Reveal na Home, nas rotas públicas e 
 | [REV-042](reviews/REV-042-refinamento-visual-responsivo.md) | TASK-044 / SPEC-041 | design + código | G5 aprovado |
 | [REV-043](reviews/REV-043-regressao-tecnica-refinamento.md) | TASK-045 / SPEC-042 | código + QA | G5 aprovado para `d426a3f` |
 | [REV-044](reviews/REV-044-evolucao-cromatica-aceffut.md) | TASK-046, TASK-047 / SPEC-043 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
-| [REV-045](reviews/REV-045-hero-geometria-tatica.md) | TASK-048 / SPEC-044 | design + código | Validação local registrada. G5 em revisão |
+| [REV-045](reviews/REV-045-hero-geometria-tatica.md) | TASK-048 / SPEC-044 | design + código | Parecer técnico independente favorável. Aceite humano pendente |
 | [REV-046](reviews/REV-046-piloto-scroll-reveal.md) | TASK-049 / SPEC-045 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o piloto corrigido |
 | [REV-047](reviews/REV-047-expansao-scroll-reveal.md) | TASK-050 / SPEC-046 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato corrigido |
 
@@ -457,6 +457,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-14 | Scroll Reveal aplicado ao catálogo da SPEC-046 com o controlador do piloto. O candidato foi registrado para revisão. | [REV-047](reviews/REV-047-expansao-scroll-reveal.md) · [Evidências](docs/audits/scroll-reveal/expansion-review/README.md) |
 | 2026-12-14 | Corrigidos os achados de observação, foco e primeira dobra. A revisão independente foi favorável e o container de prévia serve o build corrigido da REV-047. | [Parecer](reviews/REV-047-expansao-scroll-reveal.md#candidato-corrigido-e-parecer-independente) · [Container](docs/audits/scroll-reveal/expansion-review/g5/container.json) |
 | 2026-12-14 | Elessandro / EPMDEVTECH aprovou o G5 da expansão. A verificação final do candidato corrigido encerrou a TASK-050 e verificou a SPEC-046. | [REV-047](reviews/REV-047-expansao-scroll-reveal.md#g5) · [Reteste](docs/audits/scroll-reveal/expansion-review/g5/reteste.json) |
+| 2026-12-14 | A Hero e o Scroll Reveal integrados foram enviados para `develop` em `ce799c5`. CI e os dois jobs de navegador passaram. A revisão independente da Hero foi favorável ao candidato integrado. | [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126183) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49409126079) · [REV-045](reviews/REV-045-hero-geometria-tatica.md) |
 
 ---
 

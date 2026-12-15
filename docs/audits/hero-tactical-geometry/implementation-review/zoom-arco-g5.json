@@ -1,0 +1,40 @@
+{
+  "zoom": {
+    "innerWidth": 640,
+    "innerHeight": 468,
+    "scrollWidth": 640,
+    "ctaTop": 412.453125,
+    "ctaBottom": 468.453125,
+    "focus": true,
+    "outline": "3px",
+    "opacity": "1"
+  },
+  "motion": [
+    {
+      "width": 390,
+      "reducedMotion": "no-preference",
+      "animations": [],
+      "image": "1",
+      "button": "1",
+      "pending": 0
+    },
+    {
+      "width": 1440,
+      "reducedMotion": "no-preference",
+      "animations": [
+        "aceff-reveal-line"
+      ],
+      "image": "1",
+      "button": "1",
+      "pending": 0
+    },
+    {
+      "width": 1440,
+      "reducedMotion": "reduce",
+      "animations": [],
+      "image": "1",
+      "button": "1",
+      "pending": 0
+    }
+  ]
+}
