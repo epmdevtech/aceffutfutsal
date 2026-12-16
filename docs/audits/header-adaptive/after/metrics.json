@@ -1,0 +1,1262 @@
+[
+  {
+    "viewport": "mobile-320",
+    "route": "/",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 32,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 600,
+      "cls": 0.001599385042650268,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 28,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 600,
+      "cls": 0.0016179825431462012,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-320",
+    "route": "/sobre",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 32,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 356,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 28,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 356,
+      "cls": 0.000018597500495933348,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-320",
+    "route": "/noticias",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 32,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 200,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 28,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 200,
+      "cls": 0.000018597500495933348,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-320",
+    "route": "/galeria",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 32,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 316,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 28,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 316,
+      "cls": 0.000018597500495933348,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-320",
+    "route": "/matriculas",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 32,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 216,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 28,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 216,
+      "cls": 0.000018597500495933348,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-320",
+    "route": "/apoiadores",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 32,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 148,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 28,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 148,
+      "cls": 0.000018597500495933348,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 40,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 540,
+      "cls": 0.0021648708259578166,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 34,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 540,
+      "cls": 0.0021732938173551347,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/sobre",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 40,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 296,
+      "cls": 0.0009536554054871254,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 34,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 296,
+      "cls": 0.0009620783968844435,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/noticias",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 40,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 208,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 34,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 208,
+      "cls": 0.00000842299139731812,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/galeria",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 40,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 260,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 34,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 260,
+      "cls": 0.00000842299139731812,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/matriculas",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 40,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 248,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 34,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 248,
+      "cls": 0.00000842299139731812,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/apoiadores",
+    "top": {
+      "state": "default",
+      "headerHeight": 72,
+      "crestHeight": 40,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 148,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 60,
+      "crestHeight": 34,
+      "background": "rgba(255, 255, 255, 0.94)",
+      "backdropFilter": "blur(10px) saturate(1.2)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 148,
+      "cls": 0.00000842299139731812,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 480,
+      "cls": 0.0013005932172139485,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 480,
+      "cls": 0.0015469922412497301,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/sobre",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 428,
+      "cls": 0.0009300112724304199,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 428,
+      "cls": 0.001006712147500366,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/noticias",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 252,
+      "cls": 0.00018998980522155762,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 252,
+      "cls": 0.0002669666428118944,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/galeria",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 236,
+      "cls": 0.000013627111911773682,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 236,
+      "cls": 0.00025648740120232105,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/matriculas",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 272,
+      "cls": 0.0006303191184997559,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 272,
+      "cls": 0.0008395474869757891,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/apoiadores",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 228,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 228,
+      "cls": 0.00007670087506994605,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 508,
+      "cls": 0.007527650255502406,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 508,
+      "cls": 0.007870888143681441,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/sobre",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 256,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 256,
+      "cls": 0.0003227852206620784,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/noticias",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 268,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 268,
+      "cls": 0.00019669223889191498,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/galeria",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 276,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 276,
+      "cls": 0.00019478582112715168,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/matriculas",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 308,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 308,
+      "cls": 0.00017453212767789452,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/apoiadores",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 212,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 212,
+      "cls": 0.00026712114307193043,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 716,
+      "cls": 0.011551535992825145,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 716,
+      "cls": 0.011803957481017983,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/sobre",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 276,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 276,
+      "cls": 0.0002643596214849109,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/noticias",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 344,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 344,
+      "cls": 0.00024807604461376886,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/galeria",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 276,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 276,
+      "cls": 0.00035913250037508573,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/matriculas",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 368,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 368,
+      "cls": 0.0002496192544903121,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/apoiadores",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 364,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 364,
+      "cls": 0.00026590283136145406,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 1124,
+      "cls": 0.009289423090930829,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 1124,
+      "cls": 0.009453735634132668,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/sobre",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 404,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 404,
+      "cls": 0.0001234363194846322,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/noticias",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 272,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 272,
+      "cls": 0.00008411294442635996,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/galeria",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 336,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 336,
+      "cls": 0.00014417370454764661,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/matriculas",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 404,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 404,
+      "cls": 0.00011966141751764241,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/apoiadores",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 268,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 268,
+      "cls": 0.0001224217238249602,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 620,
+      "cls": 0.0061083153088887536,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 620,
+      "cls": 0.006202549563513862,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/sobre",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 420,
+      "cls": 0.0012343343098958333,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 420,
+      "cls": 0.0013419336499991238,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/noticias",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 236,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 236,
+      "cls": 0.00007359236258047597,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/galeria",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 280,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 280,
+      "cls": 0.00009404162345109162,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/matriculas",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 352,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 352,
+      "cls": 0.00007781669828626845,
+      "scrollY": 420
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/apoiadores",
+    "top": {
+      "state": "default",
+      "headerHeight": 88,
+      "crestHeight": 52,
+      "background": "rgb(255, 255, 255)",
+      "backdropFilter": "none",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 216,
+      "cls": 0,
+      "scrollY": 0
+    },
+    "compact": {
+      "state": "compact",
+      "headerHeight": 64,
+      "crestHeight": 42,
+      "background": "rgba(255, 255, 255, 0.9)",
+      "backdropFilter": "blur(14px) saturate(1.25)",
+      "boxShadow": "rgb(221, 214, 208) 0px -1px 0px 0px inset, rgba(43, 17, 20, 0.08) 0px 4px 18px 0px",
+      "supportsBackdrop": true,
+      "overflowX": false,
+      "lcp": 216,
+      "cls": 0.00009423425462510852,
+      "scrollY": 420
+    }
+  }
+]

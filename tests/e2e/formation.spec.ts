@@ -24,10 +24,16 @@ test('atualiza painel, fase e CTA para as seis categorias', async ({
     .poll(() =>
       formation.evaluate((section) => {
         const header = document.querySelector('header');
-        const gap =
-          section.getBoundingClientRect().top -
-          (header?.getBoundingClientRect().bottom ?? 0);
-        return gap >= 0 && gap <= 16;
+        if (!header) return false;
+        const headerRect = header.getBoundingClientRect();
+        const scrollPadding =
+          parseFloat(
+            getComputedStyle(document.documentElement).scrollPaddingTop
+          ) || 0;
+        const gap = section.getBoundingClientRect().top - headerRect.bottom;
+        return (
+          gap >= 0 && gap <= Math.max(16, scrollPadding - headerRect.height + 4)
+        );
       })
     )
     .toBe(true);

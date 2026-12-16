@@ -1,0 +1,44 @@
+TASK-051 / SPEC-047 — Evidências de verificação
+Data: 2026-12-16
+Ambiente: Node 22, pnpm 10.33.0, Vite 6.4.6, Playwright/Chromium local, porta 5219
+
+1. pnpm lint
+Resultado: exit 0, sem saída de erros.
+
+2. pnpm format:check
+Resultado: exit 0, "All matched files use Prettier code style!".
+
+3. pnpm typecheck
+Resultado: exit 0 (tsc --noEmit).
+
+4. pnpm audit:design
+Resultado: exit 0, "Auditoria estática de identidade e conteúdo aprovada."
+
+5. pnpm test (Vitest)
+Resultado: exit 0, 9 arquivos e 63 testes passaram.
+
+6. pnpm build
+Resultado: exit 0.
+- dist/assets/index-DfaeY53s.css (80.62 kB, gzip 16.03 kB)
+- dist/assets/index-DRA2MCyT.js (437.75 kB, gzip 129.40 kB)
+- 8 páginas pré-renderizadas, sitemap.xml com 8 URLs e robots.txt gerados.
+
+7. pnpm test:e2e tests/e2e/header-adaptive.spec.ts
+Resultado: exit 0, 43 passaram, 2 pulados (menu móvel no desktop), 0 falhas.
+Cobertura: estados e histerese, estilos computados, rota ativa/foco, menu móvel,
+âncora #localizacao, voltar ao topo, ausência de IntersectionObserver, movimento
+reduzido, Scroll Reveal fora do cabeçalho, sem JavaScript e sem overflow.
+
+8. pnpm test:e2e (suíte completa)
+Resultado: exit 0, 451 passaram, 214 pulados, 0 falhas (9.5 min).
+Inclui a regressão de Formação ajustada para a folga de âncora do cabeçalho compacto.
+
+9. Capturas e métricas
+- Baseline: docs/audits/header-adaptive/baseline/metrics.json
+- Depois: docs/audits/header-adaptive/after/metrics.json
+- 7 viewports x 6 rotas (42 entradas), 168 PNGs no estado "after".
+- Topo: header 72/88 px, escudo 32/40/52 px nos viewports capturados (44 px na
+  faixa 640-767), fundo rgb(255,255,255), sem blur.
+- Compacto (scroll 420): header 60/64 px, escudo reduzido, fundo translúcido,
+  blur 10/14 px, sombra discreta e linha dourada (0.5).
+- Sem overflow horizontal e sem erros de console nas capturas.

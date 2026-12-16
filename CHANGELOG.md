@@ -10,6 +10,14 @@ que, antes de `1.0.0`, a API documental pode mudar.
 
 ## [Não publicado]
 
+### Adicionado
+
+- Cabeçalho global adaptativo com estados padrão e compacto, efeito fosco, linha dourada e histerese entre 80 e 24 px, com fallback sem `IntersectionObserver`, suporte a movimento reduzido e suspensão durante o menu móvel.
+
+### Alterado
+
+- O cabeçalho mantém a reserva estável de altura para evitar deslocamento de layout e preserva menu, foco, Escape, CTA, âncoras e retorno ao topo. A verificação de folga da âncora de Formação considera a altura corrente do cabeçalho.
+
 ## [1.1.0] — 2026-12-15
 
 ### Adicionado
