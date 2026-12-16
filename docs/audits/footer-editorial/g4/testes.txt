@@ -1,0 +1,28 @@
+16/12/2026 · Verificação local em rede isolada, porta 5219.
+Playwright 1.65.1 com Chromium. Configuração padrão do projeto.
+Artefato público index-DmkuLrUK.js e index-7TnA_4xz.css.
+
+pnpm lint, pnpm format:check, pnpm typecheck e pnpm audit:design
+Todos concluíram com código 0.
+
+pnpm test
+9 arquivos e 63 testes passaram.
+
+pnpm build e pnpm build:prototype
+Ambos concluíram com código 0. Oito URLs públicas e quinze de prévia, mais 404 nos dois modos.
+
+pnpm test:e2e tests/e2e/footer-editorial.spec.ts --workers=3 --reporter=dot
+40 passaram em cinco projetos. Duração 1,2 min.
+
+ACEFF_PROTOTYPE=1 pnpm test:e2e tests/e2e/footer-editorial.spec.ts tests/e2e/header-navigation.spec.ts tests/e2e/prerender.spec.ts tests/e2e/scroll-reveal-expansion.spec.ts tests/e2e/transparency.spec.ts --project 'Mobile Modern (390px)' --project 'Desktop Standard (1366px)' --workers=3 --reporter=dot
+74 passaram e 18 foram pulados pelo recorte dos próprios testes. Duração 1,2 min.
+
+playwright test tests/e2e/design.spec.ts tests/e2e/header-adaptive.spec.ts tests/e2e/header-navigation.spec.ts tests/e2e/home.spec.ts tests/e2e/prerender.spec.ts tests/e2e/scroll-reveal.spec.ts tests/e2e/scroll-reveal-expansion.spec.ts tests/e2e/site-refinements.spec.ts --project 'Mobile Modern (390px)' --project 'Desktop Standard (1366px)' --workers=2 --reporter=dot
+135 passaram e 39 foram pulados pelo recorte dos próprios testes. Duração 2,0 min.
+
+Ocorrência na primeira matriz integrada, com três workers
+134 passaram, 39 foram pulados e um teste falhou. A asserção toBeInViewport
+recebeu proporção 0 no h2 de /noticias#aceffut-na-midia, em 390 px.
+O reteste focal com --repeat-each=5 e um worker passou nas cinco execuções
+do candidato e nas cinco execuções da base f1316fe. A matriz integrada
+com dois workers, registrada acima, completou sem falhas.

@@ -44,8 +44,9 @@ export function AppRoutes() {
 
   useEffect(() => {
     const main = document.getElementById('main-content');
-    if (!main) return;
-    const reveal = startScrollReveal(main);
+    if (!main || main.hasAttribute('data-not-found')) return;
+    const footer = document.getElementById('site-footer');
+    const reveal = startScrollReveal(main, footer ? [footer] : []);
     scrollReveal.current = reveal;
     return () => {
       reveal?.dispose();

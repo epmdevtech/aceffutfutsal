@@ -1,0 +1,18 @@
+16/12/2026 · Orca 46.1, AT-SPI 2.52 e Chromium com Playwright 1.65.1
+Candidato público servido na porta 5219 em rede isolada.
+Viewport de 390 × 844 px em sessão X11 própria com Xephyr e D-Bus isolado.
+A saída abaixo vem do log de fala do Orca, com síntese de áudio desativada.
+
+18:05:41.410019 - SPEECH OUTPUT: 'navegação NAVEGAÇÃO'
+18:05:41.413359 - SPEECH OUTPUT: 'Lista com 4 itens.'
+18:05:41.413527 - SPEECH OUTPUT: 'Início link.'
+18:05:42.839036 - SPEECH OUTPUT: 'Sobre link.'
+18:05:43.490616 - SPEECH OUTPUT: 'Apoiadores link.'
+18:05:44.060661 - SPEECH OUTPUT: 'Pilares da Aceffut link.'
+18:05:44.632847 - SPEECH OUTPUT: 'Informações sobre matrículas link.'
+18:05:45.104515 - SPEECH OUTPUT: 'EPM DevTech(abre em nova aba) link.'
+
+Com foco inicial no Instagram do rodapé, Tab passou por Início, Formação,
+Galeria, Matrículas, Sobre, Notícias, Apoiadores, Pilares, polos e CTA.
+Enter no CTA abriu /matriculas. O primeiro ensaio ficou sem anúncios devido
+à conexão do AT-SPI. O reteste usou um diretório de execução próprio.

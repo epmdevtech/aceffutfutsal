@@ -41,11 +41,20 @@ function resetTarget(target: RevealTarget) {
   target.style.removeProperty('--motion-stagger-index');
 }
 
-export function startScrollReveal(root: HTMLElement) {
-  const targets = root.querySelectorAll<HTMLElement>(targetsSelector);
+export function startScrollReveal(
+  root: HTMLElement,
+  extraRoots: HTMLElement[] = []
+) {
+  const roots = [root, ...extraRoots];
+  const targets = roots.flatMap((scope) => [
+    ...scope.querySelectorAll<HTMLElement>(targetsSelector)
+  ]);
   const line = root.querySelector<SVGPathElement>('[data-reveal="line"]');
+  const scrollLines = extraRoots.flatMap((scope) => [
+    ...scope.querySelectorAll<SVGPathElement>('[data-reveal="line"]')
+  ]);
   if (
-    (!targets.length && !line) ||
+    (!targets.length && !line && !scrollLines.length) ||
     typeof window.IntersectionObserver !== 'function'
   ) {
     return;
@@ -65,6 +74,7 @@ export function startScrollReveal(root: HTMLElement) {
   const { signal } = listeners;
   const pending = new Set<RevealTarget>();
   const running = new Set<RevealTarget>();
+  const candidates: RevealTarget[] = [...targets, ...scrollLines];
   let observer: IntersectionObserver | undefined;
   let frame = 0;
   let initialScrollY = window.scrollY;
@@ -186,9 +196,11 @@ export function startScrollReveal(root: HTMLElement) {
     const active = document.activeElement;
     const labels = getFocusLabels(active);
     const control = active?.closest('a[href], button');
-    const belowViewport = [...targets].filter((target) => {
-      if (!root.contains(target) || target.closest(settledSelector))
+    const belowViewport = candidates.filter((target) => {
+      if (!roots.some((scope) => scope.contains(target))) return false;
+      if (scrollLines.includes(target as SVGPathElement) && !desktop.matches)
         return false;
+      if (target.closest(settledSelector)) return false;
       const { top, height } = target.getBoundingClientRect();
       return (
         height > 0 &&
@@ -219,34 +231,36 @@ export function startScrollReveal(root: HTMLElement) {
 
   try {
     const options = { signal };
-    root.addEventListener(
-      'focusin',
-      ({ target }) => {
-        if (target instanceof Element) revealFocus(target);
-      },
-      options
-    );
-    root.addEventListener(
-      settleEvent,
-      ({ target }) => {
-        if (target instanceof Element) revealRelated(target, true);
-      },
-      options
-    );
-    for (const event of ['animationend', 'animationcancel'] as const) {
-      root.addEventListener(
-        event,
-        ({ target, animationName }) => {
-          if (
-            (target instanceof HTMLElement || target instanceof SVGElement) &&
-            running.has(target) &&
-            animationName.startsWith('aceff-reveal-')
-          ) {
-            finish(target);
-          }
+    for (const scope of roots) {
+      scope.addEventListener(
+        'focusin',
+        ({ target }) => {
+          if (target instanceof Element) revealFocus(target);
         },
         options
       );
+      scope.addEventListener(
+        settleEvent,
+        ({ target }) => {
+          if (target instanceof Element) revealRelated(target, true);
+        },
+        options
+      );
+      for (const event of ['animationend', 'animationcancel'] as const) {
+        scope.addEventListener(
+          event,
+          ({ target, animationName }) => {
+            if (
+              (target instanceof HTMLElement || target instanceof SVGElement) &&
+              running.has(target) &&
+              animationName.startsWith('aceff-reveal-')
+            ) {
+              finish(target);
+            }
+          },
+          options
+        );
+      }
     }
     reduced.addEventListener(
       'change',
@@ -255,7 +269,14 @@ export function startScrollReveal(root: HTMLElement) {
       },
       options
     );
-    desktop.addEventListener('change', () => running.forEach(finish), options);
+    desktop.addEventListener(
+      'change',
+      ({ matches }) => {
+        if (!matches) scrollLines.forEach(finish);
+        running.forEach(finish);
+      },
+      options
+    );
     window.addEventListener('resize', settleReachedTargets, options);
     window.addEventListener(
       'hashchange',

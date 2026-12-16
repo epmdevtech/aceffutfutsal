@@ -98,7 +98,9 @@ test.describe('Página Inicial (Home)', () => {
     await expect(poles).toContainText('R. Rui Barbosa, 1324');
     await expect(page.locator('#aceff-location-map')).toHaveCount(0);
     await expect(
-      page.getByRole('link', { name: 'Informações sobre matrículas' })
+      page.getByRole('main').getByRole('link', {
+        name: 'Informações sobre matrículas'
+      })
     ).toHaveAttribute('href', '/matriculas');
     await poles.getByRole('link', { name: 'Saiba como se matricular' }).click();
     await expect(page).toHaveURL(/\/matriculas$/);

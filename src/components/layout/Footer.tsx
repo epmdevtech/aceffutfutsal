@@ -1,4 +1,4 @@
-import { Instagram } from 'lucide-react';
+import { ArrowRight, Instagram, MapPin } from 'lucide-react';
 import {
   enrollmentLink,
   getNavigationCurrent,
@@ -13,9 +13,16 @@ type FooterProps = NavigationProps & {
   preview: boolean;
 };
 
-const headingClass = 'mb-2 text-sm font-bold text-foreground';
-const footerLinkClass =
-  'inline-flex min-h-11 items-center underline-offset-4 hover:text-accent-hover hover:underline';
+const primaryPaths = new Set([
+  '/',
+  '/formacao',
+  '/galeria',
+  enrollmentLink.path
+]);
+const pillarsLink: NavigationLink = {
+  path: '/sobre#pilares',
+  label: 'Pilares da Aceffut'
+};
 
 export function Footer({
   links,
@@ -24,106 +31,204 @@ export function Footer({
   preview
 }: FooterProps) {
   const mainLocation = locationPoints[0];
+  const allLinks = [...links, enrollmentLink];
+  const primaryLinks = allLinks.filter(({ path }) => primaryPaths.has(path));
+  const institutionalLinks = [
+    ...allLinks.filter(({ path }) => !primaryPaths.has(path)),
+    pillarsLink,
+    ...(transparencyLink ? [transparencyLink] : [])
+  ];
+
+  function renderNavigationLink({ path, label }: NavigationLink) {
+    const current = getNavigationCurrent(pathname, path);
+    return (
+      <li key={path}>
+        <a className="site-footer__link" href={path} aria-current={current}>
+          {label}
+        </a>
+      </li>
+    );
+  }
+
   return (
-    <footer className="theme-dark border-t border-line bg-background pt-12 pb-10 text-muted">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-8 border-b border-line pb-8 md:grid-cols-2 lg:grid-cols-4">
-          <div className="flex items-start gap-3">
-            <img
-              src="/images/brand/logo.webp"
-              alt=""
-              width="150"
-              height="150"
-              loading="lazy"
-              className="size-12 rounded-panel border border-line object-contain"
-            />
-            <div>
-              <p className="text-xl leading-tight font-bold text-foreground">
-                Aceffut
-              </p>
-              <p className="mt-1 text-sm text-muted">Toledo · Paraná</p>
-            </div>
-          </div>
+    <footer className="site-footer" id="site-footer">
+      <div className="site-footer__divider" aria-hidden="true">
+        <svg
+          viewBox="0 0 1440 18"
+          preserveAspectRatio="none"
+          fill="none"
+          focusable="false"
+        >
+          <path
+            d="M0 9H742L760 15H1068L1088 9H1440"
+            stroke="currentColor"
+            strokeWidth="1.25"
+            vectorEffect="non-scaling-stroke"
+            data-reveal="line"
+            pathLength="1"
+          />
+          <path
+            d="M1088 9L1102 3H1206L1222 9"
+            stroke="currentColor"
+            strokeWidth="1"
+            vectorEffect="non-scaling-stroke"
+            opacity="0.55"
+          />
+        </svg>
+      </div>
 
-          <nav aria-labelledby="footer-navigation">
-            <h2 id="footer-navigation" className={headingClass}>
-              Navegação
-            </h2>
-            <ul role="list" className="grid grid-cols-2 gap-x-3 text-sm">
-              {[...links, enrollmentLink].map(({ path, label }) => {
-                const current = getNavigationCurrent(pathname, path);
-                return (
-                  <li key={path}>
-                    <a
-                      href={path}
-                      className={`${footerLinkClass}${current ? ' font-semibold text-accent underline' : ''}`}
-                      aria-current={current}
-                    >
-                      {label}
-                    </a>
-                  </li>
-                );
-              })}
-            </ul>
-          </nav>
+      <div className="site-footer__geometry" aria-hidden="true">
+        <svg
+          className="site-footer__geometry-circle"
+          viewBox="0 0 400 400"
+          fill="none"
+          focusable="false"
+        >
+          <circle
+            cx="220"
+            cy="200"
+            r="170"
+            stroke="currentColor"
+            strokeWidth="1"
+            vectorEffect="non-scaling-stroke"
+          />
+          <path
+            d="M220 20V380"
+            stroke="currentColor"
+            strokeWidth="1"
+            vectorEffect="non-scaling-stroke"
+          />
+        </svg>
+        <svg
+          className="site-footer__geometry-diagonals"
+          viewBox="0 0 220 200"
+          fill="none"
+          focusable="false"
+        >
+          <path
+            d="M10 190L190 10M40 190L220 10M70 190L250 10"
+            stroke="currentColor"
+            strokeWidth="1"
+            vectorEffect="non-scaling-stroke"
+          />
+        </svg>
+        <svg
+          className="site-footer__geometry-angular"
+          viewBox="0 0 220 160"
+          fill="none"
+          focusable="false"
+        >
+          <path
+            d="M0 120L100 20H220M100 20V120M100 20L60 60M60 120H180"
+            stroke="currentColor"
+            strokeWidth="1"
+            vectorEffect="non-scaling-stroke"
+          />
+        </svg>
+      </div>
 
-          <div>
-            <h2 className={headingClass}>Contato</h2>
+      <div className="site-footer__inner">
+        <div className="site-footer__grid">
+          <div className="site-footer__identity" data-reveal="fade-up">
+            <a className="site-footer__brand" href="/">
+              <img
+                className="site-footer__crest"
+                src="/images/brand/aceff-crest-v2.webp"
+                alt=""
+                width="136"
+                height="136"
+                loading="lazy"
+                decoding="async"
+              />
+              <span className="site-footer__brand-text">
+                <span className="site-footer__brand-name">Aceffut</span>
+                <span className="site-footer__brand-place">
+                  Toledo · Paraná
+                </span>
+              </span>
+              <span className="sr-only">Página inicial</span>
+            </a>
+            <p className="site-footer__description">
+              Formação esportiva no futsal para crianças e adolescentes de 5 a
+              17 anos.
+            </p>
             <a
+              className="site-footer__social"
               href="https://www.instagram.com/aceffutfutsal/"
               target="_blank"
               rel="noopener noreferrer"
-              className={`${footerLinkClass} gap-2 text-sm text-accent`}
+              aria-label="Instagram @aceffutfutsal (abre em nova aba)"
             >
-              <Instagram aria-hidden="true" className="size-4" />
-              <span className="sr-only">Instagram </span>
-              @aceffutfutsal
-              <span className="sr-only"> (abre em nova aba)</span>
+              <Instagram
+                aria-hidden="true"
+                className="site-footer__social-icon"
+              />
+              <span>@aceffutfutsal</span>
             </a>
-            <address className="mt-1 text-sm leading-relaxed not-italic">
-              {mainLocation.street}
-              <br />
-              {mainLocation.title}
-            </address>
-            <a className={`${footerLinkClass} text-sm`} href={polesLink.path}>
-              {polesLink.label}
-            </a>
-            <p className="max-w-prose text-sm leading-relaxed">
-              Confirme horários e vagas com a Aceffut.
-            </p>
           </div>
 
-          <div>
-            <h2 className={headingClass}>Institucional</h2>
-            <ul role="list" className="text-sm">
-              <li>
-                <a className={footerLinkClass} href="/sobre#pilares">
-                  Pilares da Aceffut
-                </a>
-              </li>
-              {transparencyLink && (
-                <li>
-                  <a
-                    className={footerLinkClass}
-                    href={transparencyLink.path}
-                    aria-current={getNavigationCurrent(
-                      pathname,
-                      transparencyLink.path
-                    )}
-                  >
-                    {transparencyLink.label}
-                  </a>
-                </li>
-              )}
-            </ul>
+          <nav
+            className="site-footer__navigation"
+            aria-labelledby="footer-navigation"
+          >
+            <h2 id="footer-navigation" className="site-footer__heading">
+              Navegação
+            </h2>
+            <div className="site-footer__nav-groups">
+              <ul
+                className="site-footer__nav-group"
+                role="list"
+                data-reveal="fade-in"
+              >
+                {primaryLinks.map(renderNavigationLink)}
+              </ul>
+              <ul
+                className="site-footer__nav-group"
+                role="list"
+                data-reveal="fade-in"
+              >
+                {institutionalLinks.map(renderNavigationLink)}
+              </ul>
+            </div>
+          </nav>
+
+          <div className="site-footer__contacts" data-reveal="fade-in">
+            <h2 className="site-footer__heading">Contato</h2>
+            <address className="site-footer__address">
+              <MapPin
+                aria-hidden="true"
+                className="site-footer__address-icon"
+              />
+              <span>
+                {mainLocation.street}
+                <br />
+                {mainLocation.locality}
+              </span>
+            </address>
+            <a
+              className="site-footer__link site-footer__poles"
+              href={polesLink.path}
+            >
+              {polesLink.label}
+            </a>
+            <p className="site-footer__guidance">
+              Confirme horários e vagas com a Aceffut.
+            </p>
+            <a className="site-footer__enrollment" href={enrollmentLink.path}>
+              <span>Informações sobre matrículas</span>
+              <ArrowRight
+                aria-hidden="true"
+                className="site-footer__enrollment-arrow"
+              />
+            </a>
           </div>
         </div>
 
         {preview && (
-          <p className="mt-5 text-xs text-muted">Prévia de demonstração.</p>
+          <p className="site-footer__preview">Prévia de demonstração.</p>
         )}
 
-        <div className="site-footer-credits flex flex-col items-center justify-between gap-3 pt-5 text-xs text-muted sm:flex-row">
+        <div className="site-footer__bottom">
           <p>
             © {new Date().getFullYear()} Aceffut. Todos os direitos reservados.
           </p>
@@ -133,7 +238,7 @@ export function Footer({
               href="https://epmdevtech.com.br/"
               target="_blank"
               rel="noopener noreferrer"
-              className={`${footerLinkClass} font-semibold whitespace-nowrap text-accent`}
+              className="site-footer__credit"
             >
               EPM DevTech
               <span className="sr-only"> (abre em nova aba)</span>

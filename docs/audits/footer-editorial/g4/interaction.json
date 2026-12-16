@@ -1,0 +1,86 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "zoom": 1,
+    "cssWidth": 320,
+    "pixelRatio": 1,
+    "overflow": false,
+    "textCollisions": [
+      "(abre em nova aba)"
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "zoom": 1,
+    "cssWidth": 390,
+    "pixelRatio": 1,
+    "overflow": false,
+    "textCollisions": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "zoom": 1,
+    "cssWidth": 768,
+    "pixelRatio": 1,
+    "overflow": false,
+    "textCollisions": [
+      "(abre em nova aba)"
+    ]
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "zoom": 1,
+    "cssWidth": 1366,
+    "pixelRatio": 1,
+    "overflow": false,
+    "textCollisions": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "zoom": 1,
+    "cssWidth": 1440,
+    "pixelRatio": 1,
+    "overflow": false,
+    "textCollisions": []
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "zoom": 1,
+    "cssWidth": 1920,
+    "pixelRatio": 1,
+    "overflow": false,
+    "textCollisions": []
+  },
+  {
+    "width": 2560,
+    "height": 1080,
+    "zoom": 1,
+    "cssWidth": 2560,
+    "pixelRatio": 1,
+    "overflow": false,
+    "textCollisions": []
+  },
+  {
+    "width": 640,
+    "height": 900,
+    "zoom": 2,
+    "cssWidth": 320,
+    "pixelRatio": 2,
+    "overflow": false,
+    "textCollisions": [
+      "(abre em nova aba)"
+    ]
+  },
+  {
+    "zoom": 2,
+    "focused": "Informações sobre matrículas",
+    "destination": "/matriculas",
+    "contentinfo": true
+  }
+]

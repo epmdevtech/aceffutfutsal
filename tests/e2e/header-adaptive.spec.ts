@@ -313,9 +313,7 @@ test.describe('sem JavaScript', () => {
       'data-state',
       'default'
     );
-    await expect(
-      page.getByRole('link', { name: 'Página inicial' })
-    ).toBeVisible();
+    await expect(page.locator('.site-brand')).toBeVisible();
     if (width >= 1280) {
       await expect(
         page

@@ -16,6 +16,19 @@ const destinations = [
   ['Galeria', '/galeria'],
   ['Apoiadores', '/apoiadores']
 ];
+const footerDestinations = [
+  ['Início', '/'],
+  ['Formação', '/formacao'],
+  ['Galeria', '/galeria'],
+  ['Matrículas', '/matriculas'],
+  ['Sobre', '/sobre'],
+  ...(prototype ? [['Equipe', '/equipe']] : []),
+  ...(hasAchievements ? [['Conquistas', '/conquistas']] : []),
+  ['Notícias', '/noticias'],
+  ['Apoiadores', '/apoiadores'],
+  ['Pilares da Aceffut', '/sobre#pilares'],
+  ...(hasTransparency ? [['Transparência', '/transparencia']] : [])
+];
 
 async function openNavigation(page: Page) {
   const trigger = page.getByRole('button', { name: 'Abrir menu de navegação' });
@@ -69,7 +82,7 @@ test('padroniza os destinos em todas as páginas e indica a página atual', asyn
             item.getAttribute('href')
           ])
         )
-    ).toEqual([...destinations, ['Matrículas', '/matriculas']]);
+    ).toEqual(footerDestinations);
     await expect(footer.locator('[aria-current="page"]')).toHaveAttribute(
       'href',
       route
@@ -197,11 +210,15 @@ test.describe('navegação do HTML inicial', () => {
       navigation.getByRole('link', { name: 'Conquistas', exact: true })
     ).toHaveCount(hasAchievements ? 1 : 0);
     await expect(
-      footer.getByRole('heading', { name: 'Institucional' })
+      footer.getByRole('heading', { name: 'Navegação', exact: true })
     ).toBeVisible();
     await expect(
-      footer.getByRole('heading', { name: 'Contato' })
+      footer.getByRole('heading', { name: 'Contato', exact: true })
     ).toBeVisible();
+    await expect(
+      navigation.getByRole('link', { name: 'Pilares da Aceffut' })
+    ).toHaveAttribute('href', '/sobre#pilares');
+    await expect(navigation.getByRole('list')).toHaveCount(2);
     const transparency = footer.getByRole('link', {
       name: 'Transparência',
       exact: true

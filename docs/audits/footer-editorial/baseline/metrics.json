@@ -1,0 +1,198 @@
+[
+  {
+    "viewport": "mobile-320",
+    "route": "/",
+    "metrics": {
+      "footerHeight": 839,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(243, 231, 232)",
+      "footerTop": -271,
+      "footerBottom": 568,
+      "navColumns": "none",
+      "visibleColumns": 0,
+      "backToTop": {
+        "x": 256,
+        "y": 504,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(121, 14, 32)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(255, 255, 255)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "lcp": 388,
+      "cls": 0.0016179825431462012,
+      "requests": 0
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/",
+    "metrics": {
+      "footerHeight": 823,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(243, 231, 232)",
+      "footerTop": 21,
+      "footerBottom": 844,
+      "navColumns": "none",
+      "visibleColumns": 0,
+      "backToTop": {
+        "x": 326,
+        "y": 780,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(121, 14, 32)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(255, 255, 255)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "lcp": 336,
+      "cls": 0.0021732938173551347,
+      "requests": 0
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/",
+    "metrics": {
+      "footerHeight": 610,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(243, 231, 232)",
+      "footerTop": 414,
+      "footerBottom": 1024,
+      "navColumns": "none",
+      "visibleColumns": 0,
+      "backToTop": {
+        "x": 704,
+        "y": 960,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(121, 14, 32)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(255, 255, 255)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "lcp": 356,
+      "cls": 0.0013775700548042853,
+      "requests": 0
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/",
+    "metrics": {
+      "footerHeight": 390,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(243, 231, 232)",
+      "footerTop": 378,
+      "footerBottom": 768,
+      "navColumns": "none",
+      "visibleColumns": 0,
+      "backToTop": {
+        "x": 1302,
+        "y": 704,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(121, 14, 32)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(255, 255, 255)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "lcp": 440,
+      "cls": 0.007702624446011185,
+      "requests": 0
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/",
+    "metrics": {
+      "footerHeight": 390,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(243, 231, 232)",
+      "footerTop": 510,
+      "footerBottom": 900,
+      "navColumns": "none",
+      "visibleColumns": 0,
+      "backToTop": {
+        "x": 1376,
+        "y": 836,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(121, 14, 32)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(255, 255, 255)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "lcp": 424,
+      "cls": 0.011734596057781956,
+      "requests": 0
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/",
+    "metrics": {
+      "footerHeight": 390,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(243, 231, 232)",
+      "footerTop": 690,
+      "footerBottom": 1080,
+      "navColumns": "none",
+      "visibleColumns": 0,
+      "backToTop": {
+        "x": 1856,
+        "y": 1016,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(121, 14, 32)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(255, 255, 255)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "lcp": 420,
+      "cls": 0.009360113159619241,
+      "requests": 0
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/",
+    "metrics": {
+      "footerHeight": 390,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(243, 231, 232)",
+      "footerTop": 690,
+      "footerBottom": 1080,
+      "navColumns": "none",
+      "visibleColumns": 0,
+      "backToTop": {
+        "x": 2496,
+        "y": 1016,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(121, 14, 32)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(255, 255, 255)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "lcp": 460,
+      "cls": 0.006164031472471026,
+      "requests": 0
+    }
+  }
+]

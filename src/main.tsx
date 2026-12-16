@@ -10,6 +10,7 @@ import './features/home/location.css';
 import './features/home/methodology.css';
 import './features/home/team.css';
 import './styles/globals.css';
+import './components/layout/footer.css';
 import './styles/scroll-reveal.css';
 
 const rootElement = document.getElementById('root');

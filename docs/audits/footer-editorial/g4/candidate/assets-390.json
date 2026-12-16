@@ -1,0 +1,30 @@
+{
+  "paths": [
+    "/",
+    "/assets/index-7TnA_4xz.css",
+    "/assets/index-DmkuLrUK.js",
+    "/fonts/barlow-condensed-600.woff2",
+    "/fonts/barlow-condensed-700.woff2",
+    "/images/brand/aceff-crest-v2.webp",
+    "/images/brand/logo.webp",
+    "/images/hero/hero-champion-640.webp",
+    "/images/sponsors/omegasat.png",
+    "/images/sponsors/primato.png",
+    "/images/sponsors/vertys.png",
+    "/images/thumbnails/atleta-conducao-bola-320.webp",
+    "/images/thumbnails/atleta-destaque-1-320.webp",
+    "/images/thumbnails/comemoracao-gol-thumb.webp",
+    "/images/thumbnails/conquista-trofeu-thumb.webp",
+    "/images/thumbnails/familia-aceffut-thumb.webp",
+    "/images/thumbnails/formacao-time-quadra-320.webp",
+    "/images/thumbnails/treinador-orientacao-320.webp",
+    "/images/thumbnails/volta-olimpica-320.webp"
+  ],
+  "colors": {
+    "background": "rgb(66, 6, 9)",
+    "normal": "rgb(208, 174, 95)",
+    "active": "rgb(208, 174, 95)",
+    "secondary": "color(srgb 0.800235 0.711765 0.717412)",
+    "enrollment": "rgb(208, 174, 95)"
+  }
+}

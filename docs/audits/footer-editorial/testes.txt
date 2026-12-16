@@ -1,0 +1,185 @@
+
+Running 700 tests using 2 workers
+
+[1/700] [Mobile Small (375px)] › tests/e2e/achievements.spec.ts:140:3 › acervo sem JavaScript › entrega o link e os resultados em HTML de acordo com o ambiente
+[2/700] [Mobile Small (375px)] › tests/e2e/achievements.spec.ts:43:1 › aplica a elegibilidade ao link em Notícias, à rota e ao sitemap
+[3/700] [Mobile Small (375px)] › tests/e2e/blog.spec.ts:4:3 › Blog e Notícias Estáticas › mantém busca, categorias e limpeza com alvos de 44 px
+[4/700] [Mobile Small (375px)] › tests/e2e/blog.spec.ts:31:3 › Blog e Notícias Estáticas › abre a matéria pelo título e retorna pela trilha sem duplicar ações
+[5/700] [Mobile Small (375px)] › tests/e2e/blog.spec.ts:59:3 › Blog e Notícias Estáticas › deve listar notícias e permitir filtro de pesquisa
+[6/700] [Mobile Small (375px)] › tests/e2e/blog.spec.ts:83:3 › Blog e Notícias Estáticas › deve acessar diretamente uma notícia individual por URL e exibir conteúdo completo
+[7/700] [Mobile Small (375px)] › tests/e2e/design.spec.ts:128:1 › preserva layout, imagens e identidade nas rotas públicas
+[8/700] [Mobile Small (375px)] › tests/e2e/design.spec.ts:136:1 › cobre as larguras complementares do briefing
+[9/700] [Mobile Small (375px)] › tests/e2e/design.spec.ts:151:1 › aplica o contraste do hero e o foco visível das ações
+[10/700] [Mobile Small (375px)] › tests/e2e/design.spec.ts:222:1 › mantém o preload e a seleção móvel na mesma variante da foto
+[11/700] [Mobile Small (375px)] › tests/e2e/design.spec.ts:261:1 › mantém Matrículas operável por toque quando a foto da Hero falha
+[12/700] [Mobile Small (375px)] › tests/e2e/design.spec.ts:293:1 › distingue a abertura, a metodologia e a categoria ativa
+[13/700] [Mobile Small (375px)] › tests/e2e/design.spec.ts:308:1 › entrega HTTP 404 e conteúdo legível para rota e notícia ausentes
+[14/700] [Mobile Small (375px)] › tests/e2e/editorial-integration.spec.ts:24:1 › aplica a revisão editorial às notas e liga os resultados nas duas direções
+[15/700] [Mobile Small (375px)] › tests/e2e/editorial-integration.spec.ts:125:3 › links pré-renderizados › entrega as notas e os registros elegíveis sem JavaScript
+[16/700] [Mobile Small (375px)] › tests/e2e/footer-editorial.spec.ts:48:1 › estrutura o Footer editorial em três colunas com geometria decorativa
+[17/700] [Mobile Small (375px)] › tests/e2e/footer-editorial.spec.ts:86:1 › preserva destinos, agrupamento, contato e chamada de matrículas
+[18/700] [Mobile Small (375px)] › tests/e2e/footer-editorial.spec.ts:159:1 › expõe foco visível de alto contraste nos links do Footer
+[19/700] [Mobile Small (375px)] › tests/e2e/footer-editorial.spec.ts:173:1 › adapta colunas e evita overflow e sobreposição do retorno ao topo
+[20/700] [Mobile Small (375px)] › tests/e2e/footer-editorial.spec.ts:197:3 › revela o Footer sem prender conteúdo com movimento: reduce
+[21/700] [Mobile Small (375px)] › tests/e2e/footer-editorial.spec.ts:197:3 › revela o Footer sem prender conteúdo com movimento: no-preference
+[22/700] [Mobile Small (375px)] › tests/e2e/footer-editorial.spec.ts:227:3 › sem JavaScript › entrega conteúdo, navegação e contato no HTML inicial
+[23/700] [Mobile Small (375px)] › tests/e2e/formation.spec.ts:17:1 › atualiza painel, fase e CTA para as seis categorias
+[24/700] [Mobile Small (375px)] › tests/e2e/formation.spec.ts:94:1 › navega por teclado e leva a seleção até o contato existente
+[25/700] [Mobile Small (375px)] › tests/e2e/gallery-editorial.spec.ts:13:1 › build público filtra o acervo da página de galeria
+[26/700] [Mobile Small (375px)] › tests/e2e/gallery-editorial.spec.ts:60:1 › prévia editorial carrega o acervo e mantém os filtros @gallery-demo
+[27/700] [Mobile Small (375px)] › tests/e2e/gallery-editorial.spec.ts:99:1 › filtra Atletas e amplia com teclado, proporção e retorno de foco @gallery-demo
+[28/700] [Mobile Small (375px)] › tests/e2e/gallery-editorial.spec.ts:167:1 › galeria completa abre pelo menu, preserva rotas e entrega HTML estático @gallery-demo
+[29/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:42:1 › adapta altura, escudo, superfície e histerese ao rolar
+[30/700] [Mobile Small (375px)] › tests/e2e/gallery-editorial.spec.ts:218:1 › galeria completa compacta as colunas e preserva a ordem do lightbox @gallery-demo
+[31/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:83:1 › não oscila dentro da faixa de histerese
+[32/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:106:1 › preserva rota ativa, linha dourada, CTA e foco visível
+[33/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:145:1 › menu mobile suspende o estado e devolve o foco
+[34/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:180:1 › âncoras e voltar ao topo não ficam sob o cabeçalho
+[35/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:226:1 › sem IntersectionObserver mantém o estado padrão e a navegação
+[36/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:254:3 › movimento reduzido › troca de estado sem animação
+[37/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:273:1 › Scroll Reveal não prepara nem anima o cabeçalho e não há overflow
+[38/700] [Mobile Small (375px)] › tests/e2e/header-adaptive.spec.ts:309:3 › sem JavaScript › mantém marca, destinos e CTA no HTML inicial
+[39/700] [Mobile Small (375px)] › tests/e2e/header-navigation.spec.ts:42:1 › padroniza os destinos em todas as páginas e indica a página atual
+[40/700] [Mobile Small (375px)] › tests/e2e/header-navigation.spec.ts:97:1 › liga Conquistas à disponibilidade da rota e mantém Notícias ativa em uma matéria
+[41/700] [Mobile Small (375px)] › tests/e2e/header-navigation.spec.ts:146:1 › consolida as aberturas e os rótulos dos destinos contextuais
+[42/700] [Mobile Small (375px)] › tests/e2e/header-navigation.spec.ts:190:3 › navegação do HTML inicial › entrega os grupos do rodapé e distingue Transparência do aviso de prévia
+[43/700] [Mobile Small (375px)] › tests/e2e/header-navigation.spec.ts:258:1 › abre o menu móvel com foco e o fecha por Escape
+[44/700] [Mobile Small (375px)] › tests/e2e/header-navigation.spec.ts:274:1 › permite pular a navegação e voltar pela história do navegador
+[45/700] [Mobile Small (375px)] › tests/e2e/header-navigation.spec.ts:294:1 › encaminha links antigos aos destinos disponíveis
+[46/700] [Mobile Small (375px)] › tests/e2e/history.spec.ts:9:1 › exibe os três marcos publicados, em ordem e com fontes acessíveis
+[47/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:21:1 › preserva a proporção e aproxima capa e título da notícia principal
+[48/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:69:1 › mantém o identificador esportivo inteiro a 768 px
+[49/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:94:1 › mostra o mesmo destaque e os mesmos destinos na Home ao navegar pelo React
+[50/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:167:1 › mantém o bloco e as chamadas do Hero legíveis nas larguras extremas
+[51/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:198:1 › carrega as fotos responsivas, amplia com teclado e mostra as marcas confirmadas
+[52/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:269:3 › destinos com JavaScript desativado › apresenta somente os resultados e registros sociais elegíveis na Home
+[53/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:327:3 › destinos com JavaScript desativado › apresenta indicadores confirmados e uma introdução própria à Aceffut
+[54/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:371:3 › destinos com JavaScript desativado › permite alcançar os links do bloco com Tab e abrir cada destino
+[55/700] [Mobile Small (375px)] › tests/e2e/home-editorial.spec.ts:408:3 › destinos com JavaScript desativado › abre a reportagem e os destinos institucionais do HTML inicial
+[56/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:15:3 › Página Inicial (Home) › deve carregar a home com título e chamadas institucionais
+[57/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:24:3 › Página Inicial (Home) › deve possuir navegação para as seções principais
+[58/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:51:3 › Página Inicial (Home) › mantém a Home compacta e as áreas acessíveis por página
+[59/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:114:3 › Página Inicial (Home) › apresenta a galeria em página própria
+[60/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:143:3 › Página Inicial (Home) › abre o Instagram oficial da Aceffut em nova aba
+  1) [Mobile Small (375px)] › tests/e2e/home.spec.ts:51:3 › Página Inicial (Home) › mantém a Home compacta e as áreas acessíveis por página
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('link', { name: 'Informações sobre matrículas' })
+    Expected: "/matriculas"
+    Error: strict mode violation: getByRole('link', { name: 'Informações sobre matrículas' }) resolved to 2 elements:
+        1) <a href="/matriculas" data-action-icon="true" class="hero__cta action-primary">…</a> aka getByText('Informações sobre matrículas→')
+        2) <a href="/matriculas" class="site-footer__enrollment">…</a> aka locator('#site-footer').getByRole('link', { name: 'Informações sobre matrículas' })
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('link', { name: 'Informações sobre matrículas' }) with timeout 5000ms
+      - waiting for getByRole('link', { name: 'Informações sobre matrículas' })
+
+
+      100 |     await expect(
+      101 |       page.getByRole('link', { name: 'Informações sobre matrículas' })
+    > 102 |     ).toHaveAttribute('href', '/matriculas');
+          |       ^
+      103 |     await poles.getByRole('link', { name: 'Saiba como se matricular' }).click();
+      104 |     await expect(page).toHaveURL(/\/matriculas$/);
+      105 |     const enrollment = page.locator('#matricula');
+        at /home/elessandro/Área de Trabalho/Dev/EPMDEVTECH_Clientes/aceffutfutsal/tests/e2e/home.spec.ts:102:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/home-Página-Inicial-Home-m-95097-áreas-acessíveis-por-página-Mobile-Small-375px-/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/home-Página-Inicial-Home-m-95097-áreas-acessíveis-por-página-Mobile-Small-375px-/error-context.md
+
+
+[61/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:215:3 › Página Inicial (Home) › copia a mensagem integral e anuncia o resultado
+[62/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:255:3 › Página Inicial (Home) › mantém a mensagem selecionável quando a cópia falha
+[63/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:169:3 › Página Inicial (Home) › valida a categoria de Matrículas e oferece consulta quando o valor é inválido
+[64/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:278:3 › Página Inicial (Home) › deve expandir e recolher perguntas no FAQ
+[65/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:315:3 › Página Inicial (Home) › sincroniza os polos entre os painéis e os marcadores
+[66/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:392:3 › Página Inicial (Home) › copia o endereço do polo ativo e orienta quando a cópia falha
+[67/700] [Mobile Small (375px)] › tests/e2e/home.spec.ts:434:3 › Jornada estática de Matrículas › abre Matrículas pela Home e entrega a mensagem, as rotas e o FAQ no HTML inicial
+[68/700] [Mobile Small (375px)] › tests/e2e/indicators.spec.ts:25:1 › exibe os dois indicadores contextualizados somente na prévia
+[69/700] [Mobile Small (375px)] › tests/e2e/photo-framing.spec.ts:16:1 › preserva os rostos, a taça e as proporções institucionais em dez viewports
+[70/700] [Mobile Small (375px)] › tests/e2e/photo-framing.spec.ts:224:1 › a capa da notícia preserva a foto no React e no HTML estático
+[71/700] [Mobile Small (375px)] › tests/e2e/pillars.spec.ts:14:1 › apresenta os pilares em ordem e preserva os percursos de Sobre
+[72/700] [Mobile Small (375px)] › tests/e2e/prerender.spec.ts:6:3 › Validação de Geração Estática Real (SSG) › o arquivo HTML em dist/noticias/metodologia-iniciacao-ao-rendimento/index.html deve conter texto e metadados no HTML bruto
+[73/700] [Mobile Small (375px)] › tests/e2e/prerender.spec.ts:34:3 › Validação de Geração Estática Real (SSG) › o sitemap.xml e o robots.txt públicos usam a origem canônica oficial e excluem rascunhos
+[74/700] [Mobile Small (375px)] › tests/e2e/prerender.spec.ts:68:3 › Validação de Geração Estática Real (SSG) › sincroniza título, descrição e canonical na navegação React mantendo paridade com o SSG
+[75/700] [Mobile Small (375px)] › tests/e2e/prerender.spec.ts:116:3 › Validação de Geração Estática Real (SSG) › serve sitemap.xml e robots.txt coerentes com o modo do build
+[76/700] [Mobile Small (375px)] › tests/e2e/prerender.spec.ts:141:1 › entrega o conteúdo e a navegação de cada área sem JavaScript
+[77/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:32:3 › a rolagem revela conteúdo em /
+[78/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:32:3 › a rolagem revela conteúdo em /sobre
+[79/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:32:3 › a rolagem revela conteúdo em /formacao
+[80/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:32:3 › a rolagem revela conteúdo em /galeria
+[81/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:32:3 › a rolagem revela conteúdo em /noticias
+[82/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:32:3 › a rolagem revela conteúdo em /noticias/metodologia-iniciacao-ao-rendimento
+[83/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:32:3 › a rolagem revela conteúdo em /apoiadores
+[84/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:32:3 › a rolagem revela conteúdo em /matriculas
+[85/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:114:1 › conclui a miniatura no foco e limita entradas concorrentes da galeria
+[86/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:85:1 › reserva a altura da capa antes de observar a imprensa
+[87/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:220:1 › filtros de notícias entregam resultados em repouso e as tags são iguais no HTML
+[88/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:263:3 › a âncora #pilares revela os alvos imediatamente
+[89/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:263:3 › a âncora #aceffut-na-midia revela os alvos imediatamente
+[90/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:263:3 › a âncora #faq revela os alvos imediatamente
+[91/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:300:3 › conclui o título da região no mesmo evento de foco em /noticias
+[92/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:300:3 › conclui o título da região no mesmo evento de foco em /matriculas
+[93/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:322:1 › mostra imediatamente o polo que entra na primeira dobra após carregar a fonte
+[94/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:360:5 › /galeria permanece operável quando a medição falha: ausente
+[95/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:360:5 › /equipe permanece operável quando a medição falha: ausente
+[96/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:360:5 › /galeria permanece operável quando a medição falha: construtor
+[97/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:360:5 › /equipe permanece operável quando a medição falha: construtor
+[98/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:360:5 › /galeria permanece operável quando a medição falha: inscrição
+[99/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:360:5 › /equipe permanece operável quando a medição falha: inscrição
+[100/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal-expansion.spec.ts:426:1 › preserva menu, retorno ao topo e navegação da equipe sem matchMedia
+[101/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:90:1 › mantém a abertura, a foto e os links disponíveis com o script atrasado
+[102/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:126:1 › revela o texto, a foto e os polos uma vez e mantém as ações
+[103/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:187:1 › um polo que chega sozinho entra sem o atraso do grupo
+[104/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:205:1 › fecha a entrada por foco e fragmento sem atraso e conserva links operáveis
+[105/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:234:1 › conclui o ancestral da âncora durante o evento nativo de fragmento
+[106/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:261:3 › mantém a Home em repouso se faltar matchMedia
+[107/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:261:3 › mantém a Home em repouso se faltar AbortController
+[108/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:278:1 › a preferência de movimento volta ao repouso sem preparar de novo
+[109/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:309:1 › limpa a raiz substituída e não observa páginas sem alvos
+[110/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:341:3 › preserva Home e Matrículas em falha de observação: absent
+[111/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:341:3 › preserva Home e Matrículas em falha de observação: registration error
+[112/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:341:3 › preserva Home e Matrículas em falha de observação: no measurement
+[113/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:406:3 › preserva endereço e rotas quando a medição do mapa falha: construtor
+[114/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:406:3 › preserva endereço e rotas quando a medição do mapa falha: registro direto
+[115/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:406:3 › preserva endereço e rotas quando a medição do mapa falha: registro tardio
+[116/700] [Mobile Small (375px)] › tests/e2e/scroll-reveal.spec.ts:455:1 › uma falha durante a entrada conclui os alvos ainda preparados
+[117/700] [Mobile Small (375px)] › tests/e2e/site-refinements.spec.ts:14:1 › carrega o brasão transparente e os ícones atuais
+[118/700] [Mobile Small (375px)] › tests/e2e/site-refinements.spec.ts:63:1 › remove Competições e mantém Notícias e os filtros da galeria
+[119/700] [Mobile Small (375px)] › tests/e2e/site-refinements.spec.ts:107:1 › mostra a assinatura e mantém o link livre do retorno ao topo
+[120/700] [Mobile Small (375px)] › tests/e2e/site-refinements.spec.ts:146:3 › retorna ao topo com teclado sem navegar em /
+[121/700] [Mobile Small (375px)] › tests/e2e/site-refinements.spec.ts:146:3 › retorna ao topo com teclado sem navegar em /noticias
+[122/700] [Mobile Small (375px)] › tests/e2e/site-refinements.spec.ts:146:3 › retorna ao topo com teclado sem navegar em /noticias/metodologia-iniciacao-ao-rendimento
+[123/700] [Mobile Small (375px)] › tests/e2e/site-refinements.spec.ts:182:1 › respeita movimento reduzido e fica fora do menu móvel
+[124/700] [Mobile Small (375px)] › tests/e2e/social-programs.spec.ts:33:1 › aplica a elegibilidade em Sobre, na rota e no sitemap
+[125/700] [Mobile Small (375px)] › tests/e2e/social-programs.spec.ts:122:3 › projetos sociais sem JavaScript › entrega acesso por Sobre e o registro histórico elegível
+[126/700] [Mobile Small (375px)] › tests/e2e/sponsors.spec.ts:17:1 › renderiza somente apoios autorizados e preserva o CTA institucional
+[127/700] [Mobile Small (375px)] › tests/e2e/sponsors.spec.ts:93:1 › vai da Home ao contato de patrocínio por teclado em uma aba protegida
+[128/700] [Mobile Small (375px)] › tests/e2e/sponsors.spec.ts:165:1 › apresenta os recortes autorizados com data e fonte
+[129/700] [Mobile Small (375px)] › tests/e2e/sponsors.spec.ts:207:1 › copia a mensagem de patrocínio e permite a seleção manual
+[130/700] [Mobile Small (375px)] › tests/e2e/sponsors.spec.ts:244:3 › Contato de patrocínio sem JavaScript › entrega a orientação e o link no HTML de Apoiadores
+[131/700] [Mobile Small (375px)] › tests/e2e/sponsors.spec.ts:262:1 › isola a demonstração e carrega as artes locais disponíveis @sponsor-demo
+[132/700] [Mobile Small (375px)] › tests/e2e/sponsors.spec.ts:317:1 › centraliza as linhas e mantém a superfície única em oito larguras @sponsor-demo
+[133/700] [Mobile Small (375px)] › tests/e2e/sponsors.spec.ts:411:1 › carrega SVG sintético com proporção e navegação por teclado
+[134/700] [Mobile Small (375px)] › tests/e2e/team-identity.spec.ts:9:1 › padroniza o nome visível e os metadados e preserva o Instagram oficial
+[135/700] [Mobile Small (375px)] › tests/e2e/team-identity.spec.ts:53:1 › omite perfis demonstrativos, atalhos e retratos do pacote público
+[136/700] [Mobile Small (375px)] › tests/e2e/team-identity.spec.ts:105:1 › exibe perfis demonstrativos no carrossel e permite navegar a partir do menu @prototype
+[137/700] [Mobile Small (375px)] › tests/e2e/trajectories.spec.ts:11:1 › aplica a elegibilidade da trajetória em Formação, na rota e no sitemap
+[138/700] [Mobile Small (375px)] › tests/e2e/trajectories.spec.ts:81:3 › trajetória sem JavaScript › entrega o link e a página de acordo com o ambiente
+[139/700] [Mobile Small (375px)] › tests/e2e/transparency.spec.ts:28:1 › publica o atalho e as referências conforme o modo
+[140/700] [Mobile Small (375px)] › tests/e2e/transparency.spec.ts:124:3 › transparência sem JavaScript › entrega a rota e os destinos oficiais no HTML quando elegíveis
+[141/700] [Mobile Modern (390px)] › tests/e2e/achievements.spec.ts:43:1 › aplica a elegibilidade ao link em Notícias, à rota e ao sitemap
+[142/700] [Mobile Modern (390px)] › tests/e2e/achievements.spec.ts:140:3 › acervo sem JavaScript › entrega o link e os resultados em HTML de acordo com o ambiente
+[143/700] [Mobile Modern (390px)] › tests/e2e/blog.spec.ts:4:3 › Blog e Notícias Estáticas › mantém busca, categorias e limpeza com alvos de 44 px
+[144/700] [Mobile Modern (390px)] › tests/e2e/blog.spec.ts:31:3 › Blog e Notícias Estáticas › abre a matéria pelo título e retorna pela trilha sem duplicar ações
+[145/700] [Mobile Modern (390px)] › tests/e2e/blog.spec.ts:59:3 › Blog e Notícias Estáticas › deve listar notícias e permitir filtro de pesquisa
+[146/700] [Mobile Modern (390px)] › tests/e2e/blog.spec.ts:83:3 › Blog e Notícias Estáticas › deve acessar diretamente uma notícia individual por URL e exibir conteúdo completo
+[147/700] [Mobile Modern (390px)] › tests/e2e/design.spec.ts:128:1 › preserva layout, imagens e identidade nas rotas públicas
+[148/700] [Mobile Modern (390px)] › tests/e2e/design.spec.ts:136:1 › cobre as larguras complementares do briefing
+[149/700] [Mobile Modern (390px)] › tests/e2e/design.spec.ts:151:1 › aplica o contraste do hero e o foco visível das ações
+[150/700] [Mobile Modern (390px)] › tests/e2e/design.spec.ts:222:1 › mantém o preload e a seleção móvel na mesma variante da foto
+[151/700] [Mobile Modern (390px)] › tests/e2e/design.spec.ts:261:1 › mantém Matrículas operável por toque quando a foto da Hero falha

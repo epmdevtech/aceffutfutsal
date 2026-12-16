@@ -145,6 +145,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-045](specs/SPEC-045-piloto-scroll-reveal.md) | Piloto de Scroll Reveal na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
 | [SPEC-046](specs/SPEC-046-expansao-scroll-reveal.md) | Expansão do Scroll Reveal na Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
 | [SPEC-047](specs/SPEC-047-cabecalho-adaptativo.md) | Cabeçalho adaptativo com efeito fosco e acabamento dourado | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
+| [SPEC-048](specs/SPEC-048-rodape-editorial.md) | Rodapé global editorial com geometria tática | `approved` | Elessandro / EPMDEVTECH | 2026-12-16 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -155,6 +156,8 @@ O [DISC-041](specs/DISC-041-scroll-reveal.md), o [DESIGN-041](specs/DESIGN-041-s
 A TASK-050 concluiu a expansão do Scroll Reveal na Home, nas rotas públicas e no catálogo da prévia. A REV-047 registra o parecer independente e o aceite humano do G5 para o build corrigido. [Design](specs/DESIGN-042-expansao-scroll-reveal.md) · [SPEC-046](specs/SPEC-046-expansao-scroll-reveal.md) · [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) · [REV-047](reviews/REV-047-expansao-scroll-reveal.md)
 
 O [DISC-042](specs/DISC-042-navegacao-adaptativa.md), o [DESIGN-043](specs/DESIGN-043-cabecalho-adaptativo.md) e a [SPEC-047](specs/SPEC-047-cabecalho-adaptativo.md) registram o cabeçalho adaptativo com efeito fosco e acabamento dourado. A implementação e as verificações da [TASK-051](tasks/TASK-051-cabecalho-adaptativo.md) estão registradas na [REV-048](reviews/REV-048-cabecalho-adaptativo.md), com o G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-16.
+
+O rodapé editorial recebeu aceite G1, G2 e G3 em 2026-12-16. A REV-049 registra a verificação local do reveal seletivo e o aceite visual após o ajuste circular do escudo. A TASK-052 aguarda revisão independente de código no G5. [DISC-043](specs/DISC-043-rodape-editorial.md) · [DESIGN-044](specs/DESIGN-044-rodape-editorial.md) · [SPEC-048](specs/SPEC-048-rodape-editorial.md) · [REV-049](reviews/REV-049-rodape-editorial.md)
 
 ### 5.2 Tarefas
 
@@ -211,6 +214,7 @@ O [DISC-042](specs/DISC-042-navegacao-adaptativa.md), o [DESIGN-043](specs/DESIG
 | [TASK-049](tasks/TASK-049-piloto-scroll-reveal.md) | SPEC-045 | Implementar e validar o piloto de Scroll Reveal | `done` |
 | [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) | SPEC-046 | Expandir o Scroll Reveal nas rotas da Aceffut | `done` |
 | [TASK-051](tasks/TASK-051-cabecalho-adaptativo.md) | SPEC-047 | Implementar o cabeçalho adaptativo com acabamento dourado | `done` |
+| [TASK-052](tasks/TASK-052-rodape-editorial.md) | SPEC-048 | Validar e finalizar o rodapé editorial | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -273,6 +277,7 @@ O [DISC-042](specs/DISC-042-navegacao-adaptativa.md), o [DESIGN-043](specs/DESIG
 | [REV-046](reviews/REV-046-piloto-scroll-reveal.md) | TASK-049 / SPEC-045 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o piloto corrigido |
 | [REV-047](reviews/REV-047-expansao-scroll-reveal.md) | TASK-050 / SPEC-046 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato corrigido |
 | [REV-048](reviews/REV-048-cabecalho-adaptativo.md) | TASK-051 / SPEC-047 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-16 |
+| [REV-049](reviews/REV-049-rodape-editorial.md) | TASK-052 / SPEC-048 | design + código + QA | Aceite visual registrado. Revisão independente de código pendente |
 
 ---
 
@@ -307,7 +312,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Ambiente | URL | Status |
 | --- | --- | --- |
 | Local | `http://localhost:5219` | Porta estrita para Vite ou Docker. Domínio Caddy registrado |
-| Prévia de revisão | `http://127.0.0.1:5219` | Build combinado corrigido da REV-047 em loopback. [Verificação do container](docs/audits/scroll-reveal/expansion-review/g5/container.json) · [Como executar](docs/DEPLOYMENT.md#prévia-combinada) |
+| Prévia de revisão | `http://localhost:5219` | Build público local do rodapé editorial no contêiner `aceffutfutsal-preview-1`, verificado em Chromium. [REV-049](reviews/REV-049-rodape-editorial.md#prévia-no-localhost) |
 | Staging | a definir | — |
 | Domínio canônico observado | `https://aceffut.epmdevtech.com.br` | DNS aponta para a Vercel. A Home serviu os assets da versão 1.1.0 na verificação de 15/12/2026. [Verificação](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
 | Worker público | `https://aceffutfutsal.elessandrodev.workers.dev` | Release 1.1.0 de `44276c8`, versão `f084d359` a 100% do tráfego. [Verificação](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
@@ -466,6 +471,11 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-15 | Elessandro / EPMDEVTECH aprovou o G5 da Hero em `ce799c5`. A TASK-048 foi concluída e a SPEC-044 foi verificada. | [REV-045](reviews/REV-045-hero-geometria-tatica.md#aceite-g5) |
 | 2026-12-15 | Elessandro / EPMDEVTECH autorizou a publicação da versão 1.1.0. O Wrangler publicou `44276c8` no Worker e as verificações públicas e o fluxo de Matrículas passaram. | [Release 1.1.0](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
 | 2026-12-16 | Cabeçalho adaptativo com efeito fosco e acabamento dourado implementado e verificado; G5 aprovado por Elessandro / EPMDEVTECH. | [REV-048](reviews/REV-048-cabecalho-adaptativo.md) · [TASK-051](tasks/TASK-051-cabecalho-adaptativo.md) |
+| 2026-12-16 | Elessandro / EPMDEVTECH aprovou o G1 do rodapé editorial. O design foi submetido à revisão G2. | [DISC-043](specs/DISC-043-rodape-editorial.md#aprovação-g1) · [DESIGN-044](specs/DESIGN-044-rodape-editorial.md) |
+| 2026-12-16 | Elessandro / EPMDEVTECH aprovou o G2 do rodapé editorial. A SPEC-048 foi submetida ao G3 com as opções de movimento. | [DESIGN-044](specs/DESIGN-044-rodape-editorial.md#aprovação-g2) · [SPEC-048](specs/SPEC-048-rodape-editorial.md#decisão-de-escopo-para-g3) |
+| 2026-12-16 | Elessandro / EPMDEVTECH aprovou a SPEC-048 com reveal seletivo para os grupos e o divisor elegíveis do rodapé. | [SPEC-048](specs/SPEC-048-rodape-editorial.md#decisão-de-escopo-para-g3) · [TASK-052](tasks/TASK-052-rodape-editorial.md) |
+| 2026-12-16 | Rodapé editorial implementado com reveal seletivo e QA local concluída no recorte. Candidato encaminhado ao G5. | [REV-049](reviews/REV-049-rodape-editorial.md) |
+| 2026-12-16 | Escudo circular da navbar aplicado ao rodapé na prévia local, atendendo à condição de aceite visual de Elessandro / EPMDEVTECH. | [REV-049](reviews/REV-049-rodape-editorial.md#ajuste-e-aceite-visual-do-escudo) |
 
 ---
 

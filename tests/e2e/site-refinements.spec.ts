@@ -16,9 +16,7 @@ test('carrega o brasão transparente e os ícones atuais', async ({
   request
 }) => {
   await page.goto(article);
-  const brand = page.getByRole('link', {
-    name: /Aceffut Toledo.*Página inicial/i
-  });
+  const brand = page.locator('.site-brand');
   await expect(brand).toHaveAttribute('href', '/');
   const crest = brand.locator('img');
   await expect(crest).toHaveAttribute(

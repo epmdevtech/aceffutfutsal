@@ -1,0 +1,779 @@
+[
+  {
+    "viewport": "mobile-320",
+    "route": "/",
+    "sample": 1,
+    "opening": {
+      "lcp": {
+        "ms": 416,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-640.webp"
+      },
+      "cls": 0.001599385042650268
+    },
+    "requestsAtOpening": 18,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 1186,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": -618,
+      "footerBottom": 568,
+      "navColumns": "224px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 256,
+        "y": 504,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.0016179825431462012
+    }
+  },
+  {
+    "viewport": "mobile-320",
+    "route": "/",
+    "sample": 2,
+    "opening": {
+      "lcp": {
+        "ms": 364,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-640.webp"
+      },
+      "cls": 0
+    },
+    "requestsAtOpening": 18,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 1186,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": -618,
+      "footerBottom": 568,
+      "navColumns": "224px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 256,
+        "y": 504,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.000018597500495933348
+    }
+  },
+  {
+    "viewport": "mobile-320",
+    "route": "/",
+    "sample": 3,
+    "opening": {
+      "lcp": {
+        "ms": 348,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-640.webp"
+      },
+      "cls": 0.001599385042650268
+    },
+    "requestsAtOpening": 18,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 1186,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": -618,
+      "footerBottom": 568,
+      "navColumns": "224px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 256,
+        "y": 504,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.0016179825431462012
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/",
+    "sample": 1,
+    "opening": {
+      "lcp": {
+        "ms": 348,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-640.webp"
+      },
+      "cls": 0.0021648708259578166
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 951,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": -106,
+      "footerBottom": 844,
+      "navColumns": "139px 139px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 326,
+        "y": 780,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.0021732938173551347
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/",
+    "sample": 2,
+    "opening": {
+      "lcp": {
+        "ms": 328,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-640.webp"
+      },
+      "cls": 0.0021648708259578166
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 951,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": -106,
+      "footerBottom": 844,
+      "navColumns": "139px 139px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 326,
+        "y": 780,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.0021732938173551347
+    }
+  },
+  {
+    "viewport": "mobile-390",
+    "route": "/",
+    "sample": 3,
+    "opening": {
+      "lcp": {
+        "ms": 340,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-640.webp"
+      },
+      "cls": 0.0021648708259578166
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 951,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": -106,
+      "footerBottom": 844,
+      "navColumns": "139px 139px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 326,
+        "y": 780,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.0021732938173551347
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/",
+    "sample": 1,
+    "opening": {
+      "lcp": {
+        "ms": 344,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-800.webp"
+      },
+      "cls": 0.0013005932172139485
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 676,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 349,
+      "footerBottom": 1024,
+      "navColumns": "152px 152px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 704,
+        "y": 960,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.0013772940922838945
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/",
+    "sample": 2,
+    "opening": {
+      "lcp": {
+        "ms": 312,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-800.webp"
+      },
+      "cls": 0.0013005932172139485
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 676,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 349,
+      "footerBottom": 1024,
+      "navColumns": "152px 152px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 704,
+        "y": 960,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.0013775700548042853
+    }
+  },
+  {
+    "viewport": "tablet-768",
+    "route": "/",
+    "sample": 3,
+    "opening": {
+      "lcp": {
+        "ms": 304,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-800.webp"
+      },
+      "cls": 0.0013005932172139485
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 676,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 349,
+      "footerBottom": 1024,
+      "navColumns": "152px 152px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 704,
+        "y": 960,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.0013775700548042853
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/",
+    "sample": 1,
+    "opening": {
+      "lcp": {
+        "ms": 340,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-800.webp"
+      },
+      "cls": 0
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 322,
+      "footerBottom": 768,
+      "navColumns": "186.625px 186.625px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1302,
+        "y": 704,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.00026140188977764054
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/",
+    "sample": 2,
+    "opening": {
+      "lcp": {
+        "ms": 332,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-800.webp"
+      },
+      "cls": 0.007527650255502406
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 322,
+      "footerBottom": 768,
+      "navColumns": "186.625px 186.625px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1302,
+        "y": 704,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.007702624446011185
+    }
+  },
+  {
+    "viewport": "desktop-1366",
+    "route": "/",
+    "sample": 3,
+    "opening": {
+      "lcp": {
+        "ms": 348,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion-800.webp"
+      },
+      "cls": 0.007527650255502406
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 322,
+      "footerBottom": 768,
+      "navColumns": "186.625px 186.625px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1302,
+        "y": 704,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.007789052145280047
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/",
+    "sample": 1,
+    "opening": {
+      "lcp": {
+        "ms": 336,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.011551535992825145
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 454,
+      "footerBottom": 900,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1376,
+        "y": 836,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.01170004135152767
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/",
+    "sample": 2,
+    "opening": {
+      "lcp": {
+        "ms": 404,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.011551535992825145
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 454,
+      "footerBottom": 900,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1376,
+        "y": 836,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.011701584561404214
+    }
+  },
+  {
+    "viewport": "desktop-1440",
+    "route": "/",
+    "sample": 3,
+    "opening": {
+      "lcp": {
+        "ms": 400,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.011551535992825145
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 454,
+      "footerBottom": 900,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1376,
+        "y": 836,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.011699769456232854
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/",
+    "sample": 1,
+    "opening": {
+      "lcp": {
+        "ms": 412,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.009289423090930829
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 634,
+      "footerBottom": 1080,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1856,
+        "y": 1016,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.009378126014897853
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/",
+    "sample": 2,
+    "opening": {
+      "lcp": {
+        "ms": 416,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.009289423090930829
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 634,
+      "footerBottom": 1080,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1856,
+        "y": 1016,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.009384790828689135
+    }
+  },
+  {
+    "viewport": "fullhd-1920",
+    "route": "/",
+    "sample": 3,
+    "opening": {
+      "lcp": {
+        "ms": 408,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.009289423090930829
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 634,
+      "footerBottom": 1080,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 1856,
+        "y": 1016,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.00941575292893398
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/",
+    "sample": 1,
+    "opening": {
+      "lcp": {
+        "ms": 420,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.0061083153088887536
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 634,
+      "footerBottom": 1080,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 2496,
+        "y": 1016,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.00615856988783236
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/",
+    "sample": 2,
+    "opening": {
+      "lcp": {
+        "ms": 404,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.0061083153088887536
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 634,
+      "footerBottom": 1080,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 2496,
+        "y": 1016,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.006209850834475624
+    }
+  },
+  {
+    "viewport": "ultrawide-2560",
+    "route": "/",
+    "sample": 3,
+    "opening": {
+      "lcp": {
+        "ms": 392,
+        "element": "IMG",
+        "url": "/images/hero/hero-champion.webp"
+      },
+      "cls": 0.0061083153088887536
+    },
+    "requestsAtOpening": 19,
+    "requestsAfterScroll": 19,
+    "metrics": {
+      "footerHeight": 446,
+      "footerBackground": "rgb(66, 6, 9)",
+      "footerColor": "rgb(242, 239, 236)",
+      "footerTop": 634,
+      "footerBottom": 1080,
+      "navColumns": "188.203px 188.203px",
+      "visibleColumns": 3,
+      "backToTop": {
+        "x": 2496,
+        "y": 1016,
+        "width": 48,
+        "height": 48,
+        "background": "rgb(112, 12, 18)",
+        "color": "rgb(255, 255, 255)",
+        "border": "rgb(208, 174, 95)",
+        "visible": true
+      },
+      "backToTopOverlaps": [],
+      "overflowX": false,
+      "cls": 0.006144445152194412
+    }
+  }
+]

@@ -3,7 +3,7 @@ import { expect, test, type Page } from '@playwright/test';
 const introduction =
   'section[aria-labelledby="home-institutional-title"] [data-reveal="fade-up"]';
 const photo = '[data-reveal="image-mask"]';
-const line = '[data-reveal="line"]';
+const line = '.hero__geometry [data-reveal="line"]';
 const poles =
   'section[aria-labelledby="home-locations-title"] [data-reveal-item]';
 const pilot = [introduction, photo, line, poles].join(',');
@@ -470,6 +470,6 @@ test('uma falha durante a entrada conclui os alvos ainda preparados', async ({
   await page.goto('/');
   await expect(page.locator(introduction)).toHaveAttribute(state, 'prepared');
   await scrollTo(page, introduction);
-  await expect(page.locator(`[${state}]`)).toHaveCount(0);
+  await expect(page.locator(`main [${state}]`)).toHaveCount(0);
   await expect(page.locator(poles).first()).toHaveCSS('opacity', '1');
 });

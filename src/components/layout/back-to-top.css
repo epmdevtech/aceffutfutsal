@@ -17,14 +17,30 @@
   width: 3rem;
   height: 3rem;
   place-items: center;
+  border: 1px solid var(--hero-gold);
   border-radius: 2px;
-  background: var(--hero-wine);
+  background: var(--brand-primary);
   color: var(--brand-white);
+  box-shadow: 0 4px 14px rgb(33 8 9 / 0.18);
   cursor: pointer;
   transition:
     opacity 150ms ease,
     background-color 150ms ease,
+    border-color 150ms ease,
     visibility 150ms;
+}
+
+.back-to-top::before {
+  content: '';
+  position: absolute;
+  right: 4px;
+  bottom: 7px;
+  width: 10px;
+  height: 1px;
+  background: var(--hero-gold);
+  transform: rotate(-45deg);
+  opacity: 0.75;
+  pointer-events: none;
 }
 
 .back-to-top:disabled {
@@ -34,12 +50,22 @@
 }
 
 .back-to-top:hover {
+  border-color: var(--brand-white);
   background: var(--hero-wine-hover);
+}
+
+.back-to-top:active {
+  background: var(--brand-deep);
 }
 
 .back-to-top:focus-visible {
   outline: 2px solid var(--brand-white);
   outline-offset: -5px;
+}
+
+.back-to-top:hover::before,
+.back-to-top:focus-visible::before {
+  opacity: 1;
 }
 
 .back-to-top span {
@@ -52,6 +78,7 @@
   font-size: 0.8125rem;
   white-space: nowrap;
   visibility: hidden;
+  pointer-events: none;
 }
 
 .back-to-top:not(:disabled):is(:hover, :focus-visible) span {
@@ -61,12 +88,6 @@
 body:has(.site-mobile:not([hidden]), dialog[open]) .back-to-top {
   visibility: hidden;
   transition: none;
-}
-
-@media (max-width: 84rem) {
-  .site-footer-credits {
-    padding-right: calc(3.25rem + env(safe-area-inset-right, 0px));
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {

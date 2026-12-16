@@ -2,6 +2,7 @@ export function NotFoundPage() {
   return (
     <main
       id="main-content"
+      data-not-found=""
       tabIndex={-1}
       className="mx-auto w-full max-w-xl flex-1 px-4 pt-32 pb-20 text-center"
     >

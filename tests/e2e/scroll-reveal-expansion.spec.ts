@@ -14,7 +14,7 @@ const routes = [
   ['/formacao', '.formation-intro'],
   ['/galeria', thumbnail],
   ['/noticias', '#press-title'],
-  [article, '[data-reveal="fade-in"]'],
+  [article, 'main [data-reveal="fade-in"]'],
   ['/apoiadores', '#patrocinio > [data-reveal="fade-in"]'],
   ['/matriculas', '#faq-title']
 ] as const;
@@ -244,7 +244,7 @@ test('filtros de notícias entregam resultados em repouso e as tags são iguais 
     const staticPage = await staticContext.newPage();
     await staticPage.goto(base + article);
     await page.goto(article);
-    const tags = '[data-reveal="fade-in"]';
+    const tags = 'main [data-reveal="fade-in"]';
     expect(await page.locator(tags).innerText()).toBe(
       await staticPage.locator(tags).innerText()
     );

@@ -113,6 +113,10 @@ Para cobrir a equipe nos dois modos, execute `pnpm test:e2e tests/e2e/team-ident
 
 O menu e os destinos elegíveis vêm de `src/app/site-navigation.ts` e `src/app/site-pages.tsx`. Conquistas entra na mesma lista que registra sua rota. Notícias tem `aria-current="location"` dentro das matérias. Header e footer renderizam a seleção no React e no HTML inicial. No footer, Transparência depende da rota e o aviso de demonstração depende do modo de build. Os fragmentos antigos da Home continuam encaminhados no navegador. [SPEC-019](../specs/SPEC-019-navegacao-por-paginas.md) · [SPEC-040](../specs/SPEC-040-navegacao-consistencia-editorial.md)
 
+Quando um CTA tem o mesmo nome acessível no conteúdo principal e no rodapé, restrinja o locator do Playwright ao landmark correspondente e verifique cada destino. A busca global por “Informações sobre matrículas” duplicou o resultado na prova do rodapé editorial. [Evidência](../docs/audits/footer-editorial/README.md#evidências-e-limites-do-protótipo-anterior)
+
+O botão fixo de retorno ao topo pode cruzar texto do rodapé durante a rolagem, mesmo com espaço livre na posição final. A grade do rodapé usa `--page-gutter` e a área segura do dispositivo para reservar a faixa lateral ocupada pelo botão. A revisão verificou essa reserva durante a rolagem e no zoom de 200%. [SPEC-048](../specs/SPEC-048-rodape-editorial.md) · [Medições em Chromium](../docs/audits/footer-editorial/g4/interaction.json)
+
 Em `/sobre#historia`, Vite e SSG usam o seletor de `src/data/history.ts`. A seção aparece com pelo menos dois registros elegíveis. Os três marcos receberam aceite editorial e estão em `published`, visíveis no build público e na prévia. A prévia indica revisão quando inclui um registro em `review`. [SPEC-020](../specs/SPEC-020-historia-institucional.md)
 
 Em `/sobre#pilares`, o título da seção é H2 e os três pilares são H3. O React e o SSG leem o mesmo conteúdo em `AboutSection.tsx`. O grid passa de uma para três colunas a 768 px. [SPEC-021](../specs/SPEC-021-pilares-institucionais.md)

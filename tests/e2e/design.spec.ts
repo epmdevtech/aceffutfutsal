@@ -280,7 +280,7 @@ test('mantém Matrículas operável por toque quando a foto da Hero falha', asyn
     await expect(photo).toHaveJSProperty('complete', true);
     await expect(photo).toHaveJSProperty('naturalWidth', 0);
     await expect(page.locator('.hero__media')).toBeVisible();
-    const action = page.getByRole('link', {
+    const action = page.getByRole('main').getByRole('link', {
       name: 'Informações sobre matrículas'
     });
     await action.tap();
