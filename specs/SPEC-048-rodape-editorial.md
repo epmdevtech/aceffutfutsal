@@ -3,12 +3,12 @@
 ```yaml
 id: SPEC-048
 title: Rodapé global editorial com geometria tática
-status: approved
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 approved_at: 2026-12-16
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 discovery: DISC-043
 design: DESIGN-044
 adrs: [ADR-0002, ADR-0004]
@@ -64,3 +64,5 @@ Evoluir o rodapé global e integrar o controle existente de retorno ao topo. Reu
 **Opção alternativa — Rodapé imediato.** Aplicar o redesign com os grupos e o divisor visíveis desde a carga, conforme as SPECs vigentes. O RF-04 fica fora do escopo aprovado.
 
 **G3 aprovado em 2026-12-16.** Elessandro / EPMDEVTECH escolheu a opção recomendada de reveal seletivo para o rodapé.
+
+**G5 aprovado em 2026-12-17.** Elessandro / EPMDEVTECH aprovou o rodapé editorial após a revisão de código do commit `0d178da` e o reteste integrado em `bbbc923`. [REV-049](../reviews/REV-049-rodape-editorial.md#aceite-g5)

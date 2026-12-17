@@ -7,7 +7,7 @@
 | Tipo | Design, código e QA |
 | Base | `f1316fe` em `develop` |
 | Candidato | Build público local com `index-C0cJ_aW6.js` e `index-7TnA_4xz.css` |
-| Aprovação | Aceite visual de Elessandro / EPMDEVTECH registrado. Revisão independente de código pendente. |
+| Aprovação | Aceite visual em 16/12/2026 e aceite final do G5 por Elessandro / EPMDEVTECH em 17/12/2026. |
 
 ## Implementação
 
@@ -39,3 +39,30 @@ Em 16/12/2026, o contêiner local `aceffutfutsal-preview-1` ainda servia os asse
 Na revisão de 16/12/2026, Elessandro / EPMDEVTECH pediu o escudo circular da navbar no rodapé e deu o aceite visual condicionado ao ajuste. O rodapé passou a usar `aceff-crest-v2.webp`, o mesmo arquivo da navbar, cujos quatro cantos são transparentes. O build público e o Chromium em `http://localhost:5219` confirmaram o arquivo e o tamanho em 320, 390 e 1440 px. [320 px](../docs/audits/footer-editorial/g4/escudo-circular-320.png) · [390 px](../docs/audits/footer-editorial/g4/escudo-circular-390.png) · [1440 px](../docs/audits/footer-editorial/g4/escudo-circular-1440.png)
 
 O teste Playwright da estrutura e do escudo do rodapé passou nos cinco projetos. ESLint, Prettier e o build público também passaram no ajuste.
+
+## Parecer de código em 17/12/2026
+
+O diff do rodapé foi revisado entre a base `f1316fe` e o commit `0d178da`. A regressão usou a `develop` em `bbbc923`, que inclui a linha do tempo de Notícias. O commit posterior preserva o código do Footer, do retorno ao topo, das rotas e do controlador Scroll Reveal.
+
+- **Estrutura e navegação.** O landmark de rodapé e a navegação nomeada são compartilhados entre o SSG e o React. A rota ativa usa o catálogo comum, incluindo o estado de localização de Notícias em uma matéria. O CTA de matrículas usa o destino do catálogo e os links externos que abrem em nova aba incluem `noopener noreferrer`.
+- **Movimento e recuperação.** O controlador usa um observador para o conteúdo e para os alvos elegíveis do rodapé. Foco e fragmento resolvem os alvos relacionados. A falha durante o registro limpa os estados já preparados. A 404 é excluída na montagem, e as linhas decorativas de quadra ficam fora do controlador.
+- **Assets e layout.** O escudo reaproveita o arquivo da navbar. A geometria inline é inerte e o diff mantém os manifestos de dependências. A reserva lateral e as dimensões do botão de retorno ao topo têm cobertura em sete larguras.
+
+O Chromium confirmou a disponibilidade do rodapé por foco, acesso a `/#site-footer` e falha simulada de `IntersectionObserver.observe` ao registrar um alvo do rodapé. A verificação HTTP confirmou o landmark e o CTA de matrículas nas oito rotas públicas e na 404.
+
+| Reteste em `bbbc923` | Resultado |
+| --- | --- |
+| Lint, tipos, Prettier no recorte e auditoria estática de design | Passaram |
+| Vitest | 69 testes passaram |
+| Builds | Público com oito páginas e prévia com quinze, além da 404 nos dois modos |
+| Playwright público, rodapé e cabeçalho adaptativo | 83 passaram nos cinco projetos. O menu móvel foi pulado nos dois projetos desktop |
+| Playwright na prévia, rodapé, navegação e Transparência | 33 passaram em 390 e 1366 px. O menu móvel foi pulado no projeto desktop |
+| Playwright na âncora `/noticias#aceffut-na-midia`, em 390 px | Cinco repetições passaram. A falha do G4 permanece registrada acima |
+
+O primeiro arranque do Playwright excedeu o tempo limite quando o pnpm iniciou a verificação do lockfile. O reteste usou o executável local do Vite em uma configuração temporária do Playwright, com a mesma porta estrita 5219, os mesmos projetos e a mesma suíte, em rede isolada.
+
+**Parecer técnico favorável ao G5.** Os 121 testes Playwright executados no reteste passaram.
+
+## Aceite G5
+
+Elessandro / EPMDEVTECH respondeu “aprovo” em 17/12/2026 ao pedido de aceite final do G5 do rodapé editorial. O aceite cobre a implementação em `0d178da` e a verificação no candidato integrado `bbbc923`. A TASK-052 foi concluída e a SPEC-048 passou a `verified`.
