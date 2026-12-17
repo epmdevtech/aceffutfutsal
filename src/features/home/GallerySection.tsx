@@ -155,7 +155,9 @@ export function GallerySection({
             aria-hidden="true"
             data-reveal={
               !complete && index > 0 && category === 'Todos'
-                ? 'scale'
+                ? homePreview
+                  ? 'scale-down'
+                  : 'scale'
                 : undefined
             }
             className={

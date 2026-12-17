@@ -2,6 +2,7 @@ const targetsSelector = [
   '[data-reveal="fade-up"]',
   '[data-reveal="fade-in"]',
   '[data-reveal="scale"]',
+  '[data-reveal="scale-down"]',
   '[data-reveal="image-mask"]',
   '[data-reveal-group="stagger"] [data-reveal-item]:not([data-reveal])',
   '[data-reveal-group="gallery"] [data-reveal-item]:not([data-reveal])'

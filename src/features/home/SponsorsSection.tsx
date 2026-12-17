@@ -17,7 +17,7 @@ function SponsorLogo({
 
   const picture = (
     <img
-      data-reveal="fade-in"
+      data-reveal={homePreview ? 'scale-down' : 'fade-in'}
       src={src}
       alt={brand.name}
       width={width}

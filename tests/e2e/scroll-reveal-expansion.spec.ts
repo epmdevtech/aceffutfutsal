@@ -89,6 +89,64 @@ for (const [path, selector] of routes) {
   });
 }
 
+test('mantém fotos e marcas da Home opacas durante o Scroll Reveal', async ({
+  page
+}, testInfo) => {
+  test.skip(![mobile, desktop].includes(testInfo.project.name));
+  if (testInfo.project.name === desktop) {
+    await page.setViewportSize({ width: 1440, height: 900 });
+  }
+  await page.goto('/');
+  const photoLinks = page.locator('#galeria a.photo-action');
+  const logos = page
+    .getByRole('region', { name: 'Apoiadores da Aceffut' })
+    .getByRole('img');
+  await expect(photoLinks.first()).toBeAttached();
+  await expect(logos.first()).toBeAttached();
+
+  const secondaryPhotos = (await photoLinks.locator('img').all()).slice(1);
+  const sponsorLogos = await logos.all();
+  for (const image of [...secondaryPhotos, ...sponsorLogos]) {
+    await expect(image).toHaveAttribute(state, 'prepared');
+    await expect(image).toHaveCSS('opacity', '1');
+    await expect(image).toHaveCSS('transform', 'none');
+  }
+
+  for (const image of [secondaryPhotos[0], sponsorLogos[0]]) {
+    const appearance = await image.evaluate((element) => {
+      return new Promise<{ name: string; opacity: string; scale: number }>(
+        (resolve) => {
+          element.addEventListener(
+            'animationstart',
+            (event) => {
+              const style = getComputedStyle(element);
+              resolve({
+                name: (event as AnimationEvent).animationName,
+                opacity: style.opacity,
+                scale: new DOMMatrixReadOnly(style.transform).a
+              });
+            },
+            { once: true }
+          );
+          element.scrollIntoView({ block: 'center', behavior: 'instant' });
+        }
+      );
+    });
+    expect(appearance.name).toBe('aceff-reveal-scale-down');
+    expect(appearance.opacity).toBe('1');
+    expect(appearance.scale).toBeGreaterThan(1);
+    await expect(image).not.toHaveAttribute(state);
+    await expect(image).toHaveCSS('opacity', '1');
+    await expect(image).toHaveCSS('transform', 'none');
+  }
+
+  const secondaryLink = photoLinks.nth(1);
+  await secondaryLink.focus();
+  await expect(secondaryPhotos[0]).not.toHaveAttribute(state);
+  await secondaryLink.press('Enter');
+  await expect(page.getByRole('dialog')).toBeVisible();
+});
+
 test('reserva a altura da capa antes de observar a imprensa', async ({
   page
 }, testInfo) => {
