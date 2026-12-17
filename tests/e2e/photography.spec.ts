@@ -132,5 +132,7 @@ test('aplica o recorte às fotos elegíveis e mantém as exceções', async ({
     page.locator('header .photo-frame, footer .photo-frame')
   ).toHaveCount(0);
   await page.goto('/apoiadores');
-  await expect(page.locator('main .photo-frame')).toHaveCount(0);
+  const supporterPhoto = page.locator('main .photo-frame');
+  await expect(supporterPhoto).toHaveCount(1);
+  await expect(supporterPhoto).toHaveCSS('border-radius', '8px');
 });

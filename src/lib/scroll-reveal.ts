@@ -50,12 +50,22 @@ export function startScrollReveal(
   const targets = roots.flatMap((scope) => [
     ...scope.querySelectorAll<HTMLElement>(targetsSelector)
   ]);
-  const line = root.querySelector<SVGPathElement>('[data-reveal="line"]');
+  const line = root.querySelector<SVGPathElement>(
+    '[data-reveal="line"]:not([data-reveal-on-scroll])'
+  );
+  const inContentLines = [
+    ...root.querySelectorAll<SVGPathElement>(
+      '[data-reveal="line"][data-reveal-on-scroll]'
+    )
+  ];
   const scrollLines = extraRoots.flatMap((scope) => [
     ...scope.querySelectorAll<SVGPathElement>('[data-reveal="line"]')
   ]);
   if (
-    (!targets.length && !line && !scrollLines.length) ||
+    (!targets.length &&
+      !line &&
+      !inContentLines.length &&
+      !scrollLines.length) ||
     typeof window.IntersectionObserver !== 'function'
   ) {
     return;
@@ -75,7 +85,11 @@ export function startScrollReveal(
   const { signal } = listeners;
   const pending = new Set<RevealTarget>();
   const running = new Set<RevealTarget>();
-  const candidates: RevealTarget[] = [...targets, ...scrollLines];
+  const candidates: RevealTarget[] = [
+    ...targets,
+    ...inContentLines,
+    ...scrollLines
+  ];
   let observer: IntersectionObserver | undefined;
   let frame = 0;
   let initialScrollY = window.scrollY;

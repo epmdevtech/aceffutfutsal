@@ -7,6 +7,7 @@ import './features/home/formation.css';
 import './features/home/gallery-masonry.css';
 import './features/home/hero.css';
 import './features/home/location.css';
+import './features/home/sponsors.css';
 import './features/home/methodology.css';
 import './features/home/team.css';
 import './styles/globals.css';

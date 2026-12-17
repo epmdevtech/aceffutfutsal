@@ -83,7 +83,7 @@ test.describe('Página Inicial (Home)', () => {
     await page.goto('/apoiadores');
     await expect(page.locator('#patrocinadores')).toBeVisible();
     await expect(
-      page.getByRole('link', { name: 'Fale sobre patrocínio no Instagram' })
+      page.getByRole('link', { name: 'Abrir Instagram' })
     ).toBeVisible();
 
     await page.goto('/');

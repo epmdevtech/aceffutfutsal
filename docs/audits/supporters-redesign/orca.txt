@@ -1,0 +1,4 @@
+Orca com Chromium em viewport de 390 × 844. Validação com Tab, Enter e Clipboard API simulada.
+Sucesso: Mensagem copiada.
+Falha: Não foi possível copiar. Copie a mensagem manualmente.
+Link: Abrir Instagram. Abre em nova aba.

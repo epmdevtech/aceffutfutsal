@@ -19,6 +19,7 @@ que, antes de `1.0.0`, a API documental pode mudar.
 - O cabeçalho mantém a reserva estável de altura para evitar deslocamento de layout e preserva menu, foco, Escape, CTA, âncoras e retorno ao topo. A verificação de folga da âncora de Formação considera a altura corrente do cabeçalho.
 - As fotos editoriais elegíveis compartilham o recorte de 8 px. A galeria completa usa de uma a quatro colunas, miniaturas responsivas e acesso ao original pelo HTML, com ampliação em diálogo quando disponível.
 - A rota Sobre ganhou composição editorial para os idealizadores, linha do tempo responsiva e accordion de pilares com fotografias do acervo.
+- A rota Apoiadores ganhou uma composição editorial para os resultados esportivos e sociais e uma faixa de patrocínio com mensagem copiável, feedback acessível e acesso ao Instagram.
 
 ## [1.1.0] — 2026-12-15
 

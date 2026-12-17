@@ -15,7 +15,10 @@ const routes = [
   ['/galeria', thumbnail],
   ['/noticias', '#press-title'],
   [article, 'main [data-reveal="fade-in"]'],
-  ['/apoiadores', '#patrocinio > [data-reveal="fade-in"]'],
+  [
+    '/apoiadores',
+    '#patrocinio .sponsor-contact__panel [data-reveal="fade-in"]'
+  ],
   ['/matriculas', '#faq-title']
 ] as const;
 

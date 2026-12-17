@@ -1,0 +1,162 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "scrollWidth": 320,
+    "canonical": "https://aceffut.epmdevtech.com.br/apoiadores",
+    "title": "Apoiadores | Aceffut",
+    "photo": {
+      "x": 24,
+      "y": 549,
+      "width": 272,
+      "height": 217.59375,
+      "source": "/images/championships/volta-olimpica.webp",
+      "radius": "8px"
+    },
+    "buttons": [
+      {
+        "x": 48,
+        "y": 2066.125,
+        "width": 224,
+        "height": 50
+      },
+      {
+        "x": 48,
+        "y": 2128.125,
+        "width": 224,
+        "height": 50
+      }
+    ],
+    "footerSeparation": 64,
+    "contrast": {
+      "impactTitle": 11.05,
+      "impactDate": 8.28,
+      "impactLink": 11.05,
+      "intro": 12,
+      "message": 16.41,
+      "copy": 10.47,
+      "instagram": 12
+    },
+    "pageErrors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "canonical": "https://aceffut.epmdevtech.com.br/apoiadores",
+    "title": "Apoiadores | Aceffut",
+    "photo": {
+      "x": 24,
+      "y": 526.25,
+      "width": 342,
+      "height": 273.59375,
+      "source": "/images/championships/volta-olimpica.webp",
+      "radius": "8px"
+    },
+    "buttons": [
+      {
+        "x": 48,
+        "y": 1926.1875,
+        "width": 294,
+        "height": 50
+      },
+      {
+        "x": 48,
+        "y": 1988.1875,
+        "width": 294,
+        "height": 50
+      }
+    ],
+    "footerSeparation": 64,
+    "contrast": {
+      "impactTitle": 11.05,
+      "impactDate": 8.28,
+      "impactLink": 11.05,
+      "intro": 12,
+      "message": 16.41,
+      "copy": 10.47,
+      "instagram": 12
+    },
+    "pageErrors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "scrollWidth": 768,
+    "canonical": "https://aceffut.epmdevtech.com.br/apoiadores",
+    "title": "Apoiadores | Aceffut",
+    "photo": {
+      "x": 24,
+      "y": 501.984375,
+      "width": 720,
+      "height": 576,
+      "source": "/images/championships/volta-olimpica.webp",
+      "radius": "8px"
+    },
+    "buttons": [
+      {
+        "x": 48,
+        "y": 1950.765625,
+        "width": 672,
+        "height": 50
+      },
+      {
+        "x": 48,
+        "y": 2012.765625,
+        "width": 672,
+        "height": 50
+      }
+    ],
+    "footerSeparation": 80,
+    "contrast": {
+      "impactTitle": 11.05,
+      "impactDate": 8.28,
+      "impactLink": 11.05,
+      "intro": 12,
+      "message": 16.41,
+      "copy": 10.47,
+      "instagram": 12
+    },
+    "pageErrors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1440,
+    "canonical": "https://aceffut.epmdevtech.com.br/apoiadores",
+    "title": "Apoiadores | Aceffut",
+    "photo": {
+      "x": 100,
+      "y": 555.03125,
+      "width": 532.796875,
+      "height": 426.234375,
+      "source": "/images/championships/volta-olimpica.webp",
+      "radius": "8px"
+    },
+    "buttons": [
+      {
+        "x": 720.796875,
+        "y": 1357.984375,
+        "width": 285.59375,
+        "height": 50
+      },
+      {
+        "x": 1022.390625,
+        "y": 1357.984375,
+        "width": 285.609375,
+        "height": 50
+      }
+    ],
+    "footerSeparation": 96,
+    "contrast": {
+      "impactTitle": 11.05,
+      "impactDate": 8.28,
+      "impactLink": 11.05,
+      "intro": 12,
+      "message": 16.41,
+      "copy": 10.47,
+      "instagram": 12
+    },
+    "pageErrors": []
+  }
+]

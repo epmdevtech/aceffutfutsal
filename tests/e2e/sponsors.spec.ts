@@ -11,7 +11,7 @@ import { getSocialProgram } from '../../src/data/social-program';
 const { published } = getSponsorWall('production');
 const prototype = process.env.ACEFF_PROTOTYPE === '1';
 const sponsorDemo = process.env.ACEFF_SPONSOR_DEMO === '1' || prototype;
-const sponsorLink = 'Fale sobre patrocínio no Instagram';
+const sponsorLink = 'Abrir Instagram';
 const sponsorInstagram = 'https://www.instagram.com/aceffutfutsal/';
 
 test('renderiza somente apoios autorizados e preserva o CTA institucional', async ({
@@ -82,7 +82,7 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
   await expect(cta).toHaveAttribute('href', sponsorInstagram);
   await expect(section.locator('a[href="/matriculas"]')).toHaveCount(0);
   await expect(cta).toHaveCSS('background-color', 'rgb(112, 12, 18)');
-  await expect(cta.locator('svg, img')).toHaveCount(0);
+  await expect(cta.locator('svg, img')).toHaveCount(1);
   await page.keyboard.press('Tab');
   await cta.focus();
   await expect(cta).toBeFocused();
@@ -129,12 +129,9 @@ test('vai da Home ao contato de patrocínio por teclado em uma aba protegida', a
     })
   ).toBeVisible();
   await expect(
-    inquiry.getByText(
-      'Apresente sua empresa e sua ideia de apoio à formação.',
-      {
-        exact: false
-      }
-    )
+    inquiry.getByText('Apresente sua empresa e sua ideia de apoio.', {
+      exact: false
+    })
   ).toBeVisible();
 
   const link = inquiry.getByRole('link', { name: sponsorLink });
@@ -171,22 +168,38 @@ test('apresenta os recortes autorizados com data e fonte', async ({
     name: 'Atuação esportiva e social'
   });
   await expect(impact.getByRole('article')).toHaveCount(2);
+  const photo = impact.getByRole('img', {
+    name: 'Equipe da Aceffut caminha na quadra com um troféu'
+  });
+  await expect(photo).toHaveAttribute(
+    'src',
+    '/images/championships/volta-olimpica.webp'
+  );
+  const photoBox = (await photo.boundingBox())!;
+  const headingBox = (await impact
+    .getByRole('heading', { level: 2 })
+    .boundingBox())!;
+  if ((page.viewportSize()?.width ?? 0) >= 1024) {
+    expect(photoBox.x + photoBox.width).toBeLessThan(headingBox.x);
+  } else {
+    expect(photoBox.y + photoBox.height).toBeLessThan(headingBox.y);
+  }
   const sport = impact
     .getByRole('article')
-    .filter({ hasText: 'Competições de base' });
+    .filter({ hasText: 'Título Sub-12' });
   await expect(sport.locator('time')).toHaveAttribute('datetime', '2025');
   await expect(sport).toContainText(
     'título Sub-12 do Estadual Novo Futsal Paraná'
   );
   await expect(
-    sport.getByRole('link', { name: 'Balanço da Prefeitura de Toledo' })
+    sport.getByRole('link', { name: 'Prefeitura de Toledo' })
   ).toHaveAttribute(
     'href',
     'https://www.toledo.pr.gov.br/noticias/gabinete/accefut-apresenta-trofeus-conquistados-e-avalia-acoes-na-temporada-2025'
   );
   const social = impact
     .getByRole('article')
-    .filter({ hasText: 'Futsal no contraturno escolar' });
+    .filter({ hasText: 'Mais de 150 inscritos' });
   await expect(social.locator('time')).toHaveAttribute('datetime', '2024-06');
   await expect(social).toContainText('mais de 150 inscritos');
   await expect(social).toContainText('Jardim Europa e do Coopagro');
@@ -214,14 +227,37 @@ test('copia a mensagem de patrocínio e permite a seleção manual', async ({
   const message = inquiry.getByText(/^Olá! Falo pela/);
   await expect(message).toContainText('[empresa]');
   await expect(message).toContainText('pessoa responsável pelas parcerias');
-  const copy = inquiry.getByRole('button', { name: 'Copiar mensagem' });
+  const copy = inquiry.getByRole('button');
+  const status = inquiry.getByRole('status');
   await copy.focus();
   await expect(copy).toHaveCSS('outline-style', 'solid');
-  expect((await copy.boundingBox())?.height).toBeGreaterThanOrEqual(44);
-  await copy.press('Enter');
-  await expect(inquiry.getByRole('status')).toHaveText('Mensagem copiada!');
+  expect((await copy.boundingBox())?.height).toBeGreaterThanOrEqual(48);
+  const initial = (await copy.boundingBox())!;
   const text = await message.textContent();
+
+  await page.evaluate(() => {
+    const clipboard = navigator.clipboard;
+    const write = clipboard.writeText.bind(clipboard);
+    clipboard.writeText = (value) =>
+      new Promise<void>((resolve) => {
+        window.addEventListener('release-sponsor-copy-test', () => resolve(), {
+          once: true
+        });
+      }).then(() => write(value));
+  });
+
+  await copy.press('Enter');
+  await expect(copy).toHaveAccessibleName('Copiar mensagem');
+  await expect(status).toBeEmpty();
+  await page.evaluate(() =>
+    window.dispatchEvent(new Event('release-sponsor-copy-test'))
+  );
+  await expect(copy).toHaveAccessibleName('Mensagem copiada');
+  await expect(status).toHaveText('Mensagem copiada');
+  await expect(copy).toBeFocused();
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(text);
+  expect((await copy.boundingBox())?.width).toBe(initial.width);
+  await expect(copy).toHaveAccessibleName('Copiar mensagem', { timeout: 4500 });
 
   await page.evaluate(() => {
     Object.defineProperty(navigator, 'clipboard', {
@@ -230,11 +266,52 @@ test('copia a mensagem de patrocínio e permite a seleção manual', async ({
     });
   });
   await copy.press('Enter');
-  await expect(inquiry.getByRole('status')).toHaveText(
-    'Copie a mensagem manualmente.'
-  );
+  await expect(copy).toHaveAccessibleName('Não foi possível copiar');
+  await expect(status).toContainText('Copie a mensagem manualmente.');
+  await expect(copy).toBeFocused();
+  expect((await copy.boundingBox())?.width).toBe(initial.width);
   expect(await page.evaluate(() => window.getSelection()?.toString())).toBe(
     text
+  );
+
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'clipboard', {
+      configurable: true,
+      value: {
+        writeText: () => Promise.reject(new DOMException('Cópia bloqueada'))
+      }
+    });
+  });
+  await copy.press('Enter');
+  await expect(copy).toHaveAccessibleName('Não foi possível copiar');
+  await expect(copy).toBeEnabled();
+  expect(await page.evaluate(() => window.getSelection()?.toString())).toBe(
+    text
+  );
+});
+
+test('preserva o fluxo de patrocínio a 320px com movimento reduzido', async ({
+  page
+}, testInfo) => {
+  test.skip(
+    testInfo.project.use.viewport?.width !== 390,
+    'Reflow sem repetição por projeto'
+  );
+  await page.setViewportSize({ width: 320, height: 568 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/apoiadores#patrocinio');
+  const inquiry = page.locator('#patrocinio');
+  const copy = inquiry.getByRole('button', { name: 'Copiar mensagem' });
+  const instagram = inquiry.getByRole('link', { name: sponsorLink });
+  await expect(inquiry.locator('[data-reveal-state]')).toHaveCount(0);
+  await expect(copy).toBeVisible();
+  await expect(instagram).toBeVisible();
+  const copyBox = (await copy.boundingBox())!;
+  const instagramBox = (await instagram.boundingBox())!;
+  expect(instagramBox.y).toBeGreaterThan(copyBox.y + copyBox.height);
+  expect(instagramBox.width).toBe(copyBox.width);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(
+    320
   );
 });
 
@@ -246,7 +323,12 @@ test.describe('Contato de patrocínio sem JavaScript', () => {
   }) => {
     await page.goto('/apoiadores#patrocinio');
     const inquiry = page.locator('#patrocinio');
-    await expect(inquiry.getByText('Abre em nova aba')).toBeVisible();
+    await expect(
+      inquiry.getByText('Selecione o texto para copiar a mensagem manualmente.')
+    ).toBeVisible();
+    await expect(
+      inquiry.getByRole('button', { name: 'Copiar mensagem' })
+    ).toHaveCount(0);
     await expect(inquiry.getByText(/^Olá! Falo pela/)).toBeVisible();
     await expect(
       page

@@ -168,10 +168,9 @@ export function SponsorsSection({
             />
           </div>
         </div>
-
-        <SponsorImpact pageHeading={pageHeading} />
-        <SponsorContact pageHeading={pageHeading} />
       </div>
+      <SponsorImpact pageHeading={pageHeading} />
+      <SponsorContact pageHeading={pageHeading} />
     </section>
   );
 }
