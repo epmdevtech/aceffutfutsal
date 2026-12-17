@@ -1,0 +1,3 @@
+Orca com Chromium em 390 × 844. Navegação com Tab e ativação com Enter.
+INTEGRAÇÃO FAMILIAR: expandido, botão, título nível 3.
+ESPORTE E COMUNIDADE: recolhido, botão, título nível 3.

@@ -22,16 +22,63 @@ test('apresenta os pilares em ordem e preserva os percursos de Sobre', async ({
   await expect(pillars.getByRole('heading', { level: 2 })).toHaveText(
     'Pilares da Aceffut'
   );
-  await expect(pillars.getByRole('heading', { level: 3 })).toHaveText(titles);
+  for (const title of titles) {
+    await expect(
+      pillars.getByRole('heading', { level: 3, name: title, exact: true })
+    ).toBeVisible();
+  }
+  const photos = [
+    '/images/institutional/treino-quadra.webp',
+    '/images/institutional/familia-aceffut.webp',
+    '/images/championships/conquista-trofeu.webp'
+  ];
+  const captions = [
+    'Treinamento e instrução técnica no ginásio.',
+    'Pais, responsáveis e atletas reunidos na quadra.',
+    'Atletas da Aceffut erguem o troféu.'
+  ];
   await expect(pillars.locator('li p')).toHaveText(descriptions);
-  await expect(pillars.locator('[aria-hidden="true"]')).toHaveCount(0);
-
-  const columns = await pillars
-    .getByRole('list')
-    .evaluate(
-      (list) => getComputedStyle(list).gridTemplateColumns.split(' ').length
+  const buttons = pillars.getByRole('button');
+  await expect(buttons.first()).toHaveAttribute('aria-expanded', 'true');
+  let aspectRatio: number | undefined;
+  for (const [index, button] of (await buttons.all()).entries()) {
+    const panel = pillars.locator(
+      `#${await button.getAttribute('aria-controls')}`
     );
-  expect(columns).toBe((page.viewportSize()?.width ?? 0) >= 768 ? 3 : 1);
+    await button.focus();
+    await expect(button).toHaveCSS('outline-style', 'solid');
+    await page.keyboard.press('Enter');
+    await expect(button).toBeFocused();
+    await expect(pillars.locator('button[aria-expanded="true"]')).toHaveCount(
+      1
+    );
+    await expect(button).toHaveAttribute('aria-expanded', 'true');
+    await expect(panel.getByText(descriptions[index])).toBeVisible();
+    const photo = panel.getByRole('img');
+    await expect(photo).toHaveAttribute('src', photos[index]);
+    await expect(panel.locator('figcaption')).toHaveText(captions[index]);
+    const box = (await photo.boundingBox())!;
+    const buttonBox = (await button.boundingBox())!;
+    if ((page.viewportSize()?.width ?? 0) >= 1024) {
+      expect(box.x).toBeGreaterThan(buttonBox.x + buttonBox.width);
+      if (aspectRatio !== undefined)
+        expect(box.width / box.height).toBeCloseTo(aspectRatio);
+      aspectRatio = box.width / box.height;
+    } else {
+      expect(box.y).toBeGreaterThan(buttonBox.y + buttonBox.height);
+    }
+  }
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  const reducedDuration = await pillars
+    .locator('.aceff-about__pillar-expand')
+    .first()
+    .evaluate((element) =>
+      Number.parseFloat(getComputedStyle(element).transitionDuration)
+    );
+  expect(reducedDuration).toBeLessThan(0.001);
+  await buttons.first().focus();
+  await page.keyboard.press('Space');
+  await expect(buttons.first()).toHaveAttribute('aria-expanded', 'true');
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth
@@ -62,10 +109,21 @@ test('apresenta os pilares em ordem e preserva os percursos de Sobre', async ({
     const staticPillars = staticPage.getByRole('region', {
       name: 'Pilares da Aceffut'
     });
-    await expect(staticPillars.getByRole('heading', { level: 3 })).toHaveText(
-      titles
-    );
-    await expect(staticPillars.locator('li p')).toHaveText(descriptions);
+    for (const [index, description] of descriptions.entries()) {
+      await expect(
+        staticPillars.getByRole('heading', {
+          level: 3,
+          name: titles[index],
+          exact: true
+        })
+      ).toBeVisible();
+      await expect(staticPillars.getByText(description)).toBeVisible();
+      await expect(staticPillars.getByRole('img').nth(index)).toHaveAttribute(
+        'src',
+        photos[index]
+      );
+      await expect(staticPillars.getByRole('img').nth(index)).toBeVisible();
+    }
   } finally {
     await noScript.close();
   }

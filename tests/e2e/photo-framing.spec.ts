@@ -151,60 +151,67 @@ test('preserva os rostos, a taça e as proporções institucionais em dez viewpo
       overflow: false
     });
 
-    const aboutPhotos = await aboutPage
-      .locator('#sobre img')
-      .evaluateAll(async (images) => {
-        // Normalized bounds marked on the About sources: faces and trophy,
-        // the assembled community, and the heads around the coach.
-        const aboutSubjects = [
-          [0.34, 0.27, 0.67, 0.62],
-          [0.04, 0.33, 0.95, 0.79],
-          [0.04, 0.035, 0.92, 0.33]
-        ];
-        return Promise.all(
-          images.map(async (item, index) => {
-            const photo = item as HTMLImageElement;
-            photo.loading = 'eager';
-            await photo.decode();
-            const box = photo.getBoundingClientRect();
-            const { objectFit, objectPosition } = getComputedStyle(photo);
-            const [x, y] = objectPosition
-              .split(' ')
-              .map((position) => Number.parseFloat(position) / 100);
-            const scale = Math.max(
-              box.width / photo.naturalWidth,
-              box.height / photo.naturalHeight
-            );
-            const width = photo.naturalWidth * scale;
-            const height = photo.naturalHeight * scale;
-            const offsetX = (box.width - width) * x;
-            const offsetY = (box.height - height) * y;
-            const [left, top, right, bottom] = aboutSubjects[index];
-            return {
-              objectFit,
-              ratio: box.width / box.height,
-              subjectsVisible:
-                offsetX + left * width >= -1 &&
-                offsetY + top * height >= -1 &&
-                offsetX + right * width <= box.width + 1 &&
-                offsetY + bottom * height <= box.height + 1
-            };
-          })
-        );
-      });
-    expect(aboutPhotos, `viewport ${width}`).toHaveLength(3);
+    const aboutSubjects = [
+      {
+        selector: '.aceff-about__founders-photo img',
+        bounds: [0.34, 0.27, 0.67, 0.62]
+      },
+      {
+        selector:
+          '#sobre-pilar-integracao-familiar-painel img:not([aria-hidden])',
+        bounds: [0.04, 0.33, 0.95, 0.79],
+        tab: 'Integração familiar'
+      },
+      {
+        selector:
+          '#sobre-pilar-formacao-integral-painel img:not([aria-hidden])',
+        bounds: [0.04, 0.035, 0.92, 0.33],
+        tab: 'Formação integral'
+      }
+    ];
+    for (const [index, { selector, bounds, tab }] of aboutSubjects.entries()) {
+      if (tab) await aboutPage.getByRole('button', { name: tab }).click();
+      const photo = aboutPage.locator(selector);
+      await expect(photo).toBeVisible();
+      const { objectFit, ratio, subjectsVisible } = await photo.evaluate(
+        async (image, [left, top, right, bottom]) => {
+          const element = image as HTMLImageElement;
+          element.loading = 'eager';
+          await element.decode();
+          const box = element.getBoundingClientRect();
+          const { objectFit, objectPosition } = getComputedStyle(element);
+          const [x, y] = objectPosition
+            .split(' ')
+            .map((position) => Number.parseFloat(position) / 100);
+          const scale = Math.max(
+            box.width / element.naturalWidth,
+            box.height / element.naturalHeight
+          );
+          const imageWidth = element.naturalWidth * scale;
+          const imageHeight = element.naturalHeight * scale;
+          const offsetX = (box.width - imageWidth) * x;
+          const offsetY = (box.height - imageHeight) * y;
+          return {
+            objectFit,
+            ratio: box.width / box.height,
+            subjectsVisible:
+              offsetX + left * imageWidth >= -1 &&
+              offsetY + top * imageHeight >= -1 &&
+              offsetX + right * imageWidth <= box.width + 1 &&
+              offsetY + bottom * imageHeight <= box.height + 1
+          };
+        },
+        bounds
+      );
+      expect(objectFit).toBe('cover');
+      expect(subjectsVisible, `foto ${index + 1} em ${width}px`).toBe(true);
+      if (index > 0) expect(ratio).toBeCloseTo(5 / 3, 2);
+    }
     expect(
       await aboutPage.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth
       )
     ).toBe(true);
-    for (const [index, photo] of aboutPhotos.entries()) {
-      expect(photo.objectFit).toBe('cover');
-      expect(photo.subjectsVisible, `foto ${index + 1} em ${width}px`).toBe(
-        true
-      );
-      if (index > 0) expect(photo.ratio).toBeCloseTo(5 / 3, 2);
-    }
     const training = formationPage.locator('.aceff-methodology__photo');
     const box = (await training.boundingBox())!;
     expect(box.width / box.height).toBeCloseTo(22 / 27, 2);

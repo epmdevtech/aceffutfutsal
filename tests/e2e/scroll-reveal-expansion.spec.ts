@@ -9,7 +9,7 @@ const routes = [
   ['/', '#home-editorial-title, #galeria-title, #home-sponsors-title'],
   [
     '/sobre',
-    '#historia [data-reveal], #pilares [data-reveal], .aceff-about__scenes img'
+    '#historia h2[data-reveal], #historia [data-reveal-item], #pilares [data-reveal]'
   ],
   ['/formacao', '.formation-intro'],
   ['/galeria', thumbnail],

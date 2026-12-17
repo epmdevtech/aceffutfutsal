@@ -1,0 +1,134 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "scrollWidth": 320,
+    "canonical": "https://aceffut.epmdevtech.com.br/sobre",
+    "title": "Sobre a Aceffut | Aceffut",
+    "founders": {
+      "x": 20,
+      "y": 406.765625,
+      "width": 264,
+      "height": 247.5
+    },
+    "timeline": {
+      "x": 26,
+      "y": 818.25,
+      "width": 2,
+      "height": 647.4375
+    },
+    "pillarPhoto": {
+      "x": 20,
+      "y": 1746.3125,
+      "width": 280,
+      "height": 168
+    },
+    "contrast": {
+      "heading": 10.47,
+      "body": 16.41,
+      "milestoneDate": 5.66,
+      "milestoneLink": 12,
+      "activePillar": 10.47
+    },
+    "pageErrors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "canonical": "https://aceffut.epmdevtech.com.br/sobre",
+    "title": "Sobre a Aceffut | Aceffut",
+    "founders": {
+      "x": 20,
+      "y": 381.96875,
+      "width": 334,
+      "height": 313.125
+    },
+    "timeline": {
+      "x": 26,
+      "y": 859.078125,
+      "width": 2,
+      "height": 598.640625
+    },
+    "pillarPhoto": {
+      "x": 20,
+      "y": 1738.34375,
+      "width": 350,
+      "height": 210
+    },
+    "contrast": {
+      "heading": 10.47,
+      "body": 16.41,
+      "milestoneDate": 5.66,
+      "milestoneLink": 12,
+      "activePillar": 10.47
+    },
+    "pageErrors": []
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "scrollWidth": 768,
+    "canonical": "https://aceffut.epmdevtech.com.br/sobre",
+    "title": "Sobre a Aceffut | Aceffut",
+    "founders": {
+      "x": 24,
+      "y": 379.65625,
+      "width": 704,
+      "height": 660
+    },
+    "timeline": {
+      "x": 30,
+      "y": 1208.109375,
+      "width": 2,
+      "height": 450.65625
+    },
+    "pillarPhoto": {
+      "x": 24,
+      "y": 1894.265625,
+      "width": 720,
+      "height": 432
+    },
+    "contrast": {
+      "heading": 10.47,
+      "body": 16.41,
+      "milestoneDate": 5.66,
+      "milestoneLink": 12,
+      "activePillar": 10.47
+    },
+    "pageErrors": []
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "scrollWidth": 1440,
+    "canonical": "https://aceffut.epmdevtech.com.br/sobre",
+    "title": "Sobre a Aceffut | Aceffut",
+    "founders": {
+      "x": 750.234375,
+      "y": 167.1875,
+      "width": 566.015625,
+      "height": 522.46875
+    },
+    "timeline": {
+      "x": 107,
+      "y": 1024.953125,
+      "width": 1233,
+      "height": 2
+    },
+    "pillarPhoto": {
+      "x": 691.25,
+      "y": 1368.359375,
+      "width": 648.75,
+      "height": 389.25
+    },
+    "contrast": {
+      "heading": 10.47,
+      "body": 16.41,
+      "milestoneDate": 5.66,
+      "milestoneLink": 12,
+      "activePillar": 10.47
+    },
+    "pageErrors": []
+  }
+]

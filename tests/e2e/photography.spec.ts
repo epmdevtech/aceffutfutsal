@@ -98,7 +98,10 @@ test('aplica o recorte às fotos elegíveis e mantém as exceções', async ({
 }) => {
   const photosByRoute = [
     ['/', 'img[data-reveal="image-mask"], #galeria .photo-frame img'],
-    ['/sobre', '.aceff-about__founders-photo img, .aceff-about__scenes img'],
+    [
+      '/sobre',
+      '.aceff-about__founders-photo img, .aceff-about__pillar-photo img'
+    ],
     ['/formacao', '.aceff-methodology__photo, .formation-panel__image img'],
     ['/noticias', '.news-cover:not([data-crest]) img'],
     [

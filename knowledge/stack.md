@@ -56,7 +56,7 @@ pnpm preview
 
 Para medir LCP, sirva o resultado de `pnpm build` com `pnpm preview` e execute o Lighthouse sobre esse ambiente. Use os perfis móvel e desktop separadamente e registre o tempo de bloqueio quando o LCP variar entre execuções. [Linha de base da REV-001](../reviews/REV-001-site-institucional.md)
 
-Em `#sobre`, `srcSet` usa as miniaturas auditadas e os WebP institucionais. `sizes` acompanha a largura das colunas. Os recortes locais usam `object-fit: cover`, com ponto focal próprio para o retrato e alinhamento superior para o treino. O teste fotográfico projeta no quadro as regiões dos rostos, do grupo e do troféu. [TASK-013](../tasks/TASK-013-sobre-aceff.md)
+Em `#sobre`, `srcSet` usa as miniaturas auditadas e os WebP originais. `sizes` acompanha as colunas. O `PhotoFrame` faz o recorte com `object-fit: cover`; a moldura deslocada fica na camada externa para evitar que seja recortada. O teste fotográfico projeta no quadro as regiões dos rostos, do grupo e do troféu. [TASK-057](../tasks/TASK-057-redesign-sobre.md)
 
 Quando o envio substitui o formulário por uma confirmação, o foco vai para o título de confirmação. O reinício retorna ao primeiro campo. O título visível da foto no lightbox funciona como região de anúncio nas mudanças por teclado. [Verificação com Orca na REV-001](../reviews/REV-001-site-institucional.md)
 
@@ -119,9 +119,9 @@ O botão fixo de retorno ao topo pode cruzar texto do rodapé durante a rolagem,
 
 Na galeria completa, o derivado opcional de 432 px atende a coluna única em viewports móveis intermediários. Para medir deslocamento, confira a caixa do item `li` do Masonry. A caixa visual da imagem inclui a transformação durante o hover e o Tilt. [Auditoria e manutenção](../docs/audits/photography/README.md#manutenção)
 
-Em `/sobre#historia`, Vite e SSG usam o seletor de `src/data/history.ts`. A seção aparece com pelo menos dois registros elegíveis. Os três marcos receberam aceite editorial e estão em `published`, visíveis no build público e na prévia. A prévia indica revisão quando inclui um registro em `review`. [SPEC-020](../specs/SPEC-020-historia-institucional.md)
+Em `/sobre#historia`, Vite e SSG usam o seletor de `src/data/history.ts`. A seção aparece com pelo menos dois registros elegíveis. Os três marcos estão em `published`, visíveis no build público e na prévia. O trilho muda de vertical para horizontal a 1024 px e usa o Scroll Reveal compartilhado. A prévia indica revisão quando inclui um registro em `review`. [SPEC-052](../specs/SPEC-052-redesign-sobre.md)
 
-Em `/sobre#pilares`, o título da seção é H2 e os três pilares são H3. O React e o SSG leem o mesmo conteúdo em `AboutSection.tsx`. O grid passa de uma para três colunas a 768 px. [SPEC-021](../specs/SPEC-021-pilares-institucionais.md)
+Em `/sobre#pilares`, o título da seção é H2 e os três controles do accordion ficam em H3. O HTML sem JavaScript expõe os três textos e figuras em sequência. Com JavaScript, a foto acompanha a seleção dentro do painel em telas estreitas e à direita a partir de 1024 px. A caixa fotográfica mantém 5:3 ao trocar os itens. [SPEC-052](../specs/SPEC-052-redesign-sobre.md)
 
 Em `/sobre#indicadores`, Vite e SSG usam o seletor de `src/data/indicators.ts`. A prévia `prototype` mostra os dois registros em `review` com aviso editorial. O build público só incorpora registros `published` e omite a seção sem registros elegíveis. Cada item apresenta valor, período, escopo e fonte. [SPEC-022](../specs/SPEC-022-indicadores-institucionais.md)
 

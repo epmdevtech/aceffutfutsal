@@ -149,6 +149,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md) | Grade editorial de Notícias da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-16 |
 | [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) | Linha do tempo editorial de Notícias | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
 | [SPEC-051](specs/SPEC-051-sistema-fotografico.md) | Sistema fotográfico global e evolução do Masonry | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
+| [SPEC-052](specs/SPEC-052-redesign-sobre.md) | Redesign de Sobre a Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -226,6 +227,7 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [TASK-054](tasks/TASK-054-linha-do-tempo-noticias.md) | SPEC-050 | Integrar e verificar a linha do tempo de Notícias | `done` |
 | [TASK-055](tasks/TASK-055-piloto-fotografico.md) | SPEC-051 | Pilotar o sistema fotográfico na galeria | `done` |
 | [TASK-056](tasks/TASK-056-aplicacao-fotografica-global.md) | SPEC-051 | Aplicar o sistema fotográfico às rotas elegíveis | `done` |
+| [TASK-057](tasks/TASK-057-redesign-sobre.md) | SPEC-052 | Implementar o redesign de Sobre | `done` |
 
 ### 5.3 ADRs
 
@@ -292,6 +294,7 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [REV-050](reviews/REV-050-grade-editorial-noticias.md) | TASK-053 / SPEC-049 | design + código + QA | Candidato local verificado. Aceite G5 pendente |
 | [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) | TASK-054 / SPEC-050 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
 | [REV-052](reviews/REV-052-sistema-fotografico.md) | TASK-055, TASK-056 / SPEC-051 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
+| [REV-053](reviews/REV-053-redesign-sobre.md) | TASK-057 / SPEC-052 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
 
 ---
 
@@ -326,7 +329,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Ambiente | URL | Status |
 | --- | --- | --- |
 | Local | `http://localhost:5219` | Porta estrita para Vite ou Docker. Domínio Caddy registrado |
-| Prévia de revisão | `http://localhost:5219` | Build público local com o rodapé editorial e a linha do tempo de Notícias no contêiner `aceffutfutsal-preview-1`. [REV-049](reviews/REV-049-rodape-editorial.md#prévia-no-localhost) · [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) |
+| Prévia de revisão | `http://localhost:5219` | Build público local no contêiner `aceffutfutsal-preview-1`, com o redesign de Sobre aprovado no G5. [REV-053](reviews/REV-053-redesign-sobre.md) |
 | Staging | a definir | — |
 | Domínio canônico observado | `https://aceffut.epmdevtech.com.br` | DNS aponta para a Vercel. A Home serviu os assets da versão 1.1.0 na verificação de 15/12/2026. [Verificação](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
 | Worker público | `https://aceffutfutsal.elessandrodev.workers.dev` | Release 1.1.0 de `44276c8`, versão `f084d359` a 100% do tráfego. [Verificação](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
@@ -499,6 +502,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G2 do sistema fotográfico. A SPEC-051 foi submetida ao G3 com etapas de piloto e aplicação global. | [DESIGN-047](specs/DESIGN-047-sistema-fotografico.md#aprovação-g2) · [SPEC-051](specs/SPEC-051-sistema-fotografico.md#submissão-ao-g3) |
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou a SPEC-051 no G3. O piloto da galeria e a aplicação global passaram pela verificação técnica e foram encaminhados ao G5. | [REV-052](reviews/REV-052-sistema-fotografico.md) |
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 do sistema fotográfico. TASK-055 e TASK-056 concluídas e SPEC-051 verificada. | [REV-052](reviews/REV-052-sistema-fotografico.md#aceite-g5) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou os gates do redesign de Sobre, incluindo o G5 após o QA local. TASK-057 concluída. | [SPEC-052](specs/SPEC-052-redesign-sobre.md) · [REV-053](reviews/REV-053-redesign-sobre.md#aceite-g5) |
 
 ---
 

@@ -31,10 +31,30 @@ test('exibe os três marcos publicados, em ordem e com fontes acessíveis', asyn
 
   const links = timeline.getByRole('link');
   await expect(links).toHaveCount(3);
+  const destinations = [
+    'https://sapl.toledo.pr.leg.br/media/sapl/public/materialegislativa/2021/14171/pl_112_-_utilidade_publica.pdf#page=2',
+    'https://storage2.assembleia.pr.leg.br/file/public-media/ordem_dia/c7qStACO7e1ZgESXQjRrUaxZR0EgBJQbxIHSrBr9.pdf#page=37',
+    'https://storage2.assembleia.pr.leg.br/file/public-media/transparencia/atividades_parlamentares/2022/Sino%CC%81pse%20-%202022.pdf#page=25'
+  ];
+  const desktop = (page.viewportSize()?.width ?? 0) >= 1024;
+  const line = (await timeline
+    .locator('svg.aceff-about__history-line')
+    .boundingBox())!;
+  const boxes = await Promise.all(
+    (await links.all()).map((link) => link.boundingBox())
+  );
+  expect(desktop ? line.width : line.height).toBeGreaterThan(200);
+  expect(desktop ? line.height : line.width).toBeLessThanOrEqual(2);
+  if (desktop) {
+    expect(
+      Math.max(...boxes.map((box) => box!.y)) -
+        Math.min(...boxes.map((box) => box!.y))
+    ).toBeLessThan(1);
+  }
   await links.first().focus();
-  for (const link of await links.all()) {
+  for (const [index, link] of (await links.all()).entries()) {
     await expect(link).toBeFocused();
-    await expect(link).toHaveAttribute('href', /^https:\/\//);
+    await expect(link).toHaveAttribute('href', destinations[index]);
     await expect(link).toHaveCSS('outline-style', 'solid');
     await page.keyboard.press('Tab');
   }
