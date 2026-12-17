@@ -47,3 +47,7 @@ export function photoDimensions(src: string) {
   );
   return photo ? { width: photo.width, height: photo.height } : {};
 }
+
+export function isBrandImage(src: string) {
+  return /^\/images\/(brand|sponsors)\//.test(src);
+}

@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
 import { fireEvent, render, screen } from '@testing-library/react';
 import {
   GalleryInventorySchema,
@@ -25,6 +26,36 @@ const item = {
 } satisfies GalleryItem;
 
 describe('Galeria editorial', () => {
+  it.each([1, 6, 12, 30, 50])(
+    'pré-renderiza %s fotos de teste na ordem do catálogo',
+    (count) => {
+      const full = Array.from({ length: count }, (_, index) => ({
+        ...item,
+        id: `foto-teste-${index}`,
+        height: [530, 610, 780][index % 3],
+        src: `/images/matches/teste-${index}.webp`
+      }));
+      const html = renderToStaticMarkup(
+        createElement(GallerySection, {
+          complete: true,
+          gallery: { full, home: [] }
+        })
+      );
+      const document = new DOMParser().parseFromString(html, 'text/html');
+      const list = document.querySelector<HTMLElement>('.gallery-masonry')!;
+      expect(list.style.getPropertyValue('--masonry-columns-4')).toBe(
+        String(Math.min(4, count))
+      );
+      const links = [...list.querySelectorAll<HTMLAnchorElement>('a')];
+      expect(links.map((link) => link.getAttribute('href'))).toEqual(
+        full.map(({ src }) => src)
+      );
+      expect(
+        links.every((link) => link.querySelector('img[sizes][width][height]'))
+      ).toBe(true);
+    }
+  );
+
   it('valida o inventário e os arquivos usados no build', () => {
     expect(GalleryInventorySchema.parse(galleryItems)).toEqual(galleryItems);
     expect(() => validateGallery()).not.toThrow();
@@ -97,12 +128,12 @@ describe('Galeria editorial', () => {
       'Nenhuma foto nesta categoria'
     );
     expect(
-      screen.queryByRole('button', { name: /^Ver imagem ampliada:/ })
+      screen.queryByRole('link', { name: /^Ver imagem ampliada:/ })
     ).not.toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: 'Todos' }));
     expect(
-      screen.getByRole('button', { name: `Ver imagem ampliada: ${item.alt}` })
+      screen.getByRole('link', { name: `Ver imagem ampliada: ${item.alt}` })
     ).toBeInTheDocument();
   });
 });

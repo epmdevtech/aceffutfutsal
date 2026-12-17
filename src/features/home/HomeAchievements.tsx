@@ -1,3 +1,4 @@
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import { achievementsArchiveLink } from '../../app/editorial-links';
 import type { GalleryPhoto } from '../../content/schemas/gallery';
 import type { AchievementsPresentation } from '../../data/achievements';
@@ -72,18 +73,20 @@ export function HomeAchievements({
         </div>
         {photo && (
           <figure>
-            <img
-              src={photo.src}
-              srcSet={`${photo.thumbnailSmall} 320w, ${photo.thumbnail} ${photo.thumbnailWidth}w, ${photo.src} ${photo.width}w`}
-              sizes="(min-width: 1288px) 600px, (min-width: 768px) 50vw, calc(100vw - 3rem)"
-              alt={photo.alt}
-              width={photo.width}
-              height={photo.height}
-              loading="lazy"
-              decoding="async"
-              className="block aspect-[4/3] w-full object-cover"
-              style={{ objectPosition: `${photoX}% ${photoY}%` }}
-            />
+            <PhotoFrame>
+              <img
+                src={photo.src}
+                srcSet={`${photo.thumbnailSmall} 320w, ${photo.thumbnail} ${photo.thumbnailWidth}w, ${photo.src} ${photo.width}w`}
+                sizes="(min-width: 1288px) 600px, (min-width: 768px) 50vw, calc(100vw - 3rem)"
+                alt={photo.alt}
+                width={photo.width}
+                height={photo.height}
+                loading="lazy"
+                decoding="async"
+                className="block aspect-[4/3] w-full object-cover"
+                style={{ objectPosition: `${photoX}% ${photoY}%` }}
+              />
+            </PhotoFrame>
             <figcaption className="mt-2 text-sm text-muted">
               Foto do acervo da Aceffut.
             </figcaption>

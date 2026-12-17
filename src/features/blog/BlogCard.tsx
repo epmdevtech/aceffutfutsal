@@ -1,7 +1,8 @@
 import React from 'react';
 import { formatDate } from '@/lib/utils';
 import type { Post } from '@/content/schemas/post';
-import { photoDimensions } from '../../data/photo-frames';
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
+import { isBrandImage, photoDimensions } from '../../data/photo-frames';
 import { EditorialReviewNotice } from './EditorialLinks';
 
 interface BlogCardProps {
@@ -26,6 +27,16 @@ export const BlogCard: React.FC<BlogCardProps> = ({
       width: `min(${cover.width}px, ${(25 * cover.width) / cover.height}rem)`,
       aspectRatio: `${cover.width} / ${cover.height}`
     };
+  const image = (
+    <img
+      src={frontmatter.cover}
+      alt={frontmatter.coverAlt}
+      {...cover}
+      style={coverSize || undefined}
+      className={`block h-auto w-auto max-w-full self-start ${featured ? 'max-h-[25rem]' : 'max-h-64'}`}
+      loading="lazy"
+    />
+  );
 
   return (
     <article
@@ -35,14 +46,11 @@ export const BlogCard: React.FC<BlogCardProps> = ({
           : ''
       }`}
     >
-      <img
-        src={frontmatter.cover}
-        alt={frontmatter.coverAlt}
-        {...cover}
-        style={coverSize || undefined}
-        className={`block h-auto w-auto max-w-full self-start ${featured ? 'max-h-[25rem]' : 'max-h-64'}`}
-        loading="lazy"
-      />
+      {isBrandImage(frontmatter.cover) ? (
+        image
+      ) : (
+        <PhotoFrame className="w-fit max-w-full self-start">{image}</PhotoFrame>
+      )}
 
       <div className="flex flex-1 flex-col justify-between">
         <div>

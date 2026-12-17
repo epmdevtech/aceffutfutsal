@@ -225,7 +225,7 @@ test('carrega as fotos responsivas, amplia com teclado e mostra as marcas confir
       .toBeGreaterThan(0);
   }
   const firstPhoto = gallery
-    .getByRole('button', { name: /^Ver imagem ampliada/ })
+    .getByRole('link', { name: /^Ver imagem ampliada/ })
     .first();
   await firstPhoto.focus();
   await expect(firstPhoto).toHaveCSS('outline-style', 'solid');

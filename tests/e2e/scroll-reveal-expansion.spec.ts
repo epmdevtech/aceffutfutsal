@@ -4,7 +4,7 @@ const mobile = 'Mobile Modern (390px)';
 const desktop = 'Desktop Standard (1366px)';
 const state = 'data-reveal-state';
 const article = '/noticias/metodologia-iniciacao-ao-rendimento';
-const thumbnail = '#galeria img[data-reveal="scale"]';
+const thumbnail = '#galeria a[data-reveal-item]';
 const routes = [
   ['/', '#home-editorial-title, #galeria-title, #home-sponsors-title'],
   [
@@ -80,8 +80,7 @@ for (const [path, selector] of routes) {
       });
     });
     expect(animation).toMatch(/^aceff-reveal-(up|in|scale)$/);
-    if (path === '/galeria')
-      expect(animation).toBe(wide ? 'aceff-reveal-scale' : 'aceff-reveal-in');
+    if (path === '/galeria') expect(animation).toBe('aceff-reveal-up');
     expect(finalOpacity).toBe('1');
     expect(errors).toEqual([]);
   });
@@ -180,7 +179,7 @@ test('conclui a miniatura no foco e limita entradas concorrentes da galeria', as
   const images = page.locator(thumbnail);
   await expect(images.first()).toHaveAttribute(state, 'prepared');
   const focusState = await images.first().evaluate((image) => {
-    image.closest('button')?.focus({ preventScroll: true });
+    (image as HTMLElement).focus({ preventScroll: true });
     return image.getAttribute('data-reveal-state');
   });
   expect(focusState).toBeNull();
@@ -208,9 +207,7 @@ test('conclui a miniatura no foco e limita entradas concorrentes da galeria', as
   await expect(images.first()).toHaveCSS('opacity', '1');
   await expect(page.locator(`#galeria [${state}]`)).toHaveCount(0);
 
-  const photo = page
-    .getByRole('button', { name: /Ver imagem ampliada/ })
-    .first();
+  const photo = page.getByRole('link', { name: /Ver imagem ampliada/ }).first();
   await photo.focus();
   await page.keyboard.press('Enter');
   await expect(page.getByRole('dialog')).toBeVisible();
@@ -418,7 +415,7 @@ for (const failure of ['ausente', 'construtor', 'inscrição'] as const) {
           .getByRole('button', { name: 'Todos', exact: true })
           .click();
         const firstPhoto = page
-          .getByRole('button', { name: /Ver imagem ampliada/ })
+          .getByRole('link', { name: /Ver imagem ampliada/ })
           .first();
         await firstPhoto.click();
         await expect(page.getByRole('dialog')).toBeVisible();

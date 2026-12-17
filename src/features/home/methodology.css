@@ -88,6 +88,10 @@
   line-height: 1.65;
 }
 
+.aceff-methodology__frame {
+  margin-bottom: 1.5rem;
+}
+
 .aceff-methodology__photo {
   display: block;
   width: 100%;
@@ -95,7 +99,6 @@
   aspect-ratio: 22 / 27;
   object-fit: cover;
   object-position: 49% center;
-  margin-bottom: 1.5rem;
   background: var(--site-ink);
 }
 
@@ -167,7 +170,7 @@
     gap: 2rem;
   }
 
-  .aceff-methodology__photo {
+  .aceff-methodology__frame {
     max-width: 27.5rem;
   }
 }

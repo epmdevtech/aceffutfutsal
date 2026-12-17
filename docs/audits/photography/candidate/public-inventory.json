@@ -1,0 +1,6682 @@
+[
+  {
+    "route": "/",
+    "width": 390,
+    "status": 200,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "hero",
+        "src": "/images/hero/hero-champion.webp",
+        "currentSrc": "/images/hero/hero-champion-640.webp",
+        "intrinsic": [
+          390,
+          260
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          362,
+          241
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "high",
+        "responsive": true,
+        "className": "hero__image",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "polygon(8% 0px, 100% 0px, 100% 91%, 93% 100%, 0px 100%, 0px 12%)",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "hero__media",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "3 / 2",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "hero__composition",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/familia-aceffut.webp",
+        "currentSrc": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "intrinsic": [
+          342,
+          228
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          342,
+          228
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "image-mask",
+        "responsive": true,
+        "className": "block h-auto w-full",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block md:order-first",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "mx-auto grid w-[calc(100%-3rem)] max-w-[77.5rem] gap-6 py-12 md:grid-cols-2 md:items-center md:gap-8 md:py-16 lg:gap-12",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/treinador-orientacao.webp",
+        "currentSrc": "/images/thumbnails/treinador-orientacao-320.webp",
+        "intrinsic": [
+          130,
+          162
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          130,
+          163
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": true,
+        "className": "block h-auto max-h-64 w-auto max-w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block w-fit max-w-full sm:row-span-2",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "grid items-center gap-4 min-[22.5rem]:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:grid-cols-[minmax(0,12rem)_minmax(0,1fr)] sm:gap-x-7 sm:gap-y-2",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "currentSrc": "/images/thumbnails/conquista-trofeu-432.webp",
+        "intrinsic": [
+          342,
+          228
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          342,
+          228
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "66% 42%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-conducao-bola-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "intrinsic": [
+          179,
+          179
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          167,
+          143
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 42%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/volta-olimpica-thumb.webp",
+        "currentSrc": "/images/thumbnails/volta-olimpica-320.webp",
+        "intrinsic": [
+          179,
+          119
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          167,
+          143
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "54% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "currentSrc": "/images/thumbnails/comemoracao-gol-432.webp",
+        "intrinsic": [
+          342,
+          342
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          342,
+          257
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "55% 12%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "currentSrc": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "intrinsic": [
+          179,
+          224
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          167,
+          111
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 65%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "intrinsic": [
+          179,
+          179
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          167,
+          111
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 35%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/sponsors/vertys.png",
+        "currentSrc": "/images/sponsors/vertys.png",
+        "intrinsic": [
+          169,
+          40
+        ],
+        "dimensions": [
+          "169",
+          "40"
+        ],
+        "box": [
+          136,
+          32
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 169 / 40",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 ",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/sponsors/primato.png",
+        "currentSrc": "/images/sponsors/primato.png",
+        "intrinsic": [
+          1374,
+          804
+        ],
+        "dimensions": [
+          "1374",
+          "804"
+        ],
+        "box": [
+          109,
+          64
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1374 / 804",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 ",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/sponsors/omegasat.png",
+        "currentSrc": "/images/sponsors/omegasat.png",
+        "intrinsic": [
+          311,
+          46
+        ],
+        "dimensions": [
+          "311",
+          "46"
+        ],
+        "box": [
+          136,
+          20
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 311 / 46",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 ",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/apoiadores",
+    "width": 390,
+    "status": 200,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "patrocinadores",
+        "src": "/images/sponsors/vertys.png",
+        "currentSrc": "/images/sponsors/vertys.png",
+        "intrinsic": [
+          169,
+          40
+        ],
+        "dimensions": [
+          "169",
+          "40"
+        ],
+        "box": [
+          132,
+          31
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 169 / 40",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 lg:w-1/4 xl:w-1/5",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "patrocinadores",
+        "src": "/images/sponsors/primato.png",
+        "currentSrc": "/images/sponsors/primato.png",
+        "intrinsic": [
+          1374,
+          804
+        ],
+        "dimensions": [
+          "1374",
+          "804"
+        ],
+        "box": [
+          109,
+          64
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1374 / 804",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 lg:w-1/4 xl:w-1/5",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "patrocinadores",
+        "src": "/images/sponsors/omegasat.png",
+        "currentSrc": "/images/sponsors/omegasat.png",
+        "intrinsic": [
+          311,
+          46
+        ],
+        "dimensions": [
+          "311",
+          "46"
+        ],
+        "box": [
+          132,
+          20
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 311 / 46",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 lg:w-1/4 xl:w-1/5",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "patrocinadores",
+        "src": "/images/brand/logo.webp",
+        "currentSrc": "/images/brand/logo.webp",
+        "intrinsic": [
+          150,
+          150
+        ],
+        "dimensions": [
+          "150",
+          "150"
+        ],
+        "box": [
+          56,
+          56
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": false,
+        "className": "h-14 w-14 rounded-full sm:h-[4.5rem] sm:w-[4.5rem] lg:h-20 lg:w-20",
+        "style": {
+          "borderRadius": "3.35544e+07px",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 150 / 150",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 bg-surface px-4 sm:px-6",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "relative rounded-2xl border border-line px-3 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16 lg:px-12",
+            "style": {
+              "borderRadius": "16px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/formacao",
+    "width": 390,
+    "status": 200,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/treino-quadra.webp",
+        "currentSrc": "/images/thumbnails/treino-quadra-thumb.webp",
+        "intrinsic": [
+          342,
+          342
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          342,
+          420
+        ],
+        "loading": "lazy",
+        "decoding": null,
+        "priority": "auto",
+        "responsive": true,
+        "className": "aceff-methodology__photo",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "49% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "22 / 27",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block aceff-methodology__frame",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "aceff-methodology__training",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "formacao",
+        "src": "/images/thumbnails/treino-quadra-thumb.webp",
+        "currentSrc": "/images/thumbnails/treino-quadra-thumb.webp",
+        "intrinsic": [
+          357,
+          357
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          358,
+          307
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "54% 8%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "formation-panel__image photo-frame",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "7 / 6",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "formation-panel",
+            "style": {
+              "borderRadius": "12px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/galeria",
+    "width": 390,
+    "status": 200,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-conducao-bola-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-conducao-bola-432.webp",
+        "intrinsic": [
+          358,
+          358
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          358,
+          358
+        ],
+        "loading": "eager",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1920 / 1920",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-destaque-1-432.webp",
+        "intrinsic": [
+          358,
+          358
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          358,
+          358
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1920 / 1920",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-destaque-2-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-destaque-2-432.webp",
+        "intrinsic": [
+          358,
+          358
+        ],
+        "dimensions": [
+          "960",
+          "960"
+        ],
+        "box": [
+          358,
+          358
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 960 / 960",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "960 / 960",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/hero-champion-thumb.webp",
+        "currentSrc": "/images/thumbnails/hero-champion-432.webp",
+        "intrinsic": [
+          358,
+          238
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          358,
+          239
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1170 / 780",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "currentSrc": "/images/thumbnails/conquista-trofeu-432.webp",
+        "intrinsic": [
+          358,
+          238
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          358,
+          239
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1170 / 780",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "currentSrc": "/images/thumbnails/comemoracao-gol-432.webp",
+        "intrinsic": [
+          358,
+          358
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          358,
+          358
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1920 / 1920",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "currentSrc": "/images/thumbnails/familia-aceffut-432.webp",
+        "intrinsic": [
+          358,
+          238
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          358,
+          239
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1170 / 780",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "currentSrc": "/images/thumbnails/formacao-time-quadra-432.webp",
+        "intrinsic": [
+          358,
+          447
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          358,
+          448
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1080 / 1350",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/idealizadores-thumb.webp",
+        "currentSrc": "/images/thumbnails/idealizadores-432.webp",
+        "intrinsic": [
+          358,
+          451
+        ],
+        "dimensions": [
+          "1080",
+          "1363"
+        ],
+        "box": [
+          358,
+          452
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1363",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1080 / 1363",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/treino-quadra-thumb.webp",
+        "currentSrc": "/images/thumbnails/treino-quadra-432.webp",
+        "intrinsic": [
+          358,
+          358
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          358,
+          358
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1920 / 1920",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "currentSrc": "/images/thumbnails/treinador-orientacao-432.webp",
+        "intrinsic": [
+          358,
+          447
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          358,
+          448
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1080 / 1350",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/volta-olimpica-thumb.webp",
+        "currentSrc": "/images/thumbnails/volta-olimpica-432.webp",
+        "intrinsic": [
+          358,
+          238
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          358,
+          239
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1170 / 780",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/matriculas",
+    "width": 390,
+    "status": 200,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/noticias",
+    "width": 390,
+    "status": 200,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/treinador-orientacao.webp",
+        "currentSrc": "/images/thumbnails/treinador-orientacao-320.webp",
+        "intrinsic": [
+          314,
+          392
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          314,
+          177
+        ],
+        "loading": "eager",
+        "decoding": "async",
+        "priority": "high",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 46%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "news-cover photo-frame",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "16 / 9",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "news-card photo-action",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+    "width": 390,
+    "status": 200,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/treinador-orientacao.webp",
+        "currentSrc": "/images/institutional/treinador-orientacao.webp",
+        "intrinsic": [
+          1080,
+          1350
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          358,
+          448
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "block h-auto max-h-[min(70svh,40rem)] w-auto max-w-full",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block w-fit max-w-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "my-8",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/sobre",
+    "width": 390,
+    "status": 200,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "sobre",
+        "src": "/images/institutional/idealizadores.webp",
+        "currentSrc": "/images/thumbnails/idealizadores-thumb.webp",
+        "intrinsic": [
+          350,
+          442
+        ],
+        "dimensions": [
+          "1080",
+          "1363"
+        ],
+        "box": [
+          350,
+          328
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 36%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1363",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "aceff-about__founders-photo photo-frame",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "16 / 15",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "aceff-about__founders",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "sobre",
+        "src": "/images/institutional/familia-aceffut.webp",
+        "currentSrc": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "intrinsic": [
+          350,
+          233
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          350,
+          210
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "5 / 3",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "aceff-about__scene--community",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "sobre",
+        "src": "/images/institutional/treino-quadra.webp",
+        "currentSrc": "/images/thumbnails/treino-quadra-thumb.webp",
+        "intrinsic": [
+          350,
+          350
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          350,
+          210
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 0%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "5 / 3",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "aceff-about__scene--training",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/auditoria-rota-inexistente",
+    "width": 390,
+    "status": 404,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          40,
+          40
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "status": 200,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "hero",
+        "src": "/images/hero/hero-champion.webp",
+        "currentSrc": "/images/hero/hero-champion.webp",
+        "intrinsic": [
+          835,
+          556
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          840,
+          506
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "high",
+        "responsive": true,
+        "className": "hero__image",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 55%",
+          "overflow": "clip",
+          "clipPath": "polygon(21.47% 0px, 100% 0px, 100% 100%, 1.75% 100%, 9.12% 80%, 9.12% 19.28%)",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "hero__media",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "hero__composition",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/familia-aceffut.webp",
+        "currentSrc": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "intrinsic": [
+          600,
+          400
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          596,
+          397
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "image-mask",
+        "responsive": true,
+        "className": "block h-auto w-full",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block md:order-first",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "mx-auto grid w-[calc(100%-3rem)] max-w-[77.5rem] gap-6 py-12 md:grid-cols-2 md:items-center md:gap-8 md:py-16 lg:gap-12",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/treinador-orientacao.webp",
+        "currentSrc": "/images/thumbnails/treinador-orientacao-320.webp",
+        "intrinsic": [
+          192,
+          240
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          192,
+          240
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": true,
+        "className": "block h-auto max-h-64 w-auto max-w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block w-fit max-w-full sm:row-span-2",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "grid items-center gap-4 min-[22.5rem]:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:grid-cols-[minmax(0,12rem)_minmax(0,1fr)] sm:gap-x-7 sm:gap-y-2",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "currentSrc": "/images/championships/conquista-trofeu.webp",
+        "intrinsic": [
+          771,
+          514
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          771,
+          508
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "66% 42%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-conducao-bola-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "intrinsic": [
+          223,
+          223
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          223,
+          191
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 42%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/volta-olimpica-thumb.webp",
+        "currentSrc": "/images/thumbnails/volta-olimpica-320.webp",
+        "intrinsic": [
+          223,
+          148
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          223,
+          191
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "54% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "currentSrc": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "intrinsic": [
+          458,
+          458
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          458,
+          305
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "55% 12%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "currentSrc": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "intrinsic": [
+          602,
+          752
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          614,
+          409
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 65%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "intrinsic": [
+          602,
+          602
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          614,
+          409
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "scale",
+        "responsive": true,
+        "className": "block h-full w-full object-cover",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 35%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame h-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in absolute inset-0 h-full",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/sponsors/vertys.png",
+        "currentSrc": "/images/sponsors/vertys.png",
+        "intrinsic": [
+          169,
+          40
+        ],
+        "dimensions": [
+          "169",
+          "40"
+        ],
+        "box": [
+          141,
+          33
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 169 / 40",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 ",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/sponsors/primato.png",
+        "currentSrc": "/images/sponsors/primato.png",
+        "intrinsic": [
+          1374,
+          804
+        ],
+        "dimensions": [
+          "1374",
+          "804"
+        ],
+        "box": [
+          137,
+          80
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1374 / 804",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 ",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/sponsors/omegasat.png",
+        "currentSrc": "/images/sponsors/omegasat.png",
+        "intrinsic": [
+          311,
+          46
+        ],
+        "dimensions": [
+          "311",
+          "46"
+        ],
+        "box": [
+          141,
+          21
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 311 / 46",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 ",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/apoiadores",
+    "width": 1440,
+    "status": 200,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "patrocinadores",
+        "src": "/images/sponsors/vertys.png",
+        "currentSrc": "/images/sponsors/vertys.png",
+        "intrinsic": [
+          169,
+          40
+        ],
+        "dimensions": [
+          "169",
+          "40"
+        ],
+        "box": [
+          141,
+          33
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 169 / 40",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 lg:w-1/4 xl:w-1/5",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "patrocinadores",
+        "src": "/images/sponsors/primato.png",
+        "currentSrc": "/images/sponsors/primato.png",
+        "intrinsic": [
+          1374,
+          804
+        ],
+        "dimensions": [
+          "1374",
+          "804"
+        ],
+        "box": [
+          137,
+          80
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1374 / 804",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 lg:w-1/4 xl:w-1/5",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "patrocinadores",
+        "src": "/images/sponsors/omegasat.png",
+        "currentSrc": "/images/sponsors/omegasat.png",
+        "intrinsic": [
+          311,
+          46
+        ],
+        "dimensions": [
+          "311",
+          "46"
+        ],
+        "box": [
+          141,
+          21
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": false,
+        "className": "h-auto max-h-16 w-auto max-w-full object-contain sm:max-h-[4.5rem] xl:max-h-20",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 311 / 46",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "flex min-h-16 w-full max-w-40 items-center justify-center xl:min-h-20",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "flex w-1/2 items-center justify-center px-2 sm:px-3 md:w-1/3 xl:px-5 lg:w-1/4 xl:w-1/5",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "patrocinadores",
+        "src": "/images/brand/logo.webp",
+        "currentSrc": "/images/brand/logo.webp",
+        "intrinsic": [
+          150,
+          150
+        ],
+        "dimensions": [
+          "150",
+          "150"
+        ],
+        "box": [
+          80,
+          80
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": false,
+        "className": "h-14 w-14 rounded-full sm:h-[4.5rem] sm:w-[4.5rem] lg:h-20 lg:w-20",
+        "style": {
+          "borderRadius": "3.35544e+07px",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 150 / 150",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 bg-surface px-4 sm:px-6",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "relative rounded-2xl border border-line px-3 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16 lg:px-12",
+            "style": {
+              "borderRadius": "16px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/formacao",
+    "width": 1440,
+    "status": 200,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/treino-quadra.webp",
+        "currentSrc": "/images/thumbnails/treino-quadra-thumb.webp",
+        "intrinsic": [
+          440,
+          440
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          440,
+          540
+        ],
+        "loading": "lazy",
+        "decoding": null,
+        "priority": "auto",
+        "responsive": true,
+        "className": "aceff-methodology__photo",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "49% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "22 / 27",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block aceff-methodology__frame",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "aceff-methodology__training",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "formacao",
+        "src": "/images/thumbnails/treino-quadra-thumb.webp",
+        "currentSrc": "/images/thumbnails/treino-quadra-thumb.webp",
+        "intrinsic": [
+          576,
+          576
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          576,
+          480
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "54% 8%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "formation-panel__image photo-frame",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "formation-panel",
+            "style": {
+              "borderRadius": "12px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/galeria",
+    "width": 1440,
+    "status": 200,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-conducao-bola-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "intrinsic": [
+          292,
+          292
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          292,
+          292
+        ],
+        "loading": "eager",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1920 / 1920",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "intrinsic": [
+          292,
+          292
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          292,
+          292
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1920 / 1920",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/atleta-destaque-2-thumb.webp",
+        "currentSrc": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "intrinsic": [
+          292,
+          292
+        ],
+        "dimensions": [
+          "960",
+          "960"
+        ],
+        "box": [
+          292,
+          292
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 960 / 960",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "960 / 960",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/hero-champion-thumb.webp",
+        "currentSrc": "/images/thumbnails/hero-champion-320.webp",
+        "intrinsic": [
+          292,
+          194
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          292,
+          195
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1170 / 780",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "currentSrc": "/images/thumbnails/conquista-trofeu-320.webp",
+        "intrinsic": [
+          292,
+          194
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          292,
+          195
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1170 / 780",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "currentSrc": "/images/thumbnails/comemoracao-gol-320.webp",
+        "intrinsic": [
+          292,
+          292
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          292,
+          292
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1920 / 1920",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "currentSrc": "/images/thumbnails/familia-aceffut-320.webp",
+        "intrinsic": [
+          292,
+          194
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          292,
+          195
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1170 / 780",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "currentSrc": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "intrinsic": [
+          292,
+          365
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          292,
+          365
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1080 / 1350",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/idealizadores-thumb.webp",
+        "currentSrc": "/images/thumbnails/idealizadores-320.webp",
+        "intrinsic": [
+          292,
+          368
+        ],
+        "dimensions": [
+          "1080",
+          "1363"
+        ],
+        "box": [
+          292,
+          369
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1363",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1080 / 1363",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/treino-quadra-thumb.webp",
+        "currentSrc": "/images/thumbnails/treino-quadra-320.webp",
+        "intrinsic": [
+          292,
+          292
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          292,
+          292
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1920 / 1920",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1920 / 1920",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "currentSrc": "/images/thumbnails/treinador-orientacao-320.webp",
+        "intrinsic": [
+          292,
+          365
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          292,
+          365
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1080 / 1350",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "galeria",
+        "src": "/images/thumbnails/volta-olimpica-thumb.webp",
+        "currentSrc": "/images/thumbnails/volta-olimpica-320.webp",
+        "intrinsic": [
+          292,
+          194
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          292,
+          195
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "stagger",
+        "responsive": true,
+        "className": "block h-full w-full object-contain",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1170 / 780",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block gallery-photo__frame ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "1170 / 780",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "photo-action block w-full cursor-zoom-in relative",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/matriculas",
+    "width": 1440,
+    "status": 200,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/noticias",
+    "width": 1440,
+    "status": 200,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/treinador-orientacao.webp",
+        "currentSrc": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "intrinsic": [
+          342,
+          427
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          341,
+          192
+        ],
+        "loading": "eager",
+        "decoding": "async",
+        "priority": "high",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 46%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "news-cover photo-frame",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "16 / 9",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "news-card photo-action",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/noticias/metodologia-iniciacao-ao-rendimento",
+    "width": 1440,
+    "status": 200,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "MAIN",
+        "src": "/images/institutional/treinador-orientacao.webp",
+        "currentSrc": "/images/institutional/treinador-orientacao.webp",
+        "intrinsic": [
+          1080,
+          1350
+        ],
+        "dimensions": [
+          "1080",
+          "1350"
+        ],
+        "box": [
+          504,
+          630
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "block h-auto max-h-[min(70svh,40rem)] w-auto max-w-full",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1350",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block w-fit max-w-full",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "my-8",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/sobre",
+    "width": 1440,
+    "status": 200,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "sobre",
+        "src": "/images/institutional/idealizadores.webp",
+        "currentSrc": "/images/institutional/idealizadores.webp",
+        "intrinsic": [
+          640,
+          807
+        ],
+        "dimensions": [
+          "1080",
+          "1363"
+        ],
+        "box": [
+          640,
+          600
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 36%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 1080 / 1363",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "aceff-about__founders-photo photo-frame",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "aceff-about__founders",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "sobre",
+        "src": "/images/institutional/familia-aceffut.webp",
+        "currentSrc": "/images/institutional/familia-aceffut.webp",
+        "intrinsic": [
+          603,
+          402
+        ],
+        "dimensions": [
+          "1170",
+          "780"
+        ],
+        "box": [
+          604,
+          362
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "5 / 3",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "aceff-about__scene--community",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "sobre",
+        "src": "/images/institutional/treino-quadra.webp",
+        "currentSrc": "/images/institutional/treino-quadra.webp",
+        "intrinsic": [
+          604,
+          604
+        ],
+        "dimensions": [
+          "1920",
+          "1920"
+        ],
+        "box": [
+          604,
+          362
+        ],
+        "loading": "lazy",
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-in",
+        "responsive": true,
+        "className": "",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "cover",
+          "objectPosition": "50% 0%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "5 / 3",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": "8px",
+        "ancestors": [
+          {
+            "className": "photo-frame block ",
+            "style": {
+              "borderRadius": "8px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "clip",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "aceff-about__scene--training",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/auditoria-rota-inexistente",
+    "width": 1440,
+    "status": 404,
+    "scrollWidth": 1440,
+    "images": [
+      {
+        "section": "HEADER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          52,
+          52
+        ],
+        "loading": null,
+        "decoding": null,
+        "priority": "auto",
+        "responsive": false,
+        "className": "site-brand__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-header__inner",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      },
+      {
+        "section": "FOOTER",
+        "src": "/images/brand/aceff-crest-v2.webp",
+        "currentSrc": "/images/brand/aceff-crest-v2.webp",
+        "intrinsic": [
+          136,
+          136
+        ],
+        "dimensions": [
+          "136",
+          "136"
+        ],
+        "box": [
+          64,
+          64
+        ],
+        "loading": null,
+        "decoding": "async",
+        "priority": "auto",
+        "reveal": "fade-up",
+        "responsive": false,
+        "className": "site-footer__crest",
+        "style": {
+          "borderRadius": "0px",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "overflow": "clip",
+          "clipPath": "none",
+          "aspectRatio": "auto 136 / 136",
+          "transitionDuration": "1e-05s",
+          "transform": "none"
+        },
+        "frameRadius": null,
+        "ancestors": [
+          {
+            "className": "site-footer__brand",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          },
+          {
+            "className": "site-footer__identity",
+            "style": {
+              "borderRadius": "0px",
+              "objectFit": "fill",
+              "objectPosition": "50% 50%",
+              "overflow": "visible",
+              "clipPath": "none",
+              "aspectRatio": "auto",
+              "transitionDuration": "1e-05s",
+              "transform": "none"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

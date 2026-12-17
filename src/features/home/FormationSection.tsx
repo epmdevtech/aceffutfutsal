@@ -117,7 +117,7 @@ export function FormationSection({ media }: FormationSectionProps) {
           aria-labelledby={`formation-tab-${category.id}`}
           tabIndex={0}
         >
-          <div className="formation-panel__image">
+          <div className="formation-panel__image photo-frame">
             {photo && (
               <img
                 key={photo.id}

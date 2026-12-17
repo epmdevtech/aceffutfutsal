@@ -117,6 +117,8 @@ Quando um CTA tem o mesmo nome acessível no conteúdo principal e no rodapé, r
 
 O botão fixo de retorno ao topo pode cruzar texto do rodapé durante a rolagem, mesmo com espaço livre na posição final. A grade do rodapé usa `--page-gutter` e a área segura do dispositivo para reservar a faixa lateral ocupada pelo botão. A revisão verificou essa reserva durante a rolagem e no zoom de 200%. [SPEC-048](../specs/SPEC-048-rodape-editorial.md) · [Medições em Chromium](../docs/audits/footer-editorial/g4/interaction.json)
 
+Na galeria completa, o derivado opcional de 432 px atende a coluna única em viewports móveis intermediários. Para medir deslocamento, confira a caixa do item `li` do Masonry. A caixa visual da imagem inclui a transformação durante o hover e o Tilt. [Auditoria e manutenção](../docs/audits/photography/README.md#manutenção)
+
 Em `/sobre#historia`, Vite e SSG usam o seletor de `src/data/history.ts`. A seção aparece com pelo menos dois registros elegíveis. Os três marcos receberam aceite editorial e estão em `published`, visíveis no build público e na prévia. A prévia indica revisão quando inclui um registro em `review`. [SPEC-020](../specs/SPEC-020-historia-institucional.md)
 
 Em `/sobre#pilares`, o título da seção é H2 e os três pilares são H3. O React e o SSG leem o mesmo conteúdo em `AboutSection.tsx`. O grid passa de uma para três colunas a 768 px. [SPEC-021](../specs/SPEC-021-pilares-institucionais.md)

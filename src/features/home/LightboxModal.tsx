@@ -1,9 +1,11 @@
 import { useEffect, useRef, type KeyboardEvent } from 'react';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import type { GalleryPhoto } from '../../content/schemas/gallery';
 
 interface LightboxModalProps {
   item: GalleryPhoto;
+  trigger: HTMLAnchorElement;
   position: number;
   total: number;
   onClose: () => void;
@@ -16,6 +18,7 @@ const control =
 
 export function LightboxModal({
   item,
+  trigger,
   position,
   total,
   onClose,
@@ -30,18 +33,22 @@ export function LightboxModal({
   useEffect(() => {
     const dialog = dialogRef.current;
     if (!dialog) return;
-    const trigger = document.activeElement;
     const previousOverflow = document.body.style.overflow;
-    dialog.showModal();
+    try {
+      dialog.showModal();
+    } catch {
+      window.location.assign(trigger.href);
+      return;
+    }
     closeRef.current?.focus();
     document.body.style.overflow = 'hidden';
 
     return () => {
       dialog.close();
       document.body.style.overflow = previousOverflow;
-      if (trigger instanceof HTMLElement) trigger.focus();
+      trigger.focus({ preventScroll: true });
     };
-  }, []);
+  }, [trigger]);
 
   function handleKeyDown(event: KeyboardEvent<HTMLDialogElement>) {
     if (
@@ -88,13 +95,15 @@ export function LightboxModal({
           <X aria-hidden="true" className="size-5" />
         </button>
         <figure className="flex w-full flex-col items-center">
-          <img
-            src={item.src}
-            alt={item.alt}
-            width={item.width}
-            height={item.height}
-            className="h-auto max-h-[68svh] w-auto max-w-full object-contain"
-          />
+          <PhotoFrame className="max-w-full">
+            <img
+              src={item.src}
+              alt={item.alt}
+              width={item.width}
+              height={item.height}
+              className="h-auto max-h-[68svh] w-auto max-w-full object-contain"
+            />
+          </PhotoFrame>
           {item.caption && (
             <figcaption className="mt-3 max-w-2xl text-center text-sm text-muted">
               {item.caption}

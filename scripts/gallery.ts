@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { includesGalleryPreview } from './preview-modes';
 import {
   GalleryInventorySchema,
+  galleryMediumThumbnailWidth,
   type Gallery,
   type GalleryItem
 } from '../src/content/schemas/gallery';
@@ -51,9 +52,25 @@ export function selectGallery(items: GalleryItem[], demo = false): Gallery {
 }
 
 export function getGallery(mode: string): Gallery {
-  return selectGallery(
+  const gallery = selectGallery(
     GalleryInventorySchema.parse(galleryItems),
     includesGalleryPreview(mode)
+  );
+  return {
+    ...gallery,
+    full: gallery.full.map((photo) => {
+      const thumbnailMedium = getMediumThumbnail(photo.thumbnailSmall);
+      return existsSync(join('public', thumbnailMedium))
+        ? { ...photo, thumbnailMedium }
+        : photo;
+    })
+  };
+}
+
+function getMediumThumbnail(thumbnailSmall: string) {
+  return thumbnailSmall.replace(
+    /-320\.webp$/,
+    `-${galleryMediumThumbnailWidth}.webp`
   );
 }
 
@@ -115,6 +132,9 @@ export function removeUnapprovedGalleryAssets(outputDir: string): void {
   );
   for (const photo of inventory) {
     if (photo.publicationApproved) continue;
+    rmSync(join(outputDir, getMediumThumbnail(photo.thumbnailSmall)), {
+      force: true
+    });
     for (const field of ['src', 'thumbnail', 'thumbnailSmall'] as const) {
       if (formationThumbnails.has(photo[field])) continue;
       if (field === 'thumbnailSmall' || !photo.sharedAssets?.includes(field)) {

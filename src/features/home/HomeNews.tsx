@@ -1,6 +1,7 @@
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import type { GalleryPhoto } from '../../content/schemas/gallery';
 import type { PostFrontmatter } from '../../content/schemas/post';
-import { photoDimensions } from '../../data/photo-frames';
+import { isBrandImage, photoDimensions } from '../../data/photo-frames';
 import { formatDate } from '../../lib/utils';
 import { EditorialLink, EditorialReviewNotice } from '../blog/EditorialLinks';
 import { pressNavigation } from '../blog/PressCoverage';
@@ -15,7 +16,7 @@ function NewsArticle({
   coverPhoto?: GalleryPhoto;
 }) {
   const date = post.publishedAt ?? post.updatedAt;
-  const showCover = featured && !post.cover.startsWith('/images/brand/');
+  const showCover = featured && !isBrandImage(post.cover);
 
   return (
     <article
@@ -26,25 +27,27 @@ function NewsArticle({
       }
     >
       {showCover && (
-        <img
-          src={post.cover}
-          alt={post.coverAlt}
-          {...(coverPhoto
-            ? { width: coverPhoto.width, height: coverPhoto.height }
-            : photoDimensions(post.cover))}
-          srcSet={
-            coverPhoto &&
-            `${coverPhoto.thumbnailSmall} 320w, ${coverPhoto.thumbnail} ${coverPhoto.thumbnailWidth}w, ${coverPhoto.src} ${coverPhoto.width}w`
-          }
-          sizes={
-            coverPhoto
-              ? '(min-width: 640px) 12rem, (min-width: 360px) calc(40vw - 1.6rem), 13rem'
-              : undefined
-          }
-          loading="lazy"
-          decoding="async"
-          className="block h-auto max-h-64 w-auto max-w-full object-contain sm:row-span-2"
-        />
+        <PhotoFrame className="w-fit max-w-full sm:row-span-2">
+          <img
+            src={post.cover}
+            alt={post.coverAlt}
+            {...(coverPhoto
+              ? { width: coverPhoto.width, height: coverPhoto.height }
+              : photoDimensions(post.cover))}
+            srcSet={
+              coverPhoto &&
+              `${coverPhoto.thumbnailSmall} 320w, ${coverPhoto.thumbnail} ${coverPhoto.thumbnailWidth}w, ${coverPhoto.src} ${coverPhoto.width}w`
+            }
+            sizes={
+              coverPhoto
+                ? '(min-width: 640px) 12rem, (min-width: 360px) calc(40vw - 1.6rem), 13rem'
+                : undefined
+            }
+            loading="lazy"
+            decoding="async"
+            className="block h-auto max-h-64 w-auto max-w-full object-contain"
+          />
+        </PhotoFrame>
       )}
       <div className={showCover ? 'sm:self-end' : undefined}>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-muted">

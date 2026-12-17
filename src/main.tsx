@@ -14,6 +14,7 @@ import './components/layout/footer.css';
 import './components/ui/timeline.css';
 import './features/blog/news.css';
 import './styles/scroll-reveal.css';
+import './styles/photography.css';
 
 const rootElement = document.getElementById('root');
 if (rootElement) {

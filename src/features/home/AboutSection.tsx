@@ -1,3 +1,4 @@
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import React from 'react';
 import type { HistoryPresentation } from '../../data/history';
 import type { IndicatorPresentation } from '../../data/indicators';
@@ -55,7 +56,7 @@ export const AboutSection: React.FC<{
       </div>
 
       <div className="aceff-about__founders">
-        <div className="aceff-about__founders-photo">
+        <div className="aceff-about__founders-photo photo-frame">
           <img
             {...institutionalPhotos.directors}
             sizes="(min-width: 1288px) 640px, (min-width: 768px) calc(52vw - 25px), calc(100vw - 40px)"
@@ -185,14 +186,16 @@ export const AboutSection: React.FC<{
       <div className="aceff-about__scenes">
         {scenes.map(({ photo, position, alt, caption }) => (
           <figure key={position} className={`aceff-about__scene--${position}`}>
-            <img
-              data-reveal="fade-in"
-              {...photo}
-              sizes="(min-width: 1288px) 604px, (min-width: 768px) calc(50vw - 40px), calc(100vw - 40px)"
-              alt={alt}
-              loading="lazy"
-              decoding="async"
-            />
+            <PhotoFrame>
+              <img
+                data-reveal="fade-in"
+                {...photo}
+                sizes="(min-width: 1288px) 604px, (min-width: 768px) calc(50vw - 40px), calc(100vw - 40px)"
+                alt={alt}
+                loading="lazy"
+                decoding="async"
+              />
+            </PhotoFrame>
             <figcaption>{caption}</figcaption>
           </figure>
         ))}

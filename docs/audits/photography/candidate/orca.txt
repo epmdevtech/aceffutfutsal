@@ -1,0 +1,10 @@
+17/12/2026 · Orca 46.1, AT-SPI 2.52 e Chromium em sessão X11 isolada.
+Eventos de foco e reconhecimento do diálogo durante Enter, Tab e Escape.
+A síntese de áudio foi desativada durante o ensaio.
+
+09:40:31.307929 - EVENT MANAGER: object:state-changed:focused for [link: 'Ver imagem ampliada: Atleta da Aceffut conduz a bola em uma quadra de futsal'] in [application: 'Google Chrome for Testing'] (1, 0, 0)
+09:40:35.753106 - EVENT MANAGER: object:state-changed:focused for [push button: 'Fechar visualização ampliada'] in [application: 'Google Chrome for Testing'] (1, 0, 0)
+09:40:35.759797 - EVENT MANAGER: object:state-changed:focused for [push button: 'Imagem anterior'] in [application: 'Google Chrome for Testing'] (1, 0, 0)
+09:40:35.767359 - EVENT MANAGER: object:state-changed:focused for [link: 'Ver imagem ampliada: Atleta da Aceffut conduz a bola em uma quadra de futsal'] in [application: 'Google Chrome for Testing'] (1, 0, 0)
+09:40:36.167651 - EVENT MANAGER: object:state-changed:focused for [link: 'Ver imagem ampliada: Atleta da Aceffut conduz a bola em uma quadra de futsal'] in [application: 'Google Chrome for Testing'] (1, 0, 0) is not obsoleted
+09:40:32.961671 - AXHypertext: Child at offset 0 in [document web: 'Aceffut em imagens | Galeria de fotos'] is [dialog: 'Visualização de imagem: Atleta da Aceffut conduz a bola em uma quadra de futsal']

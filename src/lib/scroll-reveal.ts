@@ -3,7 +3,8 @@ const targetsSelector = [
   '[data-reveal="fade-in"]',
   '[data-reveal="scale"]',
   '[data-reveal="image-mask"]',
-  '[data-reveal-group="stagger"] [data-reveal-item]:not([data-reveal])'
+  '[data-reveal-group="stagger"] [data-reveal-item]:not([data-reveal])',
+  '[data-reveal-group="gallery"] [data-reveal-item]:not([data-reveal])'
 ].join(',');
 
 type RevealTarget = HTMLElement | SVGElement;
@@ -164,7 +165,9 @@ export function startScrollReveal(
         galleryCounts.set(gallery, count + 1);
       }
       const group = target.hasAttribute('data-reveal-item')
-        ? target.closest('[data-reveal-group="stagger"]')
+        ? target.closest(
+            '[data-reveal-group="stagger"], [data-reveal-group="gallery"]'
+          )
         : null;
       if (group) {
         const index = groupCounts.get(group) ?? 0;

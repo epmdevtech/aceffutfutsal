@@ -1,0 +1,74 @@
+:root {
+  --photo-radius: var(--radius-panel, 0.5rem);
+  --photo-gap: 0.75rem;
+  --photo-zoom: 1.035;
+  --photo-duration: 400ms;
+  --photo-perspective: 1000px;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --photo-gap: 1rem;
+  }
+}
+
+.photo-frame {
+  border-radius: var(--photo-radius);
+  overflow: clip;
+}
+
+.photo-action:focus-visible {
+  z-index: 1;
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 3px;
+}
+
+.photo-action {
+  isolation: isolate;
+}
+
+.gallery-photo__frame {
+  position: relative;
+}
+
+.gallery-photo__fallback {
+  display: none;
+}
+
+.gallery-photo__frame:has([data-photo-unavailable]) {
+  background: var(--surface-accent);
+}
+
+.gallery-photo__frame:has([data-photo-unavailable]) > img {
+  visibility: hidden;
+}
+
+.gallery-photo__frame:has([data-photo-unavailable]) .gallery-photo__fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  padding: 1rem;
+  place-items: center;
+  text-align: center;
+  color: var(--foreground);
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .photo-action .photo-frame img {
+    transition: transform var(--photo-duration) var(--motion-ease);
+  }
+
+  .photo-action:hover .photo-frame img {
+    transform: scale(var(--photo-zoom));
+  }
+
+  [data-photo-tilt] .photo-frame {
+    transition: transform var(--photo-duration) var(--motion-ease);
+  }
+
+  [data-photo-tilt-active] .photo-frame {
+    transform: perspective(var(--photo-perspective))
+      rotateX(var(--photo-tilt-x)) rotateY(var(--photo-tilt-y));
+    transition-duration: 120ms;
+  }
+}

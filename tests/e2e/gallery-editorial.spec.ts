@@ -26,7 +26,7 @@ test('build público filtra o acervo da página de galeria', async ({
   const section = page.getByRole('region', { name: 'Aceffut em imagens' });
   await expect(section).toHaveAttribute('id', 'galeria');
   await expect(
-    section.getByRole('button', { name: /^Ver imagem ampliada:/ })
+    section.getByRole('link', { name: /^Ver imagem ampliada:/ })
   ).toHaveCount(photos.full.length);
   const html = await response?.text();
   const bundle = readdirSync('dist/assets')
@@ -48,6 +48,11 @@ test('build público filtra o acervo da página de galeria', async ({
       expect(bundle).not.toContain(photo.alt);
     }
     expect(existsSync('dist' + photo.thumbnailSmall)).toBe(usedInFormation);
+    expect(
+      existsSync(
+        'dist' + photo.thumbnailSmall.replace(/-320\.webp$/, '-432.webp')
+      )
+    ).toBe(false);
     for (const field of ['src', 'thumbnail'] as const) {
       const shared = photo.sharedAssets?.includes(field) ?? false;
       expect(existsSync('dist' + photo[field])).toBe(
@@ -109,7 +114,7 @@ test('filtra Atletas e amplia com teclado, proporção e retorno de foco @galler
   await expect(athletes).toHaveAttribute('aria-pressed', 'true');
   await expect(athletes).toHaveCSS('color', 'rgb(112, 12, 18)');
   await expect(athletes).toHaveCSS('background-color', 'rgba(0, 0, 0, 0)');
-  const action = section.getByRole('button', { name: /^Ver imagem ampliada:/ });
+  const action = section.getByRole('link', { name: /^Ver imagem ampliada:/ });
   await expect(action).toHaveCount(
     photos.full.filter(({ categories }) => categories.includes('Atletas'))
       .length
@@ -183,7 +188,7 @@ test('galeria completa abre pelo menu, preserva rotas e entrega HTML estático @
   await expect(
     page
       .locator('#galeria')
-      .getByRole('button', { name: /^Ver imagem ampliada:/ })
+      .getByRole('link', { name: /^Ver imagem ampliada:/ })
   ).toHaveCount(photos.full.length);
   const ratios = await page
     .locator('#galeria img')
@@ -222,6 +227,7 @@ test('galeria completa compacta as colunas e preserva a ordem do lightbox @galle
     !demo || testInfo.project.use.viewport?.width !== 1366,
     'Matriz executada uma vez na prévia da galeria completa'
   );
+  test.setTimeout(90000);
   const failures: string[] = [];
   page.on('pageerror', (error) => failures.push(error.message));
   page.on('console', (message) => {
@@ -252,7 +258,7 @@ test('galeria completa compacta as colunas e preserva a ordem do lightbox @galle
           overflow: document.documentElement.scrollWidth > innerWidth,
           tiles: [...element.children].map((tile) => {
             const image = tile.querySelector('img')!;
-            const box = image.getBoundingClientRect();
+            const box = tile.getBoundingClientRect();
             return {
               x: box.x - frame.x,
               y: box.y - frame.y,
@@ -276,11 +282,14 @@ test('galeria completa compacta as colunas e preserva a ordem do lightbox @galle
 
     const viewports = [
       [320, 568, 1],
-      [390, 844, 2],
+      [390, 844, 1],
+      [430, 932, 1],
       [768, 1024, 2],
       [1024, 768, 3],
-      [1366, 768, 4],
-      [1440, 900, 4]
+      [1366, 768, 3],
+      [1440, 900, 4],
+      [1920, 1080, 4],
+      [2560, 1080, 4]
     ];
     const reservedLayouts = new Map<
       number,
@@ -307,7 +316,9 @@ test('galeria completa compacta as colunas e preserva a ordem do lightbox @galle
           const key = Math.round(tile.x);
           const precedingBottom = bottoms.get(key);
           const expectedY =
-            precedingBottom === undefined ? 0 : precedingBottom + 10;
+            precedingBottom === undefined
+              ? 0
+              : precedingBottom + (width >= 1024 ? 16 : 12);
           expect(
             Math.abs(tile.y - expectedY),
             `${width} / ${category}`
@@ -341,7 +352,7 @@ test('galeria completa compacta as colunas e preserva a ordem do lightbox @galle
       expect(await readLayout()).toEqual(reservedLayouts.get(width));
     }
     await filters.getByRole('button', { name: 'Atletas', exact: true }).click();
-    const tiles = list.getByRole('button');
+    const tiles = list.getByRole('link');
     await expect(tiles.first().locator('img')).toHaveCSS(
       'object-fit',
       'contain'

@@ -8,6 +8,7 @@ export const PHOTO_CATEGORIES = [
   'Institucional'
 ] as const;
 export const GALLERY_CATEGORIES = ['Todos', ...PHOTO_CATEGORIES] as const;
+export const galleryMediumThumbnailWidth = 432;
 export type GalleryCategory = (typeof GALLERY_CATEGORIES)[number];
 
 export const GalleryItemSchema = z.object({
@@ -66,7 +67,7 @@ export type GalleryItem = z.infer<typeof GalleryItemSchema>;
 export type GalleryPhoto = Omit<
   GalleryItem,
   'publicationApproved' | 'homeOrder' | 'sharedAssets'
->;
+> & { thumbnailMedium?: string };
 export interface Gallery {
   home: GalleryPhoto[];
   full: GalleryPhoto[];

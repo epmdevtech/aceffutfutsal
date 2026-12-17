@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { Post } from '../../content/schemas/post';
-import { institutionalPhotos } from '../../data/photo-frames';
+import { institutionalPhotos, isBrandImage } from '../../data/photo-frames';
 import { formatDate } from '../../lib/utils';
 
 const editorialDate = new Intl.DateTimeFormat('pt-BR', {
@@ -39,6 +39,7 @@ export function NewsCard({ post, priority, revealSummary }: NewsCardProps) {
   const fallback = post.coverMissing || imageFailed;
   const source = fallback ? institutionalPhotos.crest.src : cover;
   const isCrest = source === institutionalPhotos.crest.src;
+  const isPhoto = !isBrandImage(source);
   const photo = Object.values(institutionalPhotos).find(
     (item) => item.src === source
   );
@@ -48,12 +49,12 @@ export function NewsCard({ post, priority, revealSummary }: NewsCardProps) {
   return (
     <article>
       <a
-        className="news-card"
+        className={isPhoto ? 'news-card photo-action' : 'news-card'}
         href={`/noticias/${slug}`}
         aria-labelledby={titleId}
       >
         <div
-          className="news-cover"
+          className={isPhoto ? 'news-cover photo-frame' : 'news-cover'}
           data-crest={isCrest ? '' : undefined}
           data-coaching={
             photo === institutionalPhotos.coaching ? '' : undefined

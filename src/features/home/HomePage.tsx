@@ -1,3 +1,4 @@
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import type { Gallery, GalleryPhoto } from '../../content/schemas/gallery';
 import type { PostFrontmatter } from '../../content/schemas/post';
 import type { SponsorTile } from '../../content/schemas/sponsors';
@@ -87,15 +88,17 @@ export function HomePage({
             <EditorialLink path="/sobre" label="Conheça a Aceffut" />
           </div>
         </div>
-        <img
-          {...institutionalPhotos.community}
-          data-reveal="image-mask"
-          sizes="(min-width: 1288px) 600px, (min-width: 768px) 50vw, calc(100vw - 3rem)"
-          alt="Atletas e famílias da Aceffut reunidos em frente ao gol do ginásio"
-          loading="lazy"
-          decoding="async"
-          className="block h-auto w-full md:order-first"
-        />
+        <PhotoFrame className="md:order-first">
+          <img
+            {...institutionalPhotos.community}
+            data-reveal="image-mask"
+            sizes="(min-width: 1288px) 600px, (min-width: 768px) 50vw, calc(100vw - 3rem)"
+            alt="Atletas e famílias da Aceffut reunidos em frente ao gol do ginásio"
+            loading="lazy"
+            decoding="async"
+            className="block h-auto w-full"
+          />
+        </PhotoFrame>
       </section>
       <HomeAchievements {...achievements} photo={sportsPhoto} />
       {socialProgram && socialRecord && (

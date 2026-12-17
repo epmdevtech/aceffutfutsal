@@ -1,3 +1,4 @@
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import type { TeamPresentation } from '../../data/team';
@@ -141,14 +142,16 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
         >
           {profiles.map(({ id, name, role, kind, bio, portrait }) => (
             <li key={id} className="team-section__profile">
-              <img
-                src={portrait.src}
-                alt={`Retrato ${kind === 'demonstrative' ? 'fictício ' : ''}de ${name}`}
-                width="600"
-                height="800"
-                loading="lazy"
-                decoding="async"
-              />
+              <PhotoFrame>
+                <img
+                  src={portrait.src}
+                  alt={`Retrato ${kind === 'demonstrative' ? 'fictício ' : ''}de ${name}`}
+                  width="600"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </PhotoFrame>
               <h2>{name}</h2>
               <p className="team-section__role">{role}</p>
               <p>{bio}</p>

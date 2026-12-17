@@ -1,0 +1,128 @@
+[
+  {
+    "width": 320,
+    "columns": 1,
+    "gap": 12,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 320,
+    "ordered": true,
+    "maxGapDelta": 0,
+    "maxRatioDelta": 0.007853403141361293,
+    "height": 568
+  },
+  {
+    "width": 390,
+    "columns": 1,
+    "gap": 12,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 390,
+    "ordered": true,
+    "maxGapDelta": 0.015625,
+    "maxRatioDelta": 0.0008948545861297008,
+    "height": 844
+  },
+  {
+    "width": 430,
+    "columns": 1,
+    "gap": 12,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 430,
+    "ordered": true,
+    "maxGapDelta": 0.015625,
+    "maxRatioDelta": 0.0019162371262888556,
+    "height": 932
+  },
+  {
+    "width": 768,
+    "columns": 2,
+    "gap": 12,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 768,
+    "ordered": true,
+    "maxGapDelta": 0,
+    "maxRatioDelta": 0.002680307315198305,
+    "height": 1024
+  },
+  {
+    "width": 1024,
+    "columns": 3,
+    "gap": 16,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 1024,
+    "ordered": true,
+    "maxGapDelta": 0.015625,
+    "maxRatioDelta": 0.004854368932038833,
+    "height": 768
+  },
+  {
+    "width": 1366,
+    "columns": 3,
+    "gap": 16,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 1366,
+    "ordered": true,
+    "maxGapDelta": 0.015625,
+    "maxRatioDelta": 0.0018714477097685478,
+    "height": 768
+  },
+  {
+    "width": 1440,
+    "columns": 4,
+    "gap": 16,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 1440,
+    "ordered": true,
+    "maxGapDelta": 0.015625,
+    "maxRatioDelta": 0.005074369469044937,
+    "height": 900
+  },
+  {
+    "width": 1920,
+    "columns": 4,
+    "gap": 16,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 1920,
+    "ordered": true,
+    "maxGapDelta": 0.015625,
+    "maxRatioDelta": 0.005074369469044937,
+    "height": 1080
+  },
+  {
+    "width": 2560,
+    "columns": 4,
+    "gap": 16,
+    "radius": [
+      "8px"
+    ],
+    "tiles": 12,
+    "scrollWidth": 2560,
+    "ordered": true,
+    "maxGapDelta": 0.015625,
+    "maxRatioDelta": 0.005074369469044937,
+    "height": 1080
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "count": 1,
+    "ssrMs": 22.54639300000008,
+    "tiles": 1,
+    "columns": 1,
+    "active": 1,
+    "afterCleanup": 0,
+    "nextFrameMs": 5.3999999994412065,
+    "overflow": false,
+    "jsHeapBytes": 1247528,
+    "embedderHeapBytes": 449952
+  },
+  {
+    "count": 6,
+    "ssrMs": 4.268601000000217,
+    "tiles": 6,
+    "columns": 4,
+    "active": 1,
+    "afterCleanup": 0,
+    "nextFrameMs": 9,
+    "overflow": false,
+    "jsHeapBytes": 1267592,
+    "embedderHeapBytes": 628040
+  },
+  {
+    "count": 12,
+    "ssrMs": 5.25979099999995,
+    "tiles": 12,
+    "columns": 4,
+    "active": 1,
+    "afterCleanup": 0,
+    "nextFrameMs": 7.2000000001862645,
+    "overflow": false,
+    "jsHeapBytes": 1269804,
+    "embedderHeapBytes": 703752
+  },
+  {
+    "count": 30,
+    "ssrMs": 8.130676000000221,
+    "tiles": 30,
+    "columns": 4,
+    "active": 1,
+    "afterCleanup": 0,
+    "nextFrameMs": 4.3999999994412065,
+    "overflow": false,
+    "jsHeapBytes": 1270784,
+    "embedderHeapBytes": 915896
+  },
+  {
+    "count": 50,
+    "ssrMs": 13.660898000000088,
+    "tiles": 50,
+    "columns": 4,
+    "active": 1,
+    "afterCleanup": 0,
+    "nextFrameMs": 0.5,
+    "overflow": false,
+    "jsHeapBytes": 1275688,
+    "embedderHeapBytes": 1176432
+  }
+]

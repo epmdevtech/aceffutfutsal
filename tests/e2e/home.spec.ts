@@ -116,7 +116,7 @@ test.describe('Página Inicial (Home)', () => {
   test('apresenta a galeria em página própria', async ({ page }) => {
     const gallery = page.getByRole('region', { name: 'Aceffut em imagens' });
     await expect(
-      gallery.getByRole('button', { name: /^Ver imagem ampliada/ })
+      gallery.getByRole('link', { name: /^Ver imagem ampliada/ })
     ).toHaveCount(6);
     await gallery.getByRole('link', { name: 'Ver galeria completa' }).click();
     await expect(page).toHaveURL(/\/galeria$/);

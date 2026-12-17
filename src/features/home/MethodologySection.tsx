@@ -1,3 +1,4 @@
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { institutionalPhotos } from '../../data/photo-frames';
@@ -61,13 +62,15 @@ export const MethodologySection: React.FC = () => (
       </ol>
 
       <div className="aceff-methodology__training">
-        <img
-          {...institutionalPhotos.groupTraining}
-          className="aceff-methodology__photo"
-          sizes="(min-width: 1288px) 440px, (min-width: 768px) 36vw, (min-width: 488px) 440px, calc(100vw - 48px)"
-          alt="Treinador da Aceffut orienta os atletas reunidos junto à quadra"
-          loading="lazy"
-        />
+        <PhotoFrame className="aceff-methodology__frame">
+          <img
+            {...institutionalPhotos.groupTraining}
+            className="aceff-methodology__photo"
+            sizes="(min-width: 1288px) 440px, (min-width: 768px) 36vw, (min-width: 488px) 440px, calc(100vw - 48px)"
+            alt="Treinador da Aceffut orienta os atletas reunidos junto à quadra"
+            loading="lazy"
+          />
+        </PhotoFrame>
         <h3>Treinos em Toledo</h3>
         <p data-reveal="fade-up">
           Consulte a Aceffut para saber como são as atividades e quais turmas

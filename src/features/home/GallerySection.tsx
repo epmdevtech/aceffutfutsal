@@ -1,6 +1,8 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState, type MouseEvent } from 'react';
+import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import {
   GALLERY_CATEGORIES,
+  galleryMediumThumbnailWidth,
   type Gallery,
   type GalleryCategory,
   type GalleryPhoto
@@ -9,6 +11,7 @@ import { LightboxModal } from './LightboxModal';
 import { GalleryMasonry } from './GalleryMasonry';
 import { EditorialLink } from '../blog/EditorialLinks';
 import { settleScrollReveal } from '../../lib/scroll-reveal';
+import { startPhotoTilt } from '../../lib/photo-tilt';
 
 const editorialFrames = [
   'col-span-2 aspect-[3/2] md:col-span-10 md:row-span-2 md:aspect-auto',
@@ -73,6 +76,7 @@ export function GallerySection({
   const [category, setCategory] = useState<GalleryCategory>('Todos');
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
   const collection = useRef<HTMLElement>(null);
+  const trigger = useRef<HTMLAnchorElement>(null);
   const photos = complete ? gallery.full : gallery.home;
   const filtered =
     category === 'Todos'
@@ -85,6 +89,26 @@ export function GallerySection({
   const frames = catalogFrames(filtered.length);
   const Heading = complete ? 'h1' : 'h2';
 
+  useEffect(() => {
+    if (!complete || activeIndex !== null || !collection.current) return;
+    return startPhotoTilt(collection.current);
+  }, [activeIndex, category, complete]);
+
+  function openPhoto(event: MouseEvent<HTMLAnchorElement>, index: number) {
+    if (
+      event.button !== 0 ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      typeof window.HTMLDialogElement?.prototype.showModal !== 'function'
+    )
+      return;
+    event.preventDefault();
+    trigger.current = event.currentTarget;
+    setActiveIndex(index);
+  }
+
   function changePhoto(step: number) {
     setActiveIndex((index) =>
       index === null ? null : (index + step + filtered.length) % filtered.length
@@ -93,44 +117,69 @@ export function GallerySection({
 
   function renderPhoto(photo: GalleryPhoto, index: number, sizes: string) {
     const [x, y] = photo.focalPoint ?? [50, 50];
-    const thumbnails = `${photo.thumbnailSmall} 320w, ${photo.thumbnail} ${photo.thumbnailWidth}w`;
+    const thumbnails = [
+      `${photo.thumbnailSmall} 320w`,
+      ...(photo.thumbnailMedium
+        ? [`${photo.thumbnailMedium} ${galleryMediumThumbnailWidth}w`]
+        : []),
+      `${photo.thumbnail} ${photo.thumbnailWidth}w`
+    ].join(', ');
     return (
-      <button
-        type="button"
+      <a
+        href={photo.src}
         aria-label={`Ver imagem ampliada: ${photo.alt}`}
-        onClick={() => setActiveIndex(index)}
-        className={`block w-full cursor-zoom-in focus-visible:z-10 focus-visible:outline-offset-2 ${editorial ? 'absolute inset-0 h-full' : ''}`}
-        style={
-          complete
-            ? { aspectRatio: `${photo.width} / ${photo.height}` }
-            : undefined
-        }
+        onClick={(event) => openPhoto(event, index)}
+        className={`photo-action block w-full cursor-zoom-in ${editorial ? 'absolute inset-0 h-full' : 'relative'}`}
+        data-photo-tilt={complete ? '' : undefined}
+        data-reveal-item={complete && category === 'Todos' ? '' : undefined}
       >
-        <img
-          src={photo.thumbnail}
-          srcSet={
-            homePreview && editorial && index === 0
-              ? `${thumbnails}, ${photo.src} ${photo.width}w`
-              : thumbnails
+        <PhotoFrame
+          className={`gallery-photo__frame ${editorial ? 'h-full' : ''}`}
+          style={
+            complete
+              ? { aspectRatio: `${photo.width} / ${photo.height}` }
+              : undefined
           }
-          sizes={sizes}
-          width={photo.width}
-          height={photo.height}
-          alt={photo.alt}
-          aria-hidden="true"
-          data-reveal={index > 0 && category === 'Todos' ? 'scale' : undefined}
-          className={
-            editorial
-              ? 'block h-full w-full object-cover'
-              : complete
-                ? 'block h-full w-full object-contain'
-                : 'block h-auto w-full'
-          }
-          loading="lazy"
-          decoding="async"
-          style={editorial ? { objectPosition: `${x}% ${y}%` } : undefined}
-        />
-      </button>
+        >
+          <img
+            src={photo.thumbnail}
+            srcSet={
+              homePreview && editorial && index === 0
+                ? `${thumbnails}, ${photo.src} ${photo.width}w`
+                : thumbnails
+            }
+            sizes={sizes}
+            width={photo.width}
+            height={photo.height}
+            alt={photo.alt}
+            aria-hidden="true"
+            data-reveal={
+              !complete && index > 0 && category === 'Todos'
+                ? 'scale'
+                : undefined
+            }
+            className={
+              editorial
+                ? 'block h-full w-full object-cover'
+                : complete
+                  ? 'block h-full w-full object-contain'
+                  : 'block h-auto w-full'
+            }
+            loading={complete && index === 0 ? 'eager' : 'lazy'}
+            decoding="async"
+            style={editorial ? { objectPosition: `${x}% ${y}%` } : undefined}
+            onError={({ currentTarget }) => {
+              currentTarget.dataset.photoUnavailable = '';
+            }}
+            onLoad={({ currentTarget }) => {
+              delete currentTarget.dataset.photoUnavailable;
+            }}
+          />
+          <span className="gallery-photo__fallback" aria-hidden="true">
+            Prévia indisponível. Abrir foto original.
+          </span>
+        </PhotoFrame>
+      </a>
     );
   }
 
@@ -262,6 +311,7 @@ export function GallerySection({
       {activeIndex !== null && filtered[activeIndex] && (
         <LightboxModal
           item={filtered[activeIndex]}
+          trigger={trigger.current!}
           position={activeIndex + 1}
           total={filtered.length}
           onClose={() => setActiveIndex(null)}

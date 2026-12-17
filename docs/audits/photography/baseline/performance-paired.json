@@ -1,0 +1,1542 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/",
+    "sample": 1,
+    "lcp": {
+      "ms": 528,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion-640.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0021648708259578166,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion-640.webp",
+        "transferSize": 68994
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "transferSize": 34470
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/",
+    "sample": 2,
+    "lcp": {
+      "ms": 460,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion-640.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0021648708259578166,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion-640.webp",
+        "transferSize": 68994
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "transferSize": 34470
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/",
+    "sample": 3,
+    "lcp": {
+      "ms": 384,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion-640.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0021648708259578166,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion-640.webp",
+        "transferSize": 68994
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "transferSize": 34470
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/",
+    "sample": 4,
+    "lcp": {
+      "ms": 376,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion-640.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0021648708259578166,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion-640.webp",
+        "transferSize": 68994
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "transferSize": 34470
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/",
+    "sample": 5,
+    "lcp": {
+      "ms": 416,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion-640.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0021648708259578166,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion-640.webp",
+        "transferSize": 68994
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-thumb.webp",
+        "transferSize": 34470
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/galeria",
+    "sample": 1,
+    "lcp": {
+      "ms": 412,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/galeria",
+    "sample": 2,
+    "lcp": {
+      "ms": 344,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/galeria",
+    "sample": 3,
+    "lcp": {
+      "ms": 368,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/galeria",
+    "sample": 4,
+    "lcp": {
+      "ms": 376,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/galeria",
+    "sample": 5,
+    "lcp": {
+      "ms": 380,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/noticias",
+    "sample": 1,
+    "lcp": {
+      "ms": 372,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0007515036119514904,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/noticias",
+    "sample": 2,
+    "lcp": {
+      "ms": 328,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0007515036119514904,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/noticias",
+    "sample": 3,
+    "lcp": {
+      "ms": 340,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0007515036119514904,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/noticias",
+    "sample": 4,
+    "lcp": {
+      "ms": 352,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0007515036119514904,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "route": "/noticias",
+    "sample": 5,
+    "lcp": {
+      "ms": 352,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0007515036119514904,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/",
+    "sample": 1,
+    "lcp": {
+      "ms": 588,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.011551535992825145,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion.webp",
+        "transferSize": 200026
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/championships/conquista-trofeu.webp",
+        "transferSize": 129752
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "transferSize": 31922
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "transferSize": 55634
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/",
+    "sample": 2,
+    "lcp": {
+      "ms": 508,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.011551535992825145,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion.webp",
+        "transferSize": 200026
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/championships/conquista-trofeu.webp",
+        "transferSize": 129752
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "transferSize": 31922
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "transferSize": 55634
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/",
+    "sample": 3,
+    "lcp": {
+      "ms": 480,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.011551535992825145,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion.webp",
+        "transferSize": 200026
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/championships/conquista-trofeu.webp",
+        "transferSize": 129752
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "transferSize": 31922
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "transferSize": 55634
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/",
+    "sample": 4,
+    "lcp": {
+      "ms": 452,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.011551535992825145,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion.webp",
+        "transferSize": 200026
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/championships/conquista-trofeu.webp",
+        "transferSize": 129752
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "transferSize": 31922
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "transferSize": 55634
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/",
+    "sample": 5,
+    "lcp": {
+      "ms": 460,
+      "url": "http://127.0.0.2:5219/images/hero/hero-champion.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.011551535992825145,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/hero/hero-champion.webp",
+        "transferSize": 200026
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-thumb.webp",
+        "transferSize": 64112
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/championships/conquista-trofeu.webp",
+        "transferSize": 129752
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-thumb.webp",
+        "transferSize": 27828
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-thumb.webp",
+        "transferSize": 31922
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-thumb.webp",
+        "transferSize": 55634
+      },
+      {
+        "path": "/images/sponsors/vertys.png",
+        "transferSize": 4947
+      },
+      {
+        "path": "/images/sponsors/primato.png",
+        "transferSize": 32631
+      },
+      {
+        "path": "/images/sponsors/omegasat.png",
+        "transferSize": 2474
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/galeria",
+    "sample": 1,
+    "lcp": {
+      "ms": 408,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.000005880272633744856,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/galeria",
+    "sample": 2,
+    "lcp": {
+      "ms": 376,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.000005880272633744856,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/galeria",
+    "sample": 3,
+    "lcp": {
+      "ms": 388,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.000005880272633744856,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/galeria",
+    "sample": 4,
+    "lcp": {
+      "ms": 464,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.000005880272633744856,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/galeria",
+    "sample": 5,
+    "lcp": {
+      "ms": 400,
+      "url": "http://127.0.0.2:5219/images/thumbnails/atleta-conducao-bola-320.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.000005880272633744856,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/atleta-conducao-bola-320.webp",
+        "transferSize": 8870
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-1-320.webp",
+        "transferSize": 23222
+      },
+      {
+        "path": "/images/thumbnails/atleta-destaque-2-320.webp",
+        "transferSize": 33024
+      },
+      {
+        "path": "/images/thumbnails/hero-champion-320.webp",
+        "transferSize": 23228
+      },
+      {
+        "path": "/images/thumbnails/conquista-trofeu-320.webp",
+        "transferSize": 12916
+      },
+      {
+        "path": "/images/thumbnails/comemoracao-gol-320.webp",
+        "transferSize": 11324
+      },
+      {
+        "path": "/images/thumbnails/familia-aceffut-320.webp",
+        "transferSize": 20686
+      },
+      {
+        "path": "/images/thumbnails/formacao-time-quadra-320.webp",
+        "transferSize": 19154
+      },
+      {
+        "path": "/images/thumbnails/idealizadores-320.webp",
+        "transferSize": 30234
+      },
+      {
+        "path": "/images/thumbnails/treino-quadra-320.webp",
+        "transferSize": 20612
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-320.webp",
+        "transferSize": 20332
+      },
+      {
+        "path": "/images/thumbnails/volta-olimpica-320.webp",
+        "transferSize": 18054
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/noticias",
+    "sample": 1,
+    "lcp": {
+      "ms": 492,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-thumb.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0008022419410150892,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "transferSize": 34686
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/noticias",
+    "sample": 2,
+    "lcp": {
+      "ms": 384,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-thumb.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0008022419410150892,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "transferSize": 34686
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/noticias",
+    "sample": 3,
+    "lcp": {
+      "ms": 400,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-thumb.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0008022419410150892,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "transferSize": 34686
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/noticias",
+    "sample": 4,
+    "lcp": {
+      "ms": 372,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-thumb.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0008022419410150892,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "transferSize": 34686
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "route": "/noticias",
+    "sample": 5,
+    "lcp": {
+      "ms": 344,
+      "url": "http://127.0.0.2:5219/images/thumbnails/treinador-orientacao-thumb.webp",
+      "tag": "IMG"
+    },
+    "cls": 0.0008022419410150892,
+    "photos": [
+      {
+        "path": "/images/brand/aceff-crest-v2.webp",
+        "transferSize": 20354
+      },
+      {
+        "path": "/images/thumbnails/treinador-orientacao-thumb.webp",
+        "transferSize": 34686
+      }
+    ]
+  }
+]

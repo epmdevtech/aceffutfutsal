@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-12-16` |
+| Última atualização | `2026-12-17` |
 
 ---
 
@@ -148,6 +148,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-048](specs/SPEC-048-rodape-editorial.md) | Rodapé global editorial com geometria tática | `approved` | Elessandro / EPMDEVTECH | 2026-12-16 |
 | [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md) | Grade editorial de Notícias da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-16 |
 | [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) | Linha do tempo editorial de Notícias | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
+| [SPEC-051](specs/SPEC-051-sistema-fotografico.md) | Sistema fotográfico global e evolução do Masonry | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -223,6 +224,8 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [TASK-052](tasks/TASK-052-rodape-editorial.md) | SPEC-048 | Validar e finalizar o rodapé editorial | `in-progress` |
 | [TASK-053](tasks/TASK-053-grade-editorial-noticias.md) | SPEC-049 | Implementar e verificar a grade editorial de Notícias | `in-progress` |
 | [TASK-054](tasks/TASK-054-linha-do-tempo-noticias.md) | SPEC-050 | Integrar e verificar a linha do tempo de Notícias | `done` |
+| [TASK-055](tasks/TASK-055-piloto-fotografico.md) | SPEC-051 | Pilotar o sistema fotográfico na galeria | `done` |
+| [TASK-056](tasks/TASK-056-aplicacao-fotografica-global.md) | SPEC-051 | Aplicar o sistema fotográfico às rotas elegíveis | `done` |
 
 ### 5.3 ADRs
 
@@ -288,6 +291,7 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [REV-049](reviews/REV-049-rodape-editorial.md) | TASK-052 / SPEC-048 | design + código + QA | Aceite visual registrado. Revisão independente de código pendente |
 | [REV-050](reviews/REV-050-grade-editorial-noticias.md) | TASK-053 / SPEC-049 | design + código + QA | Candidato local verificado. Aceite G5 pendente |
 | [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) | TASK-054 / SPEC-050 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
+| [REV-052](reviews/REV-052-sistema-fotografico.md) | TASK-055, TASK-056 / SPEC-051 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
 
 ---
 
@@ -491,6 +495,10 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-16 | Elessandro / EPMDEVTECH aprovou a SPEC-049. A listagem funcional de Notícias foi implementada, verificada no público e na prévia e recebeu atualização no localhost para revisão G5. | [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md#submissão-ao-g3) · [REV-050](reviews/REV-050-grade-editorial-noticias.md) |
 | 2026-12-16 | Elessandro / EPMDEVTECH aprovou os gates G1, G2 e G3 da linha do tempo de Notícias. O candidato verificado no G4 passou a servir `/noticias` no localhost. | [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) · [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) |
 | 2026-12-16 | Elessandro / EPMDEVTECH aprovou o G5 do candidato local da linha do tempo de Notícias. | [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) · [TASK-054](tasks/TASK-054-linha-do-tempo-noticias.md) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G1 do sistema fotográfico. O comparativo da galeria e a proposta de acabamento global foram submetidos ao G2. | [DISC-046](specs/DISC-046-sistema-fotografico.md#aprovação-g1) · [DESIGN-047](specs/DESIGN-047-sistema-fotografico.md#estudo-visual-para-g2) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G2 do sistema fotográfico. A SPEC-051 foi submetida ao G3 com etapas de piloto e aplicação global. | [DESIGN-047](specs/DESIGN-047-sistema-fotografico.md#aprovação-g2) · [SPEC-051](specs/SPEC-051-sistema-fotografico.md#submissão-ao-g3) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou a SPEC-051 no G3. O piloto da galeria e a aplicação global passaram pela verificação técnica e foram encaminhados ao G5. | [REV-052](reviews/REV-052-sistema-fotografico.md) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 do sistema fotográfico. TASK-055 e TASK-056 concluídas e SPEC-051 verificada. | [REV-052](reviews/REV-052-sistema-fotografico.md#aceite-g5) |
 
 ---
 
