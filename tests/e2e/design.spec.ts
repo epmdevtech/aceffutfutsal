@@ -152,6 +152,7 @@ test('aplica o contraste do hero e o foco visível das ações', async ({
   page
 }) => {
   await page.goto('/');
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
   const heroAction = page.locator('#hero .action-primary');
   const institutionalLink = page.getByRole('link', {
     name: 'Conheça a Aceffut'
@@ -199,6 +200,7 @@ test('aplica o contraste do hero e o foco visível das ações', async ({
   await expect(institutionalLink).toHaveCSS('outline-style', 'solid');
 
   if ((page.viewportSize()?.width ?? 0) >= 1280) {
+    await page.evaluate(() => window.scrollTo({ top: 0, behavior: 'instant' }));
     await heroAction.hover();
     await expect(heroAction).toHaveCSS('background-color', heroCream);
     await page.mouse.down();

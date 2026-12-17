@@ -23,3 +23,7 @@ O Impeccable apontou palavras isoladas na introdução, nos marcos e no texto at
 ## Aceite G5
 
 Elessandro / EPMDEVTECH respondeu “aprovado, efetue commit” em 17/12/2026 após a apresentação do candidato local. O aceite encerra a revisão de design e código e autoriza o commit da TASK-057.
+
+## Regressão integrada em develop
+
+Em `e567b4c`, as duas matrizes do Quality registraram cinco falhas no teste de destinos contextuais. O teste ainda esperava “Idealizadores da Aceffut”, e o RF-01 define o H2 “Idealizadores”. O teste dos pilares também falhou de forma intermitente quando media a foto durante a abertura do painel. A correção atualiza a asserção semântica e aguarda a posição da foto abaixo do botão em telas estreitas. [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50117253976)

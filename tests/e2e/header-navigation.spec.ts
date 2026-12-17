@@ -152,7 +152,7 @@ test('consolida as aberturas e os rótulos dos destinos contextuais', async ({
     1
   );
   await expect(
-    main.getByRole('heading', { name: 'Idealizadores da Aceffut' })
+    main.getByRole('heading', { level: 2, name: 'Idealizadores', exact: true })
   ).toBeVisible();
   await expect(
     main.getByRole('link', { name: 'Conheça a formação' })

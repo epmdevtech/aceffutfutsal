@@ -57,15 +57,23 @@ test('apresenta os pilares em ordem e preserva os percursos de Sobre', async ({
     const photo = panel.getByRole('img');
     await expect(photo).toHaveAttribute('src', photos[index]);
     await expect(panel.locator('figcaption')).toHaveText(captions[index]);
-    const box = (await photo.boundingBox())!;
-    const buttonBox = (await button.boundingBox())!;
     if ((page.viewportSize()?.width ?? 0) >= 1024) {
+      const box = (await photo.boundingBox())!;
+      const buttonBox = (await button.boundingBox())!;
       expect(box.x).toBeGreaterThan(buttonBox.x + buttonBox.width);
       if (aspectRatio !== undefined)
         expect(box.width / box.height).toBeCloseTo(aspectRatio);
       aspectRatio = box.width / box.height;
     } else {
-      expect(box.y).toBeGreaterThan(buttonBox.y + buttonBox.height);
+      await expect
+        .poll(async () => {
+          const photoBox = await photo.boundingBox();
+          const controlBox = await button.boundingBox();
+          return photoBox && controlBox
+            ? photoBox.y - (controlBox.y + controlBox.height)
+            : 0;
+        })
+        .toBeGreaterThan(0);
     }
   }
   await page.emulateMedia({ reducedMotion: 'reduce' });
