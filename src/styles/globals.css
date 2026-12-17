@@ -429,6 +429,11 @@
     color: var(--site-muted);
   }
 
+  .site-layout[data-home] .site-brand__place {
+    font-size: var(--text-xs);
+    letter-spacing: 0.08em;
+  }
+
   .site-nav {
     display: none;
     align-items: center;
@@ -702,6 +707,12 @@
   @media (min-width: 1280px) {
     .site-header__inner {
       gap: 2.75rem;
+    }
+
+    .site-layout[data-home]
+      .site-header[data-state='default']
+      .site-brand__place {
+      font-size: var(--text-sm);
     }
 
     .site-nav {

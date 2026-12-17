@@ -131,7 +131,8 @@ function generateStaticPages(): void {
   const withLayout = (pathname: string, content: string) => {
     const navigation = { pathname, links };
     const footer = { ...navigation, transparencyLink, preview: demo };
-    return `<div class="site-layout">${renderToStaticMarkup(createElement(Header, navigation))}${content}${renderToStaticMarkup(createElement(Footer, footer))}</div>`;
+    const homeAttribute = pathname === '/' ? ' data-home=""' : '';
+    return `<div class="site-layout"${homeAttribute}>${renderToStaticMarkup(createElement(Header, navigation))}${content}${renderToStaticMarkup(createElement(Footer, footer))}</div>`;
   };
   const pages: PageMetadata[] = sitePages.map((page) => ({
     route: page.path,

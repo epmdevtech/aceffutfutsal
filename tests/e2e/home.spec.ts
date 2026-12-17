@@ -16,9 +16,39 @@ test.describe('Página Inicial (Home)', () => {
     page
   }) => {
     await expect(page).toHaveTitle(/Aceffut/i);
-    const heroHeading = page.locator('h1');
+    const headline = 'Do primeiro drible à alta competição.';
+    const heroHeading = page.getByRole('heading', { level: 1 });
+    await expect(heroHeading).toHaveCount(1);
+    await expect(heroHeading).toHaveText(headline);
+    await expect(heroHeading).toHaveAccessibleName(headline);
+    await expect(page.locator('#hero .hero__eyebrow')).toHaveCount(0);
     const visibleHeading = (await heroHeading.innerText()).replace(/\s+/g, ' ');
-    expect(visibleHeading).toMatch(/Do primeiro drible à alta competição\./i);
+    expect(visibleHeading).toBe(headline.toUpperCase());
+  });
+
+  test('mantém a identificação geográfica legível e os textos do rodapé em creme', async ({
+    page
+  }) => {
+    const header = page.getByRole('banner');
+    const place = header.locator('.site-brand__place');
+    const footer = page.getByRole('contentinfo');
+    const defaultSize =
+      (page.viewportSize()?.width ?? 0) >= 1280 ? '14px' : '12px';
+    await expect(place).toHaveCSS('font-size', defaultSize);
+    await page.evaluate(() =>
+      window.scrollTo({ top: 300, behavior: 'instant' })
+    );
+    await expect(header).toHaveAttribute('data-state', 'compact');
+    await expect(place).toHaveCSS('font-size', '12px');
+
+    await expect(footer).toHaveCSS('background-color', 'rgb(66, 6, 9)');
+    const secondaryText = footer.locator(
+      '.site-footer__guidance, .site-footer__bottom > p'
+    );
+    await expect(secondaryText).toHaveCount(3);
+    for (const paragraph of await secondaryText.all()) {
+      await expect(paragraph).toHaveCSS('color', 'rgb(242, 239, 236)');
+    }
   });
 
   test('deve possuir navegação para as seções principais', async ({ page }) => {

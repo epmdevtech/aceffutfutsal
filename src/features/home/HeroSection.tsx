@@ -104,14 +104,10 @@ export const HeroSection: React.FC = () => {
                 opacity=".85"
               />
             </svg>
-            <p className="hero__eyebrow">Aceffut · Toledo, PR</p>
-
             <h1 className="hero__title">
               Do primeiro
-              <br />
-              drible à alta
-              <br />
-              competição.
+              <br /> drible à alta
+              <br /> competição.
             </h1>
 
             <p className="hero__lead">

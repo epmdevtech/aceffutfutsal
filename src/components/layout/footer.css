@@ -7,6 +7,7 @@
     var(--brand-subtle) 78%,
     var(--brand-deep)
   );
+  --footer-text-secondary: var(--footer-muted);
   --footer-line: color-mix(in srgb, var(--hero-gold) 26%, transparent);
   --footer-line-strong: color-mix(in srgb, var(--hero-gold) 62%, transparent);
   position: relative;
@@ -16,6 +17,10 @@
   font-size: 0.9375rem;
   line-height: 1.5;
   padding-top: clamp(3.5rem, 6vw, 4.5rem);
+}
+
+.site-layout[data-home] .site-footer {
+  --footer-text-secondary: var(--footer-text);
 }
 
 .site-footer a:focus-visible {
@@ -297,7 +302,7 @@
 .site-footer__guidance {
   max-width: 19rem;
   margin: 0.25rem 0 0;
-  color: var(--footer-muted);
+  color: var(--footer-text-secondary);
   font-size: 0.875rem;
   line-height: 1.5;
 }
@@ -351,7 +356,7 @@
   gap: 0.5rem 2rem;
   padding: 1.5rem 4rem 2rem 0;
   border-top: 1px solid var(--footer-line);
-  color: var(--footer-muted);
+  color: var(--footer-text-secondary);
   font-size: 0.8125rem;
   line-height: 1.5;
 }

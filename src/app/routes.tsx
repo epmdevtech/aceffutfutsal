@@ -76,7 +76,7 @@ export function AppRoutes() {
   }, [hash, links, pathname]);
 
   return (
-    <div className="site-layout">
+    <div className="site-layout" data-home={pathname === '/' ? '' : undefined}>
       <Header links={links} pathname={pathname} />
       <Routes>
         {pages.map(({ path, content }) => (
