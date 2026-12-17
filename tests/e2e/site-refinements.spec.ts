@@ -97,7 +97,7 @@ test('remove Competições e mantém Notícias e os filtros da galeria', async (
   }
   await page.goto('/noticias');
   await expect(
-    page.getByRole('heading', { name: 'Notícias da Aceffut' })
+    page.getByRole('heading', { name: 'Notícias', level: 1 })
   ).toBeVisible();
   await expect(
     page.locator(`article a[href="${article}"]`).first()

@@ -59,6 +59,7 @@ export type PostFrontmatter = z.infer<typeof PostFrontmatterSchema>;
 
 export interface Post {
   frontmatter: PostFrontmatter;
+  coverMissing?: true;
   content: string;
   htmlContent: string;
   readingTimeMinutes: number;

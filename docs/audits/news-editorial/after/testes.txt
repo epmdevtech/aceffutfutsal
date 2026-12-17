@@ -1,0 +1,31 @@
+Grade editorial de Notícias · SPEC-049 / TASK-053 · 16/12/2026
+Chromium Playwright 1.65.1. Porta 5219 em redes locais isoladas para a matriz.
+
+pnpm lint, pnpm format:check, pnpm typecheck e pnpm audit:design
+Todos passaram no artefato final.
+
+pnpm test
+10 arquivos e 68 testes passaram. A suíte editorial verifica 0, 1, 2 e 24 cards
+e o fallback de capa ausente durante o build.
+
+pnpm build e pnpm build:prototype
+Os dois builds passaram. O sitemap público contém oito URLs. A prévia usa
+sitemap vazio e mantém somente as notas elegíveis do seu catálogo.
+
+Playwright · Mobile Modern e Desktop Standard
+Listagem, filtros, artigos, elegibilidade editorial, navegação e SEO:
+  Público: 27 passaram, 5 pulados pelo recorte.
+  Prévia: 27 passaram, 5 pulados pelo recorte.
+Scroll Reveal e navegação nas áreas afetadas:
+  Público: 13 passaram, 3 pulados pelo recorte.
+  Prévia: 12 passaram, 4 pulados pelo recorte.
+
+Reteste após refinamento de quebra de linha · news-editorial.spec.ts, Desktop Standard
+  Público: 5 passaram.
+  Prévia: 5 passaram.
+Inclui as seis larguras declaradas, foco, hover, movimento reduzido, toque,
+fallback de imagem e HTML estático com canonical, Open Graph, data e link.
+
+Prévia local do contêiner aceffutfutsal-preview-1 · http://localhost:5219/noticias
+HTTP 200, busca por categoria, limpeza, navegação para o artigo e capa no
+HTML sem JavaScript confirmados no Chromium. Sem erro de página no ensaio.

@@ -1,179 +1,165 @@
-import React, { useRef, useState } from 'react';
-import {
-  POST_CATEGORIES,
-  type Post,
-  type PostCategory
-} from '@/content/schemas/post';
-import { BlogCard } from './BlogCard';
-import { PressCoverage } from './PressCoverage';
-import { Search, Filter } from 'lucide-react';
-import { AchievementsLink } from '../achievements/AchievementsArchive';
+import { useRef, useState } from 'react';
+import { POST_CATEGORIES, type Post } from '../../content/schemas/post';
+import { Timeline } from '../../components/ui/timeline';
 import { settleScrollReveal } from '../../lib/scroll-reveal';
+import { AchievementsLink } from '../achievements/AchievementsArchive';
+import { NewsCard } from './NewsCard';
+import { PressCoverage } from './PressCoverage';
 
-export const BlogListPage: React.FC<{
+interface BlogListPageProps {
   hasAchievements: boolean;
   posts: readonly Post[];
-}> = ({ hasAchievements, posts }) => {
-  const [selectedCategory, setSelectedCategory] = useState<string>('Todas');
-  const [searchQuery, setSearchQuery] = useState<string>('');
+  interactive?: boolean;
+}
+
+function groupPosts(posts: readonly Post[]) {
+  const years = new Map<string, Post[]>();
+  const review: Post[] = [];
+
+  for (const post of posts) {
+    const { status, publishedAt } = post.frontmatter;
+    if (status === 'review') {
+      review.push(post);
+      continue;
+    }
+
+    const year = publishedAt.slice(0, 4);
+    const yearPosts = years.get(year) ?? [];
+    yearPosts.push(post);
+    years.set(year, yearPosts);
+  }
+
+  const groups = [...years].sort(([yearA], [yearB]) =>
+    yearB.localeCompare(yearA)
+  );
+  if (review.length) groups.push(['Em revisão editorial', review]);
+  return groups;
+}
+
+export function BlogListPage({
+  hasAchievements,
+  posts,
+  interactive = true
+}: BlogListPageProps) {
+  const [search, setSearch] = useState('');
+  const [category, setCategory] = useState('');
+  const searchField = useRef<HTMLInputElement>(null);
   const results = useRef<HTMLDivElement>(null);
+  const query = search.trim().toLowerCase();
+  const isFiltered = Boolean(query || category);
+  const visiblePosts = isFiltered
+    ? posts.filter(({ frontmatter }) => {
+        const { title, description, tags } = frontmatter;
+        return (
+          (!category || frontmatter.category === category) &&
+          [title, description, ...tags].some((text) =>
+            text.toLowerCase().includes(query)
+          )
+        );
+      })
+    : posts;
+  const groups = groupPosts(visiblePosts);
+  const firstPost = groups[0]?.[1][0];
 
-  const normalizedQuery = searchQuery.trim().toLowerCase();
-  const unfiltered = normalizedQuery === '' && selectedCategory === 'Todas';
-  const filteredPosts = posts.filter((post) => {
-    const matchesCategory =
-      selectedCategory === 'Todas' ||
-      post.frontmatter.category === selectedCategory;
-    const matchesSearch =
-      post.frontmatter.title.toLowerCase().includes(normalizedQuery) ||
-      post.frontmatter.description.toLowerCase().includes(normalizedQuery) ||
-      post.frontmatter.tags.some((t) =>
-        t.toLowerCase().includes(normalizedQuery)
-      );
-
-    return matchesCategory && matchesSearch;
-  });
-
-  const featuredPost = filteredPosts[0];
-  const remainingPosts = filteredPosts.slice(1);
-
-  function changeCategory(category: string) {
-    if (category !== selectedCategory) settleScrollReveal(results.current);
-    setSelectedCategory(category);
+  function clearFilters() {
+    settleScrollReveal(results.current);
+    setSearch('');
+    setCategory('');
+    searchField.current?.focus();
   }
 
   return (
-    <>
-      <main
-        id="main-content"
-        tabIndex={-1}
-        className="pt-28 pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex-1"
-      >
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <h1 className="text-4xl sm:text-5xl font-black text-foreground tracking-tight">
-            Notícias da Aceffut
-          </h1>
-          <p className="mt-4 text-muted text-base leading-relaxed">
-            Notícias sobre formação, atividades e competições da Aceffut.
-          </p>
-          {hasAchievements && <AchievementsLink />}
-        </div>
+    <main id="main-content" className="news-page" tabIndex={-1}>
+      <header className="news-heading">
+        <h1>Notícias</h1>
+        <p>Acompanhe as competições, conquistas e acontecimentos da Aceffut.</p>
+      </header>
 
-        <div className="bg-surface border border-line rounded-panel p-4 sm:p-6 mb-12 space-y-4">
-          <div className="flex flex-col md:flex-row gap-4 items-center justify-between">
-            <div className="relative w-full md:w-96">
-              <Search className="w-4 h-4 text-muted absolute left-3.5 top-1/2 -translate-y-1/2" />
-              <input
-                type="search"
-                aria-label="Pesquisar notícias"
-                placeholder="Buscar por título, texto ou assunto"
-                value={searchQuery}
-                onChange={(event) => {
-                  settleScrollReveal(results.current);
-                  setSearchQuery(event.target.value);
-                }}
-                className="min-h-11 w-full pl-10 pr-4 py-2.5 rounded-panel bg-background border border-field text-foreground placeholder-muted text-sm"
-              />
-            </div>
-
-            {/* Post count badge */}
-            <div
-              role="status"
-              className="text-xs text-muted font-semibold self-end md:self-center"
-            >
-              {filteredPosts.length}{' '}
-              {filteredPosts.length === 1
-                ? 'publicação encontrada'
-                : 'publicações encontradas'}
-            </div>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-line">
-            <span className="text-xs text-muted font-bold uppercase flex items-center gap-1 mr-2">
-              <Filter className="w-3 h-3" />
-              <span>Categorias:</span>
-            </span>
-
-            <button
-              type="button"
-              aria-pressed={selectedCategory === 'Todas'}
-              onClick={() => changeCategory('Todas')}
-              className={`min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
-                selectedCategory === 'Todas'
-                  ? 'border border-primary bg-primary text-primary-foreground hover:bg-deep'
-                  : 'border border-field bg-background text-foreground hover:bg-accent-soft'
-              }`}
-            >
-              Todas
-            </button>
-
-            {POST_CATEGORIES.map((cat: PostCategory) => (
-              <button
-                key={cat}
-                type="button"
-                aria-pressed={selectedCategory === cat}
-                onClick={() => changeCategory(cat)}
-                className={`min-h-11 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors ${
-                  selectedCategory === cat
-                    ? 'border border-primary bg-primary text-primary-foreground hover:bg-deep'
-                    : 'border border-field bg-background text-foreground hover:bg-accent-soft'
-                }`}
-              >
-                {cat}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        {filteredPosts.length === 0 ? (
-          <div className="text-center py-20 bg-surface rounded-panel border border-line">
-            <p className="text-lg text-muted font-bold">
-              Nenhuma notícia encontrada.
-            </p>
-            <p className="text-xs text-muted mt-2">
-              Tente ajustar o termo de pesquisa ou selecionar outra categoria.
-            </p>
-            <button
-              type="button"
-              onClick={() => {
-                setSearchQuery('');
-                setSelectedCategory('Todas');
+      <div className="news-tools">
+        <div
+          className="news-filters"
+          role="search"
+          aria-label="Buscar notícias"
+        >
+          <label>
+            Buscar notícias
+            <input
+              ref={searchField}
+              type="search"
+              aria-label="Pesquisar notícias"
+              placeholder="Título, assunto ou palavra-chave"
+              value={search}
+              disabled={!interactive}
+              onChange={(event) => {
+                settleScrollReveal(results.current);
+                setSearch(event.currentTarget.value);
               }}
-              className="mt-4 min-h-11 px-4 py-2 rounded-lg bg-accent-soft text-accent text-xs font-bold uppercase hover:bg-accent-soft"
+            />
+          </label>
+          <label>
+            Categoria
+            <select
+              value={category}
+              disabled={!interactive}
+              onChange={(event) => {
+                settleScrollReveal(results.current);
+                setCategory(event.currentTarget.value);
+              }}
             >
-              Limpar filtros
-            </button>
-          </div>
-        ) : (
-          <div className="space-y-8">
-            {/* Featured Post (if no search query applied) */}
-            {unfiltered && featuredPost && (
-              <div className="mb-8">
-                <span className="text-xs font-bold text-accent uppercase tracking-widest block mb-3">
-                  Em destaque
-                </span>
-                <BlogCard post={featuredPost} featured />
-              </div>
-            )}
-
-            {/* Grid of Other Posts */}
-            <div
-              ref={results}
-              data-reveal-group="stagger"
-              className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
-            >
-              {(unfiltered ? remainingPosts : filteredPosts).map((post) => (
-                <BlogCard
-                  key={post.frontmatter.slug}
-                  post={post}
-                  revealSummary={unfiltered}
-                />
+              <option value="">Todas as categorias</option>
+              {POST_CATEGORIES.map((option) => (
+                <option key={option}>{option}</option>
               ))}
-            </div>
-          </div>
-        )}
-        <PressCoverage />
-      </main>
-    </>
+            </select>
+          </label>
+        </div>
+        {hasAchievements && <AchievementsLink />}
+      </div>
+
+      <div role="status" className={isFiltered ? 'news-count' : 'sr-only'}>
+        {visiblePosts.length}{' '}
+        {visiblePosts.length === 1
+          ? 'publicação encontrada'
+          : 'publicações encontradas'}
+      </div>
+      {isFiltered && (
+        <button
+          type="button"
+          className="news-clear action-secondary"
+          onClick={clearFilters}
+        >
+          Limpar filtros
+        </button>
+      )}
+
+      {visiblePosts.length ? (
+        <div ref={results} data-reveal-group="stagger">
+          <Timeline
+            data={groups.map(([title, periodPosts]) => ({
+              title,
+              content: (
+                <div className="news-grid">
+                  {periodPosts.map((post) => (
+                    <NewsCard
+                      key={post.frontmatter.slug}
+                      post={post}
+                      priority={post === firstPost}
+                      revealSummary={!isFiltered && post !== firstPost}
+                    />
+                  ))}
+                </div>
+              )
+            }))}
+          />
+        </div>
+      ) : (
+        <p className="news-empty">
+          {isFiltered
+            ? 'Nenhuma notícia encontrada.'
+            : 'As próximas notícias da Aceffut serão publicadas aqui.'}
+        </p>
+      )}
+      <PressCoverage />
+    </main>
   );
-};
+}

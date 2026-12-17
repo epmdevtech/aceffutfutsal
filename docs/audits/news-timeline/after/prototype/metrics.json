@@ -1,0 +1,509 @@
+{
+  "mode": "prototype",
+  "findings": [
+    {
+      "status": 200,
+      "viewport": [
+        390,
+        844
+      ],
+      "heading": {
+        "text": "Notícias",
+        "size": "40px",
+        "family": "\"Barlow Condensed\", \"Arial Narrow\", \"Liberation Sans Narrow\", sans-serif",
+        "alignment": "start"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "robots": "noindex, nofollow",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 1,
+      "search": true,
+      "periods": [
+        "2026",
+        "Em revisão editorial"
+      ],
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-320.webp",
+          "fetchPriority": "high",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "eager",
+          "srcset": "/images/thumbnails/treinador-orientacao-320.webp 320w, /images/thumbnails/treinador-orientacao-thumb.webp 480w, /images/institutional/treinador-orientacao.webp 1080w",
+          "aspect": [
+            314,
+            177
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        },
+        {
+          "title": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025",
+          "href": "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025",
+          "cover": "/images/brand/aceff-crest-v2.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp",
+          "fetchPriority": "auto",
+          "alt": "Brasão da Aceffut",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            99,
+            99
+          ],
+          "loaded": true,
+          "date": null
+        },
+        {
+          "title": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas",
+          "href": "/noticias/sub-10-terceiro-lugar-copa-nfp-2026",
+          "cover": "/images/brand/aceff-crest-v2.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp",
+          "fetchPriority": "auto",
+          "alt": "Brasão da Aceffut",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            99,
+            99
+          ],
+          "loaded": true,
+          "date": null
+        }
+      ],
+      "performance": {
+        "cls": 0.0007515036119514904,
+        "lcp": {
+          "ms": 640,
+          "element": "IMG",
+          "image": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-320.webp"
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-BtbG7IvA.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-D_kO2W0Q.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-320.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/timeline-progress-CAQ8pRl7.js"
+        }
+      ]
+    },
+    {
+      "status": 200,
+      "viewport": [
+        768,
+        1024
+      ],
+      "heading": {
+        "text": "Notícias",
+        "size": "48px",
+        "family": "\"Barlow Condensed\", \"Arial Narrow\", \"Liberation Sans Narrow\", sans-serif",
+        "alignment": "start"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "robots": "noindex, nofollow",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 1,
+      "search": true,
+      "periods": [
+        "2026",
+        "Em revisão editorial"
+      ],
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-thumb.webp",
+          "fetchPriority": "high",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "eager",
+          "srcset": "/images/thumbnails/treinador-orientacao-320.webp 320w, /images/thumbnails/treinador-orientacao-thumb.webp 480w, /images/institutional/treinador-orientacao.webp 1080w",
+          "aspect": [
+            334,
+            188
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        },
+        {
+          "title": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025",
+          "href": "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025",
+          "cover": "/images/brand/aceff-crest-v2.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp",
+          "fetchPriority": "auto",
+          "alt": "Brasão da Aceffut",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            105,
+            105
+          ],
+          "loaded": true,
+          "date": null
+        },
+        {
+          "title": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas",
+          "href": "/noticias/sub-10-terceiro-lugar-copa-nfp-2026",
+          "cover": "/images/brand/aceff-crest-v2.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp",
+          "fetchPriority": "auto",
+          "alt": "Brasão da Aceffut",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            105,
+            105
+          ],
+          "loaded": true,
+          "date": null
+        }
+      ],
+      "performance": {
+        "cls": 0.0009498819708824158,
+        "lcp": {
+          "ms": 432,
+          "element": "IMG",
+          "image": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-thumb.webp"
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-BtbG7IvA.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-D_kO2W0Q.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-thumb.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/timeline-progress-CAQ8pRl7.js"
+        }
+      ]
+    },
+    {
+      "status": 200,
+      "viewport": [
+        1440,
+        900
+      ],
+      "heading": {
+        "text": "Notícias",
+        "size": "62px",
+        "family": "\"Barlow Condensed\", \"Arial Narrow\", \"Liberation Sans Narrow\", sans-serif",
+        "alignment": "start"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "robots": "noindex, nofollow",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 1,
+      "search": true,
+      "periods": [
+        "2026",
+        "Em revisão editorial"
+      ],
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-thumb.webp",
+          "fetchPriority": "high",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "eager",
+          "srcset": "/images/thumbnails/treinador-orientacao-320.webp 320w, /images/thumbnails/treinador-orientacao-thumb.webp 480w, /images/institutional/treinador-orientacao.webp 1080w",
+          "aspect": [
+            341,
+            192
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        },
+        {
+          "title": "Aceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025",
+          "href": "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025",
+          "cover": "/images/brand/aceff-crest-v2.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp",
+          "fetchPriority": "auto",
+          "alt": "Brasão da Aceffut",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            108,
+            108
+          ],
+          "loaded": true,
+          "date": null
+        },
+        {
+          "title": "Aceffut termina em terceiro lugar no Sub-10 da Copa NFP de Escolinhas",
+          "href": "/noticias/sub-10-terceiro-lugar-copa-nfp-2026",
+          "cover": "/images/brand/aceff-crest-v2.webp",
+          "currentSrc": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp",
+          "fetchPriority": "auto",
+          "alt": "Brasão da Aceffut",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            108,
+            108
+          ],
+          "loaded": true,
+          "date": null
+        }
+      ],
+      "performance": {
+        "cls": 0.0005524134087791496,
+        "lcp": {
+          "ms": 852,
+          "element": "IMG",
+          "image": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-thumb.webp"
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-BtbG7IvA.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-D_kO2W0Q.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/thumbnails/treinador-orientacao-thumb.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/timeline-progress-CAQ8pRl7.js"
+        }
+      ]
+    }
+  ],
+  "noJS": {
+    "http": 200,
+    "status": "Notícias e Atualizações | Aceffut",
+    "cards": [
+      {
+        "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+        "title": "15 de novembro de 2026·Formação esportivaDa iniciação ao rendimento no futsal de baseConheça como brincadeiras, fundamentos e trabalho em equipe ajudam na formação pelo futsal."
+      },
+      {
+        "href": "/noticias/resultados-sub-12-sub-13-estadual-nfp-2025",
+        "title": "Em revisão editorial·ConquistasAceffut conquista título Sub-12 e vice Sub-13 no Estadual NFP de 2025O balanço de Toledo registra os dois resultados da Aceffut no Estadual Novo Futsal Paraná."
+      },
+      {
+        "href": "/noticias/sub-10-terceiro-lugar-copa-nfp-2026",
+        "title": "Em revisão editorial·ConquistasAceffut termina em terceiro lugar no Sub-10 da Copa NFP de EscolinhasO resultado da Aceffut de Toledo integra a classificação da 3ª Copa NFP de Futsal Escolinhas."
+      }
+    ],
+    "search": true,
+    "press": true,
+    "openGraph": [
+      [
+        "og:type",
+        "website"
+      ],
+      [
+        "og:title",
+        "Notícias e Atualizações | Aceffut"
+      ],
+      [
+        "og:description",
+        "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+      ],
+      [
+        "og:url",
+        "https://aceffut.epmdevtech.com.br/noticias"
+      ],
+      [
+        "og:site_name",
+        "Aceffut"
+      ],
+      [
+        "og:image",
+        "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+      ],
+      [
+        "og:image:alt",
+        "Notícias e campeonatos da Aceffut"
+      ]
+    ],
+    "canonical": "https://aceffut.epmdevtech.com.br/noticias"
+  }
+}

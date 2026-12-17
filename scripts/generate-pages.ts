@@ -22,9 +22,7 @@ import {
 import { Header } from '../src/components/layout/Header';
 import { Footer } from '../src/components/layout/Footer';
 import { NotFoundPage } from '../src/features/NotFoundPage';
-import { AchievementsLink } from '../src/features/achievements/AchievementsArchive';
-import { BlogCard } from '../src/features/blog/BlogCard';
-import { PressCoverage } from '../src/features/blog/PressCoverage';
+import { BlogListPage } from '../src/features/blog/BlogListPage';
 import { PostTags } from '../src/features/blog/PostTags';
 import {
   EditorialResults,
@@ -160,36 +158,14 @@ function generateStaticPages(): void {
     imageAlt: 'Notícias e campeonatos da Aceffut',
     type: 'website',
     prerenderHtml: `
-      <main id="main-content" tabindex="-1" class="pt-28 pb-20 px-4 max-w-6xl mx-auto w-full flex-1">
-        <h1 class="text-3xl md:text-5xl font-black text-accent">Notícias da Aceffut</h1>
-        <p class="mt-2 text-muted">Notícias sobre formação, atividades e competições da Aceffut.</p>
-        ${hasAchievements ? renderToStaticMarkup(createElement(AchievementsLink)) : ''}
-        <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3" data-reveal-group="stagger">
-          ${sitePosts
-            .map((post, index) => {
-              const { frontmatter } = post;
-              const revealSummary = index > 0;
-              if (
-                frontmatter.status === 'review' ||
-                frontmatter.achievementIds?.length
-              ) {
-                return renderToStaticMarkup(
-                  createElement(BlogCard, { post, revealSummary })
-                );
-              }
-              return `
-            <article class="p-6 rounded-panel bg-surface border border-line">
-              <span class="text-xs font-semibold text-accent">${escapeHtml(frontmatter.category)}</span>
-              <h2 class="mt-2 text-xl font-bold"><a class="underline underline-offset-4" href="/noticias/${frontmatter.slug}">${escapeHtml(frontmatter.title)}</a></h2>
-              <p class="mt-2 text-sm text-muted"${revealSummary ? ' data-reveal-item=""' : ''}>${escapeHtml(frontmatter.description)}</p>
-              <time class="mt-4 block text-xs text-muted">${formatDate(frontmatter.publishedAt)}</time>
-            </article>
-          `;
-            })
-            .join('')}
-        </div>
-        ${renderToStaticMarkup(createElement(PressCoverage))}
-      </main>
+      <noscript><style>.news-filters,.news-tools:not(:has(> a)){display:none}</style></noscript>
+      ${renderToStaticMarkup(
+        createElement(BlogListPage, {
+          posts: sitePosts,
+          hasAchievements,
+          interactive: false
+        })
+      )}
     `
   });
 

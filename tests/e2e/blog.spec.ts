@@ -7,9 +7,9 @@ test.describe('Blog e Notícias Estáticas', () => {
     await page.goto('/noticias');
     const main = page.getByRole('main');
     const search = main.getByRole('searchbox', { name: 'Pesquisar notícias' });
-    const categories = main.locator('button[aria-pressed]');
-    await expect(categories.first()).toBeVisible();
-    const targets = [search, ...(await categories.all())];
+    const category = main.getByRole('combobox', { name: 'Categoria' });
+    await expect(category).toBeEnabled();
+    const targets = [search, category];
 
     for (const width of [390, 768, 1440]) {
       await page.setViewportSize({ width, height: 900 });
@@ -20,12 +20,18 @@ test.describe('Blog e Notícias Estáticas', () => {
 
     await search.focus();
     await page.keyboard.press('Tab');
-    await expect(categories.first()).toBeFocused();
-    await expect(categories.first()).toHaveCSS('outline-style', 'solid');
+    await expect(category).toBeFocused();
+    await expect(category).toHaveCSS('outline-style', 'solid');
+    await category.selectOption('Formação esportiva');
+    await expect(main.getByRole('status')).toContainText('1 publicação');
     await search.fill('consulta visual sem publicações');
     const clear = main.getByRole('button', { name: 'Limpar filtros' });
     await expect(clear).toBeVisible();
     expect((await clear.boundingBox())?.height).toBeGreaterThanOrEqual(44);
+    await clear.click();
+    await expect(search).toBeFocused();
+    await expect(search).toHaveValue('');
+    await expect(category).toHaveValue('');
   });
 
   test('abre a matéria pelo título e retorna pela trilha sem duplicar ações', async ({

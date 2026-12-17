@@ -1,0 +1,110 @@
+[
+  {
+    "sample": 1,
+    "viewport": [
+      390,
+      844
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 1032,
+      "element": "IMG",
+      "image": "/images/institutional/treinador-orientacao.webp"
+    },
+    "cls": 0.0002646403109106103,
+    "coverSrc": "/images/institutional/treinador-orientacao.webp",
+    "coverY": 679,
+    "coverBytes": 112074,
+    "resources": 7
+  },
+  {
+    "sample": 1,
+    "viewport": [
+      1440,
+      900
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 540,
+      "element": "IMG",
+      "image": "/images/institutional/treinador-orientacao.webp"
+    },
+    "cls": 0.00013154363854595336,
+    "coverSrc": "/images/institutional/treinador-orientacao.webp",
+    "coverY": 489,
+    "coverBytes": 112074,
+    "resources": 7
+  },
+  {
+    "sample": 2,
+    "viewport": [
+      390,
+      844
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 592,
+      "element": "IMG",
+      "image": "/images/institutional/treinador-orientacao.webp"
+    },
+    "cls": 0.0002646403109106103,
+    "coverSrc": "/images/institutional/treinador-orientacao.webp",
+    "coverY": 679,
+    "coverBytes": 112074,
+    "resources": 7
+  },
+  {
+    "sample": 2,
+    "viewport": [
+      1440,
+      900
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 984,
+      "element": "IMG",
+      "image": "/images/institutional/treinador-orientacao.webp"
+    },
+    "cls": 0.00013154363854595336,
+    "coverSrc": "/images/institutional/treinador-orientacao.webp",
+    "coverY": 489,
+    "coverBytes": 112074,
+    "resources": 7
+  },
+  {
+    "sample": 3,
+    "viewport": [
+      390,
+      844
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 464,
+      "element": "IMG",
+      "image": "/images/institutional/treinador-orientacao.webp"
+    },
+    "cls": 0.0002646403109106103,
+    "coverSrc": "/images/institutional/treinador-orientacao.webp",
+    "coverY": 679,
+    "coverBytes": 112074,
+    "resources": 7
+  },
+  {
+    "sample": 3,
+    "viewport": [
+      1440,
+      900
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 524,
+      "element": "IMG",
+      "image": "/images/institutional/treinador-orientacao.webp"
+    },
+    "cls": 0.00013154363854595336,
+    "coverSrc": "/images/institutional/treinador-orientacao.webp",
+    "coverY": 489,
+    "coverBytes": 112074,
+    "resources": 7
+  }
+]

@@ -1,0 +1,12 @@
+16/12/2026 · Orca 46.1 e Chromium em viewport 390 × 844.
+Sessão Xephyr X11 com D-Bus próprio e síntese de áudio desativada.
+Candidato público em rede isolada na porta 5219, rota /noticias.
+
+22:08:06.943245 - SPEECH OUTPUT: 'conteúdo principal'
+22:08:06.943525 - SPEECH OUTPUT: 'pesquisa Buscar notícias'
+22:08:06.943672 - SPEECH OUTPUT: 'Pesquisar notícias entry Título, assunto ou palavra-chave.'
+22:08:08.657506 - SPEECH OUTPUT: 'deixando a pesquisa.'
+22:08:08.657945 - SPEECH OUTPUT: 'Da iniciação ao rendimento no futsal de base link.'
+
+O Playwright confirmou Tab da busca para o seletor Categoria e deste para
+o link da notícia. Enter abriu /noticias/metodologia-iniciacao-ao-rendimento.

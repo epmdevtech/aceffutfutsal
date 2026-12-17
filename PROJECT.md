@@ -146,6 +146,8 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-046](specs/SPEC-046-expansao-scroll-reveal.md) | Expansão do Scroll Reveal na Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
 | [SPEC-047](specs/SPEC-047-cabecalho-adaptativo.md) | Cabeçalho adaptativo com efeito fosco e acabamento dourado | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
 | [SPEC-048](specs/SPEC-048-rodape-editorial.md) | Rodapé global editorial com geometria tática | `approved` | Elessandro / EPMDEVTECH | 2026-12-16 |
+| [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md) | Grade editorial de Notícias da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-16 |
+| [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) | Linha do tempo editorial de Notícias | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -158,6 +160,10 @@ A TASK-050 concluiu a expansão do Scroll Reveal na Home, nas rotas públicas e 
 O [DISC-042](specs/DISC-042-navegacao-adaptativa.md), o [DESIGN-043](specs/DESIGN-043-cabecalho-adaptativo.md) e a [SPEC-047](specs/SPEC-047-cabecalho-adaptativo.md) registram o cabeçalho adaptativo com efeito fosco e acabamento dourado. A implementação e as verificações da [TASK-051](tasks/TASK-051-cabecalho-adaptativo.md) estão registradas na [REV-048](reviews/REV-048-cabecalho-adaptativo.md), com o G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-16.
 
 O rodapé editorial recebeu aceite G1, G2 e G3 em 2026-12-16. A REV-049 registra a verificação local do reveal seletivo e o aceite visual após o ajuste circular do escudo. A TASK-052 aguarda revisão independente de código no G5. [DISC-043](specs/DISC-043-rodape-editorial.md) · [DESIGN-044](specs/DESIGN-044-rodape-editorial.md) · [SPEC-048](specs/SPEC-048-rodape-editorial.md) · [REV-049](reviews/REV-049-rodape-editorial.md)
+
+A grade editorial de Notícias recebeu aceite G1, G2 e G3 em 2026-12-16. A listagem funcional está na prévia local em `/noticias`, com o catálogo compartilhado no HTML estático e no React. [DISC-044](specs/DISC-044-grade-editorial-noticias.md) · [DESIGN-045](specs/DESIGN-045-grade-editorial-noticias.md#aprovação-g2) · [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md) · [TASK-053](tasks/TASK-053-grade-editorial-noticias.md)
+
+A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O candidato local agrupa matérias publicadas por ano e reúne as notas elegíveis no grupo de revisão do build de prévia. [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) · [REV-051](reviews/REV-051-linha-do-tempo-noticias.md)
 
 ### 5.2 Tarefas
 
@@ -215,6 +221,8 @@ O rodapé editorial recebeu aceite G1, G2 e G3 em 2026-12-16. A REV-049 registra
 | [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) | SPEC-046 | Expandir o Scroll Reveal nas rotas da Aceffut | `done` |
 | [TASK-051](tasks/TASK-051-cabecalho-adaptativo.md) | SPEC-047 | Implementar o cabeçalho adaptativo com acabamento dourado | `done` |
 | [TASK-052](tasks/TASK-052-rodape-editorial.md) | SPEC-048 | Validar e finalizar o rodapé editorial | `in-progress` |
+| [TASK-053](tasks/TASK-053-grade-editorial-noticias.md) | SPEC-049 | Implementar e verificar a grade editorial de Notícias | `in-progress` |
+| [TASK-054](tasks/TASK-054-linha-do-tempo-noticias.md) | SPEC-050 | Integrar e verificar a linha do tempo de Notícias | `done` |
 
 ### 5.3 ADRs
 
@@ -278,6 +286,8 @@ O rodapé editorial recebeu aceite G1, G2 e G3 em 2026-12-16. A REV-049 registra
 | [REV-047](reviews/REV-047-expansao-scroll-reveal.md) | TASK-050 / SPEC-046 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato corrigido |
 | [REV-048](reviews/REV-048-cabecalho-adaptativo.md) | TASK-051 / SPEC-047 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-16 |
 | [REV-049](reviews/REV-049-rodape-editorial.md) | TASK-052 / SPEC-048 | design + código + QA | Aceite visual registrado. Revisão independente de código pendente |
+| [REV-050](reviews/REV-050-grade-editorial-noticias.md) | TASK-053 / SPEC-049 | design + código + QA | Candidato local verificado. Aceite G5 pendente |
+| [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) | TASK-054 / SPEC-050 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
 
 ---
 
@@ -312,7 +322,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | Ambiente | URL | Status |
 | --- | --- | --- |
 | Local | `http://localhost:5219` | Porta estrita para Vite ou Docker. Domínio Caddy registrado |
-| Prévia de revisão | `http://localhost:5219` | Build público local do rodapé editorial no contêiner `aceffutfutsal-preview-1`, verificado em Chromium. [REV-049](reviews/REV-049-rodape-editorial.md#prévia-no-localhost) |
+| Prévia de revisão | `http://localhost:5219` | Build público local com o rodapé editorial e a linha do tempo de Notícias no contêiner `aceffutfutsal-preview-1`. [REV-049](reviews/REV-049-rodape-editorial.md#prévia-no-localhost) · [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) |
 | Staging | a definir | — |
 | Domínio canônico observado | `https://aceffut.epmdevtech.com.br` | DNS aponta para a Vercel. A Home serviu os assets da versão 1.1.0 na verificação de 15/12/2026. [Verificação](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
 | Worker público | `https://aceffutfutsal.elessandrodev.workers.dev` | Release 1.1.0 de `44276c8`, versão `f084d359` a 100% do tráfego. [Verificação](docs/RELEASE-1.1.0-CANDIDATO.md#após-a-publicação) |
@@ -476,6 +486,11 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-16 | Elessandro / EPMDEVTECH aprovou a SPEC-048 com reveal seletivo para os grupos e o divisor elegíveis do rodapé. | [SPEC-048](specs/SPEC-048-rodape-editorial.md#decisão-de-escopo-para-g3) · [TASK-052](tasks/TASK-052-rodape-editorial.md) |
 | 2026-12-16 | Rodapé editorial implementado com reveal seletivo e QA local concluída no recorte. Candidato encaminhado ao G5. | [REV-049](reviews/REV-049-rodape-editorial.md) |
 | 2026-12-16 | Escudo circular da navbar aplicado ao rodapé na prévia local, atendendo à condição de aceite visual de Elessandro / EPMDEVTECH. | [REV-049](reviews/REV-049-rodape-editorial.md#ajuste-e-aceite-visual-do-escudo) |
+| 2026-12-16 | Elessandro / EPMDEVTECH aprovou o G1 da grade editorial de Notícias. O estudo visual foi submetido ao G2. | [DISC-044](specs/DISC-044-grade-editorial-noticias.md#aprovação-g1) · [DESIGN-045](specs/DESIGN-045-grade-editorial-noticias.md#estudo-visual-para-g2) |
+| 2026-12-16 | Elessandro / EPMDEVTECH aprovou o G2 da grade editorial de Notícias após revisar o estudo no localhost. A especificação foi submetida ao G3. | [DESIGN-045](specs/DESIGN-045-grade-editorial-noticias.md#aprovação-g2) · [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md#submissão-ao-g3) |
+| 2026-12-16 | Elessandro / EPMDEVTECH aprovou a SPEC-049. A listagem funcional de Notícias foi implementada, verificada no público e na prévia e recebeu atualização no localhost para revisão G5. | [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md#submissão-ao-g3) · [REV-050](reviews/REV-050-grade-editorial-noticias.md) |
+| 2026-12-16 | Elessandro / EPMDEVTECH aprovou os gates G1, G2 e G3 da linha do tempo de Notícias. O candidato verificado no G4 passou a servir `/noticias` no localhost. | [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) · [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) |
+| 2026-12-16 | Elessandro / EPMDEVTECH aprovou o G5 do candidato local da linha do tempo de Notícias. | [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) · [TASK-054](tasks/TASK-054-linha-do-tempo-noticias.md) |
 
 ---
 

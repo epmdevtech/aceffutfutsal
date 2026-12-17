@@ -32,7 +32,12 @@ for (const [path, selector] of routes) {
   test(`a rolagem revela conteúdo em ${path}`, async ({ page }, testInfo) => {
     test.skip(![mobile, desktop].includes(testInfo.project.name));
     const wide = testInfo.project.name === desktop;
-    if (wide) await page.setViewportSize({ width: 1440, height: 900 });
+    if (wide || path === '/noticias') {
+      await page.setViewportSize({
+        width: wide ? 1440 : 390,
+        height: path === '/noticias' ? 700 : 900
+      });
+    }
     await page.route('https://*.tile.openstreetmap.org/**', (route) =>
       route.abort()
     );
@@ -88,19 +93,25 @@ test('reserva a altura da capa antes de observar a imprensa', async ({
   test.skip(
     testInfo.project.name !== desktop || process.env.ACEFF_PROTOTYPE === '1'
   );
-  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.setViewportSize({ width: 1440, height: 700 });
   let resume!: () => void;
   const gate = new Promise<void>((resolve) => {
     resume = resolve;
   });
-  await page.route('**/treinador-orientacao.webp', async (route) => {
-    await gate;
-    await route.continue();
-  });
+  await page.route(
+    /\/treinador-orientacao(?:-320|-thumb)?\.webp$/,
+    async (route) => {
+      await gate;
+      await route.continue();
+    }
+  );
   try {
     await page.goto('/noticias', { waitUntil: 'domcontentloaded' });
     await expect(page.getByRole('searchbox')).toBeVisible();
-    await expect(page.locator('main article img')).toHaveCSS('height', '400px');
+    const cover = page.locator('.news-cover').first();
+    await expect(cover).toHaveCSS('aspect-ratio', '16 / 9');
+    const box = (await cover.boundingBox())!;
+    expect(box.height).toBeCloseTo((box.width * 9) / 16, 1);
     await expect(page.locator('#press-title')).toHaveAttribute(
       state,
       'prepared'
@@ -264,6 +275,8 @@ for (const [path, fragment] of [
     page
   }, testInfo) => {
     test.skip(testInfo.project.name !== mobile);
+    if (path === '/noticias')
+      await page.setViewportSize({ width: 390, height: 700 });
     await page.route('https://*.tile.openstreetmap.org/**', (route) =>
       route.abort()
     );
@@ -301,6 +314,8 @@ for (const [path, title, control] of [
     page
   }, testInfo) => {
     test.skip(testInfo.project.name !== mobile);
+    if (path === '/noticias')
+      await page.setViewportSize({ width: 390, height: 650 });
     await page.route('https://*.tile.openstreetmap.org/**', (route) =>
       route.abort()
     );

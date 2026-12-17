@@ -1,0 +1,43 @@
+[
+  {
+    "path": "/",
+    "reducedMotion": "no-preference",
+    "requests": 18,
+    "bundles": [
+      {
+        "file": "index--rxjSi7h.js",
+        "bytes": 441653,
+        "gzipBytes": 131096
+      }
+    ]
+  },
+  {
+    "path": "/noticias",
+    "reducedMotion": "reduce",
+    "requests": 7,
+    "bundles": [
+      {
+        "file": "index--rxjSi7h.js",
+        "bytes": 441653,
+        "gzipBytes": 131096
+      }
+    ]
+  },
+  {
+    "path": "/noticias",
+    "reducedMotion": "no-preference",
+    "requests": 8,
+    "bundles": [
+      {
+        "file": "index--rxjSi7h.js",
+        "bytes": 441653,
+        "gzipBytes": 131096
+      },
+      {
+        "file": "timeline-progress-DHVvHtZH.js",
+        "bytes": 16615,
+        "gzipBytes": 6525
+      }
+    ]
+  }
+]

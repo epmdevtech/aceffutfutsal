@@ -61,7 +61,9 @@ test('aplica a revisão editorial às notas e liga os resultados nas duas direç
     return;
   }
 
-  await page.getByRole('button', { name: 'Conquistas', exact: true }).click();
+  await page
+    .getByRole('combobox', { name: 'Categoria' })
+    .selectOption('Conquistas');
   for (const note of notes) {
     const card = page
       .getByRole('article')
@@ -127,9 +129,7 @@ test.describe('links pré-renderizados', () => {
   }) => {
     expect((await page.goto('/noticias'))?.status()).toBe(200);
     for (const note of notes) {
-      const link = page
-        .getByRole('heading', { name: note.title })
-        .getByRole('link');
+      const link = page.getByRole('link', { name: note.title, exact: true });
       if (!preview) {
         await expect(link).toHaveCount(0);
         continue;

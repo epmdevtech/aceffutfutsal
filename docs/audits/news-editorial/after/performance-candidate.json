@@ -1,0 +1,110 @@
+[
+  {
+    "sample": 1,
+    "viewport": [
+      390,
+      844
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 652,
+      "element": "IMG",
+      "image": "/images/thumbnails/treinador-orientacao-thumb.webp"
+    },
+    "cls": 0.00039886103878377185,
+    "coverSrc": "/images/thumbnails/treinador-orientacao-thumb.webp",
+    "coverY": 414.5625,
+    "coverBytes": 34386,
+    "resources": 7
+  },
+  {
+    "sample": 1,
+    "viewport": [
+      1440,
+      900
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 488,
+      "element": "IMG",
+      "image": "/images/thumbnails/treinador-orientacao-thumb.webp"
+    },
+    "cls": 0.0008205075445816187,
+    "coverSrc": "/images/thumbnails/treinador-orientacao-thumb.webp",
+    "coverY": 371.515625,
+    "coverBytes": 34386,
+    "resources": 7
+  },
+  {
+    "sample": 2,
+    "viewport": [
+      390,
+      844
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 400,
+      "element": "IMG",
+      "image": "/images/thumbnails/treinador-orientacao-thumb.webp"
+    },
+    "cls": 0.00039886103878377185,
+    "coverSrc": "/images/thumbnails/treinador-orientacao-thumb.webp",
+    "coverY": 414.5625,
+    "coverBytes": 34386,
+    "resources": 7
+  },
+  {
+    "sample": 2,
+    "viewport": [
+      1440,
+      900
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 580,
+      "element": "IMG",
+      "image": "/images/thumbnails/treinador-orientacao-thumb.webp"
+    },
+    "cls": 0.0008205075445816187,
+    "coverSrc": "/images/thumbnails/treinador-orientacao-thumb.webp",
+    "coverY": 371.515625,
+    "coverBytes": 34386,
+    "resources": 7
+  },
+  {
+    "sample": 3,
+    "viewport": [
+      390,
+      844
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 460,
+      "element": "IMG",
+      "image": "/images/thumbnails/treinador-orientacao-thumb.webp"
+    },
+    "cls": 0.00039886103878377185,
+    "coverSrc": "/images/thumbnails/treinador-orientacao-thumb.webp",
+    "coverY": 414.5625,
+    "coverBytes": 34386,
+    "resources": 7
+  },
+  {
+    "sample": 3,
+    "viewport": [
+      1440,
+      900
+    ],
+    "status": 200,
+    "lcp": {
+      "ms": 432,
+      "element": "IMG",
+      "image": "/images/thumbnails/treinador-orientacao-thumb.webp"
+    },
+    "cls": 0.0008205075445816187,
+    "coverSrc": "/images/thumbnails/treinador-orientacao-thumb.webp",
+    "coverY": 371.515625,
+    "coverBytes": 34386,
+    "resources": 7
+  }
+]

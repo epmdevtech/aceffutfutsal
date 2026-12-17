@@ -1,0 +1,229 @@
+.news-page {
+  width: min(100% - 3rem, 77.5rem);
+  margin-inline: auto;
+  padding-block: calc(var(--header-height) + clamp(1.5rem, 3vw, 2.75rem))
+    3.75rem;
+  flex: 1;
+  color: var(--site-ink);
+}
+
+.news-heading h1 {
+  font: 700 clamp(2.5rem, 5vw, 3.875rem) / 0.98 var(--font-display);
+  text-transform: uppercase;
+  color: var(--brand-primary);
+}
+
+.news-heading p {
+  margin-top: 0.7rem;
+  max-width: 42rem;
+  color: var(--site-muted);
+  font-size: clamp(0.9375rem, 1.3vw, 1.125rem);
+  line-height: 1.5;
+}
+
+.news-heading::after {
+  content: '';
+  display: block;
+  height: 10px;
+  margin-block: 1.1rem 1.25rem;
+  background: var(--hero-gold);
+  clip-path: polygon(
+    0 20%,
+    14% 20%,
+    calc(14% + 9px) 90%,
+    100% 90%,
+    100% 100%,
+    calc(14% + 8px) 100%,
+    calc(14% - 1px) 30%,
+    0 30%
+  );
+}
+
+.news-tools {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.news-filters {
+  display: grid;
+  width: min(100%, 35rem);
+  grid-template-columns: minmax(0, 21rem) minmax(0, 13rem);
+  gap: 0.75rem 1rem;
+}
+
+.news-tools:not(:empty) {
+  margin-bottom: 1.5rem;
+}
+
+.news-tools > a {
+  margin-block: 0;
+  margin-inline-start: auto;
+}
+
+.news-filters label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.news-filters input,
+.news-filters select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: var(--brand-white);
+  color: var(--site-ink);
+  opacity: 1;
+  font-size: 0.9375rem;
+  font-weight: 400;
+}
+
+.news-filters select {
+  appearance: auto;
+}
+
+.news-filters input::placeholder {
+  color: var(--site-muted);
+}
+
+.news-count,
+.news-empty {
+  color: var(--site-muted);
+}
+
+.news-count {
+  display: inline-block;
+  margin-inline-end: 1rem;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.news-clear {
+  min-height: 44px;
+  margin-bottom: 1rem;
+  padding-inline: 0.75rem;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 2rem 1.5rem;
+}
+
+.news-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.news-card:focus-visible {
+  outline-offset: 5px;
+}
+
+.news-cover {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  place-items: center;
+  overflow: hidden;
+  background: var(--surface-accent);
+}
+
+.news-cover img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+
+.news-cover[data-coaching] img {
+  object-position: 50% 46%;
+}
+
+.news-cover[data-crest] img {
+  width: auto;
+  height: 56%;
+  object-fit: contain;
+}
+
+.news-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.16rem 0.4rem;
+  margin-top: 0.65rem;
+  color: var(--site-muted);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.news-card-category {
+  color: var(--brand-primary);
+  font-weight: 600;
+}
+
+.news-card h3 {
+  margin-top: 0.42rem;
+  color: var(--brand-primary);
+  font: 700 clamp(1.45rem, 2.3vw, 1.75rem) / 1.12 var(--font-display);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.news-card p {
+  margin-top: 0.45rem;
+  color: var(--site-muted);
+  font-size: 0.9375rem;
+  line-height: 1.52;
+  text-wrap: pretty;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .news-card:hover h3 {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .news-cover:not([data-crest]) img {
+    transition: transform 450ms var(--motion-ease);
+  }
+
+  .news-card:hover .news-cover:not([data-crest]) img {
+    transform: scale(1.04);
+  }
+}
+
+@media (width < 1024px) {
+  .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (768px <= width < 1024px) {
+  .news-heading h1 {
+    font-size: 3rem;
+  }
+}
+
+@media (width < 768px) {
+  .news-filters {
+    width: min(100%, 21rem);
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .news-tools > a {
+    margin-inline-start: 0;
+  }
+
+  .news-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

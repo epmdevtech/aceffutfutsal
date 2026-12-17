@@ -1,0 +1,38 @@
+[
+  {
+    "path": "/",
+    "reducedMotion": "no-preference",
+    "requests": 18,
+    "bundles": [
+      {
+        "file": "index-QvmoMZ50.js",
+        "bytes": 439112,
+        "gzipBytes": 130125
+      }
+    ]
+  },
+  {
+    "path": "/noticias",
+    "reducedMotion": "reduce",
+    "requests": 7,
+    "bundles": [
+      {
+        "file": "index-QvmoMZ50.js",
+        "bytes": 439112,
+        "gzipBytes": 130125
+      }
+    ]
+  },
+  {
+    "path": "/noticias",
+    "reducedMotion": "no-preference",
+    "requests": 7,
+    "bundles": [
+      {
+        "file": "index-QvmoMZ50.js",
+        "bytes": 439112,
+        "gzipBytes": 130125
+      }
+    ]
+  }
+]

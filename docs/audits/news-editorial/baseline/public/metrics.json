@@ -1,0 +1,696 @@
+{
+  "mode": "public",
+  "findings": [
+    {
+      "status": 200,
+      "viewport": [
+        320,
+        568
+      ],
+      "heading": {
+        "text": "Notícias da Aceffut",
+        "size": "36px",
+        "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "alignment": "center"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 8,
+      "search": true,
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            288,
+            360
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        }
+      ],
+      "performance": {
+        "cls": 0,
+        "lcp": {
+          "ms": 368,
+          "element": "H1",
+          "image": null
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-C0cJ_aW6.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-7TnA_4xz.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      ]
+    },
+    {
+      "status": 200,
+      "viewport": [
+        390,
+        844
+      ],
+      "heading": {
+        "text": "Notícias da Aceffut",
+        "size": "36px",
+        "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "alignment": "center"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 8,
+      "search": true,
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            320,
+            400
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        }
+      ],
+      "performance": {
+        "cls": 0.0002646403109106103,
+        "lcp": {
+          "ms": 632,
+          "element": "IMG",
+          "image": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-C0cJ_aW6.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-7TnA_4xz.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      ]
+    },
+    {
+      "status": 200,
+      "viewport": [
+        768,
+        1024
+      ],
+      "heading": {
+        "text": "Notícias da Aceffut",
+        "size": "48px",
+        "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "alignment": "center"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 8,
+      "search": true,
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            320,
+            400
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        }
+      ],
+      "performance": {
+        "cls": 0.00021519760290781656,
+        "lcp": {
+          "ms": 444,
+          "element": "IMG",
+          "image": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-C0cJ_aW6.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-7TnA_4xz.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      ]
+    },
+    {
+      "status": 200,
+      "viewport": [
+        1024,
+        768
+      ],
+      "heading": {
+        "text": "Notícias da Aceffut",
+        "size": "48px",
+        "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "alignment": "center"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 8,
+      "search": true,
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            320,
+            400
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        }
+      ],
+      "performance": {
+        "cls": 0.0002497533957163493,
+        "lcp": {
+          "ms": 400,
+          "element": "IMG",
+          "image": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-C0cJ_aW6.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-7TnA_4xz.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      ]
+    },
+    {
+      "status": 200,
+      "viewport": [
+        1440,
+        900
+      ],
+      "heading": {
+        "text": "Notícias da Aceffut",
+        "size": "48px",
+        "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "alignment": "center"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 8,
+      "search": true,
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            320,
+            400
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        }
+      ],
+      "performance": {
+        "cls": 0.00013154363854595336,
+        "lcp": {
+          "ms": 592,
+          "element": "IMG",
+          "image": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-C0cJ_aW6.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-7TnA_4xz.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      ]
+    },
+    {
+      "status": 200,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "heading": {
+        "text": "Notícias da Aceffut",
+        "size": "48px",
+        "family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "alignment": "center"
+      },
+      "overflowX": false,
+      "title": "Notícias e Atualizações | Aceffut",
+      "description": "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo.",
+      "canonical": "https://aceffut.epmdevtech.com.br/noticias",
+      "openGraph": [
+        [
+          "og:type",
+          "website"
+        ],
+        [
+          "og:title",
+          "Notícias e Atualizações | Aceffut"
+        ],
+        [
+          "og:description",
+          "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+        ],
+        [
+          "og:url",
+          "https://aceffut.epmdevtech.com.br/noticias"
+        ],
+        [
+          "og:site_name",
+          "Aceffut"
+        ],
+        [
+          "og:image",
+          "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+        ],
+        [
+          "og:image:alt",
+          "Notícias e campeonatos da Aceffut"
+        ]
+      ],
+      "schema": 1,
+      "header": true,
+      "footer": true,
+      "press": true,
+      "filters": 8,
+      "search": true,
+      "cards": [
+        {
+          "title": "Da iniciação ao rendimento no futsal de base",
+          "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+          "cover": "/images/institutional/treinador-orientacao.webp",
+          "alt": "Treinador orientando jovens atletas à beira da quadra de futsal",
+          "loading": "lazy",
+          "srcset": "",
+          "aspect": [
+            320,
+            400
+          ],
+          "loaded": true,
+          "date": "2026-11-15"
+        }
+      ],
+      "performance": {
+        "cls": 0.00006166108056841565,
+        "lcp": {
+          "ms": 416,
+          "element": "IMG",
+          "image": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      },
+      "errors": [],
+      "resources": [
+        {
+          "type": "document",
+          "url": "http://127.0.0.1:5219/noticias"
+        },
+        {
+          "type": "script",
+          "url": "http://127.0.0.1:5219/assets/index-C0cJ_aW6.js"
+        },
+        {
+          "type": "stylesheet",
+          "url": "http://127.0.0.1:5219/assets/index-7TnA_4xz.css"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/brand/aceff-crest-v2.webp"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-700.woff2"
+        },
+        {
+          "type": "font",
+          "url": "http://127.0.0.1:5219/fonts/barlow-condensed-600.woff2"
+        },
+        {
+          "type": "image",
+          "url": "http://127.0.0.1:5219/images/institutional/treinador-orientacao.webp"
+        }
+      ]
+    }
+  ],
+  "noJS": {
+    "http": 200,
+    "status": "Notícias e Atualizações | Aceffut",
+    "cards": [
+      {
+        "href": "/noticias/metodologia-iniciacao-ao-rendimento",
+        "title": "Da iniciação ao rendimento no futsal de base"
+      }
+    ],
+    "search": false,
+    "press": true,
+    "openGraph": [
+      [
+        "og:type",
+        "website"
+      ],
+      [
+        "og:title",
+        "Notícias e Atualizações | Aceffut"
+      ],
+      [
+        "og:description",
+        "Notícias e artigos sobre a Aceffut, formação esportiva e competições em Toledo."
+      ],
+      [
+        "og:url",
+        "https://aceffut.epmdevtech.com.br/noticias"
+      ],
+      [
+        "og:site_name",
+        "Aceffut"
+      ],
+      [
+        "og:image",
+        "https://aceffut.epmdevtech.com.br/images/championships/campeao-equipe.webp"
+      ],
+      [
+        "og:image:alt",
+        "Notícias e campeonatos da Aceffut"
+      ]
+    ],
+    "canonical": "https://aceffut.epmdevtech.com.br/noticias"
+  }
+}

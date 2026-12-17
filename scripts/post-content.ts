@@ -67,7 +67,8 @@ export function loadAndValidatePosts(): Post[] {
       ? frontmatter.cover.slice(1)
       : frontmatter.cover;
     const coverFullPath = path.join(PUBLIC_DIR, cleanCoverPath);
-    if (!fs.existsSync(coverFullPath)) {
+    const coverMissing = !fs.existsSync(coverFullPath);
+    if (coverMissing) {
       console.warn(
         `[AVISO] Imagem de capa "${frontmatter.cover}" para ${file} não encontrada em ${coverFullPath}`
       );
@@ -82,6 +83,7 @@ export function loadAndValidatePosts(): Post[] {
 
     allPosts.push({
       frontmatter,
+      ...(coverMissing && { coverMissing: true }),
       content: parsed.content,
       htmlContent,
       readingTimeMinutes

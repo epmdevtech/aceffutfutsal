@@ -34,6 +34,8 @@ export const institutionalPhotos = {
   },
   coaching: {
     src: '/images/institutional/treinador-orientacao.webp',
+    srcSet:
+      '/images/thumbnails/treinador-orientacao-320.webp 320w, /images/thumbnails/treinador-orientacao-thumb.webp 480w, /images/institutional/treinador-orientacao.webp 1080w',
     width: 1080,
     height: 1350
   }
