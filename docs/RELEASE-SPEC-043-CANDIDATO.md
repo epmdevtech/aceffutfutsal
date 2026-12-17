@@ -1,10 +1,12 @@
 # Preparação da release da SPEC-043
 
+O checklist abaixo registra o candidato da SPEC-043. A publicação posterior que integrou esse recorte está registrada na [release 1.1.0](RELEASE-1.1.0-CANDIDATO.md).
+
 | Campo | Registro |
 | --- | --- |
-| Candidato | Alterações locais na `develop` sobre `439dfc91f9da58b7ca144d49f23659d39cf0ab2b` |
+| Candidato validado em `develop` | `cc59c039a53068b5ce34988e934efcf1afc35d65`, sobre a base `439dfc91f9da58b7ca144d49f23659d39cf0ab2b` |
 | Versão proposta | `1.0.1`, ajuste visual compatível sobre a tag `v1.0.0` |
-| Estado | G5 aprovado. Preparação do G6 em andamento |
+| Estado | G5 aprovado. CI e Quality concluídos em `develop`. Preparação do G6 em andamento |
 | Aprovador de release | Elessandro / EPMDEVTECH |
 
 O recorte inclui a abertura de Formação, o painel de categorias e o CTA de Matrículas na Home. Rotas, acervo, canal de contato e configuração de publicação seguem o recorte aprovado. [SPEC-043](../specs/SPEC-043-evolucao-cromatica-aceffut.md) · [REV-044](../reviews/REV-044-evolucao-cromatica-aceffut.md)
@@ -22,7 +24,8 @@ O SHA-256 do manifesto público é `61cc07a2c66d3e735d929da7bfd1728f5e255080214b
 
 - [x] Registrar o aceite humano do G5, marcar a SPEC como verificada e encerrar as duas tarefas. [REV-044](../reviews/REV-044-evolucao-cromatica-aceffut.md#parecer-g5)
 - [x] Registrar as mudanças aprovadas no changelog, na seção de alterações ainda sem publicação. [CHANGELOG](../CHANGELOG.md#não-publicado)
-- [ ] Confirmar a versão SemVer e identificar o SHA de release. Com autorização, commitar e enviar o candidato para `develop`, então vincular CI e Quality aprovados ao SHA. Qualquer push na `main` aciona o workflow de deploy que publica após CI e Quality passarem. [CI](../.github/workflows/ci.yml) · [Quality](../.github/workflows/quality.yml) · [Deploy](../.github/workflows/deploy.yml)
+- [x] Registrar o candidato aprovado pelo G5 em `develop` e vincular CI e Quality ao mesmo SHA. Ambos passaram em 13/12/2026 para `cc59c039a53068b5ce34988e934efcf1afc35d65`. [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49163064915) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/49163064877)
+- [ ] Confirmar a versão SemVer e escolher o SHA a promover. Se a preparação da versão gerar um novo commit, validar CI e Quality para o novo SHA. Qualquer push na `main` aciona o workflow que publica após CI e Quality passarem. [Deploy](../.github/workflows/deploy.yml)
 - [ ] Confirmar o destino da publicação e as variáveis públicas do build. Conferir o recorte e o manifesto no build do SHA escolhido. [Pendências do projeto](../PROJECT.md#9-riscos-e-pendências)
 - [ ] Confirmar a versão e o deployment do Worker que atendem tráfego imediatamente antes da mudança. Registrar os identificadores no checklist. A referência histórica fica no plano de rollback. [Plano operacional](../.sdd/evidencias/task-020-release/plano-de-rollback.md)
 - [ ] Obter a autorização humana para iniciar a publicação e vincular a tag ao SHA aprovado.
