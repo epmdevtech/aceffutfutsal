@@ -7,7 +7,7 @@
 | Base | `0d178da` |
 | Candidato público | `index-QvmoMZ50.js` e `index-DQMwQesG.css` |
 | Ambiente | [localhost:5219/noticias](http://localhost:5219/noticias) |
-| Aceite | G5 pendente de revisão e aprovação humana |
+| Aceite | G5 aprovado por Elessandro / EPMDEVTECH para o candidato integrado `1cb5dff` |
 
 ## Resultado
 
@@ -31,3 +31,7 @@ As alterações de implementação concentram-se em [BlogListPage](../src/featur
 O Impeccable 4.13.16 apontou quebras curtas no primeiro candidato. O refinamento tipográfico equilibrou o título e o resumo. A última execução retornou os quatro avisos preexistentes do Header e Footer por viewport, sem novos achados na listagem. [Mobile](../docs/audits/news-editorial/after/impeccable-mobile.json) · [Desktop](../docs/audits/news-editorial/after/impeccable-desktop.json)
 
 **GO para revisão G5.** A classificação cobre o candidato local e o recorte validado. [Fluxo para futuras notícias](../docs/EDITORIAL_WORKFLOW.md#conferência-da-grade-de-notícias)
+
+## Aceite G5
+
+Elessandro / EPMDEVTECH respondeu “aprovo” ao pedido de aceite da grade de Notícias incluída em `1cb5dffe82f90bc25ae5bc3fd4b925dafca49d40`. O candidato integrado reúne a grade e a linha do tempo editorial e passou em CI e nas duas matrizes do Quality em `develop`. [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50167898837) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50167898921)

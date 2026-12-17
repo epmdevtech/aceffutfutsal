@@ -3,7 +3,7 @@
 ```yaml
 id: SPEC-049
 title: Grade editorial de Notícias da Aceffut
-status: approved
+status: verified
 owner: EPMDEVTECH
 approvers: [Elessandro / EPMDEVTECH]
 approved_at: 2026-12-16
@@ -61,3 +61,5 @@ A listagem hoje reserva a primeira publicação para um destaque independente e 
 ## Submissão ao G3
 
 Elessandro / EPMDEVTECH aprovou a SPEC em 16/12/2026 após o [aceite do discovery](DISC-044-grade-editorial-noticias.md#aprovação-g1) e o [aceite do design](DESIGN-045-grade-editorial-noticias.md#aprovação-g2). A aprovação libera a implementação e a QA previstas na TASK-053.
+
+O G5 do candidato integrado `1cb5dff` foi aprovado por Elessandro / EPMDEVTECH. [REV-050](../reviews/REV-050-grade-editorial-noticias.md#aceite-g5)

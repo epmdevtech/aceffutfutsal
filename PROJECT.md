@@ -145,12 +145,14 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-045](specs/SPEC-045-piloto-scroll-reveal.md) | Piloto de Scroll Reveal na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
 | [SPEC-046](specs/SPEC-046-expansao-scroll-reveal.md) | Expansão do Scroll Reveal na Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-14 |
 | [SPEC-047](specs/SPEC-047-cabecalho-adaptativo.md) | Cabeçalho adaptativo com efeito fosco e acabamento dourado | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
-| [SPEC-048](specs/SPEC-048-rodape-editorial.md) | Rodapé global editorial com geometria tática | `approved` | Elessandro / EPMDEVTECH | 2026-12-16 |
-| [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md) | Grade editorial de Notícias da Aceffut | `approved` | Elessandro / EPMDEVTECH | 2026-12-16 |
+| [SPEC-048](specs/SPEC-048-rodape-editorial.md) | Rodapé global editorial com geometria tática | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
+| [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md) | Grade editorial de Notícias da Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
 | [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) | Linha do tempo editorial de Notícias | `verified` | Elessandro / EPMDEVTECH | 2026-12-16 |
 | [SPEC-051](specs/SPEC-051-sistema-fotografico.md) | Sistema fotográfico global e evolução do Masonry | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
 | [SPEC-052](specs/SPEC-052-redesign-sobre.md) | Redesign de Sobre a Aceffut | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
 | [SPEC-053](specs/SPEC-053-redesign-apoiadores.md) | Atuação e Patrocínio em Apoiadores | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
+| [SPEC-054](specs/SPEC-054-impeccable-home.md) | Cinco findings do Impeccable na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
+| [SPEC-055](specs/SPEC-055-visibilidade-imagens-home.md) | Visibilidade de fotos e marcas na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -162,7 +164,7 @@ A TASK-050 concluiu a expansão do Scroll Reveal na Home, nas rotas públicas e 
 
 O [DISC-042](specs/DISC-042-navegacao-adaptativa.md), o [DESIGN-043](specs/DESIGN-043-cabecalho-adaptativo.md) e a [SPEC-047](specs/SPEC-047-cabecalho-adaptativo.md) registram o cabeçalho adaptativo com efeito fosco e acabamento dourado. A implementação e as verificações da [TASK-051](tasks/TASK-051-cabecalho-adaptativo.md) estão registradas na [REV-048](reviews/REV-048-cabecalho-adaptativo.md), com o G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-16.
 
-O rodapé editorial recebeu aceite G1, G2 e G3 em 2026-12-16. A REV-049 registra a verificação local do reveal seletivo e o aceite visual após o ajuste circular do escudo. A TASK-052 aguarda revisão independente de código no G5. [DISC-043](specs/DISC-043-rodape-editorial.md) · [DESIGN-044](specs/DESIGN-044-rodape-editorial.md) · [SPEC-048](specs/SPEC-048-rodape-editorial.md) · [REV-049](reviews/REV-049-rodape-editorial.md)
+O rodapé editorial recebeu aceite G1, G2 e G3 em 2026-12-16. A REV-049 registra a verificação do reveal seletivo, o aceite visual após o ajuste circular do escudo e a aprovação final do G5 por Elessandro / EPMDEVTECH em 2026-12-17. A TASK-052 foi concluída. [DISC-043](specs/DISC-043-rodape-editorial.md) · [DESIGN-044](specs/DESIGN-044-rodape-editorial.md) · [SPEC-048](specs/SPEC-048-rodape-editorial.md) · [REV-049](reviews/REV-049-rodape-editorial.md#aceite-g5)
 
 A grade editorial de Notícias recebeu aceite G1, G2 e G3 em 2026-12-16. A listagem funcional está na prévia local em `/noticias`, com o catálogo compartilhado no HTML estático e no React. [DISC-044](specs/DISC-044-grade-editorial-noticias.md) · [DESIGN-045](specs/DESIGN-045-grade-editorial-noticias.md#aprovação-g2) · [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md) · [TASK-053](tasks/TASK-053-grade-editorial-noticias.md)
 
@@ -223,13 +225,15 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [TASK-049](tasks/TASK-049-piloto-scroll-reveal.md) | SPEC-045 | Implementar e validar o piloto de Scroll Reveal | `done` |
 | [TASK-050](tasks/TASK-050-expansao-scroll-reveal.md) | SPEC-046 | Expandir o Scroll Reveal nas rotas da Aceffut | `done` |
 | [TASK-051](tasks/TASK-051-cabecalho-adaptativo.md) | SPEC-047 | Implementar o cabeçalho adaptativo com acabamento dourado | `done` |
-| [TASK-052](tasks/TASK-052-rodape-editorial.md) | SPEC-048 | Validar e finalizar o rodapé editorial | `in-progress` |
-| [TASK-053](tasks/TASK-053-grade-editorial-noticias.md) | SPEC-049 | Implementar e verificar a grade editorial de Notícias | `in-progress` |
+| [TASK-052](tasks/TASK-052-rodape-editorial.md) | SPEC-048 | Validar e finalizar o rodapé editorial | `done` |
+| [TASK-053](tasks/TASK-053-grade-editorial-noticias.md) | SPEC-049 | Implementar e verificar a grade editorial de Notícias | `done` |
 | [TASK-054](tasks/TASK-054-linha-do-tempo-noticias.md) | SPEC-050 | Integrar e verificar a linha do tempo de Notícias | `done` |
 | [TASK-055](tasks/TASK-055-piloto-fotografico.md) | SPEC-051 | Pilotar o sistema fotográfico na galeria | `done` |
 | [TASK-056](tasks/TASK-056-aplicacao-fotografica-global.md) | SPEC-051 | Aplicar o sistema fotográfico às rotas elegíveis | `done` |
 | [TASK-057](tasks/TASK-057-redesign-sobre.md) | SPEC-052 | Implementar o redesign de Sobre | `done` |
 | [TASK-058](tasks/TASK-058-redesign-apoiadores.md) | SPEC-053 | Implementar o redesign de Atuação e Patrocínio | `done` |
+| [TASK-059](tasks/TASK-059-impeccable-home.md) | SPEC-054 | Corrigir cinco findings do Impeccable na Home | `done` |
+| [TASK-060](tasks/TASK-060-visibilidade-imagens-home.md) | SPEC-055 | Manter fotos e marcas visíveis na entrada da Home | `done` |
 
 ### 5.3 ADRs
 
@@ -292,12 +296,14 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [REV-046](reviews/REV-046-piloto-scroll-reveal.md) | TASK-049 / SPEC-045 | design + código | G5 aprovado por Elessandro / EPMDEVTECH para o piloto corrigido |
 | [REV-047](reviews/REV-047-expansao-scroll-reveal.md) | TASK-050 / SPEC-046 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato corrigido |
 | [REV-048](reviews/REV-048-cabecalho-adaptativo.md) | TASK-051 / SPEC-047 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-16 |
-| [REV-049](reviews/REV-049-rodape-editorial.md) | TASK-052 / SPEC-048 | design + código + QA | Aceite visual registrado. Revisão independente de código pendente |
-| [REV-050](reviews/REV-050-grade-editorial-noticias.md) | TASK-053 / SPEC-049 | design + código + QA | Candidato local verificado. Aceite G5 pendente |
+| [REV-049](reviews/REV-049-rodape-editorial.md) | TASK-052 / SPEC-048 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
+| [REV-050](reviews/REV-050-grade-editorial-noticias.md) | TASK-053 / SPEC-049 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para `1cb5dff` |
 | [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) | TASK-054 / SPEC-050 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH para o candidato local |
 | [REV-052](reviews/REV-052-sistema-fotografico.md) | TASK-055, TASK-056 / SPEC-051 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
 | [REV-053](reviews/REV-053-redesign-sobre.md) | TASK-057 / SPEC-052 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
 | [REV-054](reviews/REV-054-redesign-apoiadores.md) | TASK-058 / SPEC-053 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
+| [REV-055](reviews/REV-055-impeccable-home.md) | TASK-059 / SPEC-054 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
+| [REV-056](reviews/REV-056-visibilidade-imagens-home.md) | TASK-060 / SPEC-055 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
 
 ---
 
@@ -501,6 +507,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-16 | Elessandro / EPMDEVTECH aprovou a SPEC-049. A listagem funcional de Notícias foi implementada, verificada no público e na prévia e recebeu atualização no localhost para revisão G5. | [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md#submissão-ao-g3) · [REV-050](reviews/REV-050-grade-editorial-noticias.md) |
 | 2026-12-16 | Elessandro / EPMDEVTECH aprovou os gates G1, G2 e G3 da linha do tempo de Notícias. O candidato verificado no G4 passou a servir `/noticias` no localhost. | [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) · [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) |
 | 2026-12-16 | Elessandro / EPMDEVTECH aprovou o G5 do candidato local da linha do tempo de Notícias. | [REV-051](reviews/REV-051-linha-do-tempo-noticias.md) · [TASK-054](tasks/TASK-054-linha-do-tempo-noticias.md) |
+| 2026-12-17 | Parecer de código do rodapé editorial registrado para `0d178da`, com regressão no candidato integrado `bbbc923`. | [REV-049](reviews/REV-049-rodape-editorial.md#parecer-de-código-em-17122026) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 do rodapé editorial. TASK-052 concluída e SPEC-048 verificada. | [REV-049](reviews/REV-049-rodape-editorial.md#aceite-g5) |
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G1 do sistema fotográfico. O comparativo da galeria e a proposta de acabamento global foram submetidos ao G2. | [DISC-046](specs/DISC-046-sistema-fotografico.md#aprovação-g1) · [DESIGN-047](specs/DESIGN-047-sistema-fotografico.md#estudo-visual-para-g2) |
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G2 do sistema fotográfico. A SPEC-051 foi submetida ao G3 com etapas de piloto e aplicação global. | [DESIGN-047](specs/DESIGN-047-sistema-fotografico.md#aprovação-g2) · [SPEC-051](specs/SPEC-051-sistema-fotografico.md#submissão-ao-g3) |
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou a SPEC-051 no G3. O piloto da galeria e a aplicação global passaram pela verificação técnica e foram encaminhados ao G5. | [REV-052](reviews/REV-052-sistema-fotografico.md) |
@@ -508,6 +516,13 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou os gates do redesign de Sobre, incluindo o G5 após o QA local. TASK-057 concluída. | [SPEC-052](specs/SPEC-052-redesign-sobre.md) · [REV-053](reviews/REV-053-redesign-sobre.md#aceite-g5) |
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou G1, G2 e G3 de Atuação e Patrocínio em Apoiadores. O candidato local passou pelo G4 e segue para G5. | [SPEC-053](specs/SPEC-053-redesign-apoiadores.md) · [REV-054](reviews/REV-054-redesign-apoiadores.md) |
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 do redesign de Apoiadores. TASK-058 concluída e SPEC-053 verificada. | [REV-054](reviews/REV-054-redesign-apoiadores.md#aceite-g5) |
+| 2026-12-17 | O candidato integrado com Apoiadores passou em CI e Quality na `develop` em `1cb5dff`, após ajuste nas regressões de Sobre e do Hero. | [TASK-058](tasks/TASK-058-redesign-apoiadores.md#handoff-da-integração) · [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50167898837) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50167898921) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 da grade de Notícias em `1cb5dff`. O candidato foi promovido à `main` por fast-forward de `f1316fe` para `1cb5dff`. | [REV-050](reviews/REV-050-grade-editorial-noticias.md#aceite-g5) · [Workflow da main](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50171220858) |
+| 2026-12-17 | CI e as duas matrizes do Quality passaram em `main` para `1cb5dff`. O deploy automático falhou porque o Wrangler não recebeu `CLOUDFLARE_API_TOKEN`. Antes dessa etapa, o Worker e o domínio canônico já serviam JS e CSS iguais aos do build público integrado e retornavam HTTP 200 em Sobre, Apoiadores e Notícias. A versão ativa do Worker não foi identificada nessa consulta HTTP. | [Execução](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50171220858) · [Deploy](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50171220858/job/154724493243) |
+| 2026-12-17 | O candidato local das correções da Home passou no G4. O detector padrão passou de cinco a zero findings em `/`. G5 pendente. | [REV-055](reviews/REV-055-impeccable-home.md) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 das correções da Home. TASK-059 concluída e SPEC-054 verificada. | [REV-055](reviews/REV-055-impeccable-home.md#aceite-g5) |
+| 2026-12-17 | O candidato local de visibilidade das fotos e marcas passou no G4. A Home passou de seis a zero ocorrências `buried-raster` e segue para G5. | [REV-056](reviews/REV-056-visibilidade-imagens-home.md) |
+| 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 da visibilidade de fotos e marcas e autorizou o commit. A auditoria das rotas públicas confirmou zero ocorrências `buried-raster`. | [REV-056](reviews/REV-056-visibilidade-imagens-home.md#aceite-g5) |
 
 ---
 

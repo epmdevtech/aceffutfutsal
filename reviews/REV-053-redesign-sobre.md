@@ -27,3 +27,5 @@ Elessandro / EPMDEVTECH respondeu “aprovado, efetue commit” em 17/12/2026 ap
 ## Regressão integrada em develop
 
 Em `e567b4c`, as duas matrizes do Quality registraram cinco falhas no teste de destinos contextuais. O teste ainda esperava “Idealizadores da Aceffut”, e o RF-01 define o H2 “Idealizadores”. O teste dos pilares também falhou de forma intermitente quando media a foto durante a abertura do painel. A correção atualiza a asserção semântica e aguarda a posição da foto abaixo do botão em telas estreitas. [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50117253976)
+
+O commit `1cb5dff` passou no reteste local dos três casos afetados, com 45 aprovações em cinco larguras e três repetições sem retries. A verificação integrada do mesmo SHA passou em CI e nas duas matrizes do Quality. [CI](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50167898837) · [Quality](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50167898921)

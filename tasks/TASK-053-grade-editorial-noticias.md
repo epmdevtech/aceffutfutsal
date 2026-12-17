@@ -4,7 +4,7 @@
 id: TASK-053
 title: Implementar e verificar a grade editorial de Notícias
 spec: SPEC-049
-status: in-progress
+status: done
 owner: EPMDEVTECH
 profile: default
 created: 2026-12-16
@@ -24,10 +24,11 @@ Adaptar a listagem de Notícias à composição da referência, usando a fonte e
 
 ## Handoff
 
-- **Estado.** G1, G2 e G3 aprovados por Elessandro / EPMDEVTECH em 16/12/2026. Implementação e QA local registradas na REV-050. G5 pendente.
+- **Estado.** G1, G2 e G3 aprovados por Elessandro / EPMDEVTECH em 16/12/2026. Implementação e QA local registradas na REV-050. G5 aprovado no candidato integrado `1cb5dff`.
 - **Feito.** Auditoria da rota, inventário de seis entradas Markdown, capturas nos modos público e prévia e verificação inicial de busca, filtros e detalhes. Estudo visual do G2 com os catálogos reais e as grades de uma, duas e três colunas. [Evidências](../docs/audits/news-editorial/README.md) · [Estudo](../specs/DESIGN-045-grade-editorial-noticias.md#estudo-visual-para-g2)
 - **Decisões.** O DESIGN-045 aprova a grade responsiva, os filtros compactos e o recorte proposto para a foto pública. A SPEC-049 mantém React/Vite/SSG conforme ADR-0002 e o contrato de movimento da SPEC-046.
 - **Verificação.** Builds público e de prévia, 68 testes unitários, 79 execuções Playwright do recorte, 10 retestes após o ajuste tipográfico, Impeccable, Orca, zoom e comparação de desempenho. [REV-050](../reviews/REV-050-grade-editorial-noticias.md)
-- **Próximo passo.** Encaminhar o candidato à revisão G5. O catálogo público de uma matéria e a prévia de três matérias foram validados, com os avisos globais preexistentes do Impeccable registrados.
+- **Integração.** `main` avançou de `f1316fe` a `1cb5dff` por fast-forward. CI e as duas matrizes do Quality passaram. [Aceite G5](../reviews/REV-050-grade-editorial-noticias.md#aceite-g5) · [Workflow](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50171220858)
+- **Pendência de CD.** O Wrangler interrompeu o deploy por falta de `CLOUDFLARE_API_TOKEN`. O Worker e o domínio canônico já retornavam HTTP 200 em `/noticias` com os assets do candidato antes dessa etapa. [Deploy](https://github.com/epmdevtech/aceffutfutsal/actions/runs/50171220858/job/154724493243)
 - **Prévia funcional.** [Localhost](http://localhost:5219/noticias). O build público substituiu o estudo estático no contêiner local.
 - **Arquivos tocados.** Listagem, card, CSS editorial, integração SSG, preparação de dados e imagens, testes, documentação SDD e evidências em `docs/audits/news-editorial/`.
