@@ -142,11 +142,11 @@ describe('mural de apoiadores', () => {
       screen.queryByRole('link', { name: fixture.name })
     ).not.toBeInTheDocument();
     expect(
-      screen.getByRole('img', { name: 'Escudo da Aceffut' })
+      screen.getByRole('heading', { name: 'Apoiadores da Aceffut' })
     ).toBeVisible();
   });
 
-  it('conserva escudo e captação no estado sem marcas', () => {
+  it('conserva identificação e captação no estado sem marcas', () => {
     render(<SponsorsSection wall={prepareSponsorWall([], publicFixture())} />);
     expect(
       screen.getByRole('heading', { name: 'Apoiadores da Aceffut' })

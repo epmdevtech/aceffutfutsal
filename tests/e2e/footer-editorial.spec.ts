@@ -150,11 +150,8 @@ test('preserva destinos, agrupamento, contato e chamada de matrículas', async (
     .locator('#site-footer')
     .getByRole('link', { name: 'Notícias', exact: true });
   await expect(news).toHaveAttribute('aria-current', 'location');
-  await expect
-    .poll(() =>
-      news.evaluate((link) => getComputedStyle(link, '::after').transform)
-    )
-    .not.toBe('matrix(0, 0, 0, 1, 0, 0)');
+  await expect(news).toHaveCSS('color', 'rgb(208, 174, 95)');
+  await expect(news).toHaveCSS('font-weight', '600');
 });
 
 test('expõe foco visível de alto contraste nos links do Footer', async ({
