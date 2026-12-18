@@ -157,12 +157,18 @@ export function Header({ links, pathname }: NavigationProps) {
     nav.addEventListener('focusin', onFocus);
     nav.addEventListener('focusout', schedule);
     window.addEventListener('resize', schedule);
-    const observer =
-      typeof ResizeObserver === 'function'
-        ? new ResizeObserver(schedule)
-        : undefined;
-    observer?.observe(nav);
-    nav.querySelectorAll('a').forEach((link) => observer?.observe(link));
+    let observer: ResizeObserver | undefined;
+    try {
+      observer =
+        typeof ResizeObserver === 'function'
+          ? new ResizeObserver(schedule)
+          : undefined;
+      observer?.observe(nav);
+      nav.querySelectorAll('a').forEach((link) => observer?.observe(link));
+    } catch {
+      observer?.disconnect();
+      observer = undefined;
+    }
     const header = nav.closest('header');
     header?.addEventListener('transitionend', schedule);
     document.fonts?.addEventListener('loadingdone', schedule);
