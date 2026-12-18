@@ -117,10 +117,10 @@ test('preserva rota ativa, linha dourada, CTA e foco visível', async ({
     const active = header.getByRole('link', { name: 'Sobre', exact: true });
     await expect(active).toHaveAttribute('aria-current', 'page');
     await expect(active).toHaveCSS('color', 'rgb(121, 14, 32)');
-    const line = await active.evaluate(
-      (element) => getComputedStyle(element, '::after').backgroundColor
+    await expect(header.locator('.site-nav__limelight')).toHaveCSS(
+      'background-color',
+      'rgb(208, 174, 95)'
     );
-    expect(line).toBe('rgb(208, 174, 95)');
 
     await page.locator('.site-brand').focus();
     await page.keyboard.press('Tab');
@@ -134,7 +134,7 @@ test('preserva rota ativa, linha dourada, CTA e foco visível', async ({
     const mobile = page.getByRole('navigation', { name: 'Navegação Mobile' });
     const active = mobile.getByRole('link', { name: 'Sobre', exact: true });
     await expect(active).toHaveAttribute('aria-current', 'page');
-    await expect(active).toHaveCSS('color', 'rgb(121, 14, 32)');
+    await expect(active).toHaveCSS('color', 'rgb(208, 174, 95)');
     await expect(
       mobile.getByRole('link', { name: 'Matrículas', exact: true })
     ).toHaveAttribute('href', '/matriculas');
@@ -145,8 +145,6 @@ test('preserva rota ativa, linha dourada, CTA e foco visível', async ({
 test('menu mobile suspende o estado e devolve o foco', async ({ page }) => {
   const width = page.viewportSize()?.width ?? 1280;
   test.skip(width >= 1280, 'menu mobile indisponível no desktop amplo');
-  const { compactHeight } = expectedHeights(width);
-
   await page.goto('/');
   const header = page.locator('.site-header');
   await page.evaluate(() => window.scrollTo(0, 400));
@@ -166,7 +164,7 @@ test('menu mobile suspende o estado e devolve o foco', async ({ page }) => {
     const rect = element.getBoundingClientRect();
     return Math.round(rect.top);
   });
-  expect(top).toBeCloseTo(compactHeight, 0);
+  expect(top).toBeCloseTo(0, 0);
 
   await page.keyboard.press('Escape');
   await expect(menu).toBeHidden();

@@ -62,13 +62,21 @@ test('padroniza os destinos em todas as páginas e indica a página atual', asyn
       );
     expect(links).toEqual(
       (page.viewportSize()?.width ?? 0) < 1280
-        ? [...destinations, ['Matrículas', '/matriculas']]
+        ? [
+            ...destinations,
+            ['Matrículas', '/matriculas'],
+            ['@aceffutfutsal', 'https://www.instagram.com/aceffutfutsal/']
+          ]
         : destinations
     );
     await expect(menu.locator('[aria-current="page"]')).toHaveAttribute(
       'href',
       route
     );
+    if ((page.viewportSize()?.width ?? 0) < 1280) {
+      await page.keyboard.press('Escape');
+      await expect(menu).toBeHidden();
+    }
     const footer = page.getByRole('navigation', {
       name: 'Navegação',
       exact: true
@@ -99,13 +107,13 @@ test('liga Conquistas à disponibilidade da rota e mantém Notícias ativa em um
   request
 }) => {
   await page.goto('/');
-  const menu = await openNavigation(page);
-  const archive = menu.getByRole('link', { name: 'Conquistas', exact: true });
   const footer = page.getByRole('contentinfo');
-  await expect(archive).toHaveCount(hasAchievements ? 1 : 0);
   await expect(
     footer.getByRole('link', { name: 'Conquistas', exact: true })
   ).toHaveCount(hasAchievements ? 1 : 0);
+  const menu = await openNavigation(page);
+  const archive = menu.getByRole('link', { name: 'Conquistas', exact: true });
+  await expect(archive).toHaveCount(hasAchievements ? 1 : 0);
   expect((await request.get('/conquistas')).status()).toBe(
     hasAchievements ? 200 : 404
   );
@@ -137,6 +145,10 @@ test('liga Conquistas à disponibilidade da rota e mantém Notícias ativa em um
   await expect(
     articleMenu.getByRole('link', { name: 'Notícias' })
   ).toHaveAttribute('aria-current', 'location');
+  if ((page.viewportSize()?.width ?? 0) < 1280) {
+    await page.keyboard.press('Escape');
+    await expect(articleMenu).toBeHidden();
+  }
   await expect(footer.getByRole('link', { name: 'Notícias' })).toHaveAttribute(
     'aria-current',
     'location'

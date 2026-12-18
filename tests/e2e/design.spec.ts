@@ -215,7 +215,7 @@ test('aplica o contraste do hero e o foco visível das ações', async ({
     const menu = page.getByRole('navigation', { name: 'Navegação Mobile' });
     await expect(
       menu.getByRole('link', { name: 'Matrículas', exact: true })
-    ).toHaveCSS('background-color', burgundy);
+    ).toHaveCSS('background-color', heroGold);
     await page.keyboard.press('Escape');
     await expect(menu).toBeHidden();
   }

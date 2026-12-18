@@ -73,7 +73,7 @@ test.describe('Página Inicial (Home)', () => {
 
     await expect(
       page
-        .getByRole('banner')
+        .getByRole('navigation', { name: /Navegação (Principal|Mobile)/ })
         .getByRole('link', { name: 'Galeria', exact: true })
     ).toBeVisible();
   });

@@ -81,7 +81,7 @@ test('remove Competições e mantém Notícias e os filtros da galeria', async (
   ).toHaveCount(0);
   await expect(
     page
-      .getByRole('banner')
+      .getByRole('navigation', { name: /Navegação (Principal|Mobile)/ })
       .getByRole('link', { name: 'Notícias', exact: true })
   ).toBeVisible();
   const close = page.getByRole('button', { name: 'Fechar menu de navegação' });

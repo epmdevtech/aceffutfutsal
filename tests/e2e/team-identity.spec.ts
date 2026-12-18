@@ -120,7 +120,7 @@ test('exibe perfis demonstrativos no carrossel e permite navegar a partir do men
   const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
   if (await menu.isVisible()) await menu.click();
   const teamLink = page
-    .getByRole('banner')
+    .getByRole('navigation', { name: /Navegação (Principal|Mobile)/ })
     .getByRole('link', { name: 'Equipe', exact: true });
   await expect(teamLink).toHaveAttribute('href', '/equipe');
   await teamLink.click();

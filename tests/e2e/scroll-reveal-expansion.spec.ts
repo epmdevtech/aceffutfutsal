@@ -508,9 +508,13 @@ test('preserva menu, retorno ao topo e navegação da equipe sem matchMedia', as
   await page.goto('/galeria');
   const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
   await menu.click();
+  await expect(page.locator('.site-header__menu-button')).toHaveAttribute(
+    'aria-expanded',
+    'true'
+  );
   await expect(
     page.getByRole('button', { name: 'Fechar menu de navegação' })
-  ).toHaveAttribute('aria-expanded', 'true');
+  ).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(menu).toBeFocused();
   await page.getByRole('contentinfo').scrollIntoViewIfNeeded();

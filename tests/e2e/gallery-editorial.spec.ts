@@ -178,7 +178,7 @@ test('galeria completa abre pelo menu, preserva rotas e entrega HTML estático @
   const trigger = page.getByRole('button', { name: 'Abrir menu de navegação' });
   if (await trigger.isVisible()) await trigger.click();
   await page
-    .getByRole('banner')
+    .getByRole('navigation', { name: /Navegação (Principal|Mobile)/ })
     .getByRole('link', { name: 'Galeria', exact: true })
     .click();
   await expect(page).toHaveURL(/\/galeria$/);

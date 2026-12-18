@@ -16,7 +16,7 @@
 | Perfil de rigor | `default` (ver [`profiles/default.md`](profiles/default.md)) |
 | Status | `desenvolvimento` |
 | Versão do framework | `0.1.0` |
-| Última atualização | `2026-12-17` |
+| Última atualização | `2026-12-18` |
 
 ---
 
@@ -154,6 +154,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-054](specs/SPEC-054-impeccable-home.md) | Cinco findings do Impeccable na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
 | [SPEC-055](specs/SPEC-055-visibilidade-imagens-home.md) | Visibilidade de fotos e marcas na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
 | [SPEC-056](specs/SPEC-056-abertura-institucional-home.md) | Abertura institucional da Home | `implemented` | Elessandro / EPMDEVTECH | 2026-12-17 |
+| [SPEC-057](specs/SPEC-057-navegacao-unificada.md) | Navegação global unificada | `implemented` | Elessandro / EPMDEVTECH | 2026-12-18 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -236,6 +237,7 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [TASK-059](tasks/TASK-059-impeccable-home.md) | SPEC-054 | Corrigir cinco findings do Impeccable na Home | `done` |
 | [TASK-060](tasks/TASK-060-visibilidade-imagens-home.md) | SPEC-055 | Manter fotos e marcas visíveis na entrada da Home | `done` |
 | [TASK-061](tasks/TASK-061-abertura-institucional-home.md) | SPEC-056 | Implementar e validar a abertura institucional da Home | `done` |
+| [TASK-062](tasks/TASK-062-navegacao-unificada.md) | SPEC-057 | Navegação unificada ACEFFUT | `in-progress` |
 
 ### 5.3 ADRs
 
@@ -307,6 +309,7 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [REV-055](reviews/REV-055-impeccable-home.md) | TASK-059 / SPEC-054 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
 | [REV-056](reviews/REV-056-visibilidade-imagens-home.md) | TASK-060 / SPEC-055 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
 | [REV-057](reviews/REV-057-brand-preloader.md) | TASK-061 / SPEC-056 | design + código + QA | G4 concluído; G5 pendente |
+| [REV-058](reviews/REV-058-navegacao-unificada.md) | TASK-062 / SPEC-057 | design + código + QA | G4 concluído; G5 pendente |
 
 ---
 
@@ -527,6 +530,7 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-17 | O candidato local de visibilidade das fotos e marcas passou no G4. A Home passou de seis a zero ocorrências `buried-raster` e segue para G5. | [REV-056](reviews/REV-056-visibilidade-imagens-home.md) |
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 da visibilidade de fotos e marcas e autorizou o commit. A auditoria das rotas públicas confirmou zero ocorrências `buried-raster`. | [REV-056](reviews/REV-056-visibilidade-imagens-home.md#aceite-g5) |
 | 2026-12-17 | Abertura institucional da Home implementada e validada no G4, com 16 testes direcionados aprovados e evidência visual nos dois viewports. G5 pendente. | [REV-057](reviews/REV-057-brand-preloader.md) |
+| 2026-12-18 | Navegação global unificada implementada localmente na develop, com Limelight desktop, modal mobile e preservação do cabeçalho adaptativo. | [SPEC-057](specs/SPEC-057-navegacao-unificada.md) · [REV-058](reviews/REV-058-navegacao-unificada.md) |
 
 ---
 
