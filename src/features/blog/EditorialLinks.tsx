@@ -3,7 +3,7 @@ import type { NavigationLink } from '../../app/site-navigation';
 export function EditorialLink({ path, label }: NavigationLink) {
   return (
     <a
-      className="inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-hover"
+      className="inline-flex min-h-11 items-center text-sm font-semibold text-accent hover:underline underline-offset-4 hover:text-accent-hover"
       href={path}
     >
       {label}
@@ -13,7 +13,7 @@ export function EditorialLink({ path, label }: NavigationLink) {
 
 export function EditorialReviewNotice() {
   return (
-    <span className="inline-block rounded-control bg-accent-soft px-3 py-2 text-xs font-semibold text-accent">
+    <span className="text-xs font-semibold text-accent">
       Em revisão editorial
     </span>
   );

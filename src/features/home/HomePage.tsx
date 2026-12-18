@@ -113,7 +113,7 @@ export function HomePage({
             {socialProgram.title}
           </h2>
           {socialProgram.publication === 'review' && (
-            <p className="mt-3 inline-block rounded-control bg-accent-soft px-3 py-2 text-xs font-semibold text-accent">
+            <p className="mt-3 text-xs font-semibold text-accent">
               {socialProgram.notice}
             </p>
           )}

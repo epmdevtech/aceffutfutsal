@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type MouseEvent } from 'react';
+import { useRef, useState, type MouseEvent } from 'react';
 import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import {
   GALLERY_CATEGORIES,
@@ -11,7 +11,6 @@ import { LightboxModal } from './LightboxModal';
 import { GalleryMasonry } from './GalleryMasonry';
 import { EditorialLink } from '../blog/EditorialLinks';
 import { settleScrollReveal } from '../../lib/scroll-reveal';
-import { startPhotoTilt } from '../../lib/photo-tilt';
 
 const editorialFrames = [
   'col-span-2 aspect-[3/2] md:col-span-10 md:row-span-2 md:aspect-auto',
@@ -89,11 +88,6 @@ export function GallerySection({
   const frames = catalogFrames(filtered.length);
   const Heading = complete ? 'h1' : 'h2';
 
-  useEffect(() => {
-    if (!complete || activeIndex !== null || !collection.current) return;
-    return startPhotoTilt(collection.current);
-  }, [activeIndex, category, complete]);
-
   function openPhoto(event: MouseEvent<HTMLAnchorElement>, index: number) {
     if (
       event.button !== 0 ||
@@ -130,7 +124,6 @@ export function GallerySection({
         aria-label={`Ver imagem ampliada: ${photo.alt}`}
         onClick={(event) => openPhoto(event, index)}
         className={`photo-action block w-full cursor-zoom-in ${editorial ? 'absolute inset-0 h-full' : 'relative'}`}
-        data-photo-tilt={complete ? '' : undefined}
         data-reveal-item={complete && category === 'Todos' ? '' : undefined}
       >
         <PhotoFrame
@@ -204,11 +197,7 @@ export function GallerySection({
             : 'mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'
         }
       >
-        <div
-          className={
-            homePreview ? 'mb-5' : 'mx-auto mb-7 max-w-3xl text-center'
-          }
-        >
+        <div className={homePreview ? 'mb-5' : 'mb-7 max-w-3xl'}>
           <Heading
             id="galeria-title"
             data-reveal={homePreview ? 'fade-up' : undefined}
@@ -231,7 +220,7 @@ export function GallerySection({
           <div
             role="group"
             aria-label="Filtros da Galeria"
-            className="mb-6 flex flex-wrap justify-center gap-x-2 gap-y-1 sm:gap-x-5"
+            className="mb-6 flex flex-wrap gap-x-2 gap-y-1 sm:gap-x-5"
           >
             {GALLERY_CATEGORIES.map((option) => (
               <button
@@ -299,7 +288,7 @@ export function GallerySection({
             {homePreview ? (
               <EditorialLink path="/galeria" label="Ver galeria completa" />
             ) : (
-              <a href="/galeria" className="action-primary px-6 py-3 uppercase">
+              <a href="/galeria" className="action-primary px-6 py-3">
                 Ver galeria completa
               </a>
             )}

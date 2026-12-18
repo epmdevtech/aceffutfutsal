@@ -1,6 +1,5 @@
 import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import React from 'react';
-import { ArrowRight } from 'lucide-react';
 import { institutionalPhotos } from '../../data/photo-frames';
 
 const trainingTopics = [
@@ -76,9 +75,7 @@ export const MethodologySection: React.FC = () => (
           Consulte a Aceffut para saber como são as atividades e quais turmas
           estão disponíveis.
         </p>
-        <a href="#formacao">
-          Ver etapas por idade <ArrowRight size={16} aria-hidden="true" />
-        </a>
+        <a href="#formacao">Ver etapas por idade</a>
       </div>
     </div>
   </section>

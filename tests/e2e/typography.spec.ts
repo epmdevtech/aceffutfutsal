@@ -48,10 +48,10 @@ test('carrega as duas famílias locais e aplica o sistema tipográfico no deskto
   ).toMatch(/^"Barlow Condensed"/);
 
   const navLink = page.locator('.site-nav__link').first();
-  await expect(navLink).toHaveCSS('font-size', '19px');
+  await expect(navLink).toHaveCSS('font-size', '16px');
   expect(
     await navLink.evaluate((el) => getComputedStyle(el).fontFamily)
-  ).toMatch(/^"Barlow Condensed"/);
+  ).toMatch(/^"Source Sans 3"/);
 
   const headerCta = page.locator('.site-header__cta');
   await expect(headerCta).toHaveCSS('font-size', '16px');
@@ -97,10 +97,10 @@ test('aplica Barlow Condensed e Source Sans 3 nos componentes e no menu mobile',
   const mobileLink = page.locator('.site-mobile__link').first();
   await expect(mobileLink).toBeVisible();
   await expect(mobileLink).toHaveCSS('font-size', '34px');
-  await expect(mobileLink).toHaveCSS('font-weight', '700');
+  await expect(mobileLink).toHaveCSS('font-weight', '600');
   expect(
     await mobileLink.evaluate((el) => getComputedStyle(el).fontFamily)
-  ).toMatch(/^"Barlow Condensed"/);
+  ).toMatch(/^"Source Sans 3"/);
 
   const mobileCta = page.locator('.site-mobile__cta');
   await expect(mobileCta).toHaveCSS('font-size', '16px');

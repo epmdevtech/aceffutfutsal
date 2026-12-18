@@ -13,7 +13,7 @@
 }
 
 .formation-intro {
-  text-align: center;
+  text-align: left;
   margin-block-end: clamp(1.5rem, 3vw, 2.5rem);
 }
 
@@ -41,7 +41,7 @@
 
 .formation-intro__subtitle {
   max-inline-size: 42rem;
-  margin: 0.75rem auto 0;
+  margin: 0.75rem 0 0;
   font-size: clamp(0.9375rem, 1.5vw, 1.125rem);
   color: var(--muted-foreground);
   text-wrap: balance;
@@ -175,7 +175,7 @@
 .formation-panel {
   display: grid;
   overflow: clip;
-  border-radius: 0.75rem;
+  border-radius: var(--radius-panel);
   background: var(--brand-deep);
   color: var(--brand-white);
 }
@@ -230,19 +230,19 @@
 }
 
 .formation-panel__skills {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
   gap: 0.375rem;
-  margin-block-start: 0.125rem;
+  padding-inline-start: 1.25rem;
+  list-style: disc;
+  margin-block: 0.5rem;
 }
-
 .formation-panel__skills li {
-  padding: 0.3125rem 0.625rem;
-  border: 1px solid rgb(255 255 255 / 0.37);
-  border-radius: 1rem;
   color: var(--brand-subtle);
-  font-size: 0.75rem;
-  line-height: 1.25;
+  font-size: var(--text-body);
+  line-height: 1.4;
+}
+.formation-panel__skills li::marker {
+  color: var(--hero-gold);
 }
 
 .formation-focus {
@@ -280,14 +280,14 @@
   place-items: center;
   min-block-size: 2.75rem;
   width: 100%;
-  padding: 0.5625rem 0.75rem;
-  border-radius: 2rem;
-  background: var(--formation-paper);
-  color: var(--brand-primary);
+  padding: 0.5625rem 1.25rem;
+  border-radius: var(--radius-control);
+  background: var(--hero-gold);
+  color: var(--brand-deep);
   font-size: 0.9375rem;
   font-weight: var(--font-weight-semibold);
   text-align: center;
-  transition: background-color 140ms ease-out;
+  transition: background-color 150ms ease-out;
 }
 
 .formation-contact a:hover {

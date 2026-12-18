@@ -41,9 +41,6 @@ export function FormationSection({ media }: FormationSectionProps) {
     >
       <div className="formation-journey__body">
         <div className="formation-intro" data-reveal="fade-up">
-          <p className="formation-intro__eyebrow">
-            Formação de atletas · Futsal de base
-          </p>
           <h2 id="formation-title">Etapas da Formação Esportiva</h2>
           <p className="formation-intro__subtitle">
             Do primeiro contato com a bola até a competição adulta: um caminho

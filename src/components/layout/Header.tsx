@@ -6,7 +6,7 @@ import {
   useState,
   type CSSProperties
 } from 'react';
-import { ArrowRight, Instagram } from 'lucide-react';
+import { Instagram } from 'lucide-react';
 import { getMediaQuery } from '../../lib/media-query';
 import {
   enrollmentLink,
@@ -281,7 +281,7 @@ export function Header({ links, pathname }: NavigationProps) {
               href={enrollmentLink.path}
               aria-current={currentPage(enrollmentLink.path)}
             >
-              {enrollmentLink.label} <ArrowRight aria-hidden="true" />
+              {enrollmentLink.label}
             </a>
             <button
               ref={menuButton}
@@ -414,7 +414,7 @@ export function Header({ links, pathname }: NavigationProps) {
                   )
                 }
               >
-                {enrollmentLink.label} <ArrowRight aria-hidden="true" />
+                {enrollmentLink.label}
               </a>
               <a
                 className="site-mobile__social"

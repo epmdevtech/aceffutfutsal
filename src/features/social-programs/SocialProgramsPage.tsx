@@ -14,9 +14,7 @@ export function SocialProgramsPage({
       <header className="site-content__title">
         <h1>{title}</h1>
         {publication === 'review' && (
-          <p className="mt-5 w-fit rounded-control bg-accent-soft px-3 py-2 text-sm font-semibold text-accent">
-            {notice}
-          </p>
+          <p className="mt-5 text-sm font-semibold text-accent">{notice}</p>
         )}
       </header>
 
@@ -41,10 +39,7 @@ export function SocialProgramsPage({
           data-reveal-group="stagger"
         >
           {records.map(({ period, description, source }) => (
-            <li
-              key={period.dateTime}
-              className="rounded-panel border border-line bg-surface p-5"
-            >
+            <li key={period.dateTime} className="border-t border-line py-5">
               <h3 className="text-lg font-bold text-primary">
                 <time dateTime={period.dateTime}>{period.label}</time>
               </h3>

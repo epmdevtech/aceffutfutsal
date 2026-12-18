@@ -6,7 +6,7 @@ import { EditorialLink } from '../blog/EditorialLinks';
 export function AchievementsLink() {
   return (
     <a
-      className="action-secondary mt-4 px-4 py-2"
+      className="action-secondary mt-4 px-5 py-2"
       href={achievementsArchiveLink.path}
     >
       {achievementsArchiveLink.label}
@@ -30,7 +30,7 @@ export function AchievementsArchive({
           temporada.
         </p>
         {editorialReview && (
-          <p className="mt-4 w-fit rounded-control bg-accent-soft px-3 py-2 text-sm font-semibold text-accent">
+          <p className="mt-4 text-sm font-semibold text-accent">
             Resultados em revisão editorial
           </p>
         )}
@@ -52,11 +52,7 @@ export function AchievementsArchive({
               data-reveal-group="stagger"
             >
               {results.map(({ id, competition, category, place, source }) => (
-                <li
-                  key={id}
-                  id={id}
-                  className="rounded-panel border border-line bg-surface p-5"
-                >
+                <li key={id} id={id} className="border-t border-line py-5">
                   <h3 className="text-lg font-bold text-foreground">
                     {competition}{' '}
                     <span className="whitespace-nowrap">· Sub-{category}</span>
@@ -68,7 +64,7 @@ export function AchievementsArchive({
                     {place}º lugar
                   </p>
                   <a
-                    className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-hover"
+                    className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-accent hover:underline underline-offset-4 hover:text-accent-hover"
                     href={source.href}
                   >
                     {source.label}

@@ -110,7 +110,7 @@
   align-items: center;
   justify-content: center;
   gap: 0.625rem;
-  padding: 0.5rem clamp(0.75rem, 1.65vw, 1.5rem);
+  padding: 0.5rem 1.25rem;
   border: 1px solid var(--hero-wine);
   border-radius: var(--radius-control);
   color: var(--hero-wine);

@@ -115,7 +115,7 @@ test('exibe perfis demonstrativos no carrossel e permite navegar a partir do men
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   const team = page.getByRole('region', {
-    name: 'Quem faz a formação acontecer.'
+    name: 'Equipe Aceffut'
   });
   const menu = page.getByRole('button', { name: 'Abrir menu de navegação' });
   if (await menu.isVisible()) await menu.click();

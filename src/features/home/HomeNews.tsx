@@ -66,7 +66,7 @@ function NewsArticle({
           }
         >
           <a
-            className="inline-flex min-h-11 items-center text-primary underline decoration-line underline-offset-4 hover:text-accent-hover hover:decoration-current"
+            className="inline-flex min-h-11 items-center text-primary hover:underline underline-offset-4 hover:text-accent-hover"
             href={`/noticias/${post.slug}`}
           >
             {post.title}

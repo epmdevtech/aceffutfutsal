@@ -18,10 +18,9 @@
   height: 3rem;
   place-items: center;
   border: 1px solid var(--hero-gold);
-  border-radius: 2px;
+  border-radius: var(--radius-control);
   background: var(--brand-primary);
   color: var(--brand-white);
-  box-shadow: 0 4px 14px rgb(33 8 9 / 0.18);
   cursor: pointer;
   transition:
     opacity 150ms ease,

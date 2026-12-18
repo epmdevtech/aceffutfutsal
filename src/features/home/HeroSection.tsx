@@ -116,15 +116,8 @@ export const HeroSection: React.FC = () => {
             </p>
 
             <div className="hero__actions">
-              <a
-                href="/matriculas"
-                className="hero__cta action-primary"
-                data-action-icon
-              >
+              <a href="/matriculas" className="hero__cta action-primary">
                 <span>Informações sobre matrículas</span>
-                <span className="hero__arrow" aria-hidden="true">
-                  →
-                </span>
               </a>
             </div>
           </div>

@@ -1,11 +1,11 @@
 @media (prefers-reduced-motion: no-preference) {
   :root {
     --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
-    --motion-fade-up-duration: 400ms;
-    --motion-fade-in-duration: 350ms;
-    --motion-distance: 10px;
-    --motion-stagger-step: 60ms;
-    --motion-stagger-max: 180ms;
+    --motion-fade-up-duration: 200ms;
+    --motion-fade-in-duration: 180ms;
+    --motion-distance: 4px;
+    --motion-stagger-step: 20ms;
+    --motion-stagger-max: 60ms;
   }
 
   [data-reveal-state='prepared']:not(
@@ -47,14 +47,14 @@
 
   @media (min-width: 1024px) {
     :root {
-      --motion-fade-up-duration: 520ms;
-      --motion-fade-in-duration: 420ms;
-      --motion-distance: 20px;
-      --motion-stagger-step: 80ms;
-      --motion-stagger-max: 320ms;
-      --motion-mask-duration: 600ms;
-      --motion-line-duration: 420ms;
-      --motion-mask-start: polygon(0 0, 64% 0, 43% 100%, 0 100%);
+      --motion-fade-up-duration: 220ms;
+      --motion-fade-in-duration: 200ms;
+      --motion-distance: 4px;
+      --motion-stagger-step: 20ms;
+      --motion-stagger-max: 60ms;
+      --motion-mask-duration: 220ms;
+      --motion-line-duration: 200ms;
+      --motion-mask-start: polygon(0 0, 100% 0, 100% 100%, 0 100%);
     }
 
     [data-reveal='image-mask'][data-reveal-state='prepared']:not(

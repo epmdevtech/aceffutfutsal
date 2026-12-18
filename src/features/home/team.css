@@ -77,7 +77,7 @@
   height: 2.75rem;
   place-items: center;
   border: 1px solid var(--hero-wine);
-  border-radius: 2px;
+  border-radius: var(--radius-control);
   color: var(--hero-wine);
   cursor: pointer;
 }

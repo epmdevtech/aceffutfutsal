@@ -84,14 +84,11 @@ export function TeamSection({ profiles, demonstration }: TeamPresentation) {
       <div className="team-section__inner">
         <header className="team-section__intro">
           <div>
-            <p className="team-section__eyebrow">Equipe Aceffut</p>
-            <h1 id="team-title">
-              Quem faz a formação <span>acontecer.</span>
-            </h1>
+            <h1 id="team-title">Equipe Aceffut</h1>
           </div>
           <p className="team-section__lead" data-reveal="fade-up">
-            Conheça as pessoas que contribuem para a formação esportiva e o
-            desenvolvimento dos atletas, dentro e fora das quadras.
+            Conheça a equipe responsável pela formação esportiva dos atletas da
+            Aceffut.
           </p>
         </header>
         <div className="team-section__toolbar">

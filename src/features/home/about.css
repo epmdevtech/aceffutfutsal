@@ -225,7 +225,7 @@
   align-self: flex-start;
   margin-block-start: auto;
   color: inherit;
-  text-decoration: underline;
+  text-decoration: none;
   text-underline-offset: 0.25em;
 }
 
@@ -376,7 +376,7 @@
   display: inline-block;
   margin-top: 0.25rem;
   color: var(--hero-wine);
-  text-decoration: underline;
+  text-decoration: none;
   text-underline-offset: 0.18em;
 }
 
@@ -534,4 +534,12 @@
     opacity: 1;
     visibility: visible;
   }
+}
+
+.aceff-about__milestone a:hover {
+  text-decoration: underline;
+}
+
+.aceff-about__indicators a:hover {
+  text-decoration: underline;
 }

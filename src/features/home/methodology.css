@@ -119,12 +119,11 @@
   align-items: center;
   gap: 0.625rem;
   margin-top: 1rem;
-  border-bottom: 2px solid currentColor;
+
   color: var(--brand-primary);
   font-size: 0.9375rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: 0;
 }
 
 .aceff-methodology__training a:focus-visible {
@@ -176,4 +175,8 @@
   .aceff-methodology__frame {
     max-width: 27.5rem;
   }
+}
+
+.aceff-methodology__training a:hover {
+  color: var(--brand-accent);
 }

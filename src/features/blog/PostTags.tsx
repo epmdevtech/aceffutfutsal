@@ -8,10 +8,7 @@ export function PostTags({ tags }: { tags: readonly string[] }) {
         <span>Tags:</span>
       </span>
       {tags.map((tag) => (
-        <span
-          key={tag}
-          className="px-2.5 py-1 rounded-md bg-surface border border-line text-xs text-muted font-medium"
-        >
+        <span key={tag} className="text-sm text-muted font-medium">
           #{tag}
         </span>
       ))}

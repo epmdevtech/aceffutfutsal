@@ -58,7 +58,7 @@
   color: var(--brand-white);
   font-size: 0.9375rem;
   font-weight: 600;
-  text-decoration: underline;
+  text-decoration: none;
   text-underline-offset: 0.2em;
 }
 
@@ -117,4 +117,8 @@
   .aceff-enrollment__panel {
     width: calc(100% - 2rem);
   }
+}
+
+.aceff-enrollment__category-link:hover {
+  text-decoration: underline;
 }

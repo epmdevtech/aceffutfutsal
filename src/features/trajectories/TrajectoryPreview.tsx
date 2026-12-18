@@ -10,9 +10,7 @@ export function TrajectoryPreview({
     <main id="main-content" tabIndex={-1} className="site-content">
       <header className="site-content__title">
         <h1>{title}</h1>
-        <p className="mt-5 w-fit rounded-control bg-accent-soft px-3 py-2 text-sm font-semibold text-accent">
-          {notice}
-        </p>
+        <p className="mt-5 text-sm font-semibold text-accent">{notice}</p>
       </header>
 
       <section
@@ -33,7 +31,7 @@ export function TrajectoryPreview({
           {stages.map(({ title, description }) => (
             <li
               key={title}
-              className="rounded-panel border border-line bg-surface p-5 marker:font-bold marker:text-accent"
+              className="border-t border-line py-5 marker:font-bold marker:text-accent"
             >
               <h3 className="inline text-lg font-bold text-foreground">
                 {title}

@@ -122,15 +122,15 @@ export function SponsorsSection({
       className="bg-surface py-16 text-center text-foreground sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-[84rem] px-4 sm:px-8 lg:px-12">
-        <div className="relative rounded-2xl border border-line px-3 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16 lg:px-12">
+        <div className="relative px-3 pb-8 sm:px-8 sm:pb-12 lg:px-12">
           <Heading
             id="sponsor-heading"
-            className="absolute inset-x-0 top-0 mx-auto w-fit max-w-[calc(100%-1rem)] -translate-y-1/2 bg-surface px-3 text-xl font-extrabold text-primary uppercase sm:px-6 sm:text-3xl lg:text-4xl"
+            className="text-left text-primary text-h1 font-bold"
           >
             Apoiadores da Aceffut
           </Heading>
 
-          <p className="mx-auto max-w-2xl text-sm leading-relaxed text-muted sm:text-base">
+          <p className="mt-4 max-w-2xl text-left text-base leading-relaxed text-muted">
             A Aceffut forma atletas de 5 a 17 anos em seis categorias de futsal
             em Toledo. Agradecemos às empresas e instituições que apoiam esse
             trabalho.
@@ -155,18 +155,6 @@ export function SponsorsSection({
               />
             </div>
           )}
-
-          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 bg-surface px-4 sm:px-6">
-            <img
-              src="/images/brand/logo.webp"
-              alt="Escudo da Aceffut"
-              width="150"
-              height="150"
-              loading="lazy"
-              decoding="async"
-              className="h-14 w-14 rounded-full sm:h-[4.5rem] sm:w-[4.5rem] lg:h-20 lg:w-20"
-            />
-          </div>
         </div>
       </div>
       <SponsorImpact pageHeading={pageHeading} />

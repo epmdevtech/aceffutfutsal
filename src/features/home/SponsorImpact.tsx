@@ -1,4 +1,3 @@
-import { ArrowUpRight } from 'lucide-react';
 import { PhotoFrame } from '../../components/ui/PhotoFrame';
 import { galleryItems } from '../../data/gallery';
 import { pratiContraturnoReport, toledoSeasonReport } from '../../data/press';
@@ -73,10 +72,7 @@ export function SponsorImpact({ pageHeading }: { pageHeading: boolean }) {
                   <time dateTime={date}>{period}</time>
                 </div>
                 <p>{description}</p>
-                <a href={source.path}>
-                  {source.label}
-                  <ArrowUpRight size={16} aria-hidden="true" />
-                </a>
+                <a href={source.path}>{source.label}</a>
               </article>
             ))}
           </div>

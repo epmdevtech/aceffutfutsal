@@ -31,7 +31,7 @@ test('o HTML inicial oferece o original e reserva o recorte de 8 px', async ({
   }
 });
 
-test('Tilt e zoom não deslocam a miniatura e são limpos pelo lightbox', async ({
+test('Zoom sem tilt preserva a miniatura e o foco do lightbox', async ({
   page
 }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
@@ -41,15 +41,15 @@ test('Tilt e zoom não deslocam a miniatura e são limpos pelo lightbox', async 
   const box = (await link.boundingBox())!;
   const photo = link.locator('img');
   await page.mouse.move(box.x + box.width * 0.75, box.y + box.height * 0.25);
-  await expect(link).toHaveAttribute(activeTilt, '');
-  await expect(link.locator('.photo-frame')).not.toHaveCSS('transform', 'none');
-  await expect(photo).not.toHaveCSS('transform', 'none');
+  await expect(link).not.toHaveAttribute(activeTilt);
+  await expect(link.locator('.photo-frame')).toHaveCSS('transform', 'none');
+  await expect(photo).toHaveCSS('transform', 'matrix(1.03, 0, 0, 1.03, 0, 0)');
   expect(await link.boundingBox()).toEqual(box);
   await link.dispatchEvent('pointercancel', { pointerType: 'mouse' });
   await expect(link).not.toHaveAttribute(activeTilt);
   await expect(link.locator('.photo-frame')).toHaveCSS('transform', 'none');
   await page.mouse.move(box.x + box.width * 0.45, box.y + box.height * 0.5);
-  await expect(link).toHaveAttribute(activeTilt, '');
+  await expect(link).not.toHaveAttribute(activeTilt);
   await page.mouse.click(box.x + box.width * 0.45, box.y + box.height * 0.5);
   await expect(page.getByRole('dialog')).toBeVisible();
   await expect(link).not.toHaveAttribute(activeTilt);
@@ -126,7 +126,7 @@ test('aplica o recorte às fotos elegíveis e mantém as exceções', async ({
   }
 
   await page.goto('/');
-  await expect(page.locator('.hero__image')).toHaveCSS('border-radius', '0px');
+  await expect(page.locator('.hero__image')).toHaveCSS('border-radius', '8px');
   await expect(page.locator('.photo-frame .hero__image')).toHaveCount(0);
   await expect(
     page.locator('header .photo-frame, footer .photo-frame')

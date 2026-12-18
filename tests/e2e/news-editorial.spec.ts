@@ -103,10 +103,7 @@ test('mantém o recorte e permite foco e hover sem deslocar a capa', async ({
     });
   const before = await coverGeometry();
   await card.hover();
-  await expect(photo).toHaveCSS(
-    'transform',
-    'matrix(1.035, 0, 0, 1.035, 0, 0)'
-  );
+  await expect(photo).toHaveCSS('transform', 'matrix(1.03, 0, 0, 1.03, 0, 0)');
   expect(await coverGeometry()).toEqual(before);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await expect(photo).toHaveCSS('transform', 'none');

@@ -167,7 +167,7 @@ test('revela o texto, a foto e os polos uma vez e mantém as ações', async ({
         .filter(({ name }) => name === 'aceff-reveal-up')
         .map(({ delay }) => delay)
     )
-    .toEqual(['0s', '0s', wide ? '0.08s' : '0.06s']);
+    .toEqual(['0s', '0s', '0.02s']);
   await expect(page.locator(`${poles}[${state}]`)).toHaveCount(0);
   await expect(
     page.getByRole('link', { name: 'Saiba como se matricular' })

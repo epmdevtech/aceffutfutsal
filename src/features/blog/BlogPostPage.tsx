@@ -57,7 +57,7 @@ export const BlogPostPage: React.FC<{
         </nav>
 
         <header className="space-y-4">
-          <span className="inline-block px-3 py-1 rounded-panel bg-accent-soft border border-line text-accent text-xs font-bold uppercase tracking-wider">
+          <span className="text-accent text-sm font-semibold">
             {frontmatter.category}
           </span>
 

@@ -14,9 +14,7 @@ export function TransparencyPage({
         <h1>{title}</h1>
         <p className="mt-3 max-w-prose text-muted">{description}</p>
         {notice && (
-          <p className="mt-5 w-fit rounded-control bg-accent-soft px-3 py-2 text-sm font-semibold text-accent">
-            {notice}
-          </p>
+          <p className="mt-5 text-sm font-semibold text-accent">{notice}</p>
         )}
       </header>
 

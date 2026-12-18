@@ -1,5 +1,5 @@
 import React, { useRef, useState } from 'react';
-import { ArrowRight, Copy, Navigation } from 'lucide-react';
+import { Copy, Navigation } from 'lucide-react';
 import { directionsUrl, locationPoints } from '@/data/location';
 import { LocationMap } from './LocationMap';
 
@@ -38,7 +38,6 @@ export const LocationSection: React.FC = () => {
     >
       <div className="aceff-location__inner">
         <div>
-          <p className="aceff-location__eyebrow">Localização</p>
           <h2 id="location-title">Onde fica a Aceffut</h2>
           <p className="aceff-location__lead">
             Confirme o polo e o horário da sua turma pelo Instagram antes de
@@ -106,7 +105,6 @@ export const LocationSection: React.FC = () => {
                         aria-controls="aceff-location-map"
                         onClick={() => select(point.id, true)}
                       >
-                        <ArrowRight size={16} aria-hidden="true" />
                         Ver no mapa
                       </button>
                     )}

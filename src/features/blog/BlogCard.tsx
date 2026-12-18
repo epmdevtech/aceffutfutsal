@@ -73,7 +73,7 @@ export const BlogCard: React.FC<BlogCardProps> = ({
           >
             <a
               href={`/noticias/${frontmatter.slug}`}
-              className="underline underline-offset-4"
+              className="hover:underline underline-offset-4"
             >
               {frontmatter.title}
             </a>

@@ -1,4 +1,4 @@
-import { ArrowRight, Instagram, MapPin } from 'lucide-react';
+import { Instagram, MapPin } from 'lucide-react';
 import {
   enrollmentLink,
   getNavigationCurrent,
@@ -216,10 +216,6 @@ export function Footer({
             </p>
             <a className="site-footer__enrollment" href={enrollmentLink.path}>
               <span>Informações sobre matrículas</span>
-              <ArrowRight
-                aria-hidden="true"
-                className="site-footer__enrollment-arrow"
-              />
             </a>
           </div>
         </div>

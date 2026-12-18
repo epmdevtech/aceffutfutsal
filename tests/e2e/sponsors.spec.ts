@@ -43,7 +43,7 @@ test('renderiza somente apoios autorizados e preserva o CTA institucional', asyn
     section.getByText('Demonstração para aprovação institucional')
   ).toHaveCount(0);
   await expect(
-    section.getByRole('img', { name: 'Escudo da Aceffut' })
+    section.getByRole('heading', { name: 'Apoiadores da Aceffut' })
   ).toBeVisible();
   await expect(section).toHaveCSS('background-color', 'rgb(247, 245, 245)');
   await expect(section).toHaveCSS('background-image', 'none');
