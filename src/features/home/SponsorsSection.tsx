@@ -125,7 +125,7 @@ export function SponsorsSection({
         <div className="relative rounded-2xl border border-line px-3 pt-8 pb-12 sm:px-8 sm:pt-12 sm:pb-16 lg:px-12">
           <Heading
             id="sponsor-heading"
-            className="absolute inset-x-0 top-0 mx-auto w-fit max-w-[calc(100%-1rem)] -translate-y-1/2 bg-surface px-3 text-xl font-extrabold tracking-tight text-primary uppercase sm:px-6 sm:text-3xl lg:text-4xl"
+            className="absolute inset-x-0 top-0 mx-auto w-fit max-w-[calc(100%-1rem)] -translate-y-1/2 bg-surface px-3 text-xl font-extrabold text-primary uppercase sm:px-6 sm:text-3xl lg:text-4xl"
           >
             Apoiadores da Aceffut
           </Heading>

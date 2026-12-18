@@ -215,7 +215,7 @@ export function GallerySection({
             className={
               homePreview
                 ? 'font-[family-name:var(--font-display)] text-3xl leading-tight font-bold text-primary sm:text-4xl'
-                : 'text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl'
+                : 'text-3xl font-extrabold text-foreground sm:text-4xl md:text-5xl'
             }
           >
             Aceffut em imagens
@@ -299,10 +299,7 @@ export function GallerySection({
             {homePreview ? (
               <EditorialLink path="/galeria" label="Ver galeria completa" />
             ) : (
-              <a
-                href="/galeria"
-                className="action-primary px-6 py-3 text-sm uppercase"
-              >
+              <a href="/galeria" className="action-primary px-6 py-3 uppercase">
                 Ver galeria completa
               </a>
             )}

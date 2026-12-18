@@ -29,7 +29,7 @@ export function HomeLocations() {
           </ul>
           <a
             href={enrollmentLink.path}
-            className="action-primary mt-5 px-5 py-2.5 text-sm lg:mt-0"
+            className="action-primary mt-5 px-5 py-2.5 lg:mt-0"
           >
             Saiba como se matricular
           </a>

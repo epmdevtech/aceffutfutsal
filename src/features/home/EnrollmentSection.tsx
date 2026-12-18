@@ -63,7 +63,7 @@ export const EnrollmentSection: FC<EnrollmentSectionProps> = ({
                 Copiar mensagem
               </button>
               <a
-                className="action-primary gap-2 px-4 py-2.5 text-center text-sm"
+                className="action-primary gap-2 px-4 py-2.5 text-center"
                 href="https://www.instagram.com/aceffutfutsal/"
                 target="_blank"
                 rel="noopener noreferrer"

@@ -155,6 +155,7 @@ A implementação de base foi validada nas branches `develop` e `main` no commit
 | [SPEC-055](specs/SPEC-055-visibilidade-imagens-home.md) | Visibilidade de fotos e marcas na Home | `verified` | Elessandro / EPMDEVTECH | 2026-12-17 |
 | [SPEC-056](specs/SPEC-056-abertura-institucional-home.md) | Abertura institucional da Home | `implemented` | Elessandro / EPMDEVTECH | 2026-12-17 |
 | [SPEC-057](specs/SPEC-057-navegacao-unificada.md) | Navegação global unificada | `implemented` | Elessandro / EPMDEVTECH | 2026-12-18 |
+| [SPEC-058](specs/SPEC-058-sistema-tipografico-global.md) | Sistema tipográfico global | `implemented` | Elessandro / EPMDEVTECH | 2026-12-18 |
 
 O [DESIGN-001](specs/DESIGN-001-site-institucional.md) documenta a base do MVP. O [DESIGN-002](specs/DESIGN-002-refinamento-identidade-aceff.md) tem G2 aprovado para o refinamento da TASK-005. O [DESIGN-009](specs/DESIGN-009-hero-navegacao.md) registra a referência visual aprovada para cabeçalho e Hero.
 
@@ -171,6 +172,8 @@ O rodapé editorial recebeu aceite G1, G2 e G3 em 2026-12-16. A REV-049 registra
 A grade editorial de Notícias recebeu aceite G1, G2 e G3 em 2026-12-16. A listagem funcional está na prévia local em `/noticias`, com o catálogo compartilhado no HTML estático e no React. [DISC-044](specs/DISC-044-grade-editorial-noticias.md) · [DESIGN-045](specs/DESIGN-045-grade-editorial-noticias.md#aprovação-g2) · [SPEC-049](specs/SPEC-049-grade-editorial-noticias.md) · [TASK-053](tasks/TASK-053-grade-editorial-noticias.md)
 
 A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O candidato local agrupa matérias publicadas por ano e reúne as notas elegíveis no grupo de revisão do build de prévia. [SPEC-050](specs/SPEC-050-linha-do-tempo-noticias.md) · [REV-051](reviews/REV-051-linha-do-tempo-noticias.md)
+
+O sistema tipográfico global usa Barlow Condensed 700/800 e Source Sans 3 Variable 400–700, com fontes locais, tokens em `@theme` e medida de leitura de 68 ch nos artigos. A implementação, o G4 e o aceite G5 por Elessandro / EPMDEVTECH em 2026-12-18 estão registrados na [REV-059](reviews/REV-059-tipografia-global.md). [SPEC-058](specs/SPEC-058-sistema-tipografico-global.md) · [TASK-063](tasks/TASK-063-tipografia-global.md)
 
 ### 5.2 Tarefas
 
@@ -238,6 +241,7 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [TASK-060](tasks/TASK-060-visibilidade-imagens-home.md) | SPEC-055 | Manter fotos e marcas visíveis na entrada da Home | `done` |
 | [TASK-061](tasks/TASK-061-abertura-institucional-home.md) | SPEC-056 | Implementar e validar a abertura institucional da Home | `done` |
 | [TASK-062](tasks/TASK-062-navegacao-unificada.md) | SPEC-057 | Navegação unificada ACEFFUT | `in-progress` |
+| [TASK-063](tasks/TASK-063-tipografia-global.md) | SPEC-058 | Sistema tipográfico global | `done` |
 
 ### 5.3 ADRs
 
@@ -310,6 +314,7 @@ A linha do tempo de Notícias recebeu aceite G1, G2, G3 e G5 em 2026-12-16. O ca
 | [REV-056](reviews/REV-056-visibilidade-imagens-home.md) | TASK-060 / SPEC-055 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-17 |
 | [REV-057](reviews/REV-057-brand-preloader.md) | TASK-061 / SPEC-056 | design + código + QA | G4 concluído; G5 pendente |
 | [REV-058](reviews/REV-058-navegacao-unificada.md) | TASK-062 / SPEC-057 | design + código + QA | G4 concluído; G5 pendente |
+| [REV-059](reviews/REV-059-tipografia-global.md) | TASK-063 / SPEC-058 | design + código + QA | G5 aprovado por Elessandro / EPMDEVTECH em 2026-12-18 |
 
 ---
 
@@ -531,6 +536,8 @@ Critérios detalhados em [`standards/quality-gates.md`](standards/quality-gates.
 | 2026-12-17 | Elessandro / EPMDEVTECH aprovou o G5 da visibilidade de fotos e marcas e autorizou o commit. A auditoria das rotas públicas confirmou zero ocorrências `buried-raster`. | [REV-056](reviews/REV-056-visibilidade-imagens-home.md#aceite-g5) |
 | 2026-12-17 | Abertura institucional da Home implementada e validada no G4, com 16 testes direcionados aprovados e evidência visual nos dois viewports. G5 pendente. | [REV-057](reviews/REV-057-brand-preloader.md) |
 | 2026-12-18 | Navegação global unificada implementada localmente na develop, com Limelight desktop, modal mobile e preservação do cabeçalho adaptativo. | [SPEC-057](specs/SPEC-057-navegacao-unificada.md) · [REV-058](reviews/REV-058-navegacao-unificada.md) |
+| 2026-12-18 | Sistema tipográfico global implementado localmente com Barlow Condensed 700/800 e Source Sans 3 Variable 400–700, tokens globais, preloads e medida de leitura. G4 concluído; G5 pendente. | [SPEC-058](specs/SPEC-058-sistema-tipografico-global.md) · [TASK-063](tasks/TASK-063-tipografia-global.md) · [REV-059](reviews/REV-059-tipografia-global.md) |
+| 2026-12-18 | Elessandro / EPMDEVTECH aprovou o G5 do sistema tipográfico global e autorizou commit, push e merge na `main`. TASK-063 concluída. | [REV-059](reviews/REV-059-tipografia-global.md#aceite-g5) |
 
 ---
 

@@ -61,7 +61,7 @@ export const BlogPostPage: React.FC<{
             {frontmatter.category}
           </span>
 
-          <h1 className="text-3xl sm:text-5xl font-black text-foreground tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-5xl font-extrabold text-foreground leading-tight">
             {frontmatter.title}
           </h1>
 
@@ -107,7 +107,7 @@ export const BlogPostPage: React.FC<{
         {relatedPosts.length > 0 && (
           <section className="mt-16 pt-12 border-t border-line">
             <h2
-              className="text-2xl font-black text-foreground tracking-tight mb-8"
+              className="text-2xl font-extrabold text-foreground mb-8"
               data-reveal="fade-up"
             >
               Notícias Relacionadas

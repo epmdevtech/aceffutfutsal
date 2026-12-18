@@ -69,7 +69,7 @@ export const BlogCard: React.FC<BlogCardProps> = ({
           </div>
 
           <Heading
-            className={`font-black text-foreground group-hover:text-accent-hover transition-colors leading-snug ${featured ? 'text-2xl sm:text-3xl' : 'text-lg'}`}
+            className={`font-extrabold text-foreground group-hover:text-accent-hover transition-colors leading-snug ${featured ? 'text-2xl sm:text-3xl' : 'text-lg'}`}
           >
             <a
               href={`/noticias/${frontmatter.slug}`}

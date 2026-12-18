@@ -124,8 +124,10 @@ export function Header({ links, pathname }: NavigationProps) {
       );
       nav.style.setProperty('--limelight-opacity', '1');
     };
+    let alive = true;
     const refresh = () => position(hovered ?? focused() ?? active());
     const schedule = () => {
+      if (!alive) return;
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(refresh);
     };
@@ -164,7 +166,9 @@ export function Header({ links, pathname }: NavigationProps) {
     const header = nav.closest('header');
     header?.addEventListener('transitionend', schedule);
     document.fonts?.addEventListener('loadingdone', schedule);
+    document.fonts?.ready.then(schedule);
     return () => {
+      alive = false;
       cancelAnimationFrame(frame);
       observer?.disconnect();
       nav.removeEventListener('pointerover', onPointer);

@@ -8,7 +8,11 @@
 }
 
 .news-heading h1 {
-  font: 700 clamp(2.5rem, 5vw, 3.875rem) / 0.98 var(--font-display);
+  font-family: var(--font-display);
+  font-size: var(--text-h1);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
   text-transform: uppercase;
   color: var(--brand-primary);
 }
@@ -171,7 +175,11 @@
 .news-card h3 {
   margin-top: 0.42rem;
   color: var(--brand-primary);
-  font: 700 clamp(1.45rem, 2.3vw, 1.75rem) / 1.12 var(--font-display);
+  font-family: var(--font-display);
+  font-size: var(--text-h3);
+  font-weight: var(--font-weight-bold);
+  line-height: 1.12;
+  letter-spacing: var(--tracking-heading);
   overflow-wrap: anywhere;
   text-wrap: balance;
 }
@@ -199,7 +207,7 @@
 
 @media (768px <= width < 1024px) {
   .news-heading h1 {
-    font-size: 3rem;
+    font-size: var(--text-h1);
   }
 }
 

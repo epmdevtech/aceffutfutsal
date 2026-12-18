@@ -12,6 +12,7 @@ que, antes de `1.0.0`, a API documental pode mudar.
 
 ### Adicionado
 
+- Sistema tipográfico global com Barlow Condensed 700/800 e Source Sans 3 Variable 400–700, fontes locais com preloads e licenças OFL, tokens globais em `@theme`, medida de leitura de 68 ch nos artigos e teste E2E de tipografia.
 - Cabeçalho global adaptativo com estados padrão e compacto, efeito fosco, linha dourada e histerese entre 80 e 24 px, com fallback sem `IntersectionObserver`, suporte a movimento reduzido e suspensão durante o menu móvel.
 
 ### Alterado

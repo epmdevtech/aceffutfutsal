@@ -30,9 +30,10 @@
 
 .aceff-enrollment__contact h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.75rem, 4.45vw, 4rem);
-  font-weight: 700;
-  line-height: 0.95;
+  font-size: var(--text-h1);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-display);
 }
 
 .aceff-enrollment__lead {
@@ -67,7 +68,8 @@
 
 .aceff-enrollment__message h2 {
   color: var(--brand-primary);
-  font-weight: 700;
+  font-size: var(--text-h3);
+  font-weight: var(--font-weight-bold);
 }
 
 .aceff-enrollment__message p {
