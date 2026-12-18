@@ -40,8 +40,16 @@ test('atualiza painel, fase e CTA para as seis categorias', async ({
   await expect(tabs).toHaveCount(6);
   await expect(
     formation.getByRole('tab', { selected: true })
-  ).toHaveAccessibleName(/SUB-11/);
+  ).toHaveAccessibleName(/SUB-07/);
   await expect(panel).toHaveCount(1);
+  await expect(panel.getByRole('heading', { name: 'SUB-07' })).toBeVisible();
+  await expect(
+    formation.locator('#categorias [data-active=true]')
+  ).toContainText('Iniciação');
+  await expect(formation.locator('[data-past="true"]')).toHaveCount(0);
+  await expect(
+    panel.getByRole('link', { name: 'Consultar vagas para SUB-07' })
+  ).toHaveAttribute('href', '/matriculas?categoria=sub-07');
   const pictures = new Set<string>();
 
   for (const [index, category] of sportCategories.entries()) {
@@ -96,22 +104,24 @@ test('navega por teclado e leva a seleção até o contato existente', async ({
   context
 }) => {
   const formation = page.locator('#formacao');
-  const initial = formation.getByRole('tab', { name: /SUB-11/ });
   const first = formation.getByRole('tab', { name: /SUB-07/ });
   const last = formation.getByRole('tab', { name: /SUB-17/ });
-  await initial.focus();
+  await first.focus();
   await page.keyboard.press('End');
   await expect(last).toBeFocused();
   await expect(last).toHaveCSS('outline-style', 'solid');
-  await expect(initial).toHaveAttribute('aria-selected', 'true');
+  await expect(first).toHaveAttribute('aria-selected', 'true');
   await page.keyboard.press('ArrowRight');
   await expect(first).toBeFocused();
   await expect(first).toHaveAttribute('tabindex', '0');
   await page.keyboard.press('Tab');
   await expect(formation.getByRole('tabpanel')).toBeFocused();
   await first.focus();
+  await page.keyboard.press('ArrowRight');
+  const second = formation.getByRole('tab', { name: /SUB-09/ });
+  await expect(second).toBeFocused();
   await page.keyboard.press('Space');
-  await expect(first).toHaveAttribute('aria-selected', 'true');
+  await expect(second).toHaveAttribute('aria-selected', 'true');
   await page.keyboard.press('Home');
   await expect(first).toBeFocused();
   await page.keyboard.press('ArrowLeft');

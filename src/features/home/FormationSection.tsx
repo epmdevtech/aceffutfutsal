@@ -6,7 +6,7 @@ type FormationSectionProps = {
   media: FormationMedia;
 };
 
-const initialCategory = sportCategories.findIndex(({ id }) => id === 'sub-11');
+const initialCategory = sportCategories.findIndex(({ id }) => id === 'sub-07');
 const focusDimensions = ['Lúdico', 'Técnico', 'Competitivo'];
 
 export function FormationSection({ media }: FormationSectionProps) {
