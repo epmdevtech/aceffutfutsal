@@ -6,6 +6,7 @@ import { NotFoundPage } from '@/features/NotFoundPage';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { startScrollReveal } from '@/lib/scroll-reveal';
+import { onBrandIntroSettled } from '@/lib/brand-intro';
 import { getLegacyDestination } from './site-navigation';
 import {
   applyDocumentMetadata,
@@ -46,9 +47,17 @@ export function AppRoutes() {
     const main = document.getElementById('main-content');
     if (!main || main.hasAttribute('data-not-found')) return;
     const footer = document.getElementById('site-footer');
-    const reveal = startScrollReveal(main, footer ? [footer] : []);
-    scrollReveal.current = reveal;
+    let disposed = false;
+    let reveal: ReturnType<typeof startScrollReveal>;
+    const start = () => {
+      if (disposed) return;
+      reveal = startScrollReveal(main, footer ? [footer] : []);
+      scrollReveal.current = reveal;
+    };
+    const cancelWait = onBrandIntroSettled(start);
     return () => {
+      disposed = true;
+      cancelWait();
       reveal?.dispose();
       scrollReveal.current = undefined;
     };

@@ -26,6 +26,43 @@
       name="description"
       content="Conheça a Aceffut em Toledo, veja fotos e notícias e saiba como consultar as turmas de futsal."
     />
+    <style>
+      html.brand-intro-pending body::before {
+        content: '';
+        position: fixed;
+        z-index: 101;
+        inset: 0;
+        background: #420609;
+      }
+    </style>
+    <script>
+      (function () {
+        try {
+          var root = document.documentElement;
+          var pathname = location.pathname.replace(/\/+$/, '') || '/';
+          var storage = window.sessionStorage;
+          var navigation = performance.getEntriesByType
+            ? performance.getEntriesByType('navigation')[0]
+            : null;
+          if (
+            pathname !== '/' ||
+            location.hash ||
+            navigation?.type === 'back_forward' ||
+            !window.matchMedia ||
+            window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+            storage.getItem('aceffut:brand-intro:v1') === '1'
+          ) {
+            return;
+          }
+          root.classList.add('brand-intro-pending');
+          setTimeout(function () {
+            root.classList.remove('brand-intro-pending');
+          }, 3600);
+        } catch (error) {
+          document.documentElement.classList.remove('brand-intro-pending');
+        }
+      })();
+    </script>
   </head>
   <body class="bg-background text-foreground antialiased">
     <a class="skip-link" href="#main-content">Ir para o conteúdo</a>
